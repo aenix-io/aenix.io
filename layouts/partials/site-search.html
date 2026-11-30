@@ -76,7 +76,7 @@
   {{- end -}}
   {{- range .Children -}}
     {{- if .Params.heading -}}
-      {{- range .Children }}{{ if hasPrefix .URL "/" }}{{ $pages = $pages | append (dict "n" .Name "u" .URL "t" $top) }}{{ end }}{{ end -}}
+      {{- range .Children }}{{ if hasPrefix .URL "/" }}{{ $d := dict "n" .Name "u" .URL "t" $top }}{{ with .Params.also }}{{ $d = merge $d (dict "a" .) }}{{ end }}{{ $pages = $pages | append $d }}{{ end }}{{ end -}}
     {{- else if hasPrefix .URL "/" -}}
       {{- $pages = $pages | append (dict "n" .Name "u" .URL "t" $top) -}}
     {{- end -}}
