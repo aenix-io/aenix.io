@@ -4,7 +4,7 @@ seo_title: "Ein Kubernetes-Router ohne Container im Praxistest"
 description: "kuberoot router steuert Routing, NAT, Firewall, DHCP und BGP über die Kubernetes-API, ohne Container. Wir haben ihn mit VyOS, OpenWrt und Debian verglichen."
 slug: "kubernetes-router-ohne-container"
 date: "2026-11-28"
-cover_image: "/img/blog/covers/de/kubernetes-router-ohne-container.jpg"
+cover_image: "/img/blog/covers/de/kubernetes-router-ohne-container-phoenix.jpg"
 author: "Timur Tukaev"
 type: "article"
 topics: ["Kubernetes", "Open Source", "Networking", "Edge", "Platform Engineering"]
