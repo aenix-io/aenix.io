@@ -34,24 +34,7 @@ aenix.io/
 │   ├── 404.md                  # 404 page
 │   ├── oss-contribution.md    # Preserved from legacy site
 │   ├── quiz/modern-cloud/      # Preserved from legacy site
-│   └── de/                     # DE locale mirror
-│       ├── _index.md           # Homepage (DE)
-│       ├── alternativen/       # alternatives → alternativen
-│       ├── blog/               # 24 DE blog posts
-│       ├── branchen/           # industries → branchen
-│       ├── case-studies/
-│       ├── dienstleistungen/   # services → dienstleistungen
-│       ├── konferenzen/        # conferences → konferenzen
-│       ├── kontakt/            # contact → kontakt
-│       ├── kubernetes-deep-dive/
-│       ├── loesungen/          # solutions → loesungen
-│       ├── migration/
-│       ├── partner/            # partners → partner
-│       ├── preise/             # pricing → preise
-│       ├── produkte/           # products → produkte
-│       ├── ressourcen/         # resources → ressourcen
-│       ├── ueber-uns/          # about → ueber-uns
-│       └── vergleichen/        # compare → vergleichen
+│   └── de/impressum/           # German impressum only; the German locale was retired on 2026-11-30
 ├── layouts/                    # Project-level overrides (these override theme)
 │   ├── blog/
 │   │   ├── list.html          # Blog index — filters + card grid
@@ -104,74 +87,11 @@ aenix.io/
 
 ---
 
-## DE slug map
+## German locale (retired)
 
-When translating EN paths to DE paths, use this map:
+The German site was retired on 2026-11-30 (team decision of 2026-11-27). The German pages were deleted; each German URL lives on as an entry in `aliases` on its English twin, so old links and search results land on the English page. The impressum stays at `/de/impressum/` (`content/de/impressum/`, kept in place by a never-rendered `content/de/_index.md`). `scripts/check-content-rules.py` fails on any other page under `content/de/` and on `hreflang_de`.
 
-| EN section | DE section |
-|---|---|
-| `solutions` | `loesungen` |
-| `services` | `dienstleistungen` |
-| `industries` | `branchen` |
-| `alternatives` | `alternativen` |
-| `compare` | `vergleichen` |
-| `resources` | `ressourcen` |
-| `products` | `produkte` |
-| `pricing` | `preise` |
-| `contact` | `kontakt` |
-| `partners` | `partner` |
-| `about` | `ueber-uns` |
-| `conferences` | `konferenzen` |
-| `migration` | `migration` |
-| `case-studies` | `case-studies` |
-| `enterprise-support` | `enterprise-support` |
-| `kubernetes-deep-dive` | `kubernetes-deep-dive` |
-| `compliance` | `compliance` |
-
-Specific child-slug renames (where the DE keyword differs from EN slug):
-
-| EN child slug | DE child slug |
-|---|---|
-| `financial-services` | `finanzdienstleistungen` |
-| `public-sector` | `oeffentlicher-sektor` |
-| `education-k12` | `k12-bildung` |
-| `energy` | `energie` |
-| `manufacturing` | `fertigung` |
-| `transport-logistics` | `transport-logistik` |
-| `universities` | `universitaeten` |
-| `hosting-providers` | `hosting-anbieter` |
-| `insurance` | `versicherung` |
-| `smb-mid-market` | `mittelstand` |
-| `hybrid-cloud-platform` | `hybrid-cloud` |
-| `private-cloud-platform` | `private-cloud` |
-| `cloud-cost-optimization` | `cloud-kostenoptimierung` |
-| `dora-compliance-checklist` | `dora-compliance-checkliste` |
-| `nis2-compliance-checklist` | `nis2-compliance-checkliste` |
-| `vmware-migration-checklist` | `vmware-migrations-checkliste` |
-| `sovereign-ai-decision-guide` | `sovereign-ai-architektur-leitfaden` |
-| `vmware-alternatives` | `vmware-alternativen` |
-| `managed-services-billing` | `managed-services-abrechnung` |
-
-All other child slugs map 1:1 (e.g., `dora-compliance` stays `dora-compliance`, `nis2-compliance` stays `nis2-compliance` because the German uses the English term).
-
----
-
-## Cross-locale linking (hreflang)
-
-The `seo/head.html` partial emits hreflang annotations from frontmatter fields:
-
-```yaml
-language: "en"
-hreflang_de: "/de/loesungen/dora-compliance/"
-```
-
-For DE pages:
-```yaml
-language: "de"
-hreflang_en: "/solutions/dora-compliance/"
-```
-
-Helper script `scripts/sync-hreflang.sh` (in research folder) audits the cross-references.
+The German slug map and the hreflang workflow that lived here are in git history (before 2026-11-30).
 
 ---
 
@@ -179,7 +99,7 @@ Helper script `scripts/sync-hreflang.sh` (in research folder) audits the cross-r
 
 ### For landings
 
-1. **Author in the research folder**: `pages/<pack>/landing.md` (and `pages/de-<pack>/landing.md` for DE)
+1. **Author in the research folder**: `pages/<pack>/landing.md` (English only; the German locale was retired on 2026-11-30)
 2. **Run mapper**: `python3 scripts/map-pages-to-content.py /path/to/aenix.io`
 3. **Verify**: check `content/<section>/<slug>/_index.md` looks correct
 4. **Commit + push** on feature branch

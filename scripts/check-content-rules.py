@@ -5,24 +5,22 @@ Enforces the rules from CLAUDE.md "Content rules (enforced by CI)" and
 docs/CANONICAL_FACTS.md. Standard library only; runs in about a second.
 
 ERRORS (exit 1):
-  locale-parity   every English page/post has a German counterpart via
-                  `hreflang_de`, and the pair points at each other
-                  (`hreflang_en` back to the same URL). Exceptions live in
-                  data/locale-parity-exceptions.yaml.
+  german-retired  no German pages: the German site was retired on 2026-11-30
+                  (team decision of 2026-11-27). Nothing new under content/de/
+                  except the impressum, and no `hreflang_de` on English pages.
+                  German URLs live on as `aliases` on the English twins.
   author          blog posts name an author from data/authors.yaml (never
-                  "Aenix Team"); EN and DE counterparts share the author.
+                  "Aenix Team").
   banned-phrase   wording that docs/CANONICAL_FACTS.md rules out.
   quiz            every quiz question has exactly one `correct: true`.
 
 WARNINGS (printed, never fail) on files changed against the base branch:
-  locale-drift    EN changed but its DE counterpart did not (or vice versa).
   title-length    title (seo_title wins) outside 30-65 characters.
   description-length  description outside 70-160 characters.
 
 Usage:
   python3 scripts/check-content-rules.py            # base = origin/main
   python3 scripts/check-content-rules.py --base origin/some-branch
-  python3 scripts/check-content-rules.py --print-legacy-baseline
 
 Allowing a legitimate use of a banned phrase (for example a quiz answer that is
 wrong on purpose, or a negation such as "not DORA compliant"):
@@ -35,7 +33,6 @@ wrong on purpose, or a negation such as "not DORA compliant"):
 from __future__ import annotations
 
 import argparse
-import fnmatch
 import os
 import re
 import subprocess
@@ -45,7 +42,9 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 CONTENT = ROOT / "content"
-EXCEPTIONS_FILE = ROOT / "data" / "locale-parity-exceptions.yaml"
+# The only German pages left: the impressum (legal URL /de/impressum/) and the
+# never-rendered section stub that keeps it there.
+GERMAN_KEEP = {"content/de/_index.md", "content/de/impressum/_index.md"}
 AUTHORS_FILE = ROOT / "data" / "authors.yaml"
 
 # Files scanned for banned phrases, relative to the repo root.
@@ -276,137 +275,20 @@ def page_url(p: Page) -> str:
 
 
 # --------------------------------------------------------------------------
-# Locale-parity exceptions file (a list of {path|page_type|robots, reason})
+# German site retired (2026-11-30)
 # --------------------------------------------------------------------------
 
-@dataclass
-class Exception_:
-    kind: str     # path | page_type | robots
-    value: str
-    reason: str
-    line: int
-
-
-def load_exceptions() -> list:
-    if not EXCEPTIONS_FILE.exists():
-        return []
-    out, cur = [], None
-    for n, raw in enumerate(EXCEPTIONS_FILE.read_text(encoding="utf-8").splitlines(), 1):
-        line = strip_yaml_comment(raw).rstrip()
-        if not line.strip():
-            continue
-        m = re.match(r"^\s*(-\s+)?(path|page_type|robots|reason):\s*(.*)$", line)
-        if not m:
-            continue
-        key, val = m.group(2), unquote(m.group(3))
-        if m.group(1):  # new entry
-            cur = {"line": n}
-            out.append(cur)
-        if cur is not None:
-            cur[key] = val
-    result = []
-    for e in out:
-        kind = next((k for k in ("path", "page_type", "robots") if k in e), None)
-        if kind and e.get("reason"):
-            result.append(Exception_(kind, e[kind], e["reason"], e["line"]))
-        else:
-            print(f"ERROR: {EXCEPTIONS_FILE.relative_to(ROOT)}:{e['line']}: entry needs one of "
-                  "path/page_type/robots and a non-empty reason", file=sys.stderr)
-            sys.exit(2)
-    return result
-
-
-def glob_match(path: str, pattern: str) -> bool:
-    if fnmatch.fnmatchcase(path, pattern):
-        return True
-    # 'dir/**' also matches files directly inside dir.
-    if pattern.endswith("/**") and path.startswith(pattern[:-2]):
-        return True
-    return False
-
-
-def exception_for(p: Page, exceptions: list):
-    for e in exceptions:
-        if e.kind == "path" and glob_match(p.path, e.value):
-            return e
-        if e.kind == "page_type" and effective_page_type(p) == e.value:
-            return e
-        if e.kind == "robots" and e.value.lower() in p.fields.get("robots", "").lower():
-            return e
-    return None
-
-
-def effective_page_type(p: Page) -> str:
-    if p.fields.get("page_type"):
-        return p.fields["page_type"]
-    r = p.rel[3:] if p.rel.startswith("de/") else p.rel
-    if re.match(r"(for|fuer)/.+", r):
-        return "flag-page"
-    return ""
-
-
-# --------------------------------------------------------------------------
-# Rules
-# --------------------------------------------------------------------------
-
-def check_locale_parity(pages: list, by_url: dict, exceptions: list, rep: Report):
-    used = set()
+def check_german_retired(pages: list, rep: Report):
     for p in pages:
-        if p.locale == "en":
-            target_key, back_key, other = "hreflang_de", "hreflang_en", "de"
-        elif p.locale == "de":
-            target_key, back_key, other = "hreflang_en", "hreflang_de", "en"
-        else:
-            continue
-        ref = p.fields.get(target_key, "")
-        line = p.field_lines.get(target_key, 2)
-        if ref:
-            stale = next((e for e in exceptions if e.kind == "path" and e.value == p.path), None)
-            if stale:
-                rep.error(EXCEPTIONS_FILE.relative_to(ROOT).as_posix(), stale.line, "locale-parity",
-                          f"{p.path} now has `{target_key}`, so its exception is stale.",
-                          "Delete the entry.")
-            target = by_url.get(norm_url(ref))
-            if target is None:
-                rep.error(p.path, line, "locale-parity",
-                          f"`{target_key}: {ref}` points to a URL no page in content/ has.",
-                          f"Fix the path or create the {other.upper()} page at {ref}.")
-                continue
-            if target.locale != other:
-                rep.error(p.path, line, "locale-parity",
-                          f"`{target_key}: {ref}` resolves to {target.path}, which is not a {other.upper()} page.")
-                continue
-            back = target.fields.get(back_key, "")
-            if not back:
-                rep.error(target.path, 2, "locale-parity",
-                          f"{p.path} links here via `{target_key}`, but this page has no `{back_key}`.",
-                          f'Add `{back_key}: "{p.url}"` to its front matter.')
-            elif norm_url(back) != p.url:
-                rep.error(target.path, target.field_lines.get(back_key, 2), "locale-parity",
-                          f"`{back_key}: {back}` should point back to {p.url} ({p.path}), which links here.",
-                          f'Set `{back_key}: "{p.url}"`.')
-            continue
-        exc = exception_for(p, exceptions)
-        if exc:
-            used.add(id(exc))
-            continue
-        if p.locale == "en":
-            rep.error(p.path, 2, "locale-parity",
-                      "English page without a German counterpart (`hreflang_de` missing).",
-                      "Ship the German page in the same PR (see docs/GERMAN_TRANSLATION.md) and set "
-                      "`hreflang_de` here and `hreflang_en` there. If this page must stay English-only, "
-                      "add it to data/locale-parity-exceptions.yaml with a reason.")
-        else:
-            rep.error(p.path, 2, "locale-parity",
-                      "German page without `hreflang_en` pointing to its English original.",
-                      "Add `hreflang_en`, or list the page in data/locale-parity-exceptions.yaml with a reason.")
-    rel_exc = EXCEPTIONS_FILE.relative_to(ROOT).as_posix()
-    for e in exceptions:
-        if e.kind == "path" and id(e) not in used and "*" not in e.value:
-            if not (ROOT / e.value).exists():
-                rep.error(rel_exc, e.line, "locale-parity",
-                          f"Exception for {e.value}, which does not exist any more.",
-                          "Remove the entry.")
+        if p.path.startswith("content/de/") and p.path not in GERMAN_KEEP:
+            rep.error(p.path, 1, "german-retired",
+                      "German page: the German site was retired on 2026-11-30.",
+                      "Write the page in English only. To keep an old German URL working, "
+                      "add it to `aliases` on the English page.")
+        elif p.locale == "en" and p.fields.get("hreflang_de"):
+            rep.error(p.path, p.field_lines.get("hreflang_de", 2), "german-retired",
+                      "`hreflang_de` points at the retired German site.",
+                      "Remove the line; if the German URL should keep working, add it to `aliases`.")
 
 
 def load_authors() -> set:
@@ -433,12 +315,6 @@ def check_authors(pages: list, by_url: dict, authors: set, rep: Report):
         elif a not in authors:
             rep.error(p.path, line, "author", f'Author "{a}" is not in data/authors.yaml.',
                       "Use a listed author or add the person to data/authors.yaml.")
-        if p.locale == "en" and p.fields.get("hreflang_de"):
-            de = by_url.get(norm_url(p.fields["hreflang_de"]))
-            if de and de.fields.get("author", "") != a:
-                rep.error(de.path, de.field_lines.get("author", 2), "author",
-                          f'Author "{de.fields.get("author", "")}" differs from the English original '
-                          f'{p.path} ("{a}").', "EN and DE counterparts must have the same author.")
 
 
 def check_quiz(p: Page, rep: Report):
@@ -533,14 +409,6 @@ def check_changed(pages_by_path: dict, by_url: dict, changed: set, rep: Report):
         p = pages_by_path.get(path)
         if p is None or p.locale not in ("en", "de"):
             continue
-        key = "hreflang_de" if p.locale == "en" else "hreflang_en"
-        if p.fields.get(key):
-            other = by_url.get(norm_url(p.fields[key]))
-            if other and other.path not in changed:
-                a, b = ("EN", "DE") if p.locale == "en" else ("DE", "EN")
-                rep.warning(p.path, 1, "locale-drift",
-                            f"{a} changed, {b} not ({other.path}) — sync?",
-                            f"Apply the same change to the {b} page, or ignore if it does not affect meaning.")
         title = p.fields.get("seo_title") or p.fields.get("title", "")
         tkey = "seo_title" if p.fields.get("seo_title") else "title"
         if title and not (TITLE_MIN <= len(title) <= TITLE_MAX):
@@ -560,8 +428,6 @@ def main() -> int:
     ap.add_argument("--base", help="git ref to diff against for PR warnings "
                     "(default: origin/$GITHUB_BASE_REF in CI, else origin/main)")
     ap.add_argument("--no-diff", action="store_true", help="skip PR-scoped warnings")
-    ap.add_argument("--print-legacy-baseline", action="store_true",
-                    help="print exception entries for pages that currently fail locale parity")
     args = ap.parse_args()
 
     pages = [load_page(f) for f in sorted(CONTENT.rglob("*.md"))]
@@ -573,24 +439,9 @@ def main() -> int:
         by_url.setdefault(p.url, p)
         by_path[p.path] = p
 
-    exceptions = load_exceptions()
     rep = Report()
 
-    if args.print_legacy_baseline:
-        tmp = Report()
-        global IN_GHA
-        IN_GHA = False
-        import io
-        import contextlib
-        with contextlib.redirect_stdout(io.StringIO()):
-            check_locale_parity(pages, by_url, exceptions, tmp)
-        for path, _, rule in tmp.errors:
-            p = by_path.get(path)
-            if p and not p.fields.get("hreflang_de" if p.locale == "en" else "hreflang_en"):
-                print(f'- path: "{path}"\n  reason: "legacy — translate when touched"')
-        return 0
-
-    check_locale_parity(pages, by_url, exceptions, rep)
+    check_german_retired(pages, rep)
     authors = load_authors()
     check_authors(pages, by_url, authors, rep)
     for p in pages:

@@ -28,14 +28,13 @@ Every page should serve at least one of these goals.
 - **4 compare** pages under `/compare/`
 - **4 migration hubs** under `/migration/`
 - **6 lead-magnet resources** under `/resources/`
-- **DE locale** mirrored at `/de/` — 81 landing pages
+- **German locale: retired** on 2026-11-30. Every `/de/` URL redirects to its English twin through `aliases` on the English page; only the impressum stays at `/de/impressum/`.
 - **Blog** at `/blog/` — 108 posts, native Hugo blog (not Medium RSS pull):
   - 70 companion articles paired with landing pages (cannibalization-safe, shifted parent_topic)
   - 14 long-form companion articles (May 2026, ~2k words each)
   - 24 imported Medium archive posts (Aug 2024 – Apr 2026)
   - 12 stubs (`external_only: true`) waiting for Andrei Kvapil's Medium archive
-  - 24 DE companion articles
-- **80 quizzes** (5 questions × ~80 posts, EN + DE)
+- **80 quizzes** (5 questions × ~80 posts)
 - **5 Pipedrive web forms** embedded via `{{< pipedrive-form type="..." >}}` — discovery / demo / partner / course / lead-magnet
 
 ---
@@ -72,11 +71,9 @@ Many landing pages contain literal `{{LOGOS}}`, `{{QUOTE_1}}`, `{{QUOTE_X}}`, `{
 
 The llms.txt files at site root are how AI search engines (Anthropic, OpenAI, Perplexity, Google AI Overview) discover what aenix.io is about. They are not optional. When adding a major new landing or top-30 blog post, update `static/llms.txt` to reflect it.
 
-### Rule 4 — DE locale uses DE slugs and DE keywords
+### Rule 4 — No German pages
 
-Don't auto-translate EN → DE. DE slugs use German keywords (`/de/loesungen/...` not `/de/solutions/...`). Slug-to-slug map lives in `scripts/map-pages-to-content.py` (in research folder). DACH-relevant DE keywords have low KD; the locale is a real ranking opportunity.
-
-For full DE-slug reference: see `docs/CONTENT_OPERATIONS.md`.
+The German site was retired on 2026-11-30 (team decision of 2026-11-27). Do not create pages under `content/de/` and do not add `hreflang_de`; CI fails on both (`german-retired` in `scripts/check-content-rules.py`). To keep an old German URL working, add it to `aliases` on the English page. The impressum stays at `/de/impressum/`.
 
 ### Rule 5 — CNCF vendor neutrality (cozystack.io specifically)
 
@@ -88,7 +85,7 @@ Aenix is enterprise B2B sales. Emoji break credibility for the audience (CIO / C
 
 ### Rule 7 — Commit messages, PRs, and content in English only
 
-The site itself is bilingual (EN + DE in `/content/` and `/content/de/`), but git history and developer comms are English. Never commit Russian to git. (Russian is fine in private chat with Timur.)
+The site is in English (the German locale was retired on 2026-11-30), and so are git history and developer comms. Never commit Russian to git. (Russian is fine in private chat with Timur.)
 
 ### Rule 8 — Never claim AI authorship in PRs or commits
 
@@ -126,8 +123,8 @@ python3 scripts/check-content-rules.py                  # whole site + warnings 
 python3 scripts/check-content-rules.py --base origin/x  # compare against another branch
 ```
 
-1. **EN + DE in the same PR.** Every new page or blog post ships in English and German together, linked both ways: `hreflang_de` on the English page, `hreflang_en` on the German one, each pointing at the other's URL. Single-language kinds (events, certification EN↔RU, ru/fr pages, flag/redirect/thank-you/noindex pages, app shells, quizzes) and the pages that were not translated yet are listed with a reason in `data/locale-parity-exceptions.yaml`; do not add new pages there to skip translation. When you translate a "legacy" page, delete its entry. German style, slugs and front matter: **`docs/GERMAN_TRANSLATION.md`**. Changing one side of a pair without the other triggers a "EN changed, DE not — sync?" warning.
-2. **Authors.** Every blog post has `author:` from `data/authors.yaml`, the same in EN and DE; "Aenix Team" is not allowed.
+1. **English only.** The German site was retired on 2026-11-30 (team decision of 2026-11-27). No pages under `content/de/` (the impressum is the one exception) and no `hreflang_de`; CI fails on both. An old German URL keeps working as an entry in `aliases` on its English twin.
+2. **Authors.** Every blog post has `author:` from `data/authors.yaml`; "Aenix Team" is not allowed.
    - **Timur Tukaev** — the paleocomputing series, "the inevitable future of Kubernetes", all news, business and SEO materials, release announcements.
    - **Andrei Kvapil** — deep technical articles.
 3. **Canonical facts.** Pages follow **`docs/CANONICAL_FACTS.md`** (company and legal data, product names, certifications and conformance, GPU facts, commercial terms with `data/pricing.yaml` as the single source, timelines, wording). Ruled-out phrases fail CI ("NVIDIA-validated", "team behind Cozystack", "DORA/NIS2 compliant", "−20%" for annual billing, "CNCF Slack", the old address, …). For a legitimate use — a deliberately wrong quiz answer, an FAQ question answered "no" — mark the line: `<!-- content-rules: allow <rule-id> -->` in Markdown, `# content-rules: allow <rule-id>` at the end of a front-matter line.
@@ -199,8 +196,7 @@ date: 2026-05-11
 author: "Timur Tukaev"  # or "Andrei Kvapil"; see "Content rules" above
 type: "article"        # article / tutorial / news / announcement / case-study / opinion
 topics: ["Cozystack", "Kubernetes", "..."]
-language: "en"         # or "de"
-hreflang_de: "/de/blog/YYYY/MM/<german-slug>/"     # the German version ships in the same PR
+language: "en"
 companion_landing: "/products/aenix-platform/..."  # optional, renders back-link card
 companion_label: "See ISP Edition →"               # optional, customises back-link text
 cover_image: "..."     # optional; scripts/generate-blog-covers.py draws one if missing
@@ -231,8 +227,6 @@ Two paths:
 
 Path 1 keeps landing source-of-truth aligned with the SEO research repo; Path 2 is for ad-hoc / direct edits.
 
-For DE locale: `content/de/<DE-section>/<DE-slug>/_index.md` with `language: "de"`. DE-section / DE-slug per the slug map in `docs/CONTENT_OPERATIONS.md`.
-
 ---
 
 ## Hugo build + preview
@@ -257,7 +251,6 @@ Production: `.github/workflows/hugo.yaml` builds with Hugo 0.160.1 (the version 
 - Schema / frontmatter question → `docs/FRONTMATTER_SCHEMA.md`
 - Content authoring → `docs/BLOG_AUTHORING.md` and `docs/PAGE_CREATION_PLAYBOOK.md`
 - Shortcode reference → `docs/SHORTCODES.md`
-- DE locale operations → `docs/CONTENT_OPERATIONS.md`
 - Customer evidence permission → ask Timur (CEO/COO, timur.tukaev@aenix.io)
 - Architectural decision → ask Timur
 - Cozystack technical question → docs at `cozystack.io/docs` or ask Andrei Kvapil

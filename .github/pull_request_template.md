@@ -25,7 +25,6 @@
 - [ ] `faq` ≥4 Q&A entries
 - [ ] Companion blog article exists with **different parent_topic** (no cannibalization)
 - [ ] Customer evidence either has permission or is left as TODO placeholder
-- [ ] DE locale page added if applicable (DACH market priority)
 - [ ] `static/llms.txt` updated if this is a top-30 priority page
 
 ## Testing
