@@ -4,7 +4,7 @@ seo_title: "kubepkg: ein Kubernetes-Paketmanager nach Debian-Vorbild"
 description: "kubepkg, ein Open-Source-Paketmanager für Kubernetes: unveränderte Helm-Charts mit Abhängigkeiten, CRD-Ownership, sicherem Rollback, signiertem Index, Air-Gap."
 slug: "kubepkg-paketmanager-kubernetes-debian"
 date: "2026-10-25"
-cover_image: "/img/blog/covers/de/kubepkg-paketmanager-kubernetes-debian.jpg"
+cover_image: "/img/blog/covers/de/kubepkg-paketmanager-kubernetes-debian-phoenix.jpg"
 author: "Timur Tukaev"
 type: "article"
 topics: ["Kubernetes", "Open Source", "Platform Engineering", "Helm", "KubeVirt"]
