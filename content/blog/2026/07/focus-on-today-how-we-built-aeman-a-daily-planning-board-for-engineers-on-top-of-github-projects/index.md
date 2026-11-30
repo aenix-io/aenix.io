@@ -9,7 +9,8 @@ topics: ["Platform Engineering", "Developer Tools", "Open Source", "Kubernetes",
 language: "en"
 cover_image: "/img/blog/medium/focus-on-today-how-we-built-aeman-a-daily-planning-board-for-engineers-on-top-of-github-projects/cover.png"
 source_url: "https://blog.aenix.io/focus-on-today-how-we-built-aeman-a-daily-planning-board-for-engineers-on-top-of-github-projects-c59da4451b8b"
-hreflang_de: /de/blog/2026/07/fokus-auf-heute-aeman-tagesplanung-fuer-entwickler-auf-github-projects/
+aliases:
+  - "/de/blog/2026/07/fokus-auf-heute-aeman-tagesplanung-fuer-entwickler-auf-github-projects/"
 ---
 
 

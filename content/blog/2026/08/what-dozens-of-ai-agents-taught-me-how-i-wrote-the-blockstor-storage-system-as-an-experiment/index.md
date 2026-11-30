@@ -9,7 +9,8 @@ topics: ["Kubernetes", "LINSTOR", "Storage", "AI and ML", "Cozystack", "Open Sou
 language: "en"
 cover_image: "/img/blog/medium/what-dozens-of-ai-agents-taught-me-how-i-wrote-the-blockstor-storage-system-as-an-experiment/cover.jpg"
 source_url: "https://blog.aenix.io/what-dozens-of-ai-agents-taught-me-how-i-wrote-the-blockstor-storage-system-as-an-experiment-921f7d3a1137"
-hreflang_de: /de/blog/2026/08/was-mich-dutzende-ki-agenten-gelehrt-haben-blockstor-speichersystem/
+aliases:
+  - "/de/blog/2026/08/was-mich-dutzende-ki-agenten-gelehrt-haben-blockstor-speichersystem/"
 ---
 
 

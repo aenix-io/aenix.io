@@ -43,9 +43,9 @@ faq:
     a: "Ænix builds platforms for insurance organizations across the EU, DACH, and Central Asia, supporting per-market data-residency requirements for multi-jurisdictional carriers and reinsurers."
   - q: "What does it cost?"
     a: "Ænix Private Cloud Platform is quoted per RFP after a Platform Readiness Assessment. Support tiers for self-run Cozystack start at $1,250 per 10 nodes per month (Basic, billed annually) — see the pricing page. Cozystack itself is open source under Apache 2.0 with no licensing fees."
-hreflang_de: /de/branchen/versicherung/
 aliases:
   - /blog/2026/05/insurance-cloud-platform-dora-genai/
+  - "/de/branchen/versicherung/"
 ---
 
 **Insurance carriers and reinsurers in 2026 face overlapping pressures: DORA enforcement (in force January 2025), GenAI-driven claims-processing transformation, sectoral regulator scrutiny on ICT third-party concentration, and increasing data-residency requirements per market. The architectural answer is a coherent platform with sovereignty, audit-readiness, and AI capability built in — not bolted on.**

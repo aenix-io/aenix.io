@@ -44,7 +44,8 @@ faq:
     a: "No. Cozystack is Apache 2.0 with no per-CPU or per-core licensing, which avoids vendor lock-in across the long hardware refresh cycles typical in telecom. Ænix sells platform subscriptions and services on top — not a licence."
   - q: "How long does a telecom platform engagement take?"
     a: "Ænix starts with a fixed-price 14- or 28-day Platform Readiness Assessment covering multi-site architecture, edge readiness, sovereign-cloud packaging, NIS2 controls, and telco AI use cases. Multi-site programmes then typically run a 3–6 month pilot, then 9–18 months to a full multi-site rollout."
-hreflang_de: /de/branchen/telco/
+aliases:
+  - "/de/branchen/telco/"
 ---
 
 **Telecom operators in 2026 face an architectural inflection point: legacy NFV environments aging out, edge-compute demands growing, sovereign-cloud branded products launching across the sector, AI workloads on customer data, and NIS2 essential-entity compliance. The architectural answer is a coherent platform that runs at core data centres, regional sites, and customer edge — under one operations model.**

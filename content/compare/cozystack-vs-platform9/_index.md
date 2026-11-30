@@ -41,7 +41,8 @@ faq:
     a: "For VMs the two are close: Platform9 documents GPU passthrough and NVIDIA vGPU with vendor-defined profiles, and Cozystack offers passthrough or NVIDIA vGPU with your NVIDIA vGPU licence. Inside tenant Kubernetes clusters Cozystack also exposes MIG partitions on MIG-capable cards through the NVIDIA GPU Operator and time-sliced sharing through HAMi. Platform9 notes that VM HA is not supported for GPU-enabled clusters."
   - q: "How does VMware migration work on each?"
     a: "Platform9 offers vJailbreak, a free tool that connects to vCenter and moves VMs to any OpenStack-compliant cloud, including in-place rolling conversion of vSphere clusters. Cozystack migrations use Forklift into KubeVirt, with runbooks and delivery from Ænix; see the VMware migration hub for durations and method."
-hreflang_de: /de/vergleichen/cozystack-vs-platform9/
+aliases:
+  - "/de/vergleichen/cozystack-vs-platform9/"
 ---
 
 **Both run KVM on the servers you already own. One gives a virtualization team a familiar console quickly; the other gives a provider a catalogue of services to sell.**

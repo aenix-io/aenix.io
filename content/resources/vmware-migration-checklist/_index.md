@@ -12,7 +12,8 @@ related_pages:
   - /services/platform-readiness-assessment/
   - /products/public-cloud-platform/
   - /products/private-cloud-platform/
-hreflang_de: /de/ressourcen/vmware-migrations-checkliste/
+aliases:
+  - "/de/ressourcen/vmware-migrations-checkliste/"
 language: "en"
 quick_facts_style: "rows"
 faq_style: "rows"

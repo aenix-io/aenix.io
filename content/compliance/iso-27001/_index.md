@@ -7,7 +7,8 @@ quick_facts_style: "rows"
 faq_style: "rows"
 primary_keyword: "aenix iso 27001"
 secondary_keywords: ["iso/iec 27001:2022 certificate", "aenix information security management system", "cozystack vendor iso 27001", "iso 27001 cloud platform vendor"]
-hreflang_de: /de/compliance/iso-27001/
+aliases:
+  - "/de/compliance/iso-27001/"
 related_pages:
   - /compliance/
   - /compliance/gdpr/

@@ -35,7 +35,7 @@ offices:
       - "Handles US contracts and US procurement"
 aliases:
   - /contact-us/
-hreflang_de: /de/kontakt/
+  - "/de/kontakt/"
 ---
 
 ## Book a call or send a message {#schedule-a-discovery-call}

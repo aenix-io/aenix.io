@@ -10,7 +10,8 @@ author: "Timur Tukaev"
 type: "article"
 topics: ["Kubernetes", "Cozystack", "Open Source", "Retrocomputing", "Distributed Systems", "Programming Languages"]
 language: "en"
-hreflang_de: "/de/blog/2026/11/paleocomputing-teil-4-zwei-weitere-adas-blau-gelb/"
+aliases:
+  - "/de/blog/2026/11/paleocomputing-teil-4-zwei-weitere-adas-blau-gelb/"
 related_posts: ["/blog/2026/10/two-adas-red-and-green/", "/blog/2026/10/kubernetes-over-wirths-radio/", "/blog/2026/09/nine-days-of-paleocomputing/"]
 direct_answer: "**BLUE (SofTech) and YELLOW (SRI International) were two of the four preliminary designs submitted in February 1978 to the US Department of Defense competition that produced Ada; in April 1978 the Pittsburgh panel recommended rejecting Blue, and the second round went to Green and Red.** From the 4,575-page DTIC volume ADB950587, saved in the Wayback Machine, both languages were rebuilt: a compiler written in each language that reproduces itself byte for byte, the programs printed in the 1978 documents, Dijkstra's THE and Kubernetes on top of it. Blue's parallel block reports a failed branch to whoever started it, and its REGION semaphore is released automatically when the branch holding it ends abnormally; Yellow is Pascal with Hoare monitors and a SIMULATED_TIME block with artificial time. Everything runs in a browser tab, on any machine with a C compiler, and in Cozystack."
 quick_facts:

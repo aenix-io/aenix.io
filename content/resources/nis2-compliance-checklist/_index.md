@@ -12,7 +12,8 @@ related_pages:
   - /solutions/nis2-compliance/
   - /resources/dora-compliance-checklist/
   - /products/private-cloud-platform/
-hreflang_de: /de/ressourcen/nis2-compliance-checkliste/
+aliases:
+  - "/de/ressourcen/nis2-compliance-checkliste/"
 language: "en"
 quick_facts_style: "rows"
 faq_style: "rows"

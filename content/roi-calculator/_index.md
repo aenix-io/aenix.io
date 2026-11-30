@@ -5,7 +5,8 @@ date: 2026-07-01
 lastmod: 2026-07-01
 page_type: "page"
 language: "en"
-hreflang_de: /de/roi-rechner/
+aliases:
+  - "/de/roi-rechner/"
 primary_keyword: "cloud platform roi calculator"
 secondary_keywords: ["platform tco calculator", "kubernetes platform cost calculator", "gpu cost calculator"]
 related_pages:

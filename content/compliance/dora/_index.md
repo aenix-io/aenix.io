@@ -7,7 +7,8 @@ quick_facts_style: "rows"
 faq_style: "rows"
 primary_keyword: "dora ict third-party risk platform"
 secondary_keywords: ["dora article 12 backup restore", "dora exit strategy kubernetes", "dora register of information open source", "dora resilience testing tenant"]
-hreflang_de: /de/compliance/dora/
+aliases:
+  - "/de/compliance/dora/"
 related_pages:
   - /solutions/dora-compliance/
   - /compliance/cis-benchmark/

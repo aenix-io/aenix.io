@@ -8,7 +8,8 @@ secondary_keywords:
 description: "A free worksheet that takes your actual public-cloud spend and turns it into an honest five-year TCO comparison against private cloud. PDF plus editable CSV."
 type: "page"
 related_pages: ["/solutions/cloud-repatriation/", "/solutions/cloud-cost-optimization/", "/cloud-calculator/", "/products/"]
-hreflang_de: /de/ressourcen/cloud-repatriation-tco-worksheet/
+aliases:
+  - "/de/ressourcen/cloud-repatriation-tco-worksheet/"
 language: "en"
 quick_facts_style: "rows"
 faq_style: "rows"

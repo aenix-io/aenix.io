@@ -7,7 +7,6 @@ hero_cta: {secondary_text: "GPU as a Service for providers", secondary_url: "/so
 primary_keyword: "sovereign ai infrastructure"
 secondary_keywords: ["private gpu cloud", "self-hosted llm infrastructure", "multi-tenant gpu scheduling", "on-premise ai platform", "kubernetes ai conformance"]
 images: ["img/og/ai-platform.jpg"]
-hreflang_de: /de/produkte/ai-platform/
 related_pages: ["/products/private-cloud-platform/", "/products/public-cloud-platform/", "/solutions/sovereign-ai/", "/solutions/private-llm/", "/case-studies/bare-metal-gpu-inference/"]
 quick_facts_style: "rows"
 faq_style: "rows"
@@ -47,6 +46,7 @@ faq:
     a: "For sustained inference — steady production load — owned or leased GPUs typically cost less per token than per-token API pricing. One customer cut GPU cost about five times after moving off a public hyperscaler. The break-even depends on your workload pattern, which the assessment models."
 aliases:
   - /products/aenix-platform/ai-ml-edition/
+  - "/de/produkte/ai-platform/"
 ---
 
 > **One engine, three platforms.** AI Platform is the third Ænix platform. It runs on the same substrate as [Public Cloud Platform](/products/public-cloud-platform/) and [Private Cloud Platform](/products/private-cloud-platform/) and combines with either: a provider sells GPU capacity through the billing surface it already has, and a regulated enterprise runs its own inference inside the tenant boundary its auditor already reviewed.

@@ -6,7 +6,8 @@ hero_subtitle: "Cut cloud costs and escape vendor lock-in"
 type: "page"
 language: "en"
 images: ["img/og/og-cto.jpg"]
-hreflang_de: /de/fuer/cto/
+aliases:
+  - "/de/fuer/cto/"
 primary_keyword: "cloud repatriation platform for CTOs"
 related_pages:
   - /solutions/cloud-repatriation/

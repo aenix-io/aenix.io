@@ -8,7 +8,6 @@ author: "Timur Tukaev"
 type: "article"
 topics: ["AI and ML", "GPU", "Cozystack", "Sovereignty", "Multi-tenancy", "KubeVirt"]
 language: "en"
-hreflang_de: "/de/blog/2026/05/ai-platform-gpu-wirtschaftlichkeit-inferenz/"
 companion_landing: "/products/ai-platform/"
 companion_label: "See AI Platform product details →"
 quiz:
@@ -46,6 +45,7 @@ quiz:
       explanation: "Pitfall 2 (model-API-as-private-LLM) says the data still leaves the customer perimeter even when the privacy clause is strong, and for regulated-data workloads this fails the substantive requirement."
 aliases:
   - /blog/2026/05/build-ai-platform-for-startups/
+  - "/de/blog/2026/05/ai-platform-gpu-wirtschaftlichkeit-inferenz/"
 ---
 
 

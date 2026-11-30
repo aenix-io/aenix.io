@@ -9,7 +9,8 @@ secondary_keywords:
 description: "A free 10-page decision guide for organizations evaluating sovereign AI infrastructure: seven decisions, four reference architectures, GPU sizing tables."
 type: "page"
 related_pages: ["/solutions/sovereign-ai/", "/services/ai-platform-build/", "/products/ai-platform/"]
-hreflang_de: /de/ressourcen/sovereign-ai-architektur-leitfaden/
+aliases:
+  - "/de/ressourcen/sovereign-ai-architektur-leitfaden/"
 language: "en"
 quick_facts_style: "rows"
 faq_style: "rows"

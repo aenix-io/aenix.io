@@ -6,7 +6,8 @@ language: "en"
 quick_facts_style: "rows"
 faq_style: "rows"
 images: ["img/og/og-vmware-cost-calculator.jpg"]
-hreflang_de: /de/ressourcen/vmware-kostenrechner/
+aliases:
+  - "/de/ressourcen/vmware-kostenrechner/"
 primary_keyword: "vmware cost calculator"
 secondary_keywords: ["vmware license calculator", "vmware tco calculator", "vmware exit savings"]
 related_pages:

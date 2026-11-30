@@ -9,7 +9,8 @@ author: "Timur Tukaev"
 type: "article"
 topics: ["Cloud Repatriation", "Financial Services", "Platform Engineering", "Backup and DR", "Observability"]
 language: "en"
-hreflang_de: "/de/blog/2026/05/cloud-repatriation-tco-modell-ehrliche-zahlen/"
+aliases:
+  - "/de/blog/2026/05/cloud-repatriation-tco-modell-ehrliche-zahlen/"
 companion_landing: "/solutions/cloud-repatriation/"
 faq:
   - q: "Why is comparing the cloud bill with a hardware quote not a valid TCO?"

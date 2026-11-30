@@ -9,7 +9,8 @@ quick_facts_style: "rows"
 faq_style: "rows"
 primary_keyword: "private llm"
 secondary_keywords: ["self-hosted llm", "on-premise llm", "on-prem genai"]
-hreflang_de: "/de/loesungen/private-llm/"
+aliases:
+  - "/de/loesungen/private-llm/"
 hreflang_en: "/solutions/private-llm/"
 related_pages:
   - /solutions/sovereign-ai/

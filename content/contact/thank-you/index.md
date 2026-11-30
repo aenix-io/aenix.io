@@ -5,7 +5,8 @@ robots: "noindex, nofollow"
 language: "en"
 page_type: "flag-page"
 hide_closing_cta: true
-hreflang_de: /de/kontakt/thank-you/
+aliases:
+  - "/de/kontakt/thank-you/"
 ---
 
 **Thank you — your message reached the Ænix team.** We reply by email, usually within one business day.

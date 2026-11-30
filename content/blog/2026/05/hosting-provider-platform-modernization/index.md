@@ -56,7 +56,8 @@ quiz:
         - { text: "MIG slices assigned directly to each VM", correct: false }
         - { text: "HAMi time-slicing inside the VM hypervisor", correct: false }
       explanation: "VMs get whole GPUs via passthrough or NVIDIA vGPU with your NVIDIA licence. MIG partitions and HAMi time-sliced sharing apply to tenant Kubernetes clusters, not to VMs."
-hreflang_de: /de/blog/2026/05/hosting-anbieter-plattform-modernisierung/
+aliases:
+  - "/de/blog/2026/05/hosting-anbieter-plattform-modernisierung/"
 ---
 
 ## The hosting provider opportunity

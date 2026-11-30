@@ -10,7 +10,8 @@ author: "Timur Tukaev"
 type: "article"
 topics: ["Kubernetes", "Cozystack", "Open Source", "Distributed Systems", "AI and ML", "GPU"]
 language: "en"
-hreflang_de: "/de/blog/2026/11/infrastruktur-von-morgen-kubernetes-ohne-nodes/"
+aliases:
+  - "/de/blog/2026/11/infrastruktur-von-morgen-kubernetes-ohne-nodes/"
 related_posts: ["/blog/2026/10/kubernetes-as-the-linux-kernel/", "/blog/2026/10/kubepkg-debian-style-kubernetes-package-manager/"]
 direct_answer: "**physis is an open-source (Apache 2.0) prototype of a scheduling layer for heterogeneous compute: instead of placing pods on nodes, it takes a request for a result with a quality target, a deadline and a budget, and chooses the physics of computation, the place and the time by energy, carbon and price.** It runs on kuberoot, a Kubernetes distribution, with no Node objects and, in one variant, no containers at all. It models eighteen physics of computation, from CPUs and GPUs to quantum, photonic, analog, reversible and neuromorphic hardware; two of them run on real hardware and sixteen are emulated with models whose parameters carry their sources. In a digital twin driven by real power-grid data for the third quarter of 2026, choosing the physics cut energy by 90% and carbon by 91% against today's Kubernetes behavior, while carbon-aware scheduling on CPUs alone removed about 70% of the carbon at the cost of 9% more energy. Every result comes with a signed receipt, and a 17-test conformance suite passed on five testbeds."
 quick_facts:

@@ -9,7 +9,8 @@ quick_facts_style: "rows"
 faq_style: "rows"
 primary_keyword: "disaster recovery as a service"
 secondary_keywords: ["cloud disaster recovery", "disaster recovery solutions", "business continuity"]
-hreflang_de: "/de/loesungen/disaster-recovery/"
+aliases:
+  - "/de/loesungen/disaster-recovery/"
 hreflang_en: "/solutions/disaster-recovery/"
 related_pages:
   - /solutions/data-sovereignty/

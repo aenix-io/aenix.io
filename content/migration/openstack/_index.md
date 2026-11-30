@@ -5,7 +5,8 @@ description: "OpenStack to Cozystack migration: what maps, what is redesigned (N
 date: 2026-09-03
 lastmod: 2026-09-03
 language: "en"
-hreflang_de: /de/migration/openstack/
+aliases:
+  - "/de/migration/openstack/"
 quick_facts_style: "rows"
 faq_style: "rows"
 primary_keyword: "openstack migration"

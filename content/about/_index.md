@@ -104,7 +104,7 @@ community_champions:
       linkedin: "mattia-eleuteri"
 aliases:
   - /about-us/
-hreflang_de: /de/ueber-uns/
+  - "/de/ueber-uns/"
 ---
 
 ## What we do

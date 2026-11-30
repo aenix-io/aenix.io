@@ -7,7 +7,8 @@ quick_facts_style: "rows"
 faq_style: "rows"
 primary_keyword: "billing for managed cloud services hosting provider"
 secondary_keywords: ["cloud billing for hosting providers", "usage-based billing managed databases", "sell managed kubernetes hosting provider", "dbaas billing whmcs", "per-minute billing kubernetes"]
-hreflang_de: /de/loesungen/managed-services-abrechnung/
+aliases:
+  - "/de/loesungen/managed-services-abrechnung/"
 related_pages:
   - /products/public-cloud-platform/
   - /products/whmcs-integration/

@@ -5,7 +5,8 @@ hero_subtitle: "Find your Ænix entry point by role"
 type: "page"
 language: "en"
 images: ["img/og/og-for.jpg"]
-hreflang_de: /de/fuer/
+aliases:
+  - "/de/fuer/"
 related_pages:
   - /for/head-of-infrastructure/
   - /for/head-of-platform-engineering/

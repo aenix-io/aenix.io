@@ -7,7 +7,8 @@ quick_facts_style: "rows"
 faq_style: "rows"
 primary_keyword: "pci dss kubernetes platform"
 secondary_keywords: ["pci dss 4.0.1 requirements kubernetes", "cardholder data environment kubernetes segmentation", "pci dss vmware replacement", "pci dss audit scope container platform"]
-hreflang_de: /de/compliance/pci-dss/
+aliases:
+  - "/de/compliance/pci-dss/"
 related_pages:
   - /compliance/cis-benchmark/
   - /compliance/gdpr/

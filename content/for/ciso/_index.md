@@ -6,7 +6,8 @@ hero_subtitle: "Sovereignty you can evidence for DORA and NIS2"
 type: "page"
 language: "en"
 images: ["img/og/og-ciso.jpg"]
-hreflang_de: /de/fuer/ciso/
+aliases:
+  - "/de/fuer/ciso/"
 primary_keyword: "sovereign compliant cloud platform for CISOs"
 related_pages:
   - /solutions/dora-compliance/

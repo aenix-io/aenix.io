@@ -41,7 +41,8 @@ faq:
     a: "Both pass GPUs to virtual machines: Virtuozzo documents GPU passthrough and vGPU, and Cozystack offers whole-GPU PCI passthrough or NVIDIA vGPU with your NVIDIA vGPU licence. In tenant Kubernetes clusters, Cozystack also exposes MIG partitions through the NVIDIA GPU Operator on MIG-capable cards, and HAMi provides time-sliced sharing and oversubscription."
   - q: "Can we sell Cozystack services through WHMCS like we sell Virtuozzo today?"
     a: "Yes. The Ænix WHMCS integration is a proprietary Ænix module included in every Ænix Public Cloud Platform tier; it exposes Kubernetes, managed databases, VMs, message brokers, S3 and GPU as WHMCS products, with usage metered per tenant. WHMCS modules for Virtuozzo exist from third parties; Virtuozzo itself documents a CloudBlue integration."
-hreflang_de: /de/vergleichen/cozystack-vs-virtuozzo/
+aliases:
+  - "/de/vergleichen/cozystack-vs-virtuozzo/"
 ---
 
 **Two ways to sell cloud from your own racks. One is a licensed hyperconverged stack with OpenStack underneath; the other is open source on Kubernetes with a managed-services catalogue on top.**

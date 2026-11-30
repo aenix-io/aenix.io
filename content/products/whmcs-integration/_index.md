@@ -6,7 +6,6 @@ quick_facts_style: "rows"
 faq_style: "rows"
 primary_keyword: "whmcs kubernetes"
 secondary_keywords: ["whmcs cloud", "sell kubernetes via whmcs", "kubernetes billing", "whmcs cozystack integration"]
-hreflang_de: /de/produkte/whmcs-integration/
 related_pages:
   - /products/public-cloud-platform/
   - /industries/hosting-providers/
@@ -51,6 +50,7 @@ service:
   audience: "Hosting Providers"
 aliases:
   - /products/whmcs-cozystack-integration/
+  - "/de/produkte/whmcs-integration/"
 ---
 
 **Sell Kubernetes clusters, managed databases, virtual machines, message brokers, object storage and GPU straight from WHMCS. Your customers order, you bill, Cozystack provisions — no separate control plane, no rip-and-replace.**

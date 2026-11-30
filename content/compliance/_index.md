@@ -7,7 +7,8 @@ quick_facts_style: "rows"
 faq_style: "rows"
 primary_keyword: "kubernetes compliance evidence"
 secondary_keywords: ["cis kubernetes benchmark results", "pci dss kubernetes", "gdpr kubernetes platform", "dora ict third-party risk platform", "kubernetes conformance cozystack"]
-hreflang_de: /de/compliance/
+aliases:
+  - "/de/compliance/"
 related_pages:
   - /solutions/dora-compliance/
   - /solutions/nis2-compliance/

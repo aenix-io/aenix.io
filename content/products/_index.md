@@ -36,7 +36,7 @@ faq:
     a: "The core is Apache 2.0 with no per-CPU or per-core licensing, and it is a CNCF project rather than an Ænix-owned codebase, so the engine outlives any commercial relationship with us. The proprietary Ænix modules (billing system, WHMCS integration) and Ænix support are what stop if you leave; you keep running the open-source platform on the same hardware."
 aliases:
   - /products/aenix-platform/
-hreflang_de: /de/produkte/
+  - "/de/produkte/"
 ---
 
 **Three platforms on one engine, plus two products around it. The platforms are not tiers and not alternatives — they are different surfaces on the same Cozystack foundation, and they combine.**

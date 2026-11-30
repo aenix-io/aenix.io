@@ -43,7 +43,8 @@ faq:
     a: "Yes. Capability transfer is a primary deliverable. Phase 2 implementation runs hardware-to-platform-to-operations with a documented exit path, including knowledge handover and runbooks, so the customer team operates the platform independently."
   - q: "What does Ænix sell on top of the open-source project?"
     a: "Ænix sells platform subscriptions (support, commercial modules and services) based on Cozystack — not a licence — plus services such as the Platform Readiness Assessment and implementation. Ænix Private Cloud Platform is quoted per RFP after the assessment."
-hreflang_de: /de/branchen/oeffentlicher-sektor/
+aliases:
+  - "/de/branchen/oeffentlicher-sektor/"
 ---
 
 **Public-sector and quasi-public organizations face a particular combination of constraints in 2026: procurement-mandated sovereignty (EU member states, Kazakhstan, several APAC jurisdictions), NIS2 compliance (essential entity scoping), data-localization rules, and increasing AI workload pressure on data classes that cannot leave the perimeter. The architectural answer is structurally sovereign, customer-controlled, and audit-ready — built on infrastructure the organization actually owns.**

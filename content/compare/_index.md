@@ -4,7 +4,8 @@ seo_title: "Cozystack vs VMware, OpenStack, OpenShift, Proxmox"
 description: "Architectural comparisons of Cozystack vs the platforms it replaces — VMware, OpenStack, OpenShift Virtualization, Proxmox VE — for platform engineers."
 hero_subtitle: "Cozystack against the platforms it replaces, head-to-head"
 language: "en"
-hreflang_de: /de/vergleichen/
+aliases:
+  - "/de/vergleichen/"
 ---
 
 Direct, side-by-side comparisons of Cozystack against the platforms

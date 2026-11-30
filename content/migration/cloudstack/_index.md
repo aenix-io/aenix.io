@@ -5,7 +5,8 @@ description: "Apache CloudStack to Cozystack migration: zones and offerings, the
 date: 2026-09-03
 lastmod: 2026-09-03
 language: "en"
-hreflang_de: /de/migration/cloudstack/
+aliases:
+  - "/de/migration/cloudstack/"
 quick_facts_style: "rows"
 faq_style: "rows"
 primary_keyword: "cloudstack migration"

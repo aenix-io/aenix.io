@@ -7,7 +7,8 @@ quick_facts_style: "rows"
 faq_style: "rows"
 primary_keyword: "gdpr kubernetes platform"
 secondary_keywords: ["article 32 technical measures kubernetes", "gdpr data residency self-hosted cloud", "right to erasure backups kubernetes", "gdpr chapter v third country transfer cloud"]
-hreflang_de: /de/compliance/dsgvo/
+aliases:
+  - "/de/compliance/dsgvo/"
 related_pages:
   - /compliance/pci-dss/
   - /compliance/dora/

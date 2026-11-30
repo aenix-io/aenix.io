@@ -41,7 +41,8 @@ faq:
     a: "The Public Cloud Platform is the productized foundation — multi-tenancy, the Cozystack Dashboard, the Ænix billing system and WHMCS integration, the installer — bought as a subscription from $1,250 per 10 nodes per month. The public cloud builder service is the engineering and go-to-market work around it: architecture for your estate, product-readiness, pricing and onboarding design. Multi-region operator builds are quoted per RFP."
   - q: "How long until first customers are onboarded?"
     a: "At provider scale, the platform is live in weeks once the hardware is ready, through the productized installer; pricing, onboarding workflows and the first customer cohort follow in parallel. Multi-region operator programmes run a 3-6 month pilot and then 9-18 months to full production. Both start with a free 30-minute discovery call and a 14- or 28-day readiness assessment. An optional managed-services phase can cover the early ramp."
-hreflang_de: /de/dienstleistungen/public-cloud-builder/
+aliases:
+  - "/de/dienstleistungen/public-cloud-builder/"
 ---
 
 **Hosting providers, telcos, and regional operators in 2026 face the question: how do we offer a credible cloud product to enterprise customers without becoming a hyperscaler? Demand for sovereign, regional, and specialty cloud is rising, but shipping one means solving multi-tenancy, billing, and self-service operations — not just standing up VMs.**

@@ -7,7 +7,8 @@ quick_facts_style: "rows"
 faq_style: "rows"
 primary_keyword: "kubernetes conformance cozystack"
 secondary_keywords: ["cncf certified kubernetes conformance results", "sonobuoy certified-conformance talos", "is it real kubernetes vendor dialect", "kubernetes conformance hosted platform listing"]
-hreflang_de: /de/compliance/kubernetes-conformance/
+aliases:
+  - "/de/compliance/kubernetes-conformance/"
 related_pages:
   - /compliance/cis-benchmark/
   - /compliance/pci-dss/

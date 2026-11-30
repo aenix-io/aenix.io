@@ -4,7 +4,9 @@ seo_title: "Migration guides: VMware, OpenStack, Proxmox and more"
 description: "Migration guides for moving off VMware, OpenStack, CloudStack, Proxmox, Nutanix, Virtuozzo and IBM Power onto an open Kubernetes-native cloud platform."
 hero_subtitle: "Strategy, architecture and tooling for migrating off legacy virtualization"
 language: "en"
-hreflang_de: /de/migration/
+aliases:
+  - "/de/blog/2026/05/cloud-migration-strategie/"
+  - "/de/migration/"
 ---
 
 **Migration guides for moving onto the Ænix platforms from an existing virtualization or cloud stack. Each hub covers the same three questions: what maps mechanically, what has to be redesigned, and when staying put is the right answer. Cohort-based, parallel-run validated, with [Konveyor Forklift](https://github.com/kubev2v/forklift) shipping in the platform as the VM transfer engine.**

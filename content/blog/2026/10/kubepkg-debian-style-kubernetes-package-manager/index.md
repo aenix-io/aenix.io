@@ -5,7 +5,8 @@ description: "kubepkg, an open-source Kubernetes package manager: unmodified Hel
 date: "2026-10-25"
 cover_image: "/img/blog/covers/kubepkg-debian-style-kubernetes-package-manager-phoenix.jpg"
 author: "Timur Tukaev"
-hreflang_de: "/de/blog/2026/10/kubepkg-paketmanager-kubernetes-debian/"
+aliases:
+  - "/de/blog/2026/10/kubepkg-paketmanager-kubernetes-debian/"
 type: "article"
 topics: ["Kubernetes", "Open Source", "Platform Engineering", "Helm", "KubeVirt"]
 language: "en"

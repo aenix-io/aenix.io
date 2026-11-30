@@ -7,7 +7,8 @@ quick_facts_style: "rows"
 faq_style: "rows"
 primary_keyword: "cis kubernetes benchmark results"
 secondary_keywords: ["kube-bench talos linux", "cis benchmark kubernetes 1.12", "kubernetes hardening evidence", "cis kubernetes benchmark failures explained"]
-hreflang_de: /de/compliance/cis-benchmark/
+aliases:
+  - "/de/compliance/cis-benchmark/"
 related_pages:
   - /compliance/pci-dss/
   - /compliance/kubernetes-conformance/

@@ -47,7 +47,8 @@ faq:
     a: "Engagement starts with a fixed-price Platform Readiness Assessment (14 or 28 days) producing workload classification, a hybrid architecture target, a cross-substrate operations model, and migration sequencing. In the build phase Ænix engineers deliver the platform end-to-end, typically over 3-12 months depending on scope."
   - q: "What technology underpins the platform?"
     a: "Cozystack uses KubeVirt to run virtual machines and containers on one Kubernetes API, Cilium (eBPF) for networking, LINSTOR/DRBD for replicated storage, SeaweedFS for S3-compatible object storage, and a Tenant CRD for multi-tenancy. Ænix sells three platforms on the same engine — Public Cloud Platform, Private Cloud Platform and AI Platform — plus engineering services."
-hreflang_de: /de/loesungen/hybrid-cloud/
+aliases:
+  - "/de/loesungen/hybrid-cloud/"
 ---
 
 <!-- BLOCK 1 -->

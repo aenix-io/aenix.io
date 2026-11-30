@@ -9,7 +9,8 @@ author: "Timur Tukaev"
 type: "announcement"
 topics: ["Cozystack", "Kubernetes", "Talos", "Multi-tenancy", "KubeVirt", "Platform Engineering"]
 language: "en"
-hreflang_de: "/de/blog/2026/07/cozystack-1-6-talos-worker-tenant-sso-hierarchische-quotas/"
+aliases:
+  - "/de/blog/2026/07/cozystack-1-6-talos-worker-tenant-sso-hierarchische-quotas/"
 companion_landing: "/products/cozystack-enterprise-support/"
 companion_label: "See enterprise support for Cozystack →"
 ---

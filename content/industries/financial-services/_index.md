@@ -44,7 +44,8 @@ faq:
     a: "The platform foundation, Cozystack, is Apache 2.0 open source with no per-CPU or per-core licensing. It runs on customer hardware, so sovereignty and exit-readiness are properties of the architecture. Ænix sells a subscription (Ænix Private Cloud Platform, quoted per RFP) and engineering services on top — not a licence."
   - q: "Which regions and regulatory frameworks does Ænix cover?"
     a: "Ænix operates teams in the EU and Central Asia and engages with financial-services organizations across the EU, DACH, and Central Asia, aligned with DORA, NIS2, GDPR, and Kazakhstan frameworks. RFI/RFP is accepted through standard procurement channels in EU member states and Kazakhstan."
-hreflang_de: /de/branchen/finanzdienstleistungen/
+aliases:
+  - "/de/branchen/finanzdienstleistungen/"
 ---
 
 <!-- BLOCK 1: HERO -->

@@ -10,7 +10,8 @@ quick_facts_style: "rows"
 faq_style: "rows"
 primary_keyword: "cloud bursting"
 secondary_keywords: ["gpu cloud bursting", "multi-cloud kubernetes", "multi-cloud gpu"]
-hreflang_de: "/de/loesungen/gpu-cloud-bursting/"
+aliases:
+  - "/de/loesungen/gpu-cloud-bursting/"
 hreflang_en: "/solutions/gpu-cloud-bursting/"
 related_pages:
   - /solutions/private-llm/

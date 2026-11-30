@@ -8,7 +8,8 @@ author: "Timur Tukaev"
 type: "tutorial"
 topics: ["Cozystack", "Kubernetes", "Financial Services", "KubeVirt", "Platform Engineering", "AI/ML"]
 language: "en"
-hreflang_de: "/de/blog/2026/11/cozystack-workshop-betrugserkennung-kartenzahlungen/"
+aliases:
+  - "/de/blog/2026/11/cozystack-workshop-betrugserkennung-kartenzahlungen/"
 primary_keyword: "Cozystack workshop"
 keywords: ["Cozystack workshop", "real-time fraud detection", "card fraud detection on Kubernetes", "stand-in processing", "Kafka on Kubernetes", "managed PostgreSQL failover", "KubeVirt live migration", "Flux GitOps", "ClickHouse Kafka engine", "local LLM llama.cpp", "HorizontalPodAutoscaler Kafka partitions"]
 direct_answer: "**This is a two-hour hands-on Cozystack workshop that builds real-time card fraud detection around a legacy payment switch.** The switch runs unchanged in a KubeVirt virtual machine and sends every payment to Kafka; a scoring service in a managed Kubernetes cluster checks it against the card's recent history in Redis and answers within 400 ms, otherwise the switch decides on its own (stand-in processing). A journal goes through Kafka to PostgreSQL and a dashboard, and a small language model running in the same cluster explains every decline. All managed services are ordered from the Cozystack catalog through Git with Flux, analysts get ClickHouse and an S3 bucket, and the final part survives ten times the traffic, a PostgreSQL primary failure and a live migration of the switch VM."

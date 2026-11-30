@@ -5,9 +5,9 @@ description: "Nine anonymised Ænix deployments with numbers: GPU inference, Pro
 hero_subtitle: "Anonymised deployments across hosting, regulated finance, telecom, AI and academia"
 hide_child_cards: true
 language: "en"
-hreflang_de: /de/case-studies/
 aliases:
   - /kubefarm/
+  - "/de/case-studies/"
 ---
 
 **Nine published case studies below, written up in detail — what the estate looked like before, what was built, what broke, and what the numbers were afterwards. The customers are anonymized because the contracts require it; the architectures, the failure modes and the figures are not. Beyond these, the hosting providers named below run Ænix Public Cloud Platform in production, and reference calls for other engagements can be arranged under NDA.**

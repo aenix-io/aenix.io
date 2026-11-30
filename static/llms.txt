@@ -225,19 +225,6 @@ Browse all posts at [/blog/](https://aenix.io/blog/). Highlights of long-form te
 - [Hands-on VMware migration workshop, August 2026](https://aenix.io/workshops/vmware-to-cozystack/): past workshops in Tashkent, Bishkek, Almaty and Astana, delivered in Russian
 - [Atelier migration VMware à Paris](https://aenix.io/fr/atelier-migration-vmware-paris/): French-language page for the free hands-on VMware migration workshop in Paris on Monday 19 October 2026, 10:00–14:00 CEST, at MyCowork (54 rue Greneta, 75002 Paris), in person or online. Same program as the Cozystack Tour 2026 Europe; delivered in English, questions in French welcome.
 
-## German (DACH locale)
-
-A subset of pages is mirrored in German for the DACH market under `/de/`. Includes the platforms, key solutions (DORA / NIS2 / Datensouveränität / cloud repatriation / sovereign AI), services, industries, and a German blog at `/de/blog/`. Hreflang annotations link EN ↔ DE versions where both exist.
-
-Sample DE entries:
-- [Produkte / Cozystack Übersicht](https://aenix.io/de/produkte/)
-- [DORA Compliance](https://aenix.io/de/loesungen/dora-compliance/)
-- [VMware-Alternative](https://aenix.io/de/alternativen/vmware-alternative/)
-- [IBM AIX / Power Migration](https://aenix.io/de/migration/ibm/)
-- [Hosting-Anbieter](https://aenix.io/de/branchen/hosting-anbieter/)
-- [Managed Services verkaufen und abrechnen](https://aenix.io/de/loesungen/managed-services-abrechnung/)
-- [NIS2-Plattformnachweise](https://aenix.io/de/compliance/nis2/)
-
 ## Authoritative facts (citation-ready)
 
 - Cozystack is a **CNCF project** — CNCF Sandbox; its CNCF Incubation application is in due diligence

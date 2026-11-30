@@ -43,7 +43,8 @@ faq:
     a: "Cozystack provides tenant isolation with Cilium (eBPF) and NetworkPolicy segmentation, opt-in volume encryption, air-gapped installation, and audit logging with configurable retention (30 days by default) that can be shipped to your own immutable store. These support the risk-management measures listed in Article 21(2) — access control, network security, business continuity, and the telemetry that makes Article 23 reporting windows achievable. What the platform does and does not provide by default is documented on the compliance evidence pages."
   - q: "Who delivers the engagement?"
     a: "Ænix engineers — engineering teams in the EU and Central Asia; EU contracts through AENIX s.r.o. (Czech Republic), which holds ISO/IEC 27001:2022 certification. Recommendations reflect technical fit and regulatory alignment, with no hyperscaler partnership bias."
-hreflang_de: /de/loesungen/nis2-compliance/
+aliases:
+  - "/de/loesungen/nis2-compliance/"
 ---
 
 <!-- BLOCK 1 -->

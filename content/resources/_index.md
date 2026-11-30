@@ -4,7 +4,8 @@ seo_title: "Free cloud checklists, TCO worksheets and guides"
 description: "Free Ænix resources — checklists, decision guides, TCO worksheets, maturity assessments. The same frameworks used in paid engagements, free to self-assess."
 hero_subtitle: "Free checklists, TCO worksheets, and decision guides to self-assess"
 language: "en"
-hreflang_de: /de/ressourcen/
+aliases:
+  - "/de/ressourcen/"
 ---
 
 **Free downloadable assets — checklists, decision guides, TCO worksheets, maturity assessments. The same frameworks Ænix uses during paid engagements, available free for your team's self-assessment.**

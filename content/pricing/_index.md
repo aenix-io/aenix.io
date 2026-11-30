@@ -5,7 +5,8 @@ language: "en"
 primary_keyword: "aenix pricing"
 secondary_keywords: ["cozystack pricing", "cozystack support pricing", "kubernetes cloud platform cost", "private cloud platform pricing", "vmware alternative cost"]
 images: ["img/og/pricing.jpg"]
-hreflang_de: /de/preise/
+aliases:
+  - "/de/preise/"
 page_type: "flag-page"
 layout: "pricing"
 hero_title: "Pricing"

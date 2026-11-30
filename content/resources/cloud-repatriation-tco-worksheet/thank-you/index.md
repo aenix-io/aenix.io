@@ -5,7 +5,8 @@ robots: "noindex, nofollow"
 language: "en"
 page_type: "flag-page"
 hide_closing_cta: true
-hreflang_de: /de/ressourcen/cloud-repatriation-tco-worksheet/thank-you/
+aliases:
+  - "/de/ressourcen/cloud-repatriation-tco-worksheet/thank-you/"
 ---
 
 **Thank you — your download is ready.** The Cloud Repatriation TCO Worksheet is below. We've also sent a copy to the email you provided.

@@ -6,7 +6,8 @@ hero_subtitle: "GPU infrastructure in your jurisdiction, no hyperscaler lock-in"
 type: "page"
 language: "en"
 images: ["img/og/og-head-of-ai-ml.jpg"]
-hreflang_de: /de/fuer/leiter-ai-ml/
+aliases:
+  - "/de/fuer/leiter-ai-ml/"
 primary_keyword: "sovereign ai gpu platform for ml leaders"
 secondary_keywords: ["sovereign ai", "private gpu cloud", "ai inference platform"]
 related_pages:

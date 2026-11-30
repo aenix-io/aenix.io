@@ -54,7 +54,8 @@ faq:
     a: "No. The obligations stay with the district or authority. The architecture is built to support them: student data on hardware the authority controls, opt-in volume encryption with a passphrase the authority holds, audit logs with configurable retention that can be shipped to the authority's own archive, and backups pointed at storage it controls."
   - q: "What does it cost and how long does it take?"
     a: "Cozystack is Apache 2.0 with no per-core licence. Ænix Private Cloud Platform is quoted per RFP after a fixed-price Platform Readiness Assessment of 14 or 28 days, followed by a 3–12 month build depending on scope. Ænix Public Cloud Platform subscriptions, for providers selling an education cloud, start at $1,250 per 10 nodes per month on annual billing."
-hreflang_de: /de/blog/2026/05/k12-schultraeger-cloud-infrastruktur/
+aliases:
+  - "/de/blog/2026/05/k12-schultraeger-cloud-infrastruktur/"
 ---
 
 Most school districts should not build a cloud. They should buy managed SaaS and spend scarce IT budget on classrooms. This article is about the exceptions — the districts, consortia and education authorities for which running their own platform is the right answer — and about a question that usually gets skipped: if a school cloud is warranted, who actually builds and runs it?

@@ -4,7 +4,8 @@ description: "Articles, deep dives, news, and field notes from the Ã†nix team â€
 hero_subtitle: "Deep dives on sovereign cloud, Kubernetes, and platform engineering"
 bodyClass: "page-blog"
 language: "en"
-hreflang_de: /de/blog/
+aliases:
+  - "/de/blog/"
 outputs: ["HTML", "RSS"]
 ---
 

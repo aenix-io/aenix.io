@@ -5,7 +5,8 @@ description: "Your clients' VMware costs jumped. Offer an open, sovereign cloud 
 type: "page"
 language: "en"
 images: ["img/og/og-vmware-exit-partners.jpg"]
-hreflang_de: /de/partner/vmware-exit/
+aliases:
+  - "/de/partner/vmware-exit/"
 primary_keyword: "vmware exit for integrators and msps"
 secondary_keywords: ["vmware alternative for partners", "broadcom vmware alternative", "vmware migration partner"]
 related_pages:
