@@ -14,7 +14,7 @@ Parts of this file are enforced by `scripts/check-content-rules.py` (marked **[C
 - **AENIX INC** — Delaware, USA. Write "Delaware, USA", never "(DE, USA)". **[CI]**
 - CEO Andrei Kvapil; COO Timur Tukaev. Founders: Andrei Kvapil and Timur Tukaev (JSON-LD `founder` lists both).
 - Team: "about 20 people, in the EU and Central Asia" (not "EU-based engineers only").
-- Currency: contracts with AENIX s.r.o. are in EUR; list prices on the site are shown in USD. Say exactly that; no conversion rates.
+- Currency: the site shows no prices, so it states no currency either (see Commercial terms).
 - The company's legal data in templates comes from `params.company` in `hugo.yaml`.
 
 ## Cozystack and vendor neutrality
@@ -62,12 +62,13 @@ Align product pages with the compliance evidence pages.
 
 ## Commercial terms
 
-**Single source: `data/pricing.yaml` and `/pricing/`.** Pages link there instead of restating numbers.
+**Single source: `data/pricing.yaml` and `/pricing/`.** Pages link there instead of restating terms.
 
-- Support tiers are priced per 10 nodes per month as in `data/pricing.yaml`. Every tier includes the commercial modules it lists (billing, WHMCS integration). The price list is the Ænix Public Cloud Platform subscription; a team running self-run Cozystack buys the same subscription and may simply not use the commercial modules. Never say self-run support "comes without" the commercial layer.
-- Private Cloud Platform and AI Platform are quoted per RFP; their pages must not quote the Public Cloud list price as their price.
-- Annual billing: the list prices are the annual-billing prices; monthly prices are in `data/pricing.yaml`. Never market annual billing as "months free" or "−20%". **[CI]**
-- Out-of-scope work: hourly rate as in `data/pricing.yaml`. No "pay-per-incident". **[CI]**
+- **No prices on the site** (team call, 2026-11-27). No tier prices, per-node prices, hourly rates, currencies or licence prices, on any page or in structured data. Partners and resellers set their own prices, and every plan is quoted to scope: say "quoted to your scope" and link to `/pricing/`. Older pages that still state prices are being cleaned up; do not copy figures from them.
+- Support tiers (Basic, Standard, Plus, Enterprise) differ in what they cover, as listed in `data/pricing.yaml`. The commercial modules (billing, WHMCS integration) are licensed separately and are not positioned as part of a support plan.
+- Private Cloud Platform (Enterprise Cloud in the menu) and AI Platform are quoted per project.
+- Never market annual billing as "months free" or "−20%". **[CI]**
+- No "pay-per-incident". **[CI]**
 - Features and support hours per tier: only what `data/pricing.yaml` says. If it is internally inconsistent, fix the wording there, not the numbers.
 - Remote access: "remote access to your clusters with your approval" — never "SSH" (Talos has no SSH).
 - Migration price: the calculators' figure is indicative; service pages say "indicative from the calculator; final quote after scoping".
