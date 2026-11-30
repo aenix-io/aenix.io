@@ -3,7 +3,7 @@ title: "Kubernetes as the Linux kernel: a toolkit for building your own Kubernet
 seo_title: "Kubernetes as the Linux kernel: building distributions"
 description: "kuberoot builds Kubernetes distributions the way Buildroot builds embedded Linux: own kernel, nodes managed through kubectl, eight distributions, kubepkg."
 date: "2026-10-11"
-cover_image: "/img/blog/covers/kubernetes-as-the-linux-kernel.jpg"
+cover_image: "/img/blog/covers/kubernetes-as-the-linux-kernel-phoenix.jpg"
 author: "Timur Tukaev"
 hreflang_de: "/de/blog/2026/10/kubernetes-als-linux-kernel-distributionen-paketmanager/"
 type: "article"

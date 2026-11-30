@@ -4,7 +4,7 @@ seo_title: "Kubernetes als Linux-Kernel: eigene Distributionen bauen"
 description: "kuberoot baut Kubernetes-Distributionen wie Buildroot Embedded-Linux: eigener Kernel, Nodes per kubectl verwaltet, acht Distributionen und kubepkg."
 slug: "kubernetes-als-linux-kernel-distributionen-paketmanager"
 date: "2026-10-11"
-cover_image: "/img/blog/covers/de/kubernetes-als-linux-kernel-distributionen-paketmanager.jpg"
+cover_image: "/img/blog/covers/de/kubernetes-als-linux-kernel-distributionen-paketmanager-phoenix.jpg"
 author: "Timur Tukaev"
 type: "article"
 topics: ["Kubernetes", "Open Source", "Talos", "Platform Engineering", "KubeVirt", "AI/ML"]

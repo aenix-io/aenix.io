@@ -3,7 +3,7 @@ title: "Kubernetes as the Linux kernel, part 2: kubepkg, a Debian-style package 
 seo_title: "kubepkg: a Debian-style Kubernetes package manager"
 description: "kubepkg, an open-source Kubernetes package manager: unmodified Helm charts plus dependencies, CRD ownership, safe rollback, signed indexes, air-gapped bundles."
 date: "2026-10-25"
-cover_image: "/img/blog/covers/kubepkg-debian-style-kubernetes-package-manager.jpg"
+cover_image: "/img/blog/covers/kubepkg-debian-style-kubernetes-package-manager-phoenix.jpg"
 author: "Timur Tukaev"
 hreflang_de: "/de/blog/2026/10/kubepkg-paketmanager-kubernetes-debian/"
 type: "article"
