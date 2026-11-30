@@ -11,9 +11,6 @@ aliases:
 images: ["img/og/og-case-sovereign-public-cloud.jpg"]
 related_pages:
   - /products/public-cloud-platform/
-  - /solutions/data-sovereignty/
-  - /industries/hosting-providers/
-  - /services/sovereign-cloud-builder/
 ---
 
 <div class="cs-tags">

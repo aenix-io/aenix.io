@@ -12,9 +12,7 @@ aliases:
 related_pages:
   - /compliance/pci-dss/
   - /compliance/kubernetes-conformance/
-  - /solutions/dora-compliance/
   - /products/private-cloud-platform/
-  - /products/cozystack-enterprise-support/
 direct_answer: |
   **The Ænix platforms start from a hardened position, and the published CIS Kubernetes Benchmark run says so: 54 controls pass on a management cluster nobody tuned for the test. The run is CIS Kubernetes Benchmark v1.12, executed with kube-bench v0.12.0 against Cozystack v1.6 on Kubernetes v1.34.3 — Cozystack being the open-source engine the Ænix Public Cloud, Private Cloud and AI platforms are built from, so the result carries directly. Totals: 54 pass, 24 fail, 53 warn. Most failures are architectural rather than security gaps: about fifteen are file-permission checks with no subject on an immutable Talos node, three test an `--authorization-mode` flag that structured authorization replaced, one wants a kubelet unit file Talos does not use, and one wants a kube-proxy that Cilium replaced. Four deviations are genuinely open — 1.2.5, 1.3.7, 1.4.2 and 1.2.30 — and each is discussed below.**
 quick_facts:
@@ -253,11 +251,10 @@ The exception this job needs from admission is deliberate and temporary — it c
 
 ## Where this fits
 
-A CIS run is one test of one cluster at one moment. It says nothing about whether the cluster behaves as Kubernetes should — that is [Kubernetes conformance](/compliance/kubernetes-conformance/) — and nothing about the organisational half of a compliance programme, which is where [DORA](/compliance/dora/) and the [DORA readiness engagement](/solutions/dora-compliance/) pick up. For financial entities and for essential and important entities under NIS2, the regulator-facing work sits on the [DORA](/solutions/dora-compliance/) and [NIS2](/solutions/nis2-compliance/) solution pages; this page is one of the artefacts those engagements produce.
+A CIS run is one test of one cluster at one moment. It says nothing about whether the cluster behaves as Kubernetes should — that is [Kubernetes conformance](/compliance/kubernetes-conformance/) — and nothing about the organisational half of a compliance programme, which is where [DORA](/compliance/dora/) picks up.
 
 <div class="cta-row">
   <a class="cta-primary" href="/contact/">Ask for the raw report</a>
-  <a class="cta-secondary" href="/services/platform-readiness-assessment/">Platform readiness assessment →</a>
 </div>
 
 ---

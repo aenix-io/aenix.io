@@ -9,7 +9,6 @@ secondary_keywords:
 description: "A free 35-point checklist for essential and important entities subject to NIS2. Covers Article 21 risk-management measures, Article 23 reporting, and more."
 type: "page"
 related_pages:
-  - /solutions/nis2-compliance/
   - /resources/dora-compliance-checklist/
   - /products/private-cloud-platform/
 aliases:
@@ -66,7 +65,7 @@ Five sections, 35 architectural control points:
 4. **Supply chain and cryptography** (6 points) — Article 21(2)(d) supplier security to the second hop, Article 21(2)(h) cryptography and encryption posture
 5. **Access control and audit** (6 points) — Article 21(2)(i)-(j) access control and MFA, plus Article 21(2)(f) effectiveness assessment
 
-The PDF closes with architecture-level recommendations and a generic reference pattern; they describe what the Ænix platforms actually provide: volume encryption at rest is opt-in (LINSTOR and LUKS) with a passphrase you hold, and the key-management process is designed with you; audit logs have configurable retention (default 30 days) and can be shipped to your own immutable store; DR is backup and restore with Velero plus rehearsed runbooks, with no SRM-style orchestrated cross-site failover. The next step it offers is the [Platform Readiness Assessment](/services/platform-readiness-assessment/) of 14 or 28 days.
+The PDF closes with architecture-level recommendations and a generic reference pattern; they describe what the Ænix platforms actually provide: volume encryption at rest is opt-in (LINSTOR and LUKS) with a passphrase you hold, and the key-management process is designed with you; audit logs have configurable retention (default 30 days) and can be shipped to your own immutable store; DR is backup and restore with Velero plus rehearsed runbooks, with no SRM-style orchestrated cross-site failover. The next step it offers is the Platform Readiness Assessment of 14 or 28 days.
 
 ---
 
@@ -80,16 +79,14 @@ The PDF closes with architecture-level recommendations and a generic reference p
 
 ## After downloading
 
-The checklist gives you the working surface to assess your architecture against NIS2. For deeper engagement see **[NIS2 compliance services](/solutions/nis2-compliance/)**.
+The checklist gives you the working surface to assess your architecture against NIS2.
 
 ---
 
 ## Related resources
 
-- **[NIS2 compliance services](/solutions/nis2-compliance/)** — full engagement
 - **[NIS2 platform evidence](/compliance/nis2/)** — Article 21(2)(a)–(j) mapped to what the platform provides and what stays with you
 - **[DORA compliance checklist](/resources/dora-compliance-checklist/)** — for financial services
-- **[Data sovereignty services](/solutions/data-sovereignty/)** — adjacent
 
 ---
 

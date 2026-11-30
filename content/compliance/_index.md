@@ -10,11 +10,7 @@ secondary_keywords: ["cis kubernetes benchmark results", "pci dss kubernetes", "
 aliases:
   - "/de/compliance/"
 related_pages:
-  - /solutions/dora-compliance/
-  - /solutions/nis2-compliance/
-  - /solutions/data-sovereignty/
   - /products/private-cloud-platform/
-  - /products/cozystack-enterprise-support/
 direct_answer: |
   **This section publishes the control-level evidence behind the Ænix Public Cloud Platform, Ænix Private Cloud Platform and Ænix AI Platform: which technical controls are active on a fresh installation, which ship but stay off until you enable them, and which no infrastructure product can hold for you. It covers PCI DSS v4.0.1, GDPR Article 32, DORA, the CIS Kubernetes Benchmark and CNCF Kubernetes conformance. Every measured result on these pages was produced by running the tool against Cozystack — the open-source, Apache 2.0, CNCF engine the Ænix platforms are built from. The proprietary Ænix components (the WHMCS integration and the billing and portal modules) sit outside the infrastructure controls measured here. Auditors do not certify a platform; they certify the environment you build on it. These pages exist so you can tell an assessor which half is which.**
 quick_facts:
@@ -41,8 +37,6 @@ faq:
     a: "The company is, the platform is not. AENIX s.r.o. holds ISO/IEC 27001:2022 for its information security management system — a certificate for how the company works, not for a product. There is no SOC 2 report. PCI DSS certification applies to a scoped cardholder data environment and is signed by a Qualified Security Assessor, not granted to a platform. The CIS Benchmark has no pass or fail verdict to award at all — it is a list of controls. What the platforms do is supply and evidence the technical controls those programmes depend on, and support your certification work; that is a narrower claim, and it is the one we make."
   - q: "Can we reproduce these results on our own cluster?"
     a: "Yes, and you should before an assessment. The CIS Benchmark page publishes the exact kube-bench job manifest, pinned image version and benchmark revision used for the published run. The Kubernetes conformance page publishes the Sonobuoy invocation. The PCI DSS and GDPR pages give kubectl commands that verify tenant isolation and RBAC scope directly. Your installation may produce different numbers, particularly where the Talos machine configuration differs."
-  - q: "How does this section relate to the DORA and NIS2 solution pages?"
-    a: "Different questions. The DORA and NIS2 solution pages describe the engagement — a fixed-price readiness assessment that maps your architecture against the regulation and produces a remediation plan. This section is the platform-side evidence an assessment draws on: which controls exist, how they were measured, and what the measurement did not cover. Read the solution page for the programme, these pages for the artefacts."
   - q: "Does a hosted platform's Kubernetes certification transfer to our installation?"
     a: "No. A CNCF listing describes one named product at one named version, submitted by one entity. Running the same open-source platform yourself is not covered by someone else's certification, which is why self-hosted conformance runs are published separately with their own artefacts."
 ---
@@ -55,7 +49,6 @@ These pages answer that one framework at a time, for the three Ænix platforms a
 
 <div class="cta-row">
   <a class="cta-primary" href="/contact/">Talk to an engineer</a>
-  <a class="cta-secondary" href="/services/platform-readiness-assessment/">Platform readiness assessment →</a>
 </div>
 
 ---
@@ -108,15 +101,10 @@ Precision here is worth more than reassurance, because an assessor will test eve
 
 ---
 
-## The regulatory engagements
+## Free checklists
 
-The pages above are evidence. If what you need is the programme around it — a gap analysis, a control-level map of what you can demonstrate today, a remediation plan — those live under solutions:
-
-- **[DORA compliance](/solutions/dora-compliance/)** — fixed-price readiness engagement for financial entities and the ICT third parties serving them: ICT third-party risk, concentration risk, exit-feasibility, resilience testing. Free [DORA compliance checklist](/resources/dora-compliance-checklist/).
-- **[NIS2 compliance](/solutions/nis2-compliance/)** — the equivalent for essential and important entities under NIS2. Free [NIS2 compliance checklist](/resources/nis2-compliance-checklist/). The platform-side evidence is on the [NIS2 page](/compliance/nis2/) above.
-- **[Data sovereignty](/solutions/data-sovereignty/)** — customer-controlled hardware, jurisdictional residency, and opt-in volume encryption designed with you.
-
-The split is deliberate: the solution pages answer "what does the regulation require of us and where are we short", these pages answer "what does the infrastructure actually do, and how was that measured".
+- [DORA compliance checklist](/resources/dora-compliance-checklist/): for financial entities and the ICT third parties serving them.
+- [NIS2 compliance checklist](/resources/nis2-compliance-checklist/): for essential and important entities under NIS2.
 
 ---
 
@@ -124,7 +112,7 @@ The split is deliberate: the solution pages answer "what does the regulation req
 
 Nothing in this section requires trust. Cozystack is Apache 2.0 and its source, security advisories and release changelogs are public at [cozystack.io](https://cozystack.io/). The kube-bench job manifest, the Sonobuoy invocation and the isolation probes are published on the pages that use them, with pinned tool versions, because an unpinned tool is not evidence.
 
-If you want the control mapping reviewed against your own scope before an assessment, that is what [enterprise support](/products/cozystack-enterprise-support/) and the [platform readiness assessment](/services/platform-readiness-assessment/) are for.
+If you want the control mapping reviewed against your own scope before an assessment, that is what [enterprise support](/products/private-cloud-platform/) is for.
 
 ---
 

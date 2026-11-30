@@ -8,14 +8,13 @@
     - name: Home
       url: /
     - name: Solutions
-      url: /solutions/
-    - name: DORA Compliance
-      url: /solutions/dora-compliance/
+      url: /products/
+    - name: Enterprise Cloud
+      url: /products/private-cloud-platform/
 
-  Pages whose body already embeds a BreadcrumbList — the TCO calculator
-  pages are synced from aenix-org/calculators with their own JSON-LD —
-  set `skip_breadcrumb_jsonld: true` so the page does not ship two
-  conflicting breadcrumb trails. See the cascade in hugo.yaml.
+  A page whose body already embeds its own BreadcrumbList sets
+  `skip_breadcrumb_jsonld: true` so it does not ship two conflicting
+  breadcrumb trails.
 */}}
 {{- if not .Params.skip_breadcrumb_jsonld -}}
 {{- $crumbs := slice -}}

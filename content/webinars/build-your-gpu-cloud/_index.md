@@ -67,7 +67,7 @@ faq:
   - q: "How does this compare to Run:ai or OpenShift AI?"
     a: "That was agenda item 08, not a footnote: buying a platform, renting capacity, or assembling open source, compared across licensing, GPU sharing, tenant isolation, inference and metering — including the honest trade-offs of the open build."
   - q: "Where is the platform behind this session described?"
-    a: "For the platform behind this session, see [GPU as a service for GPU clouds and data centres](/solutions/gpu-as-a-service/) and the [Ænix AI Platform](/products/ai-platform/)."
+    a: "For the platform behind this session, see the [Ænix AI Platform](/products/ai-platform/)."
   - q: "Is there a recording?"
     a: "The webinar took place on 10 September 2026; the recording is not published yet. To go through a GPU platform for your own setup, [talk to the team](/contact/)."
 

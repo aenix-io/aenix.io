@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
 """Post-process the vendored single-page apps under static/ after a sync.
 
-The apps (live demos, calculators, the modern-cloud quiz) are built in other
-repositories and copied in by demo-src/build.sh, idp-demo-src/build.sh and
-scripts/sync-tco-calculator.py (the ISP and cloud calculators are copied by
-hand from aenix-org/calculators). Their index.html files come without the
+The apps (live demos, the modern-cloud quiz) are built in other repositories
+and copied in by demo-src/build.sh and idp-demo-src/build.sh. The calculators
+were retired at the 2026-11-27 team call; CALCULATORS stays empty unless one
+comes back. Their index.html files come without the
 things aenix.io needs, so a fresh copy would silently undo them:
 
   * robots: the raw app URLs are widgets, not pages. Demo shells (including the
@@ -27,8 +27,8 @@ SITE = Path(__file__).resolve().parent.parent
 STATIC = SITE / "static"
 
 DEMOS = ["demo-app", "idp-app"]
-WIDGETS = ["cloud-calculator-app", "isp-calculator-app", "tco-calculator-app", "quiz-app"]
-CALCULATORS = ["cloud-calculator-app", "isp-calculator-app", "tco-calculator-app"]
+WIDGETS = ["quiz-app"]
+CALCULATORS: list[str] = []
 
 GOOGLE_FONTS = re.compile(
     r'\s*<link rel="preconnect" href="https://fonts\.googleapis\.com"\s*/?>'

@@ -10,7 +10,7 @@ secondary_keywords: ["cloud platform for hosting providers", "openstack alternat
 direct_answer_image: "/images/screens/public-cloud-marketplace.jpg"
 direct_answer_image_alt: "Ænix Public Cloud Platform customer portal: the service marketplace with VMs, Kubernetes, S3, AI Gateway and VMware Cloud Director tenants"
 images: ["img/og/public-cloud-platform.jpg"]
-related_pages: ["/products/private-cloud-platform/", "/products/ai-platform/", "/products/whmcs-integration/", "/migration/vmware/", "/alternatives/openstack-alternative/"]
+related_pages: ["/products/private-cloud-platform/", "/products/ai-platform/"]
 direct_answer: |
   **Ænix Public Cloud Platform is a complete, Kubernetes-native public-cloud product for organizations that sell cloud capacity to someone else — hosting providers, MSPs and regional clouds at one end, telcos, national operators and banks running a commercial cloud at the other. It is the productized, supported distribution of Cozystack (Apache 2.0, a CNCF project that Ænix created and maintains with maintainers from other companies), adding the commercial surfaces a cloud business needs: full billing back-end and front-end, WHMCS integration, a brandable customer portal, payment processing, automatic tenant lock and suspension, and service-creation wizards for VMs, Kubernetes clusters, managed databases, S3 storage and GPU workloads. It runs multi-region and alongside an existing VMware or OpenStack estate during migration, rather than forcing a rip-and-replace. A subscription starts at $1,250 per 10 physical nodes per month (Basic support tier plus the proprietary Ænix commercial modules); national multi-region programmes are quoted per RFP.**
 quick_facts:
@@ -36,7 +36,7 @@ faq:
   - q: "Can it coexist with our existing VMware or OpenStack estate?"
     a: "Yes, and that is the normal path. The platform is multi-hypervisor: it orchestrates native KubeVirt VMs and runs alongside existing VMware, OpenStack, OpenNebula and OpenShift footprints during migration, so you consolidate one cohort at a time instead of running a big-bang migration. VMs move from VMware or OpenStack with built-in migration tooling, and Ænix has done cohort-based VMware exits in production."
   - q: "Do we need our own 24/7 operations team?"
-    a: "Not necessarily. Both customer-operated and Ænix-managed operating models are supported; in the hybrid one you own the data plane while Ænix operates the control plane under SLA. Our calculators model Cozystack operations in engineer-days per node: the hosting-provider calculator's default model comes to about 1.3 full-time engineers at 10 nodes and about 2.6 at 40 nodes, and the TCO model puts per-node operations effort for a self-managed OpenStack at about twice that of Cozystack. Round-the-clock on-call needs more people than that arithmetic, or the 24×7 coverage of the Plus tier."
+    a: "Not necessarily. Both customer-operated and Ænix-managed operating models are supported; in the hybrid one you own the data plane while Ænix operates the control plane under SLA. Round-the-clock on-call needs either your own rota or the 24×7 coverage of the Plus tier."
   - q: "What does the multi-region pattern look like?"
     a: "Two to N+1 regions with tenant-scoped policy enforcement, customer-selectable region placement, and identity, network and storage policy federated at the platform layer. A provider that grows into multi-region does not replatform — it switches multi-region on and keeps its portal, its billing and its tenants."
   - q: "Can we add GPU or developer self-service later?"
@@ -48,6 +48,10 @@ aliases:
   - /managed-kubernetes/
   - "/de/produkte/public-cloud-platform/"
   - "/de/produkte/aenix-platform/public-cloud-edition/"
+  # Retired 2026-11-30; this page is the direct successor.
+  - "/products/whmcs-integration/"
+  - "/products/whmcs-cozystack-integration/"
+  - "/de/produkte/whmcs-integration/"
 ---
 
 **A modern alternative to OpenStack for everyone who sells cloud — from a regional hoster with forty nodes to a national operator with several data centres. A complete public-cloud product for hosting providers: hosting panel, billing, customer portal, payments, support. Install, plug in users, start operating.**
@@ -83,7 +87,7 @@ Usage metering, invoicing, payment processing. Stripe, regional payment provider
 
 ### WHMCS integration
 
-A production-ready module with billing templates for the panel you already run. Two integration modes: WHMCS as the customer-facing front, or Cozystack Dashboard as the front with WHMCS as the billing back-end. Full usage data tracked and stored behind a documented API. [More on the WHMCS integration →](/products/whmcs-integration/)
+A production-ready module with billing templates for the panel you already run. Two integration modes: WHMCS as the customer-facing front, or Cozystack Dashboard as the front with WHMCS as the billing back-end. Full usage data tracked and stored behind a documented API.
 
 ### Hosting panel and customer portal
 
@@ -111,18 +115,17 @@ Managed PostgreSQL (CloudNativePG), MariaDB, Valkey, Kafka, ClickHouse, RabbitMQ
 
 ### Migration tooling and expertise
 
-Built-in VM migration tooling and runbooks for moving off VMware, OpenStack, Virtuozzo and OpenNebula. Migration is guided by Ænix on the Plus tier and managed by Ænix on Enterprise; on the other tiers it is quoted as a service. [Migration guides →](/migration/)
+Built-in VM migration tooling and runbooks for moving off VMware, OpenStack, Virtuozzo and OpenNebula. Migration is guided by Ænix on the Plus tier and managed by Ænix on Enterprise; on the other tiers it is quoted as a service.
 
 ### What the subscription includes
 
-A subscription is a support tier plus the proprietary Ænix commercial modules (billing system and WHMCS integration), priced per 10 physical nodes per month: Basic $1,250, Standard $3,000, Plus $5,500 on annual billing, Enterprise custom. A team running Cozystack itself buys the same subscription as [enterprise support for self-run Cozystack](/products/cozystack-enterprise-support/) and can simply leave the commercial modules unused. Platform installation is included from Standard, 24×7 support from Plus. If the subscription ends, the open-source Cozystack platform keeps running on your hardware; the commercial modules and Ænix support stop. [Full tier comparison →](/pricing/#support)
+A subscription is a support tier plus the proprietary Ænix commercial modules (billing system and WHMCS integration), priced per 10 physical nodes per month: Basic $1,250, Standard $3,000, Plus $5,500 on annual billing, Enterprise custom. A team running Cozystack itself buys the same subscription as [enterprise support for self-run Cozystack](/products/private-cloud-platform/) and can simply leave the commercial modules unused. Platform installation is included from Standard, 24×7 support from Plus. If the subscription ends, the open-source Cozystack platform keeps running on your hardware; the commercial modules and Ænix support stop. [Full tier comparison →](/pricing/#support)
 
 ## Why providers choose this over OpenStack
 
 | Dimension | OpenStack | Ænix Public Cloud Platform |
 |---|---|---|
 | Time to production | 6+ months typical | Weeks |
-| Per-node operations effort | About twice Cozystack's when self-managed ([TCO model](/tco-calculator/methodology/)) | The baseline in the same model |
 | Service catalogue | DIY beyond core compute / storage / network | Built-in: Kubernetes, databases, S3, GPU, cache, VPN |
 | Customer-facing portal | DIY | Cozystack Dashboard with your branding |
 | Billing | DIY integration | WHMCS-native, Stripe and regional providers |
@@ -178,15 +181,13 @@ One commercial public cloud built on this platform is written up in detail: [a S
 - **Build** — live in weeks at provider scale once the hardware is ready, via the productized installer; 9-18 months to full multi-region production for operator-scale programmes
 - **Managed operations** (optional) — Ænix runs the control plane under SLA
 
-[Platform Readiness Assessment →](/services/platform-readiness-assessment/)
-
 ## How to start
 
 Tell us your scale, your current stack and what you sell today — we reply by email and set up a focused call with an Ænix engineer to confirm fit. Or [book a 30-minute call in the calendar](https://zcal.co/i/s5C4-cO1) right away.
 
 {{< pipedrive-form type="demo" >}}
 
-Prefer to start with numbers? Model your margins in the [hosting-provider unit economics calculator](/isp-calculator/). The recorded webinar [Add Kubernetes, databases and GPU to your price list](/webinars/launch-public-cloud/) walks through the catalogue, billing and migration path.
+The recorded webinar [Add Kubernetes, databases and GPU to your price list](/webinars/launch-public-cloud/) walks through the catalogue, billing and migration path.
 
 <div class="cta-row">
   <a class="cta-primary" href="/contact/">Book a call</a>

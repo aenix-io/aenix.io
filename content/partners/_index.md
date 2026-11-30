@@ -6,6 +6,9 @@ language: "en"
 aliases:
   - /our-partners/
   - "/de/partner/"
+  # Retired 2026-11-30; this page is the direct successor.
+  - "/partners/vmware-exit/"
+  - "/de/partner/vmware-exit/"
 ---
 
 **Sell the Ænix platforms and support for Cozystack with up to 40% margin, deal protection, and direct access to the Ænix core team. For integrators, resellers, distributors, and regional cloud / sovereign-cloud builders.**
@@ -201,14 +204,6 @@ Become a partner. We'll review your business and reach out within 5 business day
 {{< pipedrive-form type="partner" >}}
 
 Or email [sales@aenix.io](mailto:sales@aenix.io).
-
----
-
-## Partner resources
-
-- **[VMware exit for integrators & MSPs](/partners/vmware-exit/)** — the post-Broadcom offer you resell or co-deliver.
-- **[For Heads of Alliances](/for/head-of-alliances/)** and **[For Heads of Cloud](/for/head-of-cloud/)** — role pages for your champions.
-- **[VMware cost calculator](/resources/vmware-cost-calculator/)** — a client-facing savings model for the renewal conversation.
 
 ---
 

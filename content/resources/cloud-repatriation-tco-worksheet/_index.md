@@ -7,7 +7,7 @@ secondary_keywords:
   - "public cloud vs private cloud TCO template"
 description: "A free worksheet that takes your actual public-cloud spend and turns it into an honest five-year TCO comparison against private cloud. PDF plus editable CSV."
 type: "page"
-related_pages: ["/solutions/cloud-repatriation/", "/solutions/cloud-cost-optimization/", "/cloud-calculator/", "/products/"]
+related_pages: ["/products/"]
 aliases:
   - "/de/ressourcen/cloud-repatriation-tco-worksheet/"
 language: "en"
@@ -113,14 +113,12 @@ faq:
 
 ## After downloading
 
-The worksheet gives you the analytical foundation. For full TCO modelling and architecture design see **[Cloud repatriation services](/solutions/cloud-repatriation/)** or **[Platform Readiness Assessment](/services/platform-readiness-assessment/)**.
+The worksheet gives you the analytical foundation.
 
 ---
 
 ## Related resources
 
-- **[Cloud repatriation services](/solutions/cloud-repatriation/)** — engagement details
-- **[Cloud cost optimization](/solutions/cloud-cost-optimization/)** — without architectural change
 - **[VMware migration checklist](/resources/vmware-migration-checklist/)** — adjacent migration trigger
 
 ---

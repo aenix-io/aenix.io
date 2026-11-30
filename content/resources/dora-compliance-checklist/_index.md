@@ -9,7 +9,6 @@ secondary_keywords:
 description: "A free 35-point checklist for financial entities and ICT third-party providers evaluating the DORA compliance posture of their cloud infrastructure."
 type: "page"
 related_pages:
-  - /solutions/dora-compliance/
   - /compliance/dora/
   - /resources/nis2-compliance-checklist/
   - /products/private-cloud-platform/
@@ -45,7 +44,7 @@ faq:
   - q: "How does Ænix Private Cloud Platform help with DORA compliance?"
     a: "It supplies platform-side controls a DORA programme leans on, not compliance itself — DORA binds financial entities, not platforms, and there is no DORA certificate to hold. Ænix Private Cloud Platform is built on Cozystack and gives you opt-in volume encryption, API audit logging with configurable retention (30 days by default) that you can ship to your own immutable store, Tenant CRD multi-tenancy you can map to ICT risk classification, an open supplier record, and an exit you can rehearse rather than one promised in a clause. The control-by-control detail, including what the platform does not provide, is on the DORA evidence page."
   - q: "Does the checklist replace a formal DORA audit?"
-    a: "No. It is a self-assessment working surface to evaluate your current cloud architecture and prepare for supervisor dialog. For a full engagement, see the DORA compliance services page on aenix.io."
+    a: "No. It is a self-assessment working surface to evaluate your current cloud architecture and prepare for supervisor dialog."
   - q: "Is Cozystack open source and what is its licensing model?"
     a: "Cozystack is open source under Apache 2.0 with no per-CPU or per-core licensing, and is a CNCF Sandbox project. Ænix Private Cloud Platform, built on it for regulated organisations, is quoted per RFP after a Platform Readiness Assessment; support tiers for self-run Cozystack start at $1,250 per 10 nodes per month."
 ---
@@ -72,7 +71,7 @@ faq:
 5. **Third-party risk and contracting** (4 checkpoints) — Articles 28-30
 6. **Risk management and incident handling** (12 checkpoints) — the ICT risk-management framework of Articles 5-16 (Article 6 in particular) and incident classification, reporting and handling under Articles 17-19
 
-The PDF closes with architecture-level recommendations and a generic reference pattern; they describe what the Ænix platforms actually provide: volume encryption at rest is opt-in (LINSTOR and LUKS) with a passphrase you hold, and the key-management process is designed with you; audit logs have configurable retention (default 30 days) and can be shipped to your own immutable store; DR is backup and restore with Velero plus rehearsed runbooks, with no SRM-style orchestrated cross-site failover. The next step it offers is the [Platform Readiness Assessment](/services/platform-readiness-assessment/) of 14 or 28 days. The [DORA evidence page](/compliance/dora/) goes control by control.
+The PDF closes with architecture-level recommendations and a generic reference pattern; they describe what the Ænix platforms actually provide: volume encryption at rest is opt-in (LINSTOR and LUKS) with a passphrase you hold, and the key-management process is designed with you; audit logs have configurable retention (default 30 days) and can be shipped to your own immutable store; DR is backup and restore with Velero plus rehearsed runbooks, with no SRM-style orchestrated cross-site failover. The next step it offers is the Platform Readiness Assessment of 14 or 28 days. The [DORA evidence page](/compliance/dora/) goes control by control.
 
 <div class="arch-section__fig">
 <div class="diagram">
@@ -97,15 +96,12 @@ The PDF closes with architecture-level recommendations and a generic reference p
 
 ## After downloading
 
-The checklist gives you the working surface to assess your current cloud architecture against DORA. For full DORA-aligned engagement see **[DORA compliance services page](/solutions/dora-compliance/)**.
+The checklist gives you the working surface to assess your current cloud architecture against DORA.
 
 ---
 
 ## Related resources
 
-- **[DORA compliance services](/solutions/dora-compliance/)** — full engagement
-- **[NIS2 compliance services](/solutions/nis2-compliance/)** — adjacent regulatory
-- **[Data sovereignty services](/solutions/data-sovereignty/)** — adjacent
 - **[DORA evidence page](/compliance/dora/)** — what the platform does and does not provide, control by control
 - **[ISO/IEC 27001 certificate](/compliance/iso-27001/)** — AENIX s.r.o. holds ISO/IEC 27001:2022 for its own ISMS
 - **[Bank case study](/case-studies/private-cloud-in-a-bank/)** — a private cloud with developer self-service at a bank

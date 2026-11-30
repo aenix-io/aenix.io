@@ -54,7 +54,6 @@ A telecom operator and integrator built a corporate AI platform — GPU scheduli
 
 <div class="cta-row">
   <a class="cta-primary" href="/contact/">Discuss your case</a>
-  <a class="cta-secondary" href="/tco-calculator/">Model your TCO →</a>
 </div>
 
 ---
@@ -90,8 +89,6 @@ These customers use Ænix Public Cloud Platform to deliver multi-tenant cloud pr
 ### Banks and regulated finance (under NDA)
 
 Ænix Private Cloud Platform engagements for banks and financial groups, on customer-owned hardware, with tenant isolation, audit logging the customer routes and retains, and backups and encryption configured during the build. The DORA obligations remain the bank's; the platform supplies controls it can evidence — see the [DORA evidence page](/compliance/dora/). Two of these are written up anonymously: [a private cloud inside a bank](/case-studies/private-cloud-in-a-bank/) and [one portal for a financial group](/case-studies/unified-cloud-portal-financial-group/). Named write-ups depend on customer permission.
-
-[DORA readiness engagement →](/solutions/dora-compliance/)
 
 ### Earlier platform R&D (no write-ups)
 

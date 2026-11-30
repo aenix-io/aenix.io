@@ -18,9 +18,6 @@ secondary_keywords:
   - "GPU cloud repatriation"
 related_pages:
   - /products/ai-platform/
-  - /solutions/sovereign-ai/
-  - /solutions/gpu-cloud-bursting/
-  - /solutions/cloud-repatriation/
 faq:
   - q: "Can Cozystack run on generic k3s, not just Talos?"
     a: "Yes. The reference Cozystack install runs on immutable Talos Linux, but the platform is not bound to it. When the hosting provider gave us SSH-only access with no console or IPMI — which makes installing Talos impossible — we deployed a generic-Linux Cozystack on k3s over Ubuntu. No manageability was lost: LINSTOR, Cilium, KubeVirt, GPU passthrough and monitoring all work the same way."

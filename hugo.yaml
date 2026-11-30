@@ -16,35 +16,18 @@ frontmatter:
 
 # Sitewide page_type assignment (GEO). Cascades into every landing page by
 # section so authors don't repeat it. Page-level `page_type` in frontmatter
-# overrides the cascade. EN + DE slugs both covered; non-matching globs are
-# harmless. /for/ and /fuer/ are flag-page (no GEO requirement).
+# overrides the cascade. The solution, service, industry, alternative,
+# comparison, migration, role and calculator sections were retired at the
+# 2026-11-27 team call; scripts/check-content-rules.py fails if they return.
 cascade:
-  - _target: { path: '/{,de/}{solutions,loesungen}/**' }
-    page_type: solution-landing
-  - _target: { path: '/{,de/}{services,dienstleistungen}/**' }
-    page_type: services-landing
-  - _target: { path: '/{,de/}{industries,branchen}/**' }
-    page_type: industry-landing
-  - _target: { path: '/{,de/}{alternatives,alternativen}/**' }
-    page_type: alternative
-  - _target: { path: '/{,de/}{compare,vergleichen}/**' }
-    page_type: compare
-  - _target: { path: '/{,de/}migration/**' }
-    page_type: migration-hub
   - _target: { path: '/{,de/}{resources,ressourcen}/**' }
     page_type: lead-magnet
   - _target: { path: '/{,de/}{products,produkte}/**' }
     page_type: product
-  - _target: { path: '/{,de/}{for,fuer}/**' }
-    page_type: flag-page
   - _target: { path: '/{,de/}blog/**' }
     page_type: blog-article
   - _target: { path: '/{,ru/}workshops/**' }
     page_type: event-landing
-  # TCO calculator pages are synced from aenix-org/calculators and embed their
-  # own BreadcrumbList JSON-LD; without this they ship two conflicting trails.
-  - _target: { path: '/tco-calculator{,/**}' }
-    skip_breadcrumb_jsonld: true
   # /styleguide/ is a developer page with sample data (placeholder badges and a
   # sample testimonial). It renders under `hugo server` (development) only and
   # is not built at all in production.
@@ -507,33 +490,30 @@ menus:
   # NOTE: this `footer` menu is not rendered — layouts/partials/footer.html
   # builds its own locale-aware link map. Kept in sync so it does not rot.
   footer:
-    - name: Products
+    - name: Solutions
       url: /products/
       weight: 1
-    - name: Solutions
-      url: /solutions/
-      weight: 2
-    - name: Services
-      url: /services/
-      weight: 3
     - name: Pricing
       url: /pricing/
-      weight: 4
+      weight: 2
+    - name: Cases
+      url: /case-studies/
+      weight: 3
     - name: Resources
       url: /resources/
-      weight: 5
+      weight: 4
     - name: Blog
       url: /blog/
-      weight: 6
+      weight: 5
     - name: About
       url: /about/
-      weight: 7
+      weight: 6
     - name: Partners
       url: /partners/
-      weight: 8
+      weight: 7
     - name: Contact
       url: /contact/
-      weight: 9
+      weight: 8
 
 taxonomies:
   type: types

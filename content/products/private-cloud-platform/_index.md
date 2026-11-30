@@ -11,7 +11,7 @@ secondary_keywords: ["sovereign cloud platform", "dora compliant cloud", "nis2 c
 direct_answer_image: "/images/screens/private-cloud-idp-apps.jpg"
 direct_answer_image_alt: "Developer self-service in Ænix Private Cloud Platform: the application catalog with running apps, environments and deploy history"
 images: ["img/og/private-cloud-platform.jpg"]
-related_pages: ["/products/public-cloud-platform/", "/products/ai-platform/", "/solutions/dora-compliance/", "/solutions/nis2-compliance/", "/migration/vmware/"]
+related_pages: ["/products/public-cloud-platform/", "/products/ai-platform/"]
 direct_answer: |
   **Ænix Private Cloud Platform is a private and hybrid sovereign cloud for regulated organizations that run cloud for themselves rather than sell it — banks, insurance carriers, public administration, telco and healthcare operators. It runs on Cozystack, the CNCF project Ænix created and maintains with maintainers from other companies, and runs alongside existing VMware, OpenNebula and OpenShift estates while workloads move, instead of forcing a rip-and-replace. Ænix designs it for your regulator: DORA- and NIS2-aligned architecture, volume encryption where you need it, audit-log retention and archive set to your requirement, multi-site designs, and control evidence for your own ISO 27001 work. A developer self-service layer with GitLab CI/CD and Argo CD golden paths is part of the platform. It is quoted per RFP: a 14- or 28-day assessment, then a 3-12 month build depending on scope, with the support tier chosen during scoping. No per-CPU or per-core licensing.**
 quick_facts:
@@ -49,6 +49,10 @@ aliases:
   - /products/aenix-platform/idp-edition/
   - "/de/produkte/private-cloud-platform/"
   - "/de/produkte/aenix-platform/idp-edition/"
+  # Retired 2026-11-30; this page is the direct successor.
+  - "/products/cozystack-enterprise-support/"
+  - "/enterprise-support/"
+  - "/de/produkte/cozystack-enterprise-support/"
 ---
 
 
@@ -80,7 +84,6 @@ The platform is built for **coexistence**, not rip-and-replace. It runs next to 
 The [DORA evidence page](/compliance/dora/) maps each article to what Cozystack provides, what you configure, and what is not provided.
 
 <div class="cta-row">
-  <a class="cta-secondary" href="/solutions/dora-compliance/">DORA compliance services →</a>
   <a class="cta-secondary" href="/resources/dora-compliance-checklist/">Free DORA checklist →</a>
 </div>
 
@@ -91,7 +94,6 @@ The [DORA evidence page](/compliance/dora/) maps each article to what Cozystack 
 - Tenant boundaries with NetworkPolicy / Cilium for segmentation
 
 <div class="cta-row">
-  <a class="cta-secondary" href="/solutions/nis2-compliance/">NIS2 compliance services →</a>
   <a class="cta-secondary" href="/resources/nis2-compliance-checklist/">Free NIS2 checklist →</a>
 </div>
 
@@ -146,10 +148,10 @@ The practical consequence: choosing Private Cloud Platform now does not foreclos
 
 | Vs. | The trade |
 |---|---|
-| **Nutanix** | Nutanix sells an appliance-grade experience: HCI with Prism, one vendor for hardware and software, and an operations story that genuinely works out of the box. The costs are the licence per core, the hardware compatibility list, and an exit that gets harder each renewal — and quotes swing widely, so the same estate can price anywhere in a broad band. Ænix Private Cloud Platform runs on commodity hardware with no per-core licence, and Kubernetes is the API rather than a bolted-on add-on. [Five-year TCO with quote sensitivity](/tco-calculator/vs-nutanix/). |
+| **Nutanix** | Nutanix sells an appliance-grade experience: HCI with Prism, one vendor for hardware and software, and an operations story that genuinely works out of the box. The costs are the licence per core, the hardware compatibility list, and an exit that gets harder each renewal — and quotes swing widely, so the same estate can price anywhere in a broad band. Ænix Private Cloud Platform runs on commodity hardware with no per-core licence, and Kubernetes is the API rather than a bolted-on add-on. |
 | **Azure Stack HCI / Azure Local** | The right answer if your target state is Azure and this is a landing zone for workloads that cannot leave the building yet: the Azure control plane, Azure billing, Azure identity, one operating model. It is also the opposite of sovereignty — the control plane is Microsoft's, the meter runs to Microsoft, and a jurisdiction question about the control plane has one answer. Private Cloud Platform puts the control plane inside your perimeter, including fully air-gapped, with opt-in volume encryption at rest (LINSTOR and LUKS) using a passphrase you hold; the key-management process is designed with you. |
-| **VMware / VCF under Broadcom** | The migration everyone is currently modelling. See [Cozystack vs VMware](/compare/cozystack-vs-vmware/) and the [five-year TCO](/tco-calculator/vs-vmware/). |
-| **OpenShift** | A real ecosystem advantage in certified operators and images, against a per-core subscription and a heavier platform. [The honest version](/compare/cozystack-vs-openshift/). |
+| **VMware / VCF under Broadcom** | The migration everyone is currently modelling. |
+| **OpenShift** | A real ecosystem advantage in certified operators and images, against a per-core subscription and a heavier platform. |
 
 ---
 
@@ -180,8 +182,6 @@ Quoted per RFP after a discovery call and a Platform Readiness Assessment. The [
 - **Platform Readiness Assessment** (14 or 28 days, fixed price agreed up front) — DORA / NIS2 gap analysis + architecture roadmap
 - **Build** (3-12 months, depending on scope) — production deployment, often starting with a defined slice (one workload class, one business unit, one site), plus audit support and operations team training
 - **Managed operations** (optional, ongoing) — Ænix runs the platform under SLA
-
-[Platform Readiness Assessment →](/services/platform-readiness-assessment/)
 
 ---
 

@@ -6,6 +6,205 @@ hero_h1: "Your own cloud — for hosting providers, enterprises leaving VMware, 
 hero_subtitle: "Hosting and cloud providers launch a public cloud with billing and WHMCS. Enterprises replace VMware with a private cloud they control. GPU and AI clouds turn the GPUs they own into a multi-tenant service. All three run on Cozystack, the CNCF project Ænix created and co-maintains."
 aliases:
   - "/de/"
+  # Sections retired on 2026-11-30 (team call of 2026-11-27): their URLs
+  # land on the home page. scripts/check-content-rules.py keeps them retired.
+  # /alternatives/
+  - "/alternatives/"
+  - "/alternatives/backstage-alternative/"
+  - "/alternatives/nutanix-alternative/"
+  - "/alternatives/openshift-alternative/"
+  - "/alternatives/openstack-alternative/"
+  - "/alternatives/proxmox-alternative/"
+  - "/alternatives/vmware-alternative/"
+  - "/alternatives/vmware-alternatives/"
+  - "/alternatives/vmware-cloud-director-alternative/"
+  # old blog URLs that had been merged into retired pages
+  - "/blog/2026/05/cloud-engineering-disciplines-2026/"
+  - "/blog/2026/05/insurance-cloud-platform-dora-genai/"
+  # /cloud-calculator/
+  - "/cloud-calculator/"
+  # /compare/
+  - "/compare/"
+  - "/compare/cozystack-vs-harvester/"
+  - "/compare/cozystack-vs-opennebula/"
+  - "/compare/cozystack-vs-openshift/"
+  - "/compare/cozystack-vs-openstack/"
+  - "/compare/cozystack-vs-platform9/"
+  - "/compare/cozystack-vs-proxmox/"
+  - "/compare/cozystack-vs-virtuozzo/"
+  - "/compare/cozystack-vs-vmware/"
+  # /for/
+  - "/for/"
+  - "/for/ciso/"
+  - "/for/cto/"
+  - "/for/head-of-ai-ml/"
+  - "/for/head-of-alliances/"
+  - "/for/head-of-cloud/"
+  - "/for/head-of-infrastructure/"
+  - "/for/head-of-platform-engineering/"
+  # /industries/
+  - "/industries/"
+  - "/industries/education-k12/"
+  - "/industries/energy/"
+  - "/industries/financial-services/"
+  - "/industries/healthcare/"
+  - "/industries/hosting-providers/"
+  - "/industries/insurance/"
+  - "/industries/manufacturing/"
+  - "/industries/msp/"
+  - "/industries/public-sector/"
+  - "/industries/smb-mid-market/"
+  - "/industries/telco/"
+  - "/industries/transport-logistics/"
+  - "/industries/universities/"
+  # /isp-calculator/
+  - "/isp-calculator/"
+  # /migration/
+  - "/migration/"
+  - "/migration/cloud/"
+  - "/migration/cloudstack/"
+  - "/migration/ibm/"
+  - "/migration/nutanix/"
+  - "/migration/openstack/"
+  - "/migration/proxmox/"
+  - "/migration/virtuozzo/"
+  - "/migration/vmware/"
+  # /resources/vmware-cost-calculator/
+  - "/resources/vmware-cost-calculator/"
+  # /roi-calculator/
+  - "/roi-calculator/"
+  # /services/
+  - "/services/"
+  - "/services/ai-platform-build/"
+  - "/services/build-private-cloud/"
+  - "/services/cloud-engineering/"
+  - "/services/cloud-strategy-consultancy/"
+  - "/services/devops-consulting/"
+  - "/services/enterprise-platform-engineering/"
+  - "/services/internal-developer-platform/"
+  - "/services/kubernetes-consulting/"
+  - "/services/platform-engineering/"
+  - "/services/platform-readiness-assessment/"
+  - "/services/private-cloud-consulting/"
+  - "/services/public-cloud-builder/"
+  - "/services/sovereign-cloud-builder/"
+  - "/services/sre-consulting/"
+  - "/services/white-label-cloud/"
+  # /solutions/
+  - "/solutions/"
+  - "/solutions/cloud-cost-optimization/"
+  - "/solutions/cloud-repatriation/"
+  - "/solutions/data-sovereignty/"
+  - "/solutions/developer-self-service/"
+  - "/solutions/disaster-recovery/"
+  - "/solutions/dora-compliance/"
+  - "/solutions/gpu-as-a-service/"
+  - "/solutions/gpu-cloud-bursting/"
+  - "/solutions/hybrid-cloud-platform/"
+  - "/solutions/managed-services-billing/"
+  - "/solutions/nis2-compliance/"
+  - "/solutions/private-cloud-platform/"
+  - "/solutions/private-llm/"
+  - "/solutions/sovereign-ai/"
+  # /tco-calculator/
+  - "/tco-calculator/"
+  - "/tco-calculator/methodology/"
+  - "/tco-calculator/vs-cloudstack/"
+  - "/tco-calculator/vs-harvester/"
+  - "/tco-calculator/vs-nutanix/"
+  - "/tco-calculator/vs-opennebula/"
+  - "/tco-calculator/vs-openshift/"
+  - "/tco-calculator/vs-openstack/"
+  - "/tco-calculator/vs-proxmox/"
+  - "/tco-calculator/vs-rancher/"
+  - "/tco-calculator/vs-virtuozzo/"
+  - "/tco-calculator/vs-vmware/"
+  # German URLs of retired pages
+  - "/de/alternativen/"
+  - "/de/alternativen/backstage-alternative/"
+  - "/de/alternativen/nutanix-alternative/"
+  - "/de/alternativen/openshift-alternative/"
+  - "/de/alternativen/openstack-alternative/"
+  - "/de/alternativen/proxmox-alternative/"
+  - "/de/alternativen/vmware-alternative/"
+  - "/de/alternativen/vmware-alternativen/"
+  - "/de/alternativen/vmware-cloud-director-alternative/"
+  - "/de/blog/2026/05/cloud-migration-strategie/"
+  - "/de/branchen/"
+  - "/de/branchen/energie/"
+  - "/de/branchen/fertigung/"
+  - "/de/branchen/finanzdienstleistungen/"
+  - "/de/branchen/gesundheitswesen/"
+  - "/de/branchen/hosting-anbieter/"
+  - "/de/branchen/k12-bildung/"
+  - "/de/branchen/mittelstand/"
+  - "/de/branchen/msp/"
+  - "/de/branchen/oeffentlicher-sektor/"
+  - "/de/branchen/telco/"
+  - "/de/branchen/transport-logistik/"
+  - "/de/branchen/universitaeten/"
+  - "/de/branchen/versicherung/"
+  - "/de/cloud-rechner/"
+  - "/de/dienstleistungen/"
+  - "/de/dienstleistungen/ai-platform-build/"
+  - "/de/dienstleistungen/build-private-cloud/"
+  - "/de/dienstleistungen/cloud-engineering/"
+  - "/de/dienstleistungen/cloud-strategy-consultancy/"
+  - "/de/dienstleistungen/devops-consulting/"
+  - "/de/dienstleistungen/enterprise-platform-engineering/"
+  - "/de/dienstleistungen/internal-developer-platform/"
+  - "/de/dienstleistungen/kubernetes-consulting/"
+  - "/de/dienstleistungen/platform-engineering/"
+  - "/de/dienstleistungen/platform-readiness-assessment/"
+  - "/de/dienstleistungen/private-cloud-consulting/"
+  - "/de/dienstleistungen/public-cloud-builder/"
+  - "/de/dienstleistungen/sovereign-cloud-builder/"
+  - "/de/dienstleistungen/sre-consulting/"
+  - "/de/dienstleistungen/white-label-cloud/"
+  - "/de/fuer/"
+  - "/de/fuer/ciso/"
+  - "/de/fuer/cto/"
+  - "/de/fuer/leiter-ai-ml/"
+  - "/de/fuer/leiter-allianzen/"
+  - "/de/fuer/leiter-cloud/"
+  - "/de/fuer/leiter-infrastruktur/"
+  - "/de/fuer/leiter-platform-engineering/"
+  - "/de/hosting-anbieter-rechner/"
+  - "/de/loesungen/"
+  - "/de/loesungen/cloud-kostenoptimierung/"
+  - "/de/loesungen/cloud-repatriation/"
+  - "/de/loesungen/data-sovereignty/"
+  - "/de/loesungen/developer-self-service/"
+  - "/de/loesungen/disaster-recovery/"
+  - "/de/loesungen/dora-compliance/"
+  - "/de/loesungen/gpu-as-a-service/"
+  - "/de/loesungen/gpu-cloud-bursting/"
+  - "/de/loesungen/hybrid-cloud/"
+  - "/de/loesungen/managed-services-abrechnung/"
+  - "/de/loesungen/nis2-compliance/"
+  - "/de/loesungen/private-cloud/"
+  - "/de/loesungen/private-llm/"
+  - "/de/loesungen/sovereign-ai/"
+  - "/de/migration/"
+  - "/de/migration/cloud/"
+  - "/de/migration/cloudstack/"
+  - "/de/migration/ibm/"
+  - "/de/migration/nutanix/"
+  - "/de/migration/openstack/"
+  - "/de/migration/proxmox/"
+  - "/de/migration/virtuozzo/"
+  - "/de/migration/vmware/"
+  - "/de/ressourcen/vmware-kostenrechner/"
+  - "/de/roi-rechner/"
+  - "/de/vergleichen/"
+  - "/de/vergleichen/cozystack-vs-harvester/"
+  - "/de/vergleichen/cozystack-vs-opennebula/"
+  - "/de/vergleichen/cozystack-vs-openshift/"
+  - "/de/vergleichen/cozystack-vs-openstack/"
+  - "/de/vergleichen/cozystack-vs-platform9/"
+  - "/de/vergleichen/cozystack-vs-proxmox/"
+  - "/de/vergleichen/cozystack-vs-virtuozzo/"
+  - "/de/vergleichen/cozystack-vs-vmware/"
 ---
 
 <div class="band band--tint">
@@ -59,11 +258,10 @@ One question settles it: who consumes the capacity? The same Cozystack engine ru
       <span class="card-link">Explore →</span>
     </div>
   </a>
-  <p style="margin:.75rem 0 0;font-size:.95rem">Selling GPU capacity to customers? See <a href="/solutions/gpu-as-a-service/">GPU as a Service →</a></p>
 </div>
 
 <div class="edition-panel" id="edition-panel-3" role="tabpanel" aria-labelledby="edition-tab-3">
-  <a href="/products/cozystack-enterprise-support/" class="card card--edition card--neutral">
+  <a href="/products/private-cloud-platform/" class="card card--edition card--neutral">
     <div class="card-body">
       <div class="card-tag">Open source, with us on call</div>
       <h3 class="card-title">Cozystack + Ænix support</h3>
@@ -87,87 +285,6 @@ One question settles it: who consumes the capacity? The same Cozystack engine ru
 </div>
 
 <div class="band">
-
-## What we replace
-
-If you came here for one of these, start at the linked page.
-
-<div class="replace-groups">
-
-<div class="replace-group">
-<p class="replace-group__label">Migration / replacement</p>
-<div class="card-grid card-grid--replace">
-
-  <a href="/alternatives/vmware-alternative/" class="card card--replace card--anchor">
-    <div class="card-body">
-      <div class="card-tag">Leaving VMware</div>
-      <h3 class="card-title">VMware / vSphere replacement</h3>
-      <p class="card-description">Broadcom price changes pushed you to look for a successor. We move VMware estates to Cozystack-based platforms — VM-first, with a real cloud-business stack on top.</p>
-      <span class="card-link">VMware migration →</span>
-    </div>
-  </a>
-
-  <a href="/alternatives/openstack-alternative/" class="card card--replace">
-    <div class="card-body">
-      <div class="card-tag">Replacing OpenStack</div>
-      <h3 class="card-title">A modern alternative to OpenStack</h3>
-      <p class="card-description">If your OpenStack is too much to operate but you still need a multi-tenant cloud, Cozystack gives you the same outcome with Kubernetes-native ops and a fraction of the operational surface.</p>
-      <span class="card-link">Cozystack vs OpenStack →</span>
-    </div>
-  </a>
-
-  <a href="/solutions/cloud-repatriation/" class="card card--replace">
-    <div class="card-body">
-      <div class="card-tag">Cloud repatriation</div>
-      <h3 class="card-title">Bring workloads back from AWS / Azure / GCP</h3>
-      <p class="card-description">Sustained workloads on hyperscalers are no longer the cheapest option. We model the TCO and migrate without locking you into a new vendor.</p>
-      <span class="card-link">Repatriation engagement →</span>
-    </div>
-  </a>
-
-</div>
-</div>
-
-<div class="replace-group">
-<p class="replace-group__label">New cloud / sovereignty / compliance</p>
-<div class="card-grid card-grid--replace">
-
-  <a href="/solutions/dora-compliance/" class="card card--replace">
-    <div class="card-body">
-      <div class="card-tag">DORA / NIS2</div>
-      <h3 class="card-title">Compliance-driven cloud architecture</h3>
-      <p class="card-description">DORA applies since 17 January 2025. NIS2 had to be transposed into national law by 17 October 2024. We design your cloud architecture so it holds up at the next supervisory review instead of being retrofitted in a hurry.</p>
-      <span class="card-link">DORA compliance →</span>
-    </div>
-  </a>
-
-  <a href="/solutions/sovereign-ai/" class="card card--replace">
-    <div class="card-body">
-      <div class="card-tag">Sovereign AI</div>
-      <h3 class="card-title">Run AI on infrastructure you control</h3>
-      <p class="card-description">Replace OpenAI / Bedrock / Vertex API spend with inference and fine-tuning on your own GPUs. Model weights, data and audit trail stay on infrastructure you control.</p>
-      <span class="card-link">Sovereign AI →</span>
-    </div>
-  </a>
-
-  <a href="/products/public-cloud-platform/" class="card card--replace card--neutral">
-    <div class="card-body">
-      <div class="card-tag">Or — building from scratch</div>
-      <h3 class="card-title">Launch a public cloud on bare metal</h3>
-      <p class="card-description">For hosting providers, MSPs and regional clouds starting on hardware they own or lease: VMs, managed Kubernetes, databases and object storage for your customers, with billing, a white-label portal and WHMCS integration. Live in weeks once the hardware is ready.</p>
-      <span class="card-link">Ænix Public Cloud Platform →</span>
-    </div>
-  </a>
-
-</div>
-</div>
-
-</div>
-
-
-</div>
-
-<div class="band band--tint">
 
 ## Why open core
 
@@ -217,7 +334,7 @@ What that buys you in practice:
 
 </div>
 
-<div class="band">
+<div class="band band--tint">
 
 ## How we engage
 

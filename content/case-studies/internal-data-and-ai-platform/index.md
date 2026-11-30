@@ -18,8 +18,6 @@ secondary_keywords:
   - "data platform and AI infrastructure"
 related_pages:
   - /products/ai-platform/
-  - /solutions/sovereign-ai/
-  - /solutions/private-llm/
   - /products/private-cloud-platform/
 faq:
   - q: "Why one platform for both data and AI workloads?"

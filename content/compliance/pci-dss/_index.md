@@ -12,9 +12,7 @@ aliases:
 related_pages:
   - /compliance/cis-benchmark/
   - /compliance/gdpr/
-  - /industries/financial-services/
   - /products/private-cloud-platform/
-  - /alternatives/vmware-alternative/
 direct_answer: |
   **The Ænix platforms provide most of the technical controls a PCI DSS v4.0.1 assessment depends on, and several are active on a fresh installation: tenant network isolation enforced by Cilium policies, privileged workloads refused by admission, automatic TLS for published services, and encrypted backups. Others ship but stay off until you enable them — single sign-on with MFA, volume encryption, restricted egress, encrypted east-west traffic, longer audit retention — and each is a configuration option rather than a development project. No platform passes a PCI DSS audit: a Qualified Security Assessor certifies a scoped cardholder data environment, not a product, and Ænix claims no PCI DSS certification. The controls below were verified against Cozystack v1.6, the open-source engine the Ænix platforms are built from, with commands you can run on your own cluster.**
 quick_facts:
@@ -121,7 +119,7 @@ Nothing in this list needs custom development or a support contract. Each item i
 
 Teams replacing VMware vSphere usually have a cardholder data environment already scoped around clusters, VLANs and vCenter roles, and the first question is what the equivalent boundary looks like afterwards.
 
-The virtual machines keep running — KubeVirt runs them as Kubernetes workloads — and the scoping boundary becomes the tenant. Segmentation moves from VLANs and distributed firewall rules to Cilium network policies created together with the tenant; vCenter roles and permissions move to Keycloak groups mapped onto tenant-scoped RBAC. The requirements below are the same ones your assessor evaluated against vSphere. See the [VMware alternative](/alternatives/vmware-alternative/) page for the migration mechanics.
+The virtual machines keep running — KubeVirt runs them as Kubernetes workloads — and the scoping boundary becomes the tenant. Segmentation moves from VLANs and distributed firewall rules to Cilium network policies created together with the tenant; vCenter roles and permissions move to Keycloak groups mapped onto tenant-scoped RBAC. The requirements below are the same ones your assessor evaluated against vSphere.
 
 ---
 
@@ -260,7 +258,7 @@ The rest is yours: scanning schedules, penetration testing, and the review caden
 
 ## Getting help with an assessment
 
-Cozystack is Apache 2.0 and its source is public, so nothing above has to be taken on trust. If you are preparing for an assessment and want the control mapping reviewed against your scope, that is what [enterprise support](/products/cozystack-enterprise-support/) and the [platform readiness assessment](/services/platform-readiness-assessment/) cover. For financial entities also in scope for DORA, the [DORA readiness engagement](/solutions/dora-compliance/) maps the same architecture against that regulation rather than repeating the work.
+Cozystack is Apache 2.0 and its source is public, so nothing above has to be taken on trust. If you are preparing for an assessment and want the control mapping reviewed against your scope, that is what [enterprise support](/products/private-cloud-platform/) covers.
 
 <div class="cta-row">
   <a class="cta-primary" href="/contact/">Talk to an engineer</a>

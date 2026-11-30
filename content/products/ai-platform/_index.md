@@ -3,11 +3,10 @@ title: "Ænix AI Platform — sovereign AI and GPU infrastructure"
 description: "Ænix AI Platform: self-hosted AI infrastructure on your own NVIDIA GPUs — multi-tenant GPU scheduling, HAMi sharing, model serving, vector databases."
 type: "page"
 language: "en"
-hero_cta: {secondary_text: "GPU as a Service for providers", secondary_url: "/solutions/gpu-as-a-service/"}
 primary_keyword: "sovereign ai infrastructure"
 secondary_keywords: ["private gpu cloud", "self-hosted llm infrastructure", "multi-tenant gpu scheduling", "on-premise ai platform", "kubernetes ai conformance"]
 images: ["img/og/ai-platform.jpg"]
-related_pages: ["/products/private-cloud-platform/", "/products/public-cloud-platform/", "/solutions/sovereign-ai/", "/solutions/private-llm/", "/case-studies/bare-metal-gpu-inference/"]
+related_pages: ["/products/private-cloud-platform/", "/products/public-cloud-platform/", "/case-studies/bare-metal-gpu-inference/"]
 quick_facts_style: "rows"
 faq_style: "rows"
 direct_answer_image: "/images/screens/ai-platform-ai-gateway.jpg"
@@ -163,7 +162,6 @@ Project plus optional managed retainer, quoted per RFP after a discovery call. G
 - **Managed retainer** (optional, ongoing) — Ænix runs the AI platform under SLA
 
 <div class="cta-row">
-  <a class="cta-secondary" href="/services/ai-platform-build/">AI Platform Build service →</a>
   <a class="cta-secondary" href="/resources/sovereign-ai-decision-guide/">Free Sovereign AI Decision Guide →</a>
 </div>
 
@@ -174,7 +172,7 @@ Project plus optional managed retainer, quoted per RFP after a discovery call. G
 The three Ænix platforms are one engine with different surfaces switched on. AI Platform is not a separate installation — it is GPU tenancy, model serving and the data services around them, running on the same substrate as everything else you operate.
 
 - **[Private Cloud Platform](/products/private-cloud-platform/)** — the usual pairing for regulated buyers. The DORA- and NIS2-aligned architecture, encryption and audit logging designed for the private cloud cover the AI estate too, and GPU workloads sit inside the tenant boundary the auditor already reviewed.
-- **[Public Cloud Platform](/products/public-cloud-platform/)** — for providers selling GPU capacity. Billing, the WHMCS integration and the customer portal come from that side; GPU scheduling and HAMi sharing come from this one, with GPU usage measured per tenant. Providers commonly start with VMs and databases and switch GPU on when demand appears. How a data centre or GPU cloud sells this capacity is described on [GPU as a service platform](/solutions/gpu-as-a-service/).
+- **[Public Cloud Platform](/products/public-cloud-platform/)** — for providers selling GPU capacity. Billing, the WHMCS integration and the customer portal come from that side; GPU scheduling and HAMi sharing come from this one, with GPU usage measured per tenant. Providers commonly start with VMs and databases and switch GPU on when demand appears.
 
 ## How to start
 

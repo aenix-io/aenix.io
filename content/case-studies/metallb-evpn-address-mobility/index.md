@@ -18,9 +18,7 @@ secondary_keywords:
   - "loadbalancer ip mobility"
 related_pages:
   - /products/public-cloud-platform/
-  - /industries/hosting-providers/
   - /products/cozystack/
-  - /services/kubernetes-consulting/
 faq:
   - q: "What exactly breaks with MetalLB in L2 mode?"
     a: "Assigning an external address to a node is close to `ip addr add 1.2.3.4/32 dev lo`. The kernel treats it as a host route and answers ARP for it regardless of which interface the address conceptually belongs to. Inbound traffic arrives via the public subnet's gateway and the reply leaves via the node's default gateway, because nothing told the kernel otherwise. ARP answers instantly, TCP never completes, and everything looks configured."

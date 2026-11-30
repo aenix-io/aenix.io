@@ -16,7 +16,7 @@ On top of Cozystack, Ænix sells **three platforms**, chosen by who consumes the
 - **Ænix Private Cloud Platform** — for enterprises replacing VMware and running cloud for their own users under a regulator: banks, insurers, public administration, telcos, healthcare, energy. Controls aligned with DORA and NIS2, air-gapped installs, multi-site designs; developer self-service is included. https://aenix.io/products/private-cloud-platform/
 - **Ænix AI Platform** — for organisations running AI on their own GPUs and for GPU clouds selling GPU capacity. https://aenix.io/products/ai-platform/
 
-Plus **enterprise support for Cozystack** for teams that run the open-source project themselves: https://aenix.io/products/cozystack-enterprise-support/ — the same subscription as Public Cloud Platform; the commercial modules included in every tier can simply stay unused.
+Plus **enterprise support for Cozystack** for teams that run the open-source project themselves: https://aenix.io/pricing/ — the same subscription as Public Cloud Platform; the commercial modules included in every tier can simply stay unused.
 
 What Ænix sells is a **subscription** — support, proprietary commercial modules (such as the WHMCS integration and the Ænix billing and portal components) and engineering services — not a licence. Cozystack itself is free under Apache 2.0, including white-labelling, air-gapped installs, GPU sharing via the NVIDIA GPU Operator and HAMi, multi-tenancy and the managed-services catalogue; the paid tiers decide the support scope for these features, they do not unlock them.
 
@@ -59,7 +59,7 @@ What Ænix sells is a **subscription** — support, proprietary commercial modul
 - GPU usage is measured per tenant; charging happens in the provider's billing system (WHMCS or its own)
 - NVIDIA partner validation of the GPU Operator stack was submitted in October 2026 and is pending; there is no NVIDIA validation badge yet
 - Other accelerators: PCI passthrough to VMs only
-- GPU as a service platform for GPU clouds and data centres: https://aenix.io/solutions/gpu-as-a-service/
+- GPU as a service platform for GPU clouds and data centres: https://aenix.io/products/ai-platform/
 
 ## Pricing and commercial terms
 
@@ -76,16 +76,11 @@ Single source: https://aenix.io/pricing/
 ## How to engage and timelines
 
 1. **Discovery call** — free, 30 minutes: https://aenix.io/contact/
-2. **Platform Readiness Assessment** — fixed price, 14 days (focused) or 28 days (full): https://aenix.io/services/platform-readiness-assessment/
-3. **Launch or build**:
+2. **Launch or build**:
    - Ænix Public Cloud Platform at provider scale: productized installer, live in weeks once hardware is ready
    - Multi-region national or operator programmes: a 3–6 month pilot, then 9–18 months to full multi-region
    - Ænix Private Cloud Platform: a 3–12 month build, depending on scope
-4. **Managed operations** — optional monthly retainer
-
-### Platform Readiness Assessment
-
-A 14- or 28-day fixed-price engagement with four parallel workstreams: inventory and platform maturity; sovereignty and regulatory gaps (DORA, NIS2, GDPR, sector rules, supplier chain); cost and cloud-spend posture; developer self-service and platform engineering. The 28-day variant adds vendor shortlisting and PoC scoping. Output: a written report, an executive summary and a prioritised roadmap.
+3. **Managed operations** — optional monthly retainer
 
 ## Security and resilience claims (aligned with the compliance evidence pages)
 
@@ -99,28 +94,7 @@ A 14- or 28-day fixed-price engagement with four parallel workstreams: inventory
 
 - **DORA** (Regulation (EU) 2022/2554) — applies since 17 January 2025. ICT risk management (Arts. 5–16), ICT-related incident management and reporting (Arts. 17–23), digital operational resilience testing (Arts. 24–27), ICT third-party risk (Arts. 28–44), including the register of information (Art. 28(3)), exit strategies (Art. 28(8)) and contractual provisions (Art. 30)
 - **NIS2** (Directive (EU) 2022/2555) — had to be transposed into national law by 17 October 2024. Governance and management-body accountability (Art. 20), cybersecurity risk-management measures (Art. 21, including supply-chain security in Art. 21(2)(d)), incident reporting (Art. 23). Cloud, data-centre and managed service providers are listed in Annex I (digital infrastructure and ICT service management)
-- Solution pages: DORA https://aenix.io/solutions/dora-compliance/ · NIS2 https://aenix.io/solutions/nis2-compliance/ · Data sovereignty https://aenix.io/solutions/data-sovereignty/
 - Platform evidence: DORA https://aenix.io/compliance/dora/ · NIS2 https://aenix.io/compliance/nis2/ (Art. 21(2)(a)–(j) split into platform-provided, opt-in and the entity's own; Art. 23 deadlines 24 h / 72 h / one month after notification; Implementing Regulation (EU) 2024/2690 for cloud, data-centre and managed service providers). The platforms support NIS2-aligned architectures; no platform is "NIS2 compliant".
-
-## Solutions
-
-- [DORA compliance](https://aenix.io/solutions/dora-compliance/): Ænix Private Cloud Platform architecture aligned with DORA for banks, insurers and market infrastructure
-- [NIS2 compliance](https://aenix.io/solutions/nis2-compliance/): platform architecture aligned with NIS2 for essential and important entities
-- [Data sovereignty](https://aenix.io/solutions/data-sovereignty/): your hardware, your jurisdiction, your data flows
-- [Sovereign AI](https://aenix.io/solutions/sovereign-ai/): AI on GPUs you control, without hyperscaler endpoint dependency
-- [GPU as a service platform](https://aenix.io/solutions/gpu-as-a-service/): software for data centres and GPU clouds to sell NVIDIA GPU capacity as a multi-tenant cloud — GPU passthrough to VMs, NVIDIA vGPU for VMs (customer's NVIDIA vGPU licence), MIG partitions and HAMi time-sliced sharing in tenant Kubernetes clusters, per-tenant usage for WHMCS or own billing
-- [Cloud repatriation](https://aenix.io/solutions/cloud-repatriation/): moving workloads off AWS, Azure or GCP onto owned or leased hardware
-- [Private LLM](https://aenix.io/solutions/private-llm/): self-hosted inference on open-weight models
-- [Developer self-service](https://aenix.io/solutions/developer-self-service/): internal developer platform on Ænix Private Cloud Platform
-- [Selling and billing managed services](https://aenix.io/solutions/managed-services-billing/): hosting providers sell managed databases, Kubernetes, S3, VMs and GPU; Ænix Billing reports per-tenant, per-workload usage (billing.aenix.io/v1alpha1 UsageReport); invoicing through WHMCS (two modes) or the platform's billing front-end; tenant lock and suspension. Ænix Billing and the WHMCS integration are proprietary modules included in every Public Cloud Platform tier
-
-## Alternatives and migration
-
-- [VMware alternative](https://aenix.io/alternatives/vmware-alternative/) and [VMware migration](https://aenix.io/migration/vmware/)
-- [VMware Cloud Director alternative](https://aenix.io/alternatives/vmware-cloud-director-alternative/): for service providers leaving VMware Cloud Director — tenants, self-service portal, service catalogue and billing on Ænix Public Cloud Platform, tenant VMs moved with Forklift
-- [OpenStack alternative](https://aenix.io/alternatives/openstack-alternative/), [Proxmox alternative](https://aenix.io/alternatives/proxmox-alternative/), [Nutanix alternative](https://aenix.io/alternatives/nutanix-alternative/), [OpenShift alternative](https://aenix.io/alternatives/openshift-alternative/)
-- Comparisons: [Cozystack vs OpenNebula](https://aenix.io/compare/cozystack-vs-opennebula/), [Cozystack vs Harvester](https://aenix.io/compare/cozystack-vs-harvester/), [Cozystack vs Virtuozzo](https://aenix.io/compare/cozystack-vs-virtuozzo/), [Cozystack vs Platform9](https://aenix.io/compare/cozystack-vs-platform9/), plus VMware, OpenStack, Proxmox and OpenShift under https://aenix.io/compare/
-- Migration hubs: [Virtuozzo](https://aenix.io/migration/virtuozzo/), [Proxmox](https://aenix.io/migration/proxmox/), [OpenStack](https://aenix.io/migration/openstack/), [CloudStack](https://aenix.io/migration/cloudstack/), [IBM AIX / Power](https://aenix.io/migration/ibm/)
 
 ## Customer evidence
 

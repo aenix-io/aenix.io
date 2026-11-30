@@ -11,9 +11,6 @@ aliases:
   - "/de/case-studies/multicloud-academic-gpu/"
 images: ["img/og/og-case-multicloud-academic-gpu.jpg"]
 related_pages:
-  - /solutions/gpu-cloud-bursting/
-  - /industries/universities/
-  - /solutions/cloud-repatriation/
   - /products/ai-platform/
 ---
 

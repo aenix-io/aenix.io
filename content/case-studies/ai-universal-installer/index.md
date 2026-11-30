@@ -11,10 +11,7 @@ aliases:
   - "/de/case-studies/ai-universal-installer/"
 images: ["img/og/og-case-ai-universal-installer.jpg"]
 related_pages:
-  - /solutions/sovereign-ai/
   - /products/ai-platform/
-  - /services/ai-platform-build/
-  - /industries/telco/
 ---
 
 <div class="cs-tags">

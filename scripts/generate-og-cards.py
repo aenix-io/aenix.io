@@ -47,17 +47,6 @@ DEFAULT = ("Turnkey cloud platform on Cozystack (CNCF)",
 
 # (filename, eyebrow, title)
 CARDS = [
-    ("og-for", "BY ROLE", "Find your entry point"),
-    ("og-head-of-infrastructure", "FOR HEADS OF INFRASTRUCTURE", "Exit VMware on your terms"),
-    ("og-head-of-platform-engineering", "FOR PLATFORM ENGINEERING", "An IDP without the lock-in"),
-    ("og-cto", "FOR CTOs & VPs OF ENGINEERING", "Control your cloud economics"),
-    ("og-head-of-cloud", "FOR HEADS OF CLOUD · SI / MSP", "A cloud you resell or build"),
-    ("og-head-of-alliances", "FOR HEADS OF ALLIANCES", "An open cloud line, up to 40% margin"),
-    ("og-ciso", "FOR CISOs & COMPLIANCE LEADS", "Sovereignty you can evidence"),
-    ("og-head-of-ai-ml", "FOR HEADS OF AI / ML", "GPU infrastructure you control"),
-    ("og-vmware-exit-partners", "VMWARE EXIT FOR INTEGRATORS & MSPs", "Turn the renewal into margin"),
-    ("og-vmware-cost-calculator", "TOOL", "VMware cost calculator"),
-    ("og-ibm-migration", "IBM AIX / POWER MIGRATION", "Exit Power to an open cloud"),
     ("og-vmware-replacement-broadcom", "VMWARE REPLACEMENT", "Life after Broadcom"),
     # Customer case studies (shared EN + DE)
     ("og-case-bare-metal-gpu-inference", "CUSTOMER CASE · AI INFERENCE", "GPU inference on your own bare metal"),
@@ -66,21 +55,6 @@ CARDS = [
     ("og-case-private-cloud-in-a-bank", "CUSTOMER CASE · BANKING", "A private cloud inside a bank"),
     ("og-case-internal-data-and-ai-platform", "CUSTOMER CASE · DATA & AI", "An internal data and AI platform"),
     ("og-case-metallb-evpn-address-mobility", "CUSTOMER CASE · NETWORKING", "When the return packet takes the wrong door"),
-    # Calculators (hub, spokes, methodology)
-    ("og-tco-calculator", "TCO CALCULATOR", "Cozystack vs 13 on-prem platforms"),
-    ("og-tco-vs-vmware", "TCO · VS VMWARE", "VMware VCF, VVF and vSphere vs Cozystack"),
-    ("og-tco-vs-nutanix", "TCO · VS NUTANIX", "Nutanix quote sensitivity vs Cozystack"),
-    ("og-tco-vs-openshift", "TCO · VS OPENSHIFT", "OpenShift subscriptions vs Cozystack"),
-    ("og-tco-vs-proxmox", "TCO · VS PROXMOX", "Where Proxmox VE stays cheaper"),
-    ("og-tco-vs-openstack", "TCO · VS OPENSTACK", "OpenStack operations vs Cozystack"),
-    ("og-tco-vs-cloudstack", "TCO · VS CLOUDSTACK", "CloudStack vs Cozystack"),
-    ("og-tco-vs-opennebula", "TCO · VS OPENNEBULA", "OpenNebula vs Cozystack"),
-    ("og-tco-vs-harvester", "TCO · VS HARVESTER", "Harvester vs Cozystack"),
-    ("og-tco-vs-rancher", "TCO · VS RANCHER", "Rancher vs Cozystack"),
-    ("og-tco-vs-virtuozzo", "TCO · VS VIRTUOZZO", "Virtuozzo vs Cozystack"),
-    ("og-tco-methodology", "TCO · METHODOLOGY", "Every price, its source and its date"),
-    ("og-cloud-calculator", "REPATRIATION CALCULATOR", "Your cloud bill vs your own hardware"),
-    ("og-isp-calculator", "UNIT ECONOMICS", "What a node earns, not what it costs"),
     # DE
     ("og-isp-calculator-de", "UNIT ECONOMICS · HOSTING", "Was ein Node einbringt, nicht was er kostet"),
     ("og-fuer-de", "NACH ROLLE", "Ihr Einstieg zu Aenix"),
@@ -105,7 +79,6 @@ CARDS = [
     ("public-cloud-platform", "ÆNIX PUBLIC CLOUD PLATFORM", "For everyone who sells cloud"),
     ("private-cloud-platform", "ÆNIX PRIVATE CLOUD PLATFORM", "Run your own cloud, on your own terms"),
     ("ai-platform", "ÆNIX AI PLATFORM", "Sovereign AI and GPU infrastructure"),
-    ("cozystack-enterprise-support", "ENTERPRISE SUPPORT", "Enterprise support for Cozystack"),
     ("pricing", "PRICING", "Ænix Platform pricing"),
     # Case studies whose pages reference a card that was never generated
     ("og-case-ai-universal-installer", "CUSTOMER CASE · AI PLATFORM",
@@ -115,7 +88,6 @@ CARDS = [
     ("og-case-sovereign-public-cloud", "CUSTOMER CASE · SOVEREIGN CLOUD",
      "A sovereign public cloud on bare metal"),    # Product and pricing pages
     ("ai-platform", "PRODUCT", "Ænix AI Platform — sovereign AI and GPU infrastructure"),
-    ("cozystack-enterprise-support", "PRODUCT", "Enterprise support for Cozystack"),
     ("pricing", "PRICING", "Ænix Platform pricing"),
     ("private-cloud-platform", "PRODUCT", "Ænix Private Cloud Platform"),
     ("products", "PRODUCTS", "Ænix products"),

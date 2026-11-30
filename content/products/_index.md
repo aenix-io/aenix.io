@@ -7,7 +7,7 @@ page_type: "product"
 primary_keyword: "aenix products"
 secondary_keywords: ["cozystack commercial platform", "kubernetes cloud platform products", "sovereign cloud products"]
 images: ["img/og/products.jpg"]
-related_pages: ["/products/public-cloud-platform/", "/products/private-cloud-platform/", "/products/ai-platform/", "/products/cozystack-enterprise-support/", "/products/whmcs-integration/"]
+related_pages: ["/products/public-cloud-platform/", "/products/private-cloud-platform/", "/products/ai-platform/"]
 direct_answer: |
   **Ænix sells three cloud platforms plus two supporting products, all built on Cozystack — the Apache 2.0 CNCF project Ænix created and maintains with maintainers from other companies. Ænix Public Cloud Platform is for organizations that sell cloud capacity: hosting providers, MSPs, telcos and national operators, with the Ænix billing system, WHMCS integration and a brandable customer portal. Ænix Private Cloud Platform is for regulated organizations that run cloud for themselves, with DORA- and NIS2-aligned architecture, encryption and audit logging designed with you, and a developer self-service layer. Ænix AI Platform adds multi-tenant GPU scheduling, model serving and vector databases for inference and fine-tuning on owned hardware. Alongside them, Ænix offers enterprise support for self-run Cozystack and a WHMCS integration for hosters. The three platforms are one engine with different surfaces switched on, so combining them is a configuration decision rather than a second procurement.**
 quick_facts:
@@ -104,13 +104,13 @@ Quoted per RFP: a 14- or 28-day assessment, then a 3-12 month build depending on
 
 SLA-backed support from the maintainers on the published tiers, from $1,250 per 10 physical nodes per month. It is the same subscription as Public Cloud Platform: every tier includes the proprietary Ænix commercial modules (billing system and WHMCS integration), which a self-run team can simply leave unused. The common entry point for teams on Hetzner, OVH or leased bare metal.
 
-[Enterprise support for Cozystack →](/products/cozystack-enterprise-support/)
+[Enterprise support for Cozystack →](/products/private-cloud-platform/)
 
 ## WHMCS integration
 
 **For hosters already running WHMCS.** A proprietary Ænix module that adds Cozystack services — Kubernetes clusters, managed databases, VMs, message brokers, object storage and GPU — to the panel you already operate, with usage metering and billing wired through. Included in every Public Cloud Platform tier.
 
-[WHMCS integration →](/products/whmcs-integration/)
+[WHMCS integration →](/products/public-cloud-platform/)
 
 ---
 

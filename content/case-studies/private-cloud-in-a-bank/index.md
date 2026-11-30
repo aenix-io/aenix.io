@@ -18,8 +18,6 @@ secondary_keywords:
   - "on-premise cloud financial services"
 related_pages:
   - /products/private-cloud-platform/
-  - /industries/financial-services/
-  - /solutions/dora-compliance/
 faq:
   - q: "Did the bank have to adopt a new identity system?"
     a: "No. The bank's existing Keycloak stayed the source of truth and the platform integrated with it, mapping the bank's groups and roles onto platform roles. Nobody got a second set of credentials, and joiner-mover-leaver processes kept working the way audit already understood them."

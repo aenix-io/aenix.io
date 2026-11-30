@@ -7,7 +7,7 @@ secondary_keywords:
   - "internal developer platform maturity"
 description: "A free 8-dimension self-assessment that scores your platform engineering practice on a 5-stage maturity scale, with the full rubric and a scoring sheet."
 type: "page"
-related_pages: ["/services/platform-engineering/", "/services/internal-developer-platform/", "/products/private-cloud-platform/", "/for/head-of-platform-engineering/"]
+related_pages: ["/products/private-cloud-platform/"]
 aliases:
   - "/de/ressourcen/platform-engineering-maturity-assessment/"
 language: "en"
@@ -98,14 +98,12 @@ For each dimension, the same 5-stage rubric: Pre-platform → Shared infrastruct
 
 ## After downloading
 
-Walk through with engineering leadership. Identify priority dimensions. For deeper engagement see **[Platform engineering services](/services/platform-engineering/)** or **[Internal developer platform](/services/internal-developer-platform/)**.
+Walk through with engineering leadership. Identify priority dimensions.
 
 ---
 
 ## Related resources
 
-- **[Platform engineering services](/services/platform-engineering/)** — engagement details
-- **[Internal developer platform](/services/internal-developer-platform/)** — IDP-specific
 - **[VMware migration checklist](/resources/vmware-migration-checklist/)** — adjacent
 
 ---

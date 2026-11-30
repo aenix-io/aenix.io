@@ -11,7 +11,6 @@ secondary_keywords: ["nis2 article 21 technical measures", "nis2 article 23 inci
 aliases:
   - "/de/compliance/nis2/"
 related_pages:
-  - /solutions/nis2-compliance/
   - /resources/nis2-compliance-checklist/
   - /compliance/dora/
   - /compliance/cis-benchmark/
@@ -21,7 +20,7 @@ direct_answer: |
   **This page is the platform-side half of a NIS2 conversation: for each of the ten measures in Article 21(2) of Directive (EU) 2022/2555, what the Ænix platforms supply, what ships but stays off until you enable it, and what remains the entity's own work. The platform supports incident handling, business continuity, access control, encryption and vulnerability management with concrete mechanisms — tenant network isolation, an immutable node OS, replicated storage, encrypted backups, Keycloak single sign-on with multi-factor authentication, audit logs and alerting. It also feeds the Article 23 reporting clock with the records an early warning and a final report draw on. It cannot hold the obligation: NIS2 binds essential and important entities and their management bodies (Article 20), not software. The platforms are built to support NIS2-aligned architectures; Ænix makes no claim that a platform is "NIS2 compliant".**
 quick_facts:
   - label: "What this page is"
-    value: "Platform-side control evidence. The assessment engagement lives on the NIS2 compliance solution page."
+    value: "Platform-side control evidence."
   - label: "Legal basis"
     value: "Directive (EU) 2022/2555. Member States had to transpose it by 17 October 2024 and apply it from 18 October 2024 (Article 41)."
   - label: "Measures mapped"
@@ -45,8 +44,6 @@ faq:
     a: "Probably, if you operate in the EU and meet the size thresholds: cloud computing service providers, data-centre service providers and managed service providers are listed in Annex I. For those entities, Commission Implementing Regulation (EU) 2024/2690 lays down the technical and methodological requirements of the Article 21(2) measures and further criteria for when an incident is significant. Your national transposition decides the details; confirm your classification with counsel."
   - q: "How does Ænix fit into our supply-chain assessment under Article 21(2)(d)?"
     a: "Downloading and running Apache 2.0 Cozystack creates no supplier relationship. Buying an Ænix subscription, support or services does, and then Ænix is a direct supplier you assess under Article 21(3). Useful inputs: AENIX s.r.o. holds ISO/IEC 27001:2022 for its ISMS, the engine's source and security advisories are public, and remote access to your clusters happens only with your approval."
-  - q: "How is this different from the NIS2 compliance solution page?"
-    a: "Different questions. The solution page describes a fixed-price readiness engagement that maps your organisation and architecture against NIS2 and produces a remediation plan. This page describes what the infrastructure itself provides and where its limits are. Read the solution page for the programme and this one for the artefacts it draws on."
 ---
 
 **NIS2 asks essential and important entities for "appropriate and proportionate technical, operational and organisational measures". Infrastructure can carry a good part of the technical ones. It cannot carry the operational or organisational ones, and no platform vendor should tell you otherwise.** This page shows the split, measure by measure.
@@ -55,7 +52,7 @@ faq:
 
 ## What this page is, and what it is not
 
-This is the **platform-side** half. The organisational half is a fixed-price engagement described on the **[NIS2 compliance](/solutions/nis2-compliance/)** page: classifying your entity, mapping your current controls, a gap analysis, and a remediation plan. The free **[NIS2 compliance checklist](/resources/nis2-compliance-checklist/)** is the short version.
+This is the **platform-side** half. The organisational half is a fixed-price engagement: classifying your entity, mapping your current controls, a gap analysis, and a remediation plan. The free **[NIS2 compliance checklist](/resources/nis2-compliance-checklist/)** is the short version.
 
 **On provenance.** The mechanisms below are those of **Cozystack v1.6**, the open-source, Apache 2.0, CNCF engine that Ænix created and co-maintains with maintainers from other companies, and that the Ænix Public Cloud Platform, Private Cloud Platform and AI Platform are built on. They are the same mechanisms measured on the [PCI DSS](/compliance/pci-dss/), [GDPR](/compliance/gdpr/), [DORA](/compliance/dora/) and [CIS Benchmark](/compliance/cis-benchmark/) pages, which carry the verification commands and test runs. The proprietary Ænix modules (WHMCS integration, billing and portal components) run on top of the engine and do not change these controls.
 
@@ -88,7 +85,7 @@ Article 21(2) lists ten measures that the Article 21(1) measures "shall include 
 
 Two points in that table deserve more than a cell.
 
-**Point (c) and failover.** The platform keeps data available through replication and moves workloads without downtime during maintenance. It does not fail virtual machines over between sites automatically after an unplanned outage. Within a site, after an unplanned node loss, virtual machines do not restart on their own either, because the platform ships no fencing: once an operator marks the failed node out of service (or an external fencing mechanism does), KubeVirt restarts them on healthy nodes, with their data if their disks sit on replicated storage. Worker nodes of tenant Kubernetes clusters are replaced automatically. Building the fencing step and cross-site failover into a procedure is configuration and rehearsal work. See [disaster recovery](/solutions/disaster-recovery/). The second gap is backup location. Platform-managed backups default to a shared bucket inside the cluster they protect. Point the BackupClass at storage outside the cluster, with its own credentials, and write that into the backup policy.
+**Point (c) and failover.** The platform keeps data available through replication and moves workloads without downtime during maintenance. It does not fail virtual machines over between sites automatically after an unplanned outage. Within a site, after an unplanned node loss, virtual machines do not restart on their own either, because the platform ships no fencing: once an operator marks the failed node out of service (or an external fencing mechanism does), KubeVirt restarts them on healthy nodes, with their data if their disks sit on replicated storage. Worker nodes of tenant Kubernetes clusters are replaced automatically. Building the fencing step and cross-site failover into a procedure is configuration and rehearsal work. The second gap is backup location. Platform-managed backups default to a shared bucket inside the cluster they protect. Point the BackupClass at storage outside the cluster, with its own credentials, and write that into the backup policy.
 
 **Point (j) and the default install.** Single sign-on and MFA are available but not active by default. Enable the Keycloak OIDC integration before the platform carries production workloads; MFA and password policy are then Keycloak settings. The [PCI DSS page](/compliance/pci-dss/) gives the commands to verify it.
 
@@ -142,10 +139,9 @@ Article 21(2)(d) and Article 21(3) ask you to consider "the vulnerabilities spec
 
 Article 20(1) requires the management bodies of essential and important entities to **approve** the cybersecurity risk-management measures, **oversee** their implementation, and makes them **liable** for infringements. Article 20(2) requires their members to follow training.
 
-No platform feature fills that role. A platform can make the measures cheaper to implement and easier to evidence. Approving them, overseeing them and answering for them stay with your board. If you want help preparing the material a management body approves, that is part of the [NIS2 readiness engagement](/solutions/nis2-compliance/).
+No platform feature fills that role. A platform can make the measures cheaper to implement and easier to evidence. Approving them, overseeing them and answering for them stay with your board.
 
 <div class="cta-row">
-  <a class="cta-primary" href="/solutions/nis2-compliance/">NIS2 readiness engagement</a>
   <a class="cta-secondary" href="/compliance/">All compliance evidence →</a>
 </div>
 
