@@ -526,8 +526,9 @@
   pointer-events: none;
   transition: opacity 0.2s var(--ease), visibility 0.2s;
 }
-.site-header:has(.main-nav .has-dropdown:hover, .main-nav .has-dropdown:focus-within) { background: var(--bg-secondary); }
-.site-header:has(.main-nav .has-dropdown:hover, .main-nav .has-dropdown:focus-within)::after { opacity: 1; visibility: visible; }
+/* A compact dropdown (Company) leaves the page as it is. */
+.site-header:has(.main-nav .has-dropdown:not(.has-dropdown--compact):is(:hover, :focus-within)) { background: var(--bg-secondary); }
+.site-header:has(.main-nav .has-dropdown:not(.has-dropdown--compact):is(:hover, :focus-within))::after { opacity: 1; visibility: visible; }
 
 .dropdown-inner { max-width: var(--container-max); margin: 0 auto; padding: 2rem 2rem 1.25rem; }
 .dropdown-grid,
@@ -672,18 +673,25 @@ html[lang="de"] .nav-link.dropdown-toggle[aria-current]::after { right: 22px; }
 html[lang="de"] .main-nav .header-search:is(:hover, :focus-visible) { gap: 0; padding: 0 8px; }
 html[lang="de"] .main-nav .header-search:is(:hover, :focus-visible) .header-search__label { max-width: 0; opacity: 0; }
 
-/* Bar on phones and tablets: search and the call button beside the burger */
+/* Bar on phones and tablets: search and the demo button beside the burger */
 .header-mobile-actions { display: none; }
 .header-mobile-cta { font-size: 0.8125rem; }
 
-/* Below 1,280 px every language takes the burger, with search and the
-   call button kept in the bar. */
+/* The burger takes over below 1,024 px, and on touch screens below 1,280 px
+   (hover panels need a pointer). Six items and one button leave 170 px to
+   spare at 1,024 px. The German header still needs 1,280 px until the German
+   site is retired. Search and the demo button stay in the bar. */
 .site-header .header-mobile-cta { padding: 8px 12px; }
-@media (max-width: 1279px) {
+@media (max-width: 1023px), (hover: none) and (max-width: 1279px) {
   .site-header .main-nav { display: none; }
   .mobile-menu-toggle { display: flex; }
   /* Clear the fixed 44 px burger, which sits on the container's right edge. */
   .header-mobile-actions { display: flex; align-items: center; gap: 8px; margin-right: 54px; }
+}
+@media (max-width: 1279px) {
+  html[lang="de"] .site-header .main-nav { display: none; }
+  html[lang="de"] .mobile-menu-toggle { display: flex; }
+  html[lang="de"] .header-mobile-actions { display: flex; align-items: center; gap: 8px; margin-right: 54px; }
 }
 /* Phones: the bar uses the page gutter (1.25rem), so the logo lines up with
    the content and with the menu's own logo row; the burger sits at 20px. */
@@ -4293,4 +4301,27 @@ html.is-menu-open .mobile-menu-toggle { top: 14px !important; }
 /* Tablets and small laptops: the burger keeps the bar's 2rem gutter. */
 @media (min-width: 769px) and (max-width: 1279px) {
   .mobile-menu-toggle { right: 2rem; }
+}
+
+/* A wide group (params.wide) spans several columns and lays its links out in
+   a row: the three solutions built on Cozystack sit side by side on one card,
+   next to Cozystack itself. */
+.dropdown-group--wide { grid-column: span var(--dd-span, 2); }
+.dropdown-group--wide > .dropdown-group-list {
+  display: grid;
+  grid-template-columns: repeat(var(--dd-span, 2), minmax(0, 1fr));
+  gap: 0 0.5rem;
+}
+
+/* Compact dropdown (params.compact): a small card under its item, for a menu
+   of two or three links where a full-width panel would stand empty. */
+.main-nav .nav-item.has-dropdown--compact { position: relative; }
+.main-nav .nav-item.has-dropdown > .dropdown-menu--compact {
+  min-width: 13rem;
+  margin: 0;
+  padding: 6px;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-md);
+  box-shadow: 0 24px 48px rgba(0, 0, 0, 0.45);
 }

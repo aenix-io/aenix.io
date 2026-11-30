@@ -9,8 +9,13 @@
       on a tinted card, params.foot puts a link in the bottom strip,
       params.desc adds a one-line "for whom"
     - params.cta: secondary renders as a text link, primary as the one
-      filled button; both sit at the far right after search, before the
-      language switch
+      filled button; both sit at the far right after search
+    - params.compact renders a small dropdown under the item instead of
+      a panel, for a menu of two or three links
+    - params.wide on a group spans that many columns and lays its links
+      out in a row
+  There is no language switch: the German site is being retired (team
+  decision of 2026-11-27).
 
   The current section is marked with aria-current: "page" on the link to
   this exact page, "true" on the top-level item whose section holds it.
@@ -23,14 +28,17 @@
 {{- if $isDe -}}{{- $menu = (.Site.Menus.main_de | default .Site.Menus.main) -}}{{- end -}}
 {{- $home := cond $isDe "/de/" "/" -}}
 {{- $searchLabel := cond $isDe "Suche" "Search" -}}
-{{- $nav := slice -}}{{- $ctas := slice -}}{{- $primary := dict -}}
+{{- $nav := slice -}}{{- $ctas := slice -}}
 {{- range $menu -}}
-  {{- if .Params.cta -}}{{- $ctas = $ctas | append . -}}{{- if eq (string .Params.cta) "primary" }}{{ $primary = . }}{{ end -}}
+  {{- if .Params.cta -}}{{- $ctas = $ctas | append . -}}
   {{- else -}}{{- $nav = $nav | append . -}}{{- end -}}
 {{- end -}}
-{{- /* Bottom strip of every panel: the home hero's approved microcopy and the
-       primary button's target, so the panel always ends in one next step. */ -}}
+{{- /* Bottom strip of every panel: the home hero's approved microcopy and a
+       call booking. The header's own button is the demo, so the panel is
+       where the call stays one click away. */ -}}
 {{- $homePage := site.GetPage (cond $isDe "/de" "/") -}}
+{{- $callURL := cond $isDe "/de/kontakt/" "/contact/" -}}
+{{- $callLabel := cond $isDe "Termin buchen" "Book a call" -}}
 {{- $callNote := cond $isDe "30-minütiges Discovery-Gespräch — ohne Folien; wir klären Umfang von Aufbau oder Migration." "30-minute discovery call — no slides, we scope your build or migration." -}}
 {{- with $homePage }}{{ with .Params.hero_microcopy }}{{ $callNote = . }}{{ end }}{{ end -}}
 {{- $extIcon := `<svg class="external-icon" width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M3.5 1.5h7v7M10.5 1.5L1.5 10.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>` | safeHTML -}}
@@ -56,15 +64,23 @@
         {{- $current := "" -}}
         {{- if eq .URL $page.RelPermalink }}{{ $current = "page" }}{{ else if $inSection }}{{ $current = "true" }}{{ end -}}
         {{- if .HasChildren }}
-        <li class="nav-item has-dropdown">
+        <li class="nav-item has-dropdown{{ if .Params.compact }} has-dropdown--compact{{ end }}">
           <a href="{{ .URL }}" class="nav-link dropdown-toggle"{{ with $current }} aria-current="{{ . }}"{{ end }}>{{ .Name }}{{ $arrow }}</a>
+          {{- if .Params.compact }}
+          {{- /* A short list (params.compact): a small card under the item. */}}
+          <ul class="dropdown-menu dropdown-menu--compact">
+            {{- range .Children }}
+            <li>{{ partial "header-link.html" (dict "entry" . "page" $page "icon" $extIcon) }}</li>
+            {{- end }}
+          </ul>
+          {{- else }}
           {{- /* Full-width panel: the groups sit on the page grid, the
                  primary group (params.aside) on a tinted card. */}}
           <div class="dropdown-menu dropdown-menu--panel" style="--dd-cols: {{ .Params.cols | default 4 }}">
             <div class="dropdown-inner">
               <ul class="dropdown-grid">
                 {{- range .Children }}{{ if .Params.heading }}
-                <li class="dropdown-group{{ if .Params.aside }} dropdown-group--aside{{ end }}">
+                <li class="dropdown-group{{ if .Params.aside }} dropdown-group--aside{{ end }}{{ with .Params.wide }} dropdown-group--wide{{ end }}"{{ with .Params.wide }} style="--dd-span: {{ . }}"{{ end }}>
                   <span class="dropdown-group-heading">{{ .Name }}</span>
                   <ul class="dropdown-group-list">
                     {{- range .Children }}
@@ -80,12 +96,11 @@
                   <li>{{ partial "header-link.html" (dict "entry" . "page" $page "icon" $extIcon "class" "dropdown-foot-link") }}</li>
                   {{- end }}
                 </ul>
-                {{- with $primary }}
-                <p class="dropdown-foot-call">{{ $callNote }} <a href="{{ .URL }}" data-cta="header-panel">{{ .Name }} →</a></p>
-                {{- end }}
+                <p class="dropdown-foot-call">{{ $callNote }} <a href="{{ $callURL }}" data-cta="header-panel">{{ $callLabel }} →</a></p>
               </div>
             </div>
           </div>
+          {{- end }}
         </li>
         {{- else }}
         <li class="nav-item">
@@ -95,8 +110,8 @@
         {{- end }}
       </ul>
 
-      {{- /* Right side: search (an icon that opens out on hover), the demo as
-             a text link, the one filled button, then the language. */}}
+      {{- /* Right side: search (an icon that opens out on hover), then the
+             one filled button. */}}
       <div class="header-end">
         <button type="button" class="header-search" data-search-open aria-haspopup="dialog" aria-controls="site-search" aria-keyshortcuts="/ Control+K Meta+K" aria-label="{{ $searchLabel }}" title="{{ $searchLabel }} ( / )">
           {{ $searchIcon }}<span class="header-search__label" aria-hidden="true">{{ $searchLabel }}</span>
@@ -105,7 +120,6 @@
         {{- $kind := cond (eq (string .Params.cta) "primary") "primary" "secondary" }}
         <a href="{{ .URL }}" class="nav-link nav-link--cta nav-link--{{ $kind }}" data-cta="header">{{ .Name }}</a>
         {{- end }}
-        {{ partial "lang-switch.html" (dict "page" . "mode" "header") }}
       </div>
     </nav>
 
@@ -163,7 +177,6 @@
       </li>
       {{- end }}
       {{- end }}
-      {{ partial "lang-switch.html" (dict "page" . "mode" "mobile") }}
     </ul>
     {{- with $ctas }}
     <div class="mobile-menu__ctas">

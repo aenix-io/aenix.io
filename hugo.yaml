@@ -100,6 +100,8 @@ menus:
   #   cta: ...      far right: secondary = text link, primary = the one
   #                 filled button (exactly one primary per menu)
   #   cols: N       column tracks of the full-width panel (default 4)
+  #   compact: true a small dropdown under the item instead of a panel; its
+  #                 children are plain links, no group headings
   #   match: [...]  extra URL prefixes that mark this item as the current
   #                 section (its own and its children's URLs always count)
   # Child params:
@@ -108,350 +110,73 @@ menus:
   #   desc: "..."   one short line under the link: who it is for
   #   foot: true    link in the panel's bottom row (hubs, docs)
   #   external: true opens in a new tab
+  #   wide: N       the group spans N columns and lays its links out in a row
+  #   also: "..."   extra words the site search matches this link by
   #
-  # URLs are unchanged from the 2026-07 mega menu; only grouping and order
-  # changed (audit 2026-11, proposals 1.3 and 1.4). The previous version is
-  # on branch archive/header-8-items and in git history.
+  # Structure agreed at the team call of 2026-11-27: Solutions (Cozystack and
+  # the three solutions built on it), Cases, Pricing, Resources, Company,
+  # Contact; Live demo is the one filled button. Products and Services are
+  # gone from the header, and so are the calculators, the VMware partner page
+  # and the language switch. The previous versions are in git history and on
+  # branch archive/header-8-items.
   main:
-    # ── Products ──
-    - name: Products
+    # ── Solutions: the open source base, then what is built on it ──
+    - name: Solutions
       url: /products/
-      identifier: products
+      identifier: solutions
       weight: 10
-      params: { cols: 4, match: [/demo/, /idp/] }
+      params: { cols: 4, match: [/products/] }
     - name: Open source
-      identifier: products-oss
-      parent: products
+      identifier: solutions-oss
+      parent: solutions
       weight: 10
       params: { heading: true }
     - name: Cozystack
       url: /products/cozystack/
-      parent: products-oss
+      parent: solutions-oss
       weight: 1
       params: { desc: "Open source, free" }
-    - name: Ænix platforms
-      identifier: products-platforms
-      parent: products
+    - name: Built on Cozystack
+      identifier: solutions-built
+      parent: solutions
       weight: 20
-      params: { heading: true, aside: true }
-    - name: Public Cloud Platform
-      url: /products/public-cloud-platform/
-      parent: products-platforms
-      weight: 1
-      params: { desc: "For hosting providers" }
-    - name: Private Cloud Platform
+      params: { heading: true, aside: true, wide: 3 }
+    - name: Enterprise Cloud
       url: /products/private-cloud-platform/
-      parent: products-platforms
+      parent: solutions-built
+      weight: 1
+      params: { desc: "For regulated enterprises", also: "Private Cloud Platform Enterprise support" }
+    - name: Public Cloud
+      url: /products/public-cloud-platform/
+      parent: solutions-built
       weight: 2
-      params: { desc: "For regulated enterprises" }
+      params: { desc: "For hosting providers", also: "Public Cloud Platform WHMCS billing" }
     - name: AI Platform
       url: /products/ai-platform/
-      parent: products-platforms
+      parent: solutions-built
       weight: 3
-      params: { desc: "For GPU workloads" }
-    - name: Add-ons
-      identifier: products-addons
-      parent: products
-      weight: 30
-      params: { heading: true }
-    - name: Enterprise support for Cozystack
-      url: /products/cozystack-enterprise-support/
-      parent: products-addons
-      weight: 1
-    - name: WHMCS integration
-      url: /products/whmcs-integration/
-      parent: products-addons
-      weight: 2
-    - name: Live demos
-      identifier: products-demos
-      parent: products
-      weight: 40
-      params: { heading: true }
-    - name: Cloud console demo
-      url: /demo/
-      parent: products-demos
-      weight: 1
-    - name: Developer platform demo
-      url: /idp/
-      parent: products-demos
-      weight: 2
-    - name: All products
-      url: /products/
-      parent: products
-      weight: 90
-      params: { foot: true }
-    - name: Cozystack docs
-      url: https://cozystack.io/docs/
-      parent: products
-      weight: 91
-      params: { foot: true, external: true }
-    - name: Cozystack on GitHub
-      url: https://github.com/cozystack/cozystack
-      parent: products
-      weight: 92
-      params: { foot: true, external: true }
+      params: { desc: "For GPU workloads", also: "GPU inference" }
 
-    # ── Solutions: four goals, then industries ──
-    - name: Solutions
-      url: /solutions/
-      identifier: solutions
-      weight: 20
-      params:
-        cols: 5
-        match: [/alternatives/, /compare/, /migration/, /industries/]
-    - name: Replace a platform
-      identifier: solutions-replace
-      parent: solutions
-      weight: 10
-      params: { heading: true }
-    - name: VMware Alternative
-      url: /alternatives/vmware-alternative/
-      parent: solutions-replace
-      weight: 1
-    - name: VMware Migration
-      url: /migration/vmware/
-      parent: solutions-replace
-      weight: 2
-    - name: Proxmox Alternative
-      url: /alternatives/proxmox-alternative/
-      parent: solutions-replace
-      weight: 3
-    - name: OpenStack Alternative
-      url: /alternatives/openstack-alternative/
-      parent: solutions-replace
-      weight: 4
-    - name: Nutanix Migration
-      url: /migration/nutanix/
-      parent: solutions-replace
-      weight: 5
-    - name: All alternatives
-      url: /alternatives/
-      parent: solutions-replace
-      weight: 6
-    - name: Compliance & sovereignty
-      identifier: solutions-compliance
-      parent: solutions
-      weight: 20
-      params: { heading: true }
-    - name: DORA Compliance
-      url: /solutions/dora-compliance/
-      parent: solutions-compliance
-      weight: 1
-    - name: NIS2 Compliance
-      url: /solutions/nis2-compliance/
-      parent: solutions-compliance
-      weight: 2
-    - name: Data Sovereignty
-      url: /solutions/data-sovereignty/
-      parent: solutions-compliance
-      weight: 3
-    - name: AI & developers
-      identifier: solutions-ai
-      parent: solutions
-      weight: 30
-      params: { heading: true }
-    - name: Sovereign AI
-      url: /solutions/sovereign-ai/
-      parent: solutions-ai
-      weight: 1
-    - name: Private LLM
-      url: /solutions/private-llm/
-      parent: solutions-ai
-      weight: 2
-    - name: GPU as a Service
-      url: /solutions/gpu-as-a-service/
-      parent: solutions-ai
-      weight: 3
-    - name: GPU Cloud Bursting
-      url: /solutions/gpu-cloud-bursting/
-      parent: solutions-ai
-      weight: 4
-    - name: Developer Self-Service
-      url: /solutions/developer-self-service/
-      parent: solutions-ai
-      weight: 5
-    - name: Industries
-      identifier: solutions-industries
-      parent: solutions
-      weight: 60
-      params: { heading: true, aside: true }
-    - name: Hosting Providers
-      url: /industries/hosting-providers/
-      parent: solutions-industries
-      weight: 1
-    - name: MSP
-      url: /industries/msp/
-      parent: solutions-industries
-      weight: 2
-    - name: Financial Services
-      url: /industries/financial-services/
-      parent: solutions-industries
-      weight: 3
-    - name: Insurance
-      url: /industries/insurance/
-      parent: solutions-industries
-      weight: 4
-    - name: Public Sector
-      url: /industries/public-sector/
-      parent: solutions-industries
-      weight: 5
-    - name: Telco
-      url: /industries/telco/
-      parent: solutions-industries
-      weight: 6
-    - name: Healthcare
-      url: /industries/healthcare/
-      parent: solutions-industries
-      weight: 7
-    - name: All industries
-      url: /industries/
-      parent: solutions-industries
-      weight: 8
-    - name: Cost & architecture
-      identifier: solutions-cost
-      parent: solutions
-      weight: 50
-      params: { heading: true }
-    - name: Cloud Repatriation
-      url: /solutions/cloud-repatriation/
-      parent: solutions-cost
-      weight: 1
-    - name: Cloud Cost Optimization
-      url: /solutions/cloud-cost-optimization/
-      parent: solutions-cost
-      weight: 2
-    - name: Hybrid Cloud Platform
-      url: /solutions/hybrid-cloud-platform/
-      parent: solutions-cost
-      weight: 3
-    - name: Disaster Recovery
-      url: /solutions/disaster-recovery/
-      parent: solutions-cost
-      weight: 4
-    - name: All solutions
-      url: /solutions/
-      parent: solutions
-      weight: 90
-      params: { foot: true }
-    - name: All comparisons
-      url: /compare/
-      parent: solutions
-      weight: 91
-      params: { foot: true }
-
-    # ── Services: the paid entry point first ──
-    - name: Services
-      url: /services/
-      identifier: services
-      weight: 30
-      params: { cols: 4 }
-    - name: Start here
-      identifier: services-start
-      parent: services
-      weight: 10
-      params: { heading: true, aside: true }
-    - name: Platform Readiness Assessment
-      url: /services/platform-readiness-assessment/
-      parent: services-start
-      weight: 1
-      params: { desc: "14 or 28 days" }
-    - name: Build a cloud
-      identifier: services-build
-      parent: services
-      weight: 20
-      params: { heading: true }
-    - name: Build Private Cloud
-      url: /services/build-private-cloud/
-      parent: services-build
-      weight: 1
-    - name: Public Cloud Builder
-      url: /services/public-cloud-builder/
-      parent: services-build
-      weight: 2
-    - name: Sovereign Cloud Builder
-      url: /services/sovereign-cloud-builder/
-      parent: services-build
-      weight: 3
-    - name: White-Label Cloud
-      url: /services/white-label-cloud/
-      parent: services-build
-      weight: 4
-    - name: AI Platform Build
-      url: /services/ai-platform-build/
-      parent: services-build
-      weight: 5
-    - name: Consulting
-      identifier: services-consulting
-      parent: services
-      weight: 30
-      params: { heading: true }
-    - name: Cloud Strategy Consultancy
-      url: /services/cloud-strategy-consultancy/
-      parent: services-consulting
-      weight: 1
-    - name: Cloud Engineering
-      url: /services/cloud-engineering/
-      parent: services-consulting
-      weight: 2
-    - name: Kubernetes Consulting
-      url: /services/kubernetes-consulting/
-      parent: services-consulting
-      weight: 3
-    - name: DevOps Consulting
-      url: /services/devops-consulting/
-      parent: services-consulting
-      weight: 4
-    - name: Private Cloud Consulting
-      url: /services/private-cloud-consulting/
-      parent: services-consulting
-      weight: 5
-    - name: SRE Consulting
-      url: /services/sre-consulting/
-      parent: services-consulting
-      weight: 6
-    - name: Platform engineering
-      identifier: services-platform
-      parent: services
-      weight: 40
-      params: { heading: true }
-    - name: Platform Engineering service
-      url: /services/platform-engineering/
-      parent: services-platform
-      weight: 1
-    - name: Internal Developer Platform
-      url: /services/internal-developer-platform/
-      parent: services-platform
-      weight: 2
-    - name: Enterprise Platform Engineering
-      url: /services/enterprise-platform-engineering/
-      parent: services-platform
-      weight: 3
-    - name: All services
-      url: /services/
-      parent: services
-      weight: 90
-      params: { foot: true }
-
-    # ── Customers: case studies plus the hosting providers in production.
-    #    Top level, buyers look for proof by name. `also` = extra search words.
-    - name: Customers
+    # ── Cases: buyers look for proof by name ──
+    - name: Cases
       url: /case-studies/
-      weight: 40
-      params: { also: "Case studies references" }
+      weight: 20
+      params: { also: "Case studies customers references" }
 
     # ── Pricing ──
     - name: Pricing
       url: /pricing/
-      weight: 50
+      weight: 30
+      params: { also: "Support tiers" }
 
     # ── Resources ──
     - name: Resources
       url: /resources/
       identifier: resources
-      weight: 60
+      weight: 40
       params:
-        cols: 4
-        match: [/blog/, /for/]
+        cols: 3
+        match: [/blog/, /for/, /workshops/, /tour-2026/, /con/]
     - name: Learn
       identifier: resources-learn
       parent: resources
@@ -461,35 +186,44 @@ menus:
       url: /blog/
       parent: resources-learn
       weight: 1
-    - name: Webinars
-      url: /webinars/
-      parent: resources-learn
-      weight: 2
     - name: Kubernetes Deep Dive Course
       url: /kubernetes-deep-dive/
       parent: resources-learn
-      weight: 3
+      weight: 2
     - name: Certification
       url: /certification/
       parent: resources-learn
+      weight: 3
+    - name: Cozystack docs
+      url: https://cozystack.io/docs/
+      parent: resources-learn
       weight: 4
-    - name: Tools
-      identifier: resources-tools
+      params: { external: true }
+    - name: Events
+      identifier: resources-events
       parent: resources
       weight: 20
       params: { heading: true }
-    - name: VMware Cost Calculator
-      url: /resources/vmware-cost-calculator/
-      parent: resources-tools
+    - name: Conferences
+      url: /conferences/
+      parent: resources-events
       weight: 1
-    - name: ROI & TCO Calculators
-      url: /roi-calculator/
-      parent: resources-tools
+    - name: Webinars
+      url: /webinars/
+      parent: resources-events
       weight: 2
-    - name: "Checklists & worksheets"
-      url: /resources/
-      parent: resources-tools
+    - name: Workshops
+      url: /workshops/
+      parent: resources-events
       weight: 3
+    - name: Cozystack Tour 2026
+      url: /tour-2026/
+      parent: resources-events
+      weight: 4
+    - name: AenixCon
+      url: /con/
+      parent: resources-events
+      weight: 5
     - name: Trust
       identifier: resources-trust
       parent: resources
@@ -499,74 +233,41 @@ menus:
       url: /compliance/
       parent: resources-trust
       weight: 1
-    - name: ISO 27001 certificate
-      url: /compliance/iso-27001/
-      parent: resources-trust
-      weight: 2
+      params: { also: "ISO 27001 certificate DORA NIS2" }
     - name: OSS Contribution Report
       url: /oss-contribution/
       parent: resources-trust
+      weight: 2
+    - name: "Checklists & worksheets"
+      url: /resources/
+      parent: resources-trust
       weight: 3
 
-    # ── Company: who we are, then events ──
+    # ── Company ──
+    # Two links: a small dropdown under the item, not a full-width panel.
     - name: Company
       url: /about/
       identifier: company
-      weight: 70
-      params:
-        cols: 4
-        match: [/partners/, /workshops/, /tour-2026/]
-    - name: Ænix
-      identifier: company-about
-      parent: company
-      weight: 10
-      params: { heading: true }
+      weight: 50
+      params: { compact: true, match: [/partners/] }
     - name: About
       url: /about/
-      parent: company-about
+      parent: company
       weight: 1
     - name: Partners
       url: /partners/
-      parent: company-about
+      parent: company
       weight: 2
-    - name: VMware Exit for Partners
-      url: /partners/vmware-exit/
-      parent: company-about
-      weight: 3
+
+    # ── Contact: top level, so nobody has to look for it ──
     - name: Contact
       url: /contact/
-      parent: company-about
-      weight: 4
-    - name: Events
-      identifier: company-events
-      parent: company
-      weight: 20
-      params: { heading: true }
-    - name: Conferences
-      url: /conferences/
-      parent: company-events
-      weight: 1
-    - name: Workshops
-      url: /workshops/
-      parent: company-events
-      weight: 2
-    - name: Cozystack Tour 2026
-      url: /tour-2026/
-      parent: company-events
-      weight: 3
-    - name: AenixCon
-      url: /con/
-      parent: company-events
-      weight: 4
+      weight: 60
+      params: { also: "Book a call address offices company details" }
 
-    # ── Far right: the demo as a text link, the one filled button ──
-    # Both demos are also in the Products panel ("Live demos").
+    # ── Far right: the one filled button ──
     - name: Live demo
       url: /demo/
-      weight: 85
-      params: { cta: secondary }
-    - name: Book a call
-      url: /contact/
       weight: 90
       params: { cta: primary }
 
