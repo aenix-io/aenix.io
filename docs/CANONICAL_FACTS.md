@@ -78,7 +78,7 @@ Align product pages with the compliance evidence pages.
 - **Architecture reviews** of 5–10 days on consulting pages are separate, smaller services: call them "architecture review", never "assessment", and link the Platform Readiness Assessment.
 - **Public Cloud Platform** at provider scale: productized installer, live in weeks once hardware is ready. Multi-region national/operator programmes: 3–6 month pilot, then 9–18 months to full multi-region.
 - **Private Cloud Platform:** free 30-minute discovery, 14–28 day assessment, then a 3–12 month build depending on scope.
-- **VMware migration:** `/migration/vmware/` is the source — about 8–12 months for ~100 VMs, 18–24 months for ~1,000 VMs, including planning and waves. OpenStack / Proxmox / Nutanix: the respective `/migration/*` page is the source.
+- **VMware migration:** about 8–12 months for ~100 VMs, 18–24 months for ~1,000 VMs, including planning and waves. (The `/migration/*` pages that carried these figures were retired on 2026-11-30.)
 - Blog posts and quizzes follow these pages.
 
 ## Customers and evidence

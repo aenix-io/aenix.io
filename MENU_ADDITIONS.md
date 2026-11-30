@@ -217,9 +217,6 @@ other people — listing, not editing:
   `/demo/` as the secondary hero CTA next to "Talk to us". The demo *is* that
   product's console.
 - `/products/ai-platform/` — `/demo/`, same slot.
-- `/solutions/developer-self-service/` and
-  `/services/internal-developer-platform/` — `/idp/` as the secondary hero CTA.
-  These two pages describe exactly what the IDP demo shows.
 - `/pricing/` — one line under the plan table: "Try the console before you
   talk to us" → `/demo/`.
 - `/webinars/` and the three webinar landings — `/demo/` in the "what you'll

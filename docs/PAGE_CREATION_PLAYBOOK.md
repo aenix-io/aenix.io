@@ -37,30 +37,23 @@ Last updated: 2026-05-10. Maintained by SEO content workstream.
 
 ## 1. Site information architecture
 
-aenix.io has a **three-tier IA**:
+aenix.io follows the menu agreed at the 2026-11-27 team call:
 
-| Tier | URL pattern | Purpose | Audience entry point |
-|---|---|---|---|
-| Solutions | `/solutions/<trigger>/` | Buyer-trigger-led | "I have a regulation problem / cost problem / sovereignty problem" |
-| Services | `/services/<engagement>/` | Engagement-led | "I want a specific service / build / assessment" |
-| Industries | `/industries/<vertical>/` | Vertical proof | "I work in finance / energy / public sector" |
-| Products | `/products/<product>/` | Product (Cozystack) | "I want to know what Cozystack is" |
-| Compare | `/compare/<vs-X>/` | Direct comparison | "I'm evaluating X vs Y" |
-| Migration | `/migration/<from>/` | Migration hub | "I'm leaving X" |
-| Resources | `/resources/<asset>/` | Lead magnets, guides | Bottom of funnel |
-| Industries (specific) | `/industries/<vertical>/` | Industry deep dive | Top of funnel by vertical |
-| Audience-specific (sales) | `/services/<audience-builder>/` | Sales-only pages | "We are a Hosting Provider / MSP / Telco" |
-| Blog | `/blog/YYYY/MM/<slug>/` | Companion articles | SEO long-tail |
-| Flag pages | `/pricing/`, `/case-studies/`, `/about/` | Trust + commerce | Direct |
+| Section | URL pattern | Purpose |
+|---|---|---|
+| Solutions | `/products/<solution>/` | Cozystack, Enterprise Cloud (`private-cloud-platform`), Public Cloud (`public-cloud-platform`), AI Platform; the packaging options live on each solution's page |
+| Cases | `/case-studies/<slug>/` | Customer cases |
+| Pricing | `/pricing/` | Enterprise support tiers, no prices |
+| Resources | `/resources/<asset>/` | Checklists and worksheets |
+| Learn and events | `/blog/`, `/kubernetes-deep-dive/`, `/certification/`, `/webinars/`, `/workshops/`, `/conferences/` | Articles, course, certification, events |
+| Company | `/about/`, `/partners/`, `/contact/` | Trust and contact |
+
+**Retired on 2026-11-30** (team call of 2026-11-27): `/solutions/`, `/services/`, `/industries/`, `/alternatives/`, `/compare/`, `/migration/`, `/for/` and the calculators (`/tco-calculator/`, `/roi-calculator/`, `/cloud-calculator/`, `/isp-calculator/`, `/resources/vmware-cost-calculator/`). Their old URLs redirect to the home page through `aliases` on `content/_index.md`, three of them to a direct successor. Do not create pages there: `scripts/check-content-rules.py` fails CI if one appears. A new section needs a team decision first.
 
 ### Naming rules
 
 - Slugs are **kebab-case English**
 - Slugs are **never longer than 4 words**
-- DE locale paths use **DE keywords** in slug (`/de/branchen/finanzdienstleistungen/`, not `/de/industries/financial-services/`)
-- Industry pages: `/industries/<vertical>/` (not `/sectors/`)
-- Solutions pages: `/solutions/<trigger>/`
-- Services pages: `/services/<engagement>/`
 
 ### URL canonicalization
 
@@ -106,7 +99,7 @@ Pack <N>. <Tier> — <P0/P1/P2/P3>. <One-line context>.
 
 | URL | File | Notes |
 |---|---|---|
-| `/solutions/<trigger>/` | landing.md | <KW> head term, KD <X>, TP <Y> |
+| `/products/<solution>/` | landing.md | <KW> head term, KD <X>, TP <Y> |
 | `/blog/.../<companion-slug>/` | article.md | <KW> companion, KD <X> |
 
 **GEO status:** v1 / v2 (with quick-facts + FAQ schema)
@@ -182,7 +175,7 @@ Total target: **~1100-1400 words**.
 ### How to split
 
 1. **Landing** owns the **head term** with conversion intent
-   - Example: `/solutions/dora-compliance/` owns "DORA compliance"
+   - Example: `/products/private-cloud-platform/` owns "private cloud platform"
 2. **Article** owns a **shifted parent topic** with informational intent
    - Example: `/blog/.../dora-article-24-cloud-architecture/` owns "DORA Article 24"
 

@@ -37,7 +37,7 @@ per-magnet attribution (§7).
 
 ## 2. Architecture Review / Demo — `type="demo"`  (funnel: MOFU→BOFU)
 
-**Placement:** referenced from `/contact/` and migration/alternative pages. **Currently defined but embedded nowhere** — decide whether to surface it (recommended on `/migration/*` and `/alternatives/*` as a "book an architecture review" step) or retire it.
+**Placement:** referenced from `/contact/`. **Currently defined but embedded nowhere**: the migration and alternative pages it was meant for were retired on 2026-11-30. Surface it elsewhere or retire it.
 
 | Field | Type | Required |
 |---|---|---|

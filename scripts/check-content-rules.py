@@ -9,6 +9,11 @@ ERRORS (exit 1):
                   (team decision of 2026-11-27). Nothing new under content/de/
                   except the impressum, and no `hreflang_de` on English pages.
                   German URLs live on as `aliases` on the English twins.
+  retired-section no pages in the sections dropped at the 2026-11-27 team
+                  call (solutions, services, industries, alternatives,
+                  comparisons, migration, roles, calculators) or at the
+                  retired product and partner URLs. Their old URLs redirect
+                  through `aliases`; a new section needs a team decision.
   author          blog posts name an author from data/authors.yaml (never
                   "Aenix Team").
   banned-phrase   wording that docs/CANONICAL_FACTS.md rules out.
@@ -45,6 +50,16 @@ CONTENT = ROOT / "content"
 # The only German pages left: the impressum (legal URL /de/impressum/) and the
 # never-rendered section stub that keeps it there.
 GERMAN_KEEP = {"content/de/_index.md", "content/de/impressum/_index.md"}
+# Sections and pages retired on 2026-11-30 (team call of 2026-11-27). Their
+# URLs redirect through `aliases` on content/_index.md and on the three
+# successor pages; nothing may be published there again.
+RETIRED_PREFIXES = tuple(f"/{s}/" for s in (
+    "solutions", "services", "industries", "alternatives", "compare",
+    "migration", "for", "tco-calculator", "roi-calculator", "cloud-calculator",
+    "isp-calculator", "resources/vmware-cost-calculator",
+    "products/cozystack-enterprise-support", "products/whmcs-integration",
+    "partners/vmware-exit",
+))
 AUTHORS_FILE = ROOT / "data" / "authors.yaml"
 
 # Files scanned for banned phrases, relative to the repo root.
@@ -291,6 +306,24 @@ def check_german_retired(pages: list, rep: Report):
                       "Remove the line; if the German URL should keep working, add it to `aliases`.")
 
 
+# --------------------------------------------------------------------------
+# Sections retired at the 2026-11-27 team call (2026-11-30)
+# --------------------------------------------------------------------------
+
+def check_retired_sections(pages: list, rep: Report):
+    for p in pages:
+        rel = "/" + p.path[len("content/"):].rsplit("/", 1)[0] + "/"
+        hit = next((x for x in RETIRED_PREFIXES
+                    if rel.startswith(x) or (p.url or "").startswith(x)), None)
+        if hit:
+            rep.error(p.path, 1, "retired-section",
+                      f"Page under {hit}: this section was retired on 2026-11-30 "
+                      "(team call of 2026-11-27).",
+                      "Don't publish here. Put the content on a page that stays "
+                      "(a solution page, a case, the blog) and ask the team before "
+                      "bringing a section back.")
+
+
 def load_authors() -> set:
     names = set()
     for line in AUTHORS_FILE.read_text(encoding="utf-8").splitlines():
@@ -442,6 +475,7 @@ def main() -> int:
     rep = Report()
 
     check_german_retired(pages, rep)
+    check_retired_sections(pages, rep)
     authors = load_authors()
     check_authors(pages, by_url, authors, rep)
     for p in pages:

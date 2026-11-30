@@ -136,19 +136,19 @@ Menu lives in `hugo.yaml` → `menus.main:` (top nav) and `menus.footer:` (foote
 **Grouped submenu with non-clickable section headings:**
 ```yaml
 - name: Solutions
-  url: /solutions/
+  url: /products/
   identifier: solutions
   weight: 20
 
-- name: Regulatory                   # SECTION HEADING (non-clickable)
-  identifier: solutions-regulatory
+- name: Built on Cozystack           # SECTION HEADING (non-clickable)
+  identifier: solutions-built
   parent: solutions
   weight: 10
   params: { heading: true }          # ← marks it as a heading
 
-- name: DORA Compliance               # ACTUAL LINK under the heading
-  url: /solutions/dora-compliance/
-  parent: solutions-regulatory       # ← references the heading's identifier
+- name: Enterprise Cloud              # ACTUAL LINK under the heading
+  url: /products/private-cloud-platform/
+  parent: solutions-built            # ← references the heading's identifier
   weight: 1
 ```
 

@@ -16,7 +16,7 @@ title: "Page title (55-65 chars including site suffix)"
 description: "Meta description (145-160 chars). Used for <meta>, og:description, JSON-LD."
 date: 2026-05-10        # publish date
 lastmod: 2026-05-10     # last update
-page_type: solution-landing  # see "page_type values" below
+page_type: product  # see "page_type values" below
 primary_keyword: "..."
 secondary_keywords: ["...", "..."]
 images: ["social-card.png"]   # 1200×630, raster only (not SVG); first one is og:image
@@ -27,18 +27,14 @@ images: ["social-card.png"]   # 1200×630, raster only (not SVG); first one is o
 
 | Value | When to use |
 |---|---|
-| `solution-landing` | `/solutions/<slug>/` — buyer-trigger-led pages |
-| `services-landing` | `/services/<slug>/` — engagement-led service pages |
-| `industry-landing` | `/industries/<slug>/` — vertical pages |
-| `compare` | `/compare/<vs-X>/` — direct comparisons |
-| `alternative` | `/<X>-alternative/` — alternative pages |
-| `migration-hub` | `/migration/<from>/` — migration source pages |
 | `lead-magnet` | `/resources/<slug>/` — lead magnet landings |
 | `product` | `/products/<slug>/` — product pages |
 | `blog-article` | `/blog/<YYYY/MM>/<slug>/` — blog companion articles |
 | `flag-page` | `/pricing/`, `/case-studies/`, `/about/` |
 
-### REQUIRED for landing types (solution / services / industry / compare / alternative / migration-hub / lead-magnet / product)
+The `solution-landing`, `services-landing`, `industry-landing`, `compare`, `alternative` and `migration-hub` types belonged to sections retired on 2026-11-30; see `docs/PAGE_CREATION_PLAYBOOK.md`.
+
+### REQUIRED for landing types (lead-magnet / product)
 
 These types ALL require GEO frontmatter. Hugo build fails if any field is missing.
 
@@ -135,9 +131,9 @@ breadcrumb:    # OPTIONAL override
   - name: Home
     url: /
   - name: Solutions
-    url: /solutions/
-  - name: DORA Compliance
-    url: /solutions/dora-compliance/
+    url: /products/
+  - name: Enterprise Cloud
+    url: /products/private-cloud-platform/
 ```
 
 ---

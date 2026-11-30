@@ -21,12 +21,7 @@ Every page should serve at least one of these goals.
 ## Current site state (as of 2026-05-11)
 
 - **5 product editions** under `/products/aenix-platform/` — Public Cloud / ISP / Enterprise / IDP / AI/ML
-- **8 solutions** under `/solutions/` — DORA / NIS2 / Data sovereignty / Sovereign AI / Cloud repatriation / Cost optimization / Hybrid cloud / Developer self-service
-- **15 services** under `/services/`
-- **12 industries** under `/industries/`
-- **7 alternatives** under `/alternatives/` (vs VMware / OpenStack / Proxmox / OpenShift / Nutanix / Backstage)
-- **4 compare** pages under `/compare/`
-- **4 migration hubs** under `/migration/`
+- **Retired on 2026-11-30** (team call of 2026-11-27): `/solutions/`, `/services/`, `/industries/`, `/alternatives/`, `/compare/`, `/migration/`, `/for/` and the calculators. Their URLs redirect through `aliases`: to the home page, or to a direct successor (`/products/cozystack-enterprise-support/` → Enterprise Cloud, `/products/whmcs-integration/` → Public Cloud, `/partners/vmware-exit/` → Partners). The content-rules check fails if a page appears there again; a new section needs a team decision first.
 - **6 lead-magnet resources** under `/resources/`
 - **German locale: retired** on 2026-11-30. Every `/de/` URL redirects to its English twin through `aliases` on the English page; only the impressum stays at `/de/impressum/`.
 - **Blog** at `/blog/` — 108 posts, native Hugo blog (not Medium RSS pull):
@@ -124,12 +119,13 @@ python3 scripts/check-content-rules.py --base origin/x  # compare against anothe
 ```
 
 1. **English only.** The German site was retired on 2026-11-30 (team decision of 2026-11-27). No pages under `content/de/` (the impressum is the one exception) and no `hreflang_de`; CI fails on both. An old German URL keeps working as an entry in `aliases` on its English twin.
-2. **Authors.** Every blog post has `author:` from `data/authors.yaml`; "Aenix Team" is not allowed.
+2. **Retired sections.** No pages under `/solutions/`, `/services/`, `/industries/`, `/alternatives/`, `/compare/`, `/migration/`, `/for/`, the calculators, `/products/cozystack-enterprise-support/`, `/products/whmcs-integration/` or `/partners/vmware-exit/` (team call of 2026-11-27, retired 2026-11-30); CI fails on them (`retired-section`). Their old URLs redirect through `aliases`. A new section needs a team decision first.
+3. **Authors.** Every blog post has `author:` from `data/authors.yaml`; "Aenix Team" is not allowed.
    - **Timur Tukaev** — the paleocomputing series, "the inevitable future of Kubernetes", all news, business and SEO materials, release announcements.
    - **Andrei Kvapil** — deep technical articles.
-3. **Canonical facts.** Pages follow **`docs/CANONICAL_FACTS.md`** (company and legal data, product names, certifications and conformance, GPU facts, commercial terms with `data/pricing.yaml` as the single source, timelines, wording). Ruled-out phrases fail CI ("NVIDIA-validated", "team behind Cozystack", "DORA/NIS2 compliant", "−20%" for annual billing, "CNCF Slack", the old address, …). For a legitimate use — a deliberately wrong quiz answer, an FAQ question answered "no" — mark the line: `<!-- content-rules: allow <rule-id> -->` in Markdown, `# content-rules: allow <rule-id>` at the end of a front-matter line.
-4. **Quizzes.** Every question has exactly one `correct: true`.
-5. **Warnings on changed files:** title (or `seo_title`) outside 30–65 characters, description outside 70–160.
+4. **Canonical facts.** Pages follow **`docs/CANONICAL_FACTS.md`** (company and legal data, product names, certifications and conformance, GPU facts, commercial terms with `data/pricing.yaml` as the single source, timelines, wording). Ruled-out phrases fail CI ("NVIDIA-validated", "team behind Cozystack", "DORA/NIS2 compliant", "−20%" for annual billing, "CNCF Slack", the old address, …). For a legitimate use — a deliberately wrong quiz answer, an FAQ question answered "no" — mark the line: `<!-- content-rules: allow <rule-id> -->` in Markdown, `# content-rules: allow <rule-id>` at the end of a front-matter line.
+5. **Quizzes.** Every question has exactly one `correct: true`.
+6. **Warnings on changed files:** title (or `seo_title`) outside 30–65 characters, description outside 70–160.
 
 For a new post or page, the project skill `.claude/skills/new-content/` walks through the whole flow.
 
@@ -210,6 +206,8 @@ For full conventions, see `docs/BLOG_AUTHORING.md`. For quiz authoring, see same
 ---
 
 ## Adding a new landing page
+
+Landing pages go into the sections that stay: `/products/` (the four solutions), `/case-studies/`, `/resources/`. The sections retired on 2026-11-30 (see Content rule 2) are not re-created, including by Path 1 below: map only into sections that stay, and ask the team before adding a section.
 
 Two paths:
 
