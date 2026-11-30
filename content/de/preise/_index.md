@@ -1,6 +1,6 @@
 ---
 title: "Ænix Preise: Support-Stufen, Abonnements und Angebote"
-description: "Ænix-Preisliste: Support-Stufen ab 1.250 USD pro 10 Nodes und Monat für Public Cloud Platform und selbst betriebenes Cozystack. Private Cloud und AI per RFP."
+description: "Enterprise-Support von Ænix für Cozystack und die Ænix-Plattformen: vier Stufen im Vergleich nach Abdeckung, Reaktionszeit, Vorfällen und Migration."
 language: "de"
 hreflang_en: /pricing/
 primary_keyword: "aenix preise"
@@ -9,22 +9,17 @@ images: ["img/og/pricing.jpg"]
 page_type: "flag-page"
 layout: "pricing"
 # Seitentexte. Entwürfe aus dem Pricing-Redesign 2026-11, Freigabe durch Timur offen.
-hero_title: "Preise für Cloud und Support"
-hero_subtitle: "Veröffentlichte Preise für die Ænix Public Cloud Platform und Enterprise-Support für Cozystack. Private Cloud und AI Platform bieten wir je Projekt an."
+hero_title: "Enterprise-Support"
+hero_subtitle: "Vier Support-Stufen für Cozystack und die Plattformen darauf. Vergleichen Sie Abdeckung und Reaktionszeiten und holen Sie ein Angebot für Ihren Umfang ein."
 hero_primary: "Support-Stufen ansehen"
 hero_secondary: "Angebot anfordern"
-basis:
-  value: "10 physische Nodes"
-  text: "Jede veröffentlichte Support-Stufe wird pro 10 physische Nodes und Monat berechnet. Enterprise bieten wir nach Umfang an."
-  facts:
-    - "Preise in USD · Verträge mit der AENIX s.r.o. in EUR"
 deploy:
   heading: "Ihr Deployment planen"
-  intro: "Holen Sie ein Angebot für Private Cloud oder AI Platform ein, oder starten Sie mit einem Assessment, um den passenden Weg zu wählen."
+  intro: "Holen Sie ein Angebot für Enterprise Cloud oder AI Platform ein, oder starten Sie mit einem Assessment, um den passenden Weg zu wählen."
   quote: "Angebot anfordern"
   details: "Zur Plattform"
   cards:
-    - name: "Private Cloud Platform"
+    - name: "Enterprise Cloud"
       id: "private-cloud"
       text: "Für Unternehmens-Workloads, VMware-Migration und Compliance-Anforderungen."
       url: "/de/produkte/private-cloud-platform/"
@@ -40,14 +35,14 @@ deploy:
 faq_title: "Fragen vor dem Kauf"
 faq_style: "grid"
 faq:
-  - q: "Was deckt ein Abonnement ab?"
-    a: "Ein Abonnement umfasst die Ænix Public Cloud Platform und Enterprise-Support für selbst betriebenes Cozystack. Das Ænix-Billing-System und die WHMCS-Integration sind in jeder Stufe enthalten; ein Team, das Cozystack selbst betreibt, kann sie ungenutzt lassen."
-  - q: "Was gilt bei mehr als 10 Nodes?"
-    a: "Die Support-Stufen werden pro 10 physische Nodes und Monat berechnet. Für einen größeren Cluster oder mehrere Standorte fordern Sie ein Angebot an: Ein Engineer bestätigt Konfiguration und Preis. Private Cloud und AI Platform werden immer je Projekt angeboten."
+  - q: "Was deckt ein Support-Plan ab?"
+    a: "Ænix-Engineers betreuen Ihre Cozystack-Plattform: Vorfälle innerhalb der Reaktionszeiten der Stufe, CVE-Fixes und Upgrade-Anleitungen. Höhere Stufen bieten zusätzlich Abdeckung rund um die Uhr, Installation, begleitete Upgrades und Hilfe bei der Migration. Die Tabelle oben zeigt jeden Unterschied."
+  - q: "Wie wird Support berechnet?"
+    a: "Jedes Angebot richtet sich nach Ihrem Umfang: Cluster und Standorte, Workloads und die benötigten Reaktionszeiten. Beschreiben Sie Ihre Umgebung, und wir oder unser Partner in Ihrer Region schicken Ihnen ein Angebot."
   - q: "Können wir Cozystack selbst betreiben?"
     a: "Ja. Cozystack ist Open Source unter der Apache-2.0-Lizenz. Sie können es selbst installieren und betreiben oder Enterprise-Support von Ænix hinzunehmen. Wenn der Support endet, läuft Cozystack weiter.\n\n[Zur Cozystack-Dokumentation](https://cozystack.io/docs/)"
-  - q: "Wie funktionieren Verträge und Währungen?"
-    a: "Die Preise sind in USD angegeben, Verträge werden mit der AENIX s.r.o. in EUR geschlossen. Die Listenpreise gelten bei jährlicher Abrechnung; Basic, Standard und Plus lassen sich auch monatlich abrechnen. Basic und Standard nutzen die Standard-MSA- und SLA-Bedingungen, bei Plus sind Anpassungen möglich, und Enterprise-Kunden können eigene Vertragsvorlagen verwenden."
+  - q: "Welche Vertragsbedingungen gelten?"
+    a: "Basic und Standard nutzen die Standard-MSA- und SLA-Bedingungen, bei Plus sind Anpassungen möglich, und Enterprise-Kunden können eigene Vertragsvorlagen verwenden."
 closing_cta:
   heading: "Klären wir den Umfang Ihres Deployments"
   description: "Nennen Sie uns Node-Anzahl, Workloads und Support-Bedarf. Ein Engineer antwortet mit der passenden Stufe oder einem Angebot."

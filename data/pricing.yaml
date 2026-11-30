@@ -1,17 +1,14 @@
 # Ænix support tiers — single source of truth for the pricing table.
 #
-# Rendered server-side by layouts/shortcodes/pricing-table.html so the prices and
-# the SLA matrix are in the HTML for Google, AI search engines and no-JS clients.
-# /js/pricing-table.js only switches the displayed price between the annual and
-# monthly figures already present in the markup — it no longer owns any data.
+# Rendered server-side by layouts/shortcodes/pricing-table.html so the SLA matrix
+# is in the HTML for Google, AI search engines and no-JS clients.
 #
-# This is the Ænix Public Cloud Platform subscription; every tier includes the
-# commercial modules. A team running Cozystack itself buys the same subscription
-# and may leave the modules unused. Private Cloud Platform and AI Platform are
-# quoted per RFP and are not priced from this table.
-#
-# Annual billing = 10 months of the monthly price:
-# price_annual * 12 == price_monthly * 10. Keep that true if you change a price.
+# NO PRICES. The team call of 2026-11-27 decided that the site shows what each
+# support tier covers, never what it costs: partners and resellers set their own
+# prices, and every plan is quoted to scope. So there are no price fields, no
+# node counts per price, no hourly rates and no licence positioning here (the
+# commercial modules are not part of a support plan). The figures that used to
+# be here are in git history (before 2026-11-30).
 #
 # Feature rows describe SUPPORT SCOPE, not software entitlement. White-labeling,
 # air-gapped installs, GPU sharing (HAMi) and backups are open-source Cozystack
@@ -25,17 +22,13 @@
 plans:
   - id: basic
     name: Basic
-    price_annual: 1250
-    price_monthly: 1500
     label: "Business hours"
     short: "Small providers and internal teams"
     points: ["8-hour emergency response", "5 covered incidents¹", "CVE fixes and upgrade guidance"]
     who: "Small providers, startups, and internal teams running limited workloads"
-    value: "Business-hours incident support, the Ænix commercial modules, CVE fixes and knowledge-base upgrade guidance. Low risk at low cost"
+    value: "Business-hours incident support, CVE fixes and knowledge-base upgrade guidance. Low risk at low cost"
   - id: standard
     name: Standard
-    price_annual: 3000
-    price_monthly: 3600
     label: "Production support"
     short: "Growing providers with production SLAs"
     points: ["4-hour emergency response", "Unlimited incidents", "Installation and supervised upgrades"]
@@ -43,8 +36,6 @@ plans:
     value: "Unlimited incidents, 4-hour emergency response, platform installation, supervised upgrades and fast-track security fixes"
   - id: plus
     name: Plus
-    price_annual: 5500
-    price_monthly: 6600
     label: "24×7 support"
     short: "Regulated and privacy-conscious organizations"
     points: ["4-hour emergency response", "Guided migration", "Air-gapped installation support"]
@@ -52,8 +43,6 @@ plans:
     value: "24×7 support, 8-hour standard response, air-gapped install support, guided migration, compliance audit support and external monitoring"
   - id: enterprise
     name: Enterprise
-    price_annual: null
-    price_monthly: null
     contact_url: "/contact/"
     label: "Custom agreement"
     short: "Large platforms and partners"
@@ -74,8 +63,6 @@ sections:
 
   - title: SLA-guaranteed support
     items:
-      - k: "Package includes"
-        v: { basic: "10 physical nodes", standard: "10 physical nodes", plus: "10 physical nodes", enterprise: "Custom" }
       - k: "Coverage"
         key: true
         v: { basic: "Business hours", standard: "Business hours", plus: "24×7", enterprise: "24×7" }
@@ -83,25 +70,16 @@ sections:
         key: true
         v: { basic: "8 hours", standard: "4 hours", plus: "4 hours", enterprise: "1 hour" }
       - k: "Standard response"
-        key: true
         v: { basic: "2 business days", standard: "2 business days", plus: "8 hours", enterprise: "4 hours" }
       - k: "Covered incidents"
         key: true
         v: { basic: "5¹", standard: "Unlimited", plus: "Unlimited", enterprise: "Unlimited" }
-
-  - title: Ænix commercial modules (proprietary)
-    items:
-      - k: "Billing system"
-        v: { basic: "✔", standard: "✔", plus: "✔", enterprise: "✔" }
-      - k: "WHMCS integration"
-        v: { basic: "✔", standard: "✔", plus: "✔", enterprise: "✔" }
 
   - title: Support scope for open-source Cozystack features
     items:
       - k: "White-labeling configuration"
         v: { basic: "✖", standard: "✔", plus: "✔", enterprise: "✔" }
       - k: "Air-gapped installation"
-        key: true
         v: { basic: "✖", standard: "✖", plus: "✔", enterprise: "✔" }
       - k: "Backup configuration"
         v: { basic: "✔", standard: "✔", plus: "✔", enterprise: "✔" }
@@ -118,6 +96,7 @@ sections:
       - k: "Kubernetes deep-dive course"
         v: { basic: "Quoted on request", standard: "Quoted on request", plus: "1 full course a year free, more at 30% off", enterprise: "1 full course a year free, more at 30% off" }
       - k: "Training"
+        key: true
         v: { basic: "1 hour a month", standard: "2 hours a month", plus: "3 hours a month", enterprise: "5 hours a month" }
 
   - title: Security
@@ -145,8 +124,6 @@ sections:
         v: { basic: "✖", standard: "✖", plus: "✔", enterprise: "✔" }
       - k: "Supervised upgrades"
         v: { basic: "✖", standard: "✔", plus: "✔", enterprise: "✔" }
-      - k: "Out-of-scope work rate"
-        v: { basic: "$150 / hour", standard: "$150 / hour", plus: "$150 / hour", enterprise: "$150 / hour" }
 
   - title: Procurement
     items:
@@ -169,7 +146,9 @@ sections:
 
 # Rows marked `key: true` form the short comparison shown by default on
 # /pricing/; the button under the table expands it to every row. Without JS
-# every row is shown.
+# every row is shown. The seven key rows are the ones Timur named at the
+# 2026-11-27 call: coverage, emergency response, covered incidents, platform
+# installation, migration support, training and priority engineering.
 
 # Footnotes printed under the table (the ¹ mark sits on the Basic incident count).
 notes:
@@ -201,7 +180,7 @@ de:
       short: "Kleine Anbieter und interne Teams"
       points: ["8 Stunden Reaktionszeit im Notfall", "5 abgedeckte Vorfälle¹", "CVE-Fixes und Upgrade-Anleitungen"]
       who: "Kleine Anbieter, Startups und interne Teams mit begrenzten Workloads"
-      value: "Support für Vorfälle zu Geschäftszeiten, die kommerziellen Ænix-Module, CVE-Fixes und Upgrade-Anleitungen in der Wissensdatenbank. Geringes Risiko zu geringen Kosten"
+      value: "Support für Vorfälle zu Geschäftszeiten, CVE-Fixes und Upgrade-Anleitungen in der Wissensdatenbank. Geringes Risiko zu geringen Kosten"
     standard:
       label: "Produktions-Support"
       short: "Wachsende Anbieter mit Produktions-SLAs"
@@ -233,14 +212,10 @@ de:
     "Who is it for": "Für wen"
     "Value": "Leistung"
     "SLA-guaranteed support": "Support mit SLA-Garantie"
-    "Package includes": "Paket umfasst"
     "Coverage": "Abdeckung"
     "Emergency response": "Reaktionszeit im Notfall"
     "Standard response": "Standard-Reaktionszeit"
     "Covered incidents": "Abgedeckte Vorfälle"
-    "Ænix commercial modules (proprietary)": "Kommerzielle Ænix-Module (proprietär)"
-    "Billing system": "Billing-System"
-    "WHMCS integration": "WHMCS-Integration"
     "Support scope for open-source Cozystack features": "Support-Umfang für Open-Source-Funktionen von Cozystack"
     "White-labeling configuration": "Konfiguration des White-Labelings"
     "Air-gapped installation": "Air-Gap-Installation"
@@ -261,7 +236,6 @@ de:
     "Best-practice audit": "Best-Practice-Audit"
     "Compliance audit support": "Unterstützung bei Compliance-Audits"
     "Supervised upgrades": "Begleitete Upgrades"
-    "Out-of-scope work rate": "Stundensatz außerhalb des Umfangs"
     "Procurement": "Beschaffung"
     "MSA and SLA terms": "MSA- und SLA-Bedingungen"
     "Ænix team engagement": "Zusammenarbeit mit dem Ænix-Team"
@@ -270,7 +244,6 @@ de:
     "External monitoring": "Externes Monitoring"
     "Personalized roadmap": "Individuelle Roadmap"
     "Priority engineering per month": "Priorisierte Entwicklungszeit pro Monat"
-    "10 physical nodes": "10 physische Nodes"
     "Custom": "Individuell"
     "Business hours": "Geschäftszeiten"
     "Unlimited": "Unbegrenzt"
@@ -291,7 +264,6 @@ de:
     "Guided": "Von Ænix begleitet"
     "Managed": "Von Ænix durchgeführt"
     "Billed hourly": "Nach Stunden abgerechnet"
-    "$150 / hour": "150 USD pro Stunde"
     "Standard, no amendments": "Standard, ohne Änderungen"
     "Standard, amendable": "Standard, änderbar"
     "Customer templates permitted": "Vorlagen des Kunden möglich"

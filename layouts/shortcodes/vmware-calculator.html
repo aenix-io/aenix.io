@@ -5,8 +5,13 @@
 
   VMware side: what the buyer pays Broadcom today, per licensed core per year.
   Ænix side: support is not priced per core. It is sold per 10 physical nodes
-  per month (data/pricing.yaml, USD, billed annually), so the calculator asks
-  for the number of servers and a support tier and rounds up to blocks of 10.
+  per month (USD, billed annually), so the calculator asks for the number of
+  servers and a support tier and rounds up to blocks of 10.
+
+  The tier prices below are a copy kept for this calculator alone. The team
+  call of 2026-11-27 took prices off the site and leaned towards removing the
+  calculators; until that is settled, the calculator keeps its last list
+  prices here instead of reading data/pricing.yaml, which has none now.
   Migration default follows the TCO methodology (/tco-calculator/methodology/):
   $8,000 fixed setup plus $140 per VM.
   Everything is in USD, the currency of the published price list; the old
@@ -15,7 +20,7 @@
 {{- $de := eq (.Get "lang" | default "en") "de" -}}
 {{- $id := .Ordinal -}}
 {{- $plans := slice -}}
-{{- range site.Data.pricing.plans }}{{ if .price_annual }}{{ $plans = $plans | append . }}{{ end }}{{ end -}}
+{{- $plans = slice (dict "name" "Basic" "price_annual" 1250) (dict "name" "Standard" "price_annual" 3000) (dict "name" "Plus" "price_annual" 5500) -}}
 {{- $t := dict
   "title"      (cond $de "VMware-Ausstieg: Einsparungsrechner" "VMware-exit savings calculator")
   "cores"      (cond $de "Lizenzierte CPU-Kerne (VMware/VCF)" "Licensed CPU cores (VMware/VCF)")

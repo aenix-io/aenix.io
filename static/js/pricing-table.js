@@ -1,15 +1,15 @@
 /*
   pricing-table.js — progressive enhancement for the pricing table.
 
-  The table, the cards, the tier names, the prices and the whole SLA matrix are
-  rendered server-side by layouts/shortcodes/pricing-table.html from
-  data/pricing.yaml, so the page is complete and indexable without this file.
-  Do not reintroduce pricing data here — data/pricing.yaml is the source of
-  truth, and a second copy would drift.
+  The table, the cards, the tier names and the whole SLA matrix are rendered
+  server-side by layouts/shortcodes/pricing-table.html from data/pricing.yaml,
+  so the page is complete and indexable without this file. Do not reintroduce
+  tier data here — data/pricing.yaml is the source of truth. The site shows no
+  prices (team decision of 2026-11-27).
 
   This script does three things:
-  - swaps every element carrying data-annual / data-monthly (the price and the
-    "billed …" line) between the two texts already in the markup;
+  - swaps elements carrying data-annual / data-monthly between the two texts
+    in the markup (none are rendered since prices left the page);
   - collapses the comparison to the rows marked `key: true` and shows the
     button that expands it (without JS every row stays visible);
   - on phones, turns the stack of tier cards into a tier switcher that shows

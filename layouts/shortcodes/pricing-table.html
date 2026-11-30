@@ -1,17 +1,20 @@
 {{- /*
-  pricing-table.html — the four support tiers with the annual/monthly toggle.
+  pricing-table.html — the four support tiers and what each one covers.
 
-  Rendered SERVER-SIDE from data/pricing.yaml, so the prices and the SLA matrix
-  are in the HTML for Google, AI search engines and no-JS clients. EN and DE
+  No prices: the team call of 2026-11-27 decided the site shows what a tier
+  covers, never what it costs (see the note in data/pricing.yaml).
+
+  Rendered SERVER-SIDE from data/pricing.yaml, so the SLA matrix is in the
+  HTML for Google, AI search engines and no-JS clients. EN and DE
   render from the same data: the `de` block translates labels and values, and
   anything untranslated falls back to English.
 
   Desktop: one fixed-layout table that always fits its container (no
   horizontal scroll). Phones: one card per tier behind a tier switcher; with
   JS off every card is shown in a stack. /js/pricing-table.js only swaps the
-  visible price and the visible card.
+  visible card and collapses the comparison.
 
-  The plans block (heading, billing switch, tier cards, customer logos) sits
+  The plans block (heading, tier cards, customer logos) sits
   on a full-width band. Under it, the comparison starts with the rows marked
   `key: true` in the data; a button expands it to every row.
 
@@ -21,31 +24,13 @@
 {{- $plans := $d.plans -}}
 {{- $de := or (eq .Page.Params.language "de") (hasPrefix .Page.RelPermalink "/de/") -}}
 {{- $t := cond $de $d.de.t dict -}}
-{{- $perMonth := cond $de "/ Monat" "/ month" -}}
-{{- $perNodes := cond $de "pro 10 physische Nodes" "per 10 physical nodes" -}}
 {{- $notes := cond $de $d.de.notes $d.notes -}}
 {{- $contact := cond $de "/de/kontakt/" "/contact/" -}}
-{{- $wAnnual := cond $de "jährlich abgerechnet" "billed annually" -}}
-{{- $wMonthly := cond $de "monatlich abgerechnet" "billed monthly" -}}
 {{- $quote := cond $de "Angebot anfordern" "Request quote" -}}
-{{- /* One button per priced tier; ?tier= lets sales see which one was picked.
+{{- /* One button per tier; ?tier= lets sales see which one was picked.
        There is no checkout, every tier starts with a call, so the label is the
        site-wide call label; aria-label names the tier for link lists. */ -}}
 {{- $call := cond $de "Termin buchen" "Book a call" -}}
-
-{{- /* price strings: "$1,250" in EN, "1.250 USD" in DE */ -}}
-{{- $fmt := dict -}}
-{{- range $plans -}}
-  {{- if .price_annual -}}
-    {{- $nums := slice .price_annual .price_monthly (mul .price_annual 12) -}}
-    {{- $txt := slice -}}
-    {{- range $nums -}}
-      {{- if $de }}{{ $txt = $txt | append (printf "%s USD" (lang.FormatNumberCustom 0 . "- , .")) -}}
-      {{- else }}{{ $txt = $txt | append (printf "$%s" (lang.FormatNumberCustom 0 .)) }}{{ end -}}
-    {{- end -}}
-    {{- $fmt = merge $fmt (dict .id (dict "a" (index $txt 0) "m" (index $txt 1) "y" (index $txt 2))) -}}
-  {{- end -}}
-{{- end -}}
 
 {{- /* One cell. Plain wording: ✔ reads "Included", ✖ a dash. Called with
        (dict "v" value "de" bool). */ -}}
@@ -84,37 +69,23 @@
   <div class="cp-head" id="plans">
     <div class="cp-head__text">
       <h2 class="pricing-h2">{{ cond $de "Support-Stufen" "Support plans" }}</h2>
-      <p class="pricing-section__intro">{{ cond $de "Jede Stufe enthält das Ænix-Billing-System und die WHMCS-Integration." "Every tier includes the Ænix billing system and WHMCS integration." }}</p>
+      <p class="pricing-section__intro">{{ cond $de "Die Stufen unterscheiden sich in Abdeckung, Reaktionszeit und darin, wie viel unsere Engineers übernehmen. Jedes Angebot richtet sich nach Ihrem Umfang." "The tiers differ in coverage, response times and how much our engineers take on. Every plan is quoted to your scope." }}</p>
     </div>
     <div class="cp-controls">
-      <span class="cp-controls__label" id="cpBillingLabel">{{ cond $de "Abrechnungszeitraum" "Billing period" }}</span>
-      <div class="cp-toggle" id="cpBillingToggle" role="group" aria-labelledby="cpBillingLabel">
-        <button type="button" class="cp-tbtn cp-active" data-mode="annual" aria-pressed="true">{{ cond $de "Jährlich" "Annual" }}</button>
-        <button type="button" class="cp-tbtn" data-mode="monthly" aria-pressed="false">{{ cond $de "Monatlich" "Monthly" }}</button>
-      </div>
       <a class="pricing-link cp-compare-link" href="#compare">{{ cond $de "SLA vergleichen" "Compare SLA" }} <span aria-hidden="true">↓</span></a>
     </div>
   </div>
 
-  {{- /* Tier cards: coverage label, name, who it is for, the price, three
-         points, one button. The full matrix follows in the table. Enterprise
-         carries the filled button. */}}
+  {{- /* Tier cards: coverage label, name, who it is for, three points, one
+         button. No price (see the header). The full matrix follows in the
+         table. Enterprise carries the filled button. */}}
   <div class="cp-tiers">
     {{- range $i, $p := $plans }}
     {{- $c := $p }}{{ if $de }}{{ with index $d.de.plans $p.id }}{{ $c = merge $p . }}{{ end }}{{ end }}
-    <article class="cp-tier{{ if not $p.price_annual }} cp-tier--custom{{ end }}" aria-labelledby="cp-tier-{{ $p.id }}">
+    <article class="cp-tier{{ if eq $p.id "enterprise" }} cp-tier--custom{{ end }}" aria-labelledby="cp-tier-{{ $p.id }}">
       <p class="cp-tier__label">{{ $c.label }}</p>
       <h3 class="cp-tier__name" id="cp-tier-{{ $p.id }}">{{ $p.name }}</h3>
       <p class="cp-tier__who">{{ replace $c.short "-" "\u2011" }}</p>
-      <div class="cp-tier__price">
-        {{- with index $fmt $p.id }}
-        <div class="cp-tier__amount"><span class="cp-amount" data-annual="{{ .a }}" data-monthly="{{ .m }}">{{ .a }}</span> <span class="cp-per">{{ $perMonth }}</span></div>
-        <div class="cp-tier__meta">{{ $perNodes }}<br><span data-annual="{{ .y }} {{ $wAnnual }}" data-monthly="{{ $wMonthly }}">{{ .y }} {{ $wAnnual }}</span></div>
-        {{- else }}
-        <div class="cp-tier__amount cp-tier__amount--custom">{{ index $t "Custom" | default "Custom" }}</div>
-        <div class="cp-tier__meta">{{ cond $de "Node-Anzahl nach Vereinbarung" "Node count by agreement" }}<br>{{ cond $de "Angebot nach Umfang" "Quoted to scope" }}</div>
-        {{- end }}
-      </div>
       <ul class="cp-tier__points">
         {{- range $c.points }}<li>{{ replace . "-" "\u2011" }}</li>{{ end }}
       </ul>

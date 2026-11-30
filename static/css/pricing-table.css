@@ -184,11 +184,11 @@
   border: 1px solid var(--border-default);
   border-radius: var(--radius-lg);
 }
-/* One row of four: label, name, who, price, points and button line up
-   across the cards even when the texts differ in length. */
+/* One row of four: label, name, who, points and button line up across the
+   cards even when the texts differ in length. */
 @media (min-width: 1100px) {
   @supports (grid-template-rows: subgrid) {
-    .cozy-pricing .cp-tier { display: grid; grid-row: span 6; grid-template-rows: subgrid; row-gap: 0; }
+    .cozy-pricing .cp-tier { display: grid; grid-row: span 5; grid-template-rows: subgrid; row-gap: 0; }
   }
 }
 /* The one small capital line on the page: what kind of cover the tier is. */
