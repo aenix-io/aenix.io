@@ -313,6 +313,32 @@ function initSequences() {
   lists.forEach((l) => { l.classList.add("is-armed"); io.observe(l); });
 }
 
+/* ---------------------------------------------------------------------
+   Booking: the live zcal invite is framed only when the card comes near
+   the viewport (zcal is slow to load); it fades in over a placeholder.
+   The direct link under the card always works without it.
+   ------------------------------------------------------------------ */
+function initBooking() {
+  document.querySelectorAll("[data-booking]").forEach((box) => {
+    const load = () => {
+      if (box.dataset.loaded) return;
+      box.dataset.loaded = "true";
+      const frame = document.createElement("iframe");
+      frame.src = box.dataset.src;
+      frame.title = "Book a discovery call with Ænix (zcal)";
+      frame.loading = "lazy";
+      frame.referrerPolicy = "strict-origin-when-cross-origin";
+      frame.addEventListener("load", () => box.classList.add("is-loaded"));
+      box.appendChild(frame);
+    };
+    if (!("IntersectionObserver" in window)) { load(); return; }
+    const io = new IntersectionObserver((entries) => {
+      if (entries.some((e) => e.isIntersecting)) { io.disconnect(); load(); }
+    }, { rootMargin: "600px 0px" });
+    io.observe(box);
+  });
+}
+
 function init() {
   initTheme();
   initHeader();
@@ -320,6 +346,7 @@ function init() {
   initCarousels();
   initSpotlight();
   initSequences();
+  initBooking();
 }
 
 if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init);

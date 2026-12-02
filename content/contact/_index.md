@@ -1,4 +1,5 @@
 ---
+layout: "v2-contact"   # 2026 design: data/v2/contact.yaml (Figma 03 · Contact); offices + faq stay here
 title: "Talk to us"
 seo_title: "Contact Ænix — book a discovery call"
 description: "Book a 30-minute discovery call with Ænix or write to us. AENIX s.r.o., České Budějovice, Czech Republic; AENIX INC, Delaware, USA."
@@ -16,7 +17,7 @@ faq:
   - q: "What about public-sector procurement?"
     a: "Ænix responds to RFIs and RFPs through standard procurement channels in EU member states and Kazakhstan. AENIX s.r.o. handles EU procurement; AENIX INC handles US procurement."
   - q: "I am already a customer. How do I get support?"
-    a: "Use the support channel set up during onboarding. Response times depend on your support tier and are listed in the [pricing table](/pricing/#support)."
+    a: "Use the support channel set up during onboarding. Response times depend on your support tier and are listed in the [pricing table](/pricing/#support-plans)."
 
 offices:
   - name: "EU Office"

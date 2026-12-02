@@ -1,0 +1,56 @@
+# /contact/ — Figma "03 · Contact" (123:10067). Offices and FAQ come from the
+# page front matter (content/contact/_index.md); everything else is here.
+# Designer's note (123:11431): embed the live zcal invite, keep the direct
+# booking link and the email fallback visible, keep the existing Pipedrive
+# discovery form with its fields, consent, reCAPTCHA and UTM handling.
+
+hero:
+  title: Talk to us
+  lead: Book a discovery call, ask a question, or explore a partnership
+  direct: { label: General inquiries, email: info@aenix.io }
+
+booking:
+  title: Book a discovery call
+  text: Free 30‑minute call with the Ænix team.
+  invite: "https://zcal.co/i/s5C4-cO1"
+  link: Open booking in zcal
+  loading: Loading available times…
+
+form:
+  title: Send a message
+  text: Tell us what you need. We usually reply within one business day.
+  jump: Send a message
+
+call:
+  title: What we’ll discuss
+  text: No commitment. If Ænix isn’t the right fit, we’ll say so directly.
+  items:
+    - { title: Goals and platform fit, text: "Sell cloud, replace VMware, run GPUs, or get enterprise support for your own Cozystack." }
+    - { title: Infrastructure and requirements, text: "Current architecture, migration scope, and regulatory context." }
+    - { title: Support and next steps, text: "Discuss support tiers, your timeline, and a 14‑ or 28‑day Platform Readiness Assessment if it fits." }
+  note: For an in-depth architecture review, mention “architecture review” in the message field and we’ll bring in a solutions engineer.
+
+paths:
+  title: Specific contact paths
+  items:
+    - icon: mail
+      title: General inquiries & press
+      text: For press, use “Press:” in the email subject.
+      links: [ { label: info@aenix.io, url: "mailto:info@aenix.io" } ]
+    - icon: globe
+      title: Partners
+      text: Apply through the Partner Program or email sales@aenix.io.
+      links: [ { label: Partner Program, url: /partners/ }, { label: sales@aenix.io, url: "mailto:sales@aenix.io" } ]
+    - icon: cloud
+      title: Cozystack community
+      text: Join the open-source project on Slack or Telegram.
+      links: [ { label: cozystack.io, url: "https://cozystack.io/", external: true } ]
+      row: [ { label: Slack, url: "https://kubernetes.slack.com/archives/C06L3CPRVN1", external: true }, { label: Telegram, url: "https://t.me/cozystack", external: true } ]
+
+offices:
+  title: Offices
+  text: The addresses below are company offices. Visits only by prior arrangement.
+  certification:
+    title: ISO/IEC 27001:2022
+    text: AENIX s.r.o. holds this certification for its information security management system.
+    link: { label: Certificate details, url: /compliance/iso-27001/ }
