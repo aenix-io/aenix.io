@@ -15,6 +15,35 @@ booking:
   invite: "https://zcal.co/i/s5C4-cO1"
   link: Open booking in zcal
   loading: Loading available times…
+  # Own scheduler (Cloudflare Worker + Google Calendar). Empty = keep the zcal
+  # embed; the own calendar is then visible only with ?booking=preview, which
+  # shows demo slots and books nothing.
+  endpoint: ""
+  host: Ænix team
+  meeting: Discovery call
+  duration: 30 min
+  pick_day: Select a date
+  no_times: No times left on this day.
+  load_error: "We couldn’t load the calendar. Email info@aenix.io and we’ll find a time."
+  details:
+    title: Your details
+    change: Change time
+    name: Full name
+    email: Work email
+    company: Company name
+    notes: What would you like to discuss? (optional)
+    notes_placeholder: Your goals, current stack or questions
+    consent: I agree to be contacted by Ænix about its services
+    submit: Book call
+    sending: Booking…
+    taken: That time was just taken. Pick another one.
+    error: "We couldn’t book the call. Try again, or email info@aenix.io."
+  done:
+    title: You’re booked
+    invite: We sent a calendar invite to
+    meet: Join on Google Meet
+    preview: "Preview mode: demo times, nothing was booked."
+  email_fallback: { label: Prefer email? info@aenix.io, url: "mailto:info@aenix.io" }
 
 form:
   title: Send a message

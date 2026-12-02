@@ -523,18 +523,12 @@ function initLeadForm() {
   // Cloudflare Turnstile (only when a site key is configured).
   const slot = form.querySelector("[data-turnstile-slot]");
   if (slot && form.dataset.turnstile) {
-    window.__aenixTurnstile = () => {
-      window.turnstile.render(slot, {
-        sitekey: form.dataset.turnstile,
-        theme: doc.getAttribute("data-theme") === "light" ? "light" : "dark",
-        callback: (t) => { turnstileToken = t; },
-        "expired-callback": () => { turnstileToken = ""; },
-      });
-    };
-    const sc = document.createElement("script");
-    sc.src = "https://challenges.cloudflare.com/turnstile/v0/api.js?onload=__aenixTurnstile&render=explicit";
-    sc.async = true;
-    document.head.appendChild(sc);
+    loadTurnstile().then((ts) => ts.render(slot, {
+      sitekey: form.dataset.turnstile,
+      theme: doc.getAttribute("data-theme") === "light" ? "light" : "dark",
+      callback: (tok) => { turnstileToken = tok; },
+      "expired-callback": () => { turnstileToken = ""; },
+    }));
   }
 
   function setError(name, text) {
@@ -644,6 +638,295 @@ function initLeadForm() {
   });
 }
 
+let turnstileReady = null;
+function loadTurnstile() {
+  if (!turnstileReady) {
+    turnstileReady = new Promise((resolve) => {
+      window.__aenixTs = () => resolve(window.turnstile);
+      const sc = document.createElement("script");
+      sc.src = "https://challenges.cloudflare.com/turnstile/v0/api.js?onload=__aenixTs&render=explicit";
+      sc.async = true;
+      document.head.appendChild(sc);
+    });
+  }
+  return turnstileReady;
+}
+
+/* ---------------------------------------------------------------------
+   Own booking (Worker + Google Calendar). Gate like the form: with no
+   endpoint the zcal embed stays, and ?booking=preview shows demo slots.
+   ------------------------------------------------------------------ */
+const TEAM = { tz: "Europe/Prague", days: [1, 2, 3, 4, 5], start: 9 * 60, end: 18 * 60, slot: 30, noticeH: 12, horizonD: 30 };
+function tzParts(ms, tz) {
+  const p = {};
+  new Intl.DateTimeFormat("en-US", { timeZone: tz, hourCycle: "h23", year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit" })
+    .formatToParts(new Date(ms)).forEach(({ type, value }) => { p[type] = value; });
+  return { y: +p.year, m: +p.month, d: +p.day, h: +p.hour % 24, min: +p.minute };
+}
+function tzToUtc(y, m, d, h, min, tz) {
+  const guess = Date.UTC(y, m - 1, d, h, min);
+  const off = (t) => { const p = tzParts(t, tz); return (Date.UTC(p.y, p.m - 1, p.d, p.h, p.min) - Math.floor(t / 60000) * 60000) / 60000; };
+  let t = guess - off(guess) * 60000;
+  return guess - off(t) * 60000;
+}
+const ymdOf = (p) => `${p.y}-${String(p.m).padStart(2, "0")}-${String(p.d).padStart(2, "0")}`;
+function demoSlots(fromMs, toMs, now) {
+  const out = [];
+  const lo = Math.max(fromMs, now + TEAM.noticeH * 3600000);
+  const hi = Math.min(toMs, now + TEAM.horizonD * 86400000);
+  for (let t = lo - 86400000; t <= hi + 86400000; t += 86400000) {
+    const p = tzParts(t, TEAM.tz);
+    const wd = new Date(Date.UTC(p.y, p.m - 1, p.d)).getUTCDay() || 7;
+    if (!TEAM.days.includes(wd)) continue;
+    for (let mm = TEAM.start; mm + TEAM.slot <= TEAM.end; mm += TEAM.slot) {
+      const s = tzToUtc(p.y, p.m, p.d, Math.floor(mm / 60), mm % 60, TEAM.tz);
+      if (s >= lo && s <= hi && !out.includes(s)) out.push(s);
+    }
+  }
+  return out.sort((a, b) => a - b);
+}
+
+function initOwnBooking() {
+  const card = document.querySelector("[data-booking-card]");
+  const own = card && card.querySelector("[data-booking-own]");
+  const root = own && own.querySelector("[data-bk]");
+  if (!root) return false;
+  const endpoint = (root.dataset.endpoint || "").replace(/\/+$/, "");
+  const preview = !endpoint && new URLSearchParams(location.search).get("booking") === "preview";
+  if (!endpoint && !preview) return false;
+  if (preview) {
+    const frame = card.querySelector("[data-booking]");
+    if (frame) frame.remove();
+    const zl = card.querySelector("[data-zcal-link]");
+    if (zl) zl.hidden = true;
+    own.hidden = false;
+    card.classList.add("booking--own");
+  }
+
+  const $ = (sel) => root.querySelector(sel);
+  const msg = (k) => root.dataset[`msg${k[0].toUpperCase()}${k.slice(1)}`] || "";
+  const pick = $("[data-bk-pick]"), formEl = $("[data-bk-form]"), done = $("[data-bk-done]");
+  const monthLabel = $("[data-bk-month]"), daysEl = $("[data-bk-days]"), slotsEl = $("[data-bk-slots]");
+  const dayLabel = $("[data-bk-day]"), note = $("[data-bk-note]"), tzSel = $("[data-bk-tz]");
+  const prevBtn = $("[data-bk-prev]"), nextBtn = $("[data-bk-next]");
+  const status = $("[data-bk-status]"), submitLabel = $("[data-bk-submit]"), submitBtn = formEl.querySelector(".lead-form__submit");
+  const emailRe = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+
+  let tz = Intl.DateTimeFormat().resolvedOptions().timeZone || TEAM.tz;
+  const zones = (Intl.supportedValuesOf && Intl.supportedValuesOf("timeZone")) || [tz, TEAM.tz, "UTC"];
+  if (!zones.includes(tz)) zones.unshift(tz);
+  tzSel.innerHTML = zones.map((z) => `<option value="${z}"${z === tz ? " selected" : ""}>${z.replace(/_/g, " ")}</option>`).join("");
+
+  const now = Date.now();
+  const today = tzParts(now, tz);
+  let view = { y: today.y, m: today.m };
+  const slots = new Set();
+  const loaded = new Set();
+  let selectedDay = "";
+  let selectedSlot = 0;
+  let tsToken = "";
+
+  const fmt = (opts) => new Intl.DateTimeFormat("en-GB", { timeZone: tz, ...opts });
+  const dayKey = (ms) => ymdOf(tzParts(ms, tz));
+  function byDay() {
+    const map = new Map();
+    [...slots].sort((a, b) => a - b).forEach((s) => {
+      const k = dayKey(s);
+      if (!map.has(k)) map.set(k, []);
+      map.get(k).push(s);
+    });
+    return map;
+  }
+
+  async function load(y, m) {
+    const key = `${y}-${m}`;
+    if (loaded.has(key)) return;
+    loaded.add(key);
+    const first = new Date(Date.UTC(y, m - 1, 0));
+    const last = new Date(Date.UTC(y, m, 1));
+    const from = first.toISOString().slice(0, 10), to = last.toISOString().slice(0, 10);
+    root.classList.add("is-loading");
+    try {
+      let list;
+      if (preview) {
+        await new Promise((r) => setTimeout(r, 250));
+        list = demoSlots(Date.UTC(y, m - 1, 0), Date.UTC(y, m, 1, 23, 59), now);
+      } else {
+        const res = await fetch(`${endpoint}/slots?from=${from}&to=${to}`, { credentials: "omit" });
+        const data = await res.json();
+        if (!res.ok || !data.ok) throw new Error("slots");
+        list = data.slots.map((s) => Date.parse(s));
+      }
+      list.forEach((s) => slots.add(s));
+      note.hidden = true;
+    } catch (e) {
+      loaded.delete(key);
+      note.textContent = msg("load");
+      note.hidden = false;
+    } finally {
+      root.classList.remove("is-loading");
+    }
+  }
+
+  function render() {
+    const map = byDay();
+    monthLabel.textContent = new Intl.DateTimeFormat("en-GB", { month: "long", year: "numeric", timeZone: "UTC" }).format(Date.UTC(view.y, view.m - 1, 1));
+    const firstWd = new Date(Date.UTC(view.y, view.m - 1, 1)).getUTCDay() || 7;
+    const len = new Date(Date.UTC(view.y, view.m, 0)).getUTCDate();
+    const todayKey = ymdOf(tzParts(Date.now(), tz));
+    let html = "";
+    for (let i = 1; i < firstWd; i++) html += '<span class="bk__pad" aria-hidden="true"></span>';
+    for (let d = 1; d <= len; d++) {
+      const k = ymdOf({ y: view.y, m: view.m, d });
+      const n = (map.get(k) || []).length;
+      const label = new Intl.DateTimeFormat("en-GB", { weekday: "long", day: "numeric", month: "long", timeZone: "UTC" }).format(Date.UTC(view.y, view.m - 1, d));
+      const cls = ["bk__date", n ? "is-open" : "", k === selectedDay ? "is-selected" : "", k === todayKey ? "is-today" : ""].filter(Boolean).join(" ");
+      html += `<button type="button" class="${cls}" data-day="${k}" ${n ? "" : "disabled"} aria-pressed="${k === selectedDay}" aria-label="${label}${n ? `, ${n} times` : ", no times"}">${d}</button>`;
+    }
+    daysEl.innerHTML = html;
+    const maxView = tzParts(now + (TEAM.horizonD + 1) * 86400000, tz);
+    prevBtn.disabled = view.y < today.y || (view.y === today.y && view.m <= today.m);
+    nextBtn.disabled = view.y > maxView.y || (view.y === maxView.y && view.m >= maxView.m);
+    renderTimes(map);
+  }
+
+  function renderTimes(map = byDay()) {
+    const list = map.get(selectedDay) || [];
+    slotsEl.innerHTML = "";
+    if (!selectedDay) { dayLabel.textContent = ""; return; }
+    const [y, m, d] = selectedDay.split("-").map(Number);
+    dayLabel.textContent = new Intl.DateTimeFormat("en-GB", { weekday: "short", day: "numeric", month: "short", timeZone: "UTC" }).format(Date.UTC(y, m - 1, d));
+    list.forEach((s, i) => {
+      const li = document.createElement("li");
+      li.innerHTML = `<button type="button" class="bk__slot" data-slot="${s}" style="--i:${i}">${fmt({ hour: "2-digit", minute: "2-digit" }).format(s)}</button>`;
+      slotsEl.appendChild(li);
+    });
+    if (!list.length) { note.textContent = msg("none"); note.hidden = false; } else if (note.textContent === msg("none")) note.hidden = true;
+  }
+
+  async function show(y, m, autoselect) {
+    view = { y, m };
+    render();
+    await load(y, m);
+    if (autoselect) {
+      const map = byDay();
+      const first = [...map.keys()].find((k) => k.startsWith(`${y}-${String(m).padStart(2, "0")}`));
+      if (first) selectedDay = first;
+      else if (autoselect === "next" && view.m === today.m && view.y === today.y) {
+        const nm = m === 12 ? { y: y + 1, m: 1 } : { y, m: m + 1 };
+        return show(nm.y, nm.m, true);
+      }
+    }
+    render();
+  }
+
+  daysEl.addEventListener("click", (e) => {
+    const b = e.target.closest("[data-day]");
+    if (!b || b.disabled) return;
+    selectedDay = b.dataset.day;
+    render();
+    const firstSlot = slotsEl.querySelector("button");
+    if (firstSlot && window.matchMedia("(max-width: 767px)").matches) firstSlot.scrollIntoView({ block: "nearest", behavior: reduceMotion.matches ? "auto" : "smooth" });
+  });
+  prevBtn.addEventListener("click", () => { const p = view.m === 1 ? { y: view.y - 1, m: 12 } : { y: view.y, m: view.m - 1 }; show(p.y, p.m, true); });
+  nextBtn.addEventListener("click", () => { const n = view.m === 12 ? { y: view.y + 1, m: 1 } : { y: view.y, m: view.m + 1 }; show(n.y, n.m, true); });
+  tzSel.addEventListener("change", () => { tz = tzSel.value; selectedDay = ""; show(view.y, view.m, true); });
+
+  const chosen = $("[data-bk-chosen]"), chosenTz = $("[data-bk-chosen-tz]");
+  function whenText(ms) {
+    const end = ms + TEAM.slot * 60000;
+    return `${fmt({ weekday: "short", day: "numeric", month: "short" }).format(ms)} · ${fmt({ hour: "2-digit", minute: "2-digit" }).format(ms)}–${fmt({ hour: "2-digit", minute: "2-digit" }).format(end)}`;
+  }
+  slotsEl.addEventListener("click", (e) => {
+    const b = e.target.closest("[data-slot]");
+    if (!b) return;
+    selectedSlot = +b.dataset.slot;
+    chosen.textContent = whenText(selectedSlot);
+    chosenTz.textContent = ` (${tz.replace(/_/g, " ")})`;
+    pick.hidden = true;
+    formEl.hidden = false;
+    formEl.classList.remove("is-in");
+    requestAnimationFrame(() => formEl.classList.add("is-in"));
+    formEl.querySelector("#bk-name").focus();
+    const ts = formEl.querySelector("[data-bk-ts]");
+    const key = own.dataset.turnstile;
+    if (key && ts && !ts.dataset.done) {
+      ts.dataset.done = "1";
+      loadTurnstile().then((t) => t.render(ts, { sitekey: key, theme: doc.getAttribute("data-theme") === "light" ? "light" : "dark", callback: (tok) => { tsToken = tok; } }));
+    }
+  });
+  $("[data-bk-back]").addEventListener("click", () => { formEl.hidden = true; pick.hidden = false; status.textContent = ""; });
+
+  function setErr(name, text) {
+    const f = formEl.querySelector(`[data-field="${name}"]`);
+    if (!f) return;
+    f.classList.toggle("is-invalid", !!text);
+    f.querySelectorAll("input,textarea").forEach((el) => (text ? el.setAttribute("aria-invalid", "true") : el.removeAttribute("aria-invalid")));
+    const err = f.querySelector(".lead-field__error");
+    if (err) err.textContent = text || "";
+  }
+  const lf = document.querySelector("[data-lead-form]");
+  const m2 = (k) => (lf && lf.dataset[`msg${k[0].toUpperCase()}${k.slice(1)}`]) || "Fill in this field.";
+  formEl.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    const fd = new FormData(formEl);
+    const v = {
+      name: String(fd.get("name") || "").trim(), email: String(fd.get("email") || "").trim(),
+      company: String(fd.get("company") || "").trim(), notes: String(fd.get("notes") || "").trim(),
+      consent: fd.get("consent") === "yes", website: String(fd.get("website") || ""),
+    };
+    const errs = {};
+    ["name", "company"].forEach((k) => { if (!v[k]) errs[k] = m2("required"); });
+    if (!v.email) errs.email = m2("required"); else if (!emailRe.test(v.email)) errs.email = m2("email");
+    if (!v.consent) errs.consent = m2("consent");
+    ["name", "email", "company", "consent"].forEach((k) => setErr(k, errs[k]));
+    const first = Object.keys(errs)[0];
+    if (first) { const el = formEl.querySelector(`[data-field="${first}"] input`); if (el) el.focus(); return; }
+
+    status.textContent = "";
+    formEl.classList.add("is-sending"); submitBtn.disabled = true;
+    const idle = submitLabel.textContent; submitLabel.textContent = msg("sending");
+    const finish = () => { formEl.classList.remove("is-sending"); submitBtn.disabled = false; submitLabel.textContent = idle; };
+    try {
+      let data;
+      if (preview) { await new Promise((r) => setTimeout(r, 700)); data = { ok: true, meetUrl: "" }; }
+      else {
+        const utm = window.aenixUTM;
+        const res = await fetch(endpoint, {
+          method: "POST", credentials: "omit", headers: { "content-type": "application/json" },
+          body: JSON.stringify({ ...v, start: new Date(selectedSlot).toISOString(), timeZone: tz, turnstileToken: tsToken, page: location.pathname, utm: utm ? { first: utm.first(), last: utm.last() } : {} }),
+        });
+        data = await res.json().catch(() => ({}));
+        if (res.status === 409) {
+          finish(); slots.delete(selectedSlot); formEl.hidden = true; pick.hidden = false; render();
+          note.textContent = msg("taken"); note.hidden = false; return;
+        }
+        if (res.status === 422 && data.errors) Object.entries(data.errors).forEach(([k, t2]) => setErr(k, t2));
+        if (!res.ok || !data.ok) throw new Error("book");
+      }
+      finish();
+      formEl.hidden = true;
+      done.hidden = false;
+      $("[data-bk-done-when]").textContent = `${whenText(selectedSlot)} (${tz.replace(/_/g, " ")})`;
+      $("[data-bk-done-email]").textContent = v.email;
+      const meet = $("[data-bk-meet]");
+      if (data.meetUrl) { meet.href = data.meetUrl; meet.hidden = false; }
+      $("[data-bk-preview-note]").hidden = !preview;
+      requestAnimationFrame(() => done.classList.add("is-in"));
+      done.focus();
+      if (!preview && typeof window.gtag === "function") {
+        try { window.gtag("event", "generate_lead", { form_type: "booking", method: "site_booking", language: doc.lang || "en", page_path: location.pathname }); } catch (e2) { /* never break */ }
+      }
+    } catch (err) {
+      finish();
+      status.textContent = msg("error");
+    }
+  });
+
+  show(today.y, today.m, "next");
+  return true;
+}
+
 function init() {
   initTheme();
   initHeader();
@@ -651,7 +934,7 @@ function init() {
   initCarousels();
   initSpotlight();
   initSequences();
-  initBooking();
+  if (!initOwnBooking()) initBooking();
   initSearch();
   initLeadForm();
 }

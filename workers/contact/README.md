@@ -1,8 +1,12 @@
-# Contact form Worker
+# Contact Worker: form + booking
 
-Receives the aenix.io contact form (`themes/aenix-v2` lead form) and creates
-the lead in Pipedrive. Replaces the Pipedrive web-form embed, so the form can
-follow the site design and both themes.
+One Cloudflare Worker on `aenix.io/api/*` that serves the contact page:
+
+- `POST /api/contact`: the site's own lead form → Pipedrive (replaces the Pipedrive embed).
+- `GET /api/booking/slots`, `POST /api/booking`: the site's own scheduler on
+  Google Calendar (replaces zcal).
+
+Both follow the site design and both themes.
 
 ## What it does
 
@@ -53,11 +57,51 @@ Other vars in `wrangler.toml`: `PIPEDRIVE_DOMAIN` (company subdomain),
 `PIPEDRIVE_OWNER_ID`, `PIPEDRIVE_LABEL_IDS`, `ALLOWED_ORIGINS` (Netlify
 previews are allowed by pattern).
 
+## Booking (Google Calendar)
+
+How it works: slots are working hours in the team's zone (`BOOKING_*` vars:
+Mon–Fri 09:00–18:00 Europe/Prague, 30 min, 12 h notice, 30-day horizon, 15 min
+buffer around busy time), minus busy time read with the Calendar freeBusy API.
+Booking re-checks the slot, then creates the event with a Google Meet link and
+`sendUpdates=all`, so Google sends the invite. If `PIPEDRIVE_API_TOKEN` is set,
+a lead with a note is created too (best effort). A slot taken a moment ago
+returns 409 and the page asks the visitor to pick another one.
+
+Setup (Google Workspace admin):
+
+1. Google Cloud console → new project → enable **Google Calendar API**.
+2. Create a **service account**, add a JSON key, copy its `client_email` and
+   `private_key`.
+3. Workspace admin → Security → API controls → **Domain-wide delegation** →
+   add the service account's client ID with scope
+   `https://www.googleapis.com/auth/calendar`.
+4. Pick the Workspace user whose calendar takes the bookings (for example a
+   shared `team@aenix.io` user) and, optionally, the calendars whose busy time
+   should block slots (each person on the call).
+
+```bash
+npx wrangler secret put GOOGLE_SA_KEY        # the private_key PEM
+# in wrangler.toml [vars]:
+#   GOOGLE_SA_EMAIL = "<client_email>"
+#   GOOGLE_IMPERSONATE = "team@aenix.io"
+#   GOOGLE_BUSY_CALENDARS = "andrei@aenix.io,timur@aenix.io"   (optional)
+npx wrangler deploy
+```
+
+Then set `booking.endpoint: /api/booking` in `data/v2/contact.yaml`. Until
+then the zcal embed stays and the own calendar shows only at
+`/contact/?booking=preview` (demo slots, books nothing). Without the Google
+settings the Worker answers in dry run: working-hour slots, no busy check,
+no event.
+
 ## Test
 
 ```bash
-node workers/contact/test.mjs
+node workers/contact/test.mjs           # form → Pipedrive (11 checks)
+node workers/contact/test-booking.mjs   # booking → Google (12 checks)
 ```
 
-No network: Pipedrive is mocked. Covers validation, CORS, honeypot, dry run,
-the full Pipedrive call sequence and an upstream failure.
+No network: Pipedrive and Google are mocked (the JWT is signed with a
+throwaway RSA key and verified). Covers validation, CORS, honeypot, dry run,
+the Pipedrive call sequence, DST, working hours, busy buffers, the Meet event
+and a slot taken between listing and booking.

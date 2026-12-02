@@ -308,3 +308,95 @@
 .lead-done__title { color: var(--text-heading); font-size: var(--fs-card); line-height: var(--lh-card); letter-spacing: var(--ls-card); font-weight: 800; }
 .lead-done__preview { padding: 8px 10px; border-radius: 8px; background: var(--surface-accent); color: var(--text-link); font-size: var(--fs-caption); font-weight: 700; }
 @media (prefers-reduced-motion: reduce) { .lead-done__icon path { stroke-dashoffset: 0; } }
+
+/* ---- Own booking calendar (replaces the zcal frame) ----------------- */
+.booking__own[hidden] { display: none; }
+.booking--own .booking__own { flex: 1; }
+.bk {
+  display: grid;
+  gap: 14px;
+  padding: 20px;
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-panel);
+  background: var(--surface-subtle);
+}
+@media (max-width: 767px) { .bk { padding: 12px; } }
+.bk__top { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding-bottom: 12px; border-bottom: 1px solid var(--border-default); }
+.bk__who { display: grid; }
+.bk__host { font-size: var(--fs-caption); line-height: 19px; font-weight: 700; }
+.bk__meeting { color: var(--text-heading); font-size: var(--fs-nav); line-height: 20px; }
+.bk__dur { display: inline-flex; align-items: center; gap: 6px; color: var(--text-link); font-size: var(--fs-caption); font-weight: 700; }
+.bk__pick { display: grid; gap: 16px; }
+.bk__pick[hidden] { display: none; }
+@media (min-width: 640px) {
+  .bk__pick { grid-template-columns: minmax(0, 1fr) 1px 182px; }
+  .bk__pick::after { content: ""; grid-column: 2; grid-row: 1; background: var(--border-default); }
+  .bk__times { grid-column: 3; grid-row: 1; }
+}
+.bk__month { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; }
+.bk__month-label { color: var(--text-heading); font-size: var(--fs-nav); line-height: 20px; font-weight: 800; }
+.bk__nav { display: flex; gap: 6px; }
+.bk__navbtn {
+  display: grid; place-items: center; width: 34px; height: 34px; padding: 0;
+  border: 1px solid var(--border-default); border-radius: var(--radius-pill);
+  background: var(--surface-card); color: var(--icon-default);
+  transition: background-color var(--dur-fast) var(--ease-out), opacity var(--dur-fast) var(--ease-out), transform var(--dur-press) var(--ease-out);
+}
+.bk__navbtn:hover:not(:disabled) { background: var(--surface-card-hover); }
+.bk__navbtn:active:not(:disabled) { transform: scale(0.92); }
+.bk__navbtn:disabled { opacity: 0.35; cursor: default; }
+.bk__week, .bk__days { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 4px; }
+.bk__week span { padding: 6px 0; text-align: center; font-size: var(--fs-caption); line-height: 19px; font-weight: 700; color: var(--text-muted); }
+.bk__date {
+  aspect-ratio: 1;
+  max-height: 44px;
+  min-height: 36px;
+  padding: 0;
+  border: 0;
+  border-radius: var(--radius-control);
+  background: transparent;
+  color: var(--text-muted);
+  font-size: var(--fs-nav);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  transition: background-color var(--dur-fast) var(--ease-out), color var(--dur-fast) var(--ease-out), transform var(--dur-press) var(--ease-out);
+}
+.bk__date:disabled { cursor: default; opacity: 0.55; }
+.bk__date.is-open { background: var(--surface-accent); color: var(--text-link); }
+.bk__date.is-open:hover { background: color-mix(in srgb, var(--action-primary) 26%, var(--surface-accent)); }
+.bk__date.is-open:active { transform: scale(0.94); }
+.bk__date.is-selected { background: var(--action-primary); color: var(--on-primary); }
+.bk__date.is-today { box-shadow: inset 0 0 0 1px var(--border-strong); }
+.bk.is-loading .bk__days { opacity: 0.5; transition: opacity var(--dur-base) var(--ease-out); }
+.bk__tz { display: flex; align-items: center; gap: 8px; margin-top: 12px; color: var(--icon-default); }
+.bk__tz select {
+  flex: 1; min-width: 0; min-height: 36px; padding: 6px 8px;
+  border: 1px solid var(--border-default); border-radius: 8px;
+  background: var(--surface-card); color: var(--text-heading);
+  font-size: var(--fs-small); font-weight: 700;
+}
+.bk__day { margin-bottom: 8px; color: var(--text-heading); font-size: var(--fs-nav); line-height: 20px; font-weight: 800; min-height: 20px; }
+.bk__slots { display: grid; gap: 8px; margin: 0; padding: 0; list-style: none; max-height: 380px; overflow: auto; overscroll-behavior: contain; }
+@media (max-width: 639px) { .bk__slots { grid-template-columns: repeat(3, minmax(0, 1fr)); max-height: none; } }
+.bk__slot {
+  width: 100%; min-height: 44px;
+  border: 1px solid var(--border-default); border-radius: var(--radius-control);
+  background: var(--surface-card); color: var(--text-link);
+  font-size: var(--fs-nav); font-weight: 700; font-variant-numeric: tabular-nums;
+  transition: border-color var(--dur-fast) var(--ease-out), background-color var(--dur-fast) var(--ease-out), transform var(--dur-press) var(--ease-out);
+}
+.bk__slot:hover { border-color: var(--text-link); background: var(--surface-accent); }
+.bk__slot:active { transform: scale(0.97); }
+@media (prefers-reduced-motion: no-preference) {
+  .bk__slot { animation: row-in 240ms var(--ease-out) both; animation-delay: calc(var(--i, 0) * 18ms); }
+}
+.bk__note { font-size: var(--fs-caption); line-height: 19px; font-weight: 700; }
+.bk__note[hidden] { display: none; }
+.bk__details { opacity: 0; transform: translateY(6px); transition: opacity var(--dur-slow) var(--ease-out), transform var(--dur-slow) var(--ease-out-expo); }
+.bk__details.is-in { opacity: 1; transform: none; }
+.bk__chosen { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px; padding: 10px 12px; border-radius: var(--radius-control); background: var(--surface-accent); }
+.bk__chosen strong { color: var(--text-heading); }
+.bk__chosen span { color: var(--text-body); font-size: var(--fs-small); }
+.bk__change { display: inline-flex; align-items: center; gap: 4px; padding: 4px 0; border: 0; background: none; color: var(--text-link); font-size: var(--fs-small); font-weight: 800; }
+.lead-field--full { grid-column: 1 / -1; }
+.bk__done { background: var(--surface-card); }

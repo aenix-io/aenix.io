@@ -24,13 +24,15 @@
  *   DRY_RUN               "true" forces a dry run even with a token.
  */
 
+import { bookingSlots, bookingCreate } from "./booking.js";
+
 const INTERESTS = [
   "Public Cloud Edition", "ISP Edition", "Enterprise Edition", "IDP Edition",
   "AI/ML Edition", "Pure Cozystack Support", "Not sure yet",
 ];
 const SIZES = ["1–50", "50–500", "500–5000", "5000+ employees"];
 const UTM_KEYS = ["utm_source", "utm_medium", "utm_campaign", "utm_content", "utm_term", "utm_id", "gclid"];
-const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+export const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 
 export default {
   async fetch(request, env, ctx) {
@@ -39,6 +41,11 @@ export default {
 
     if (request.method === "OPTIONS") {
       return new Response(null, { status: cors ? 204 : 403, headers: cors || {} });
+    }
+    const path = new URL(request.url).pathname.replace(/\/+$/, "");
+    if (path.endsWith("/api/booking/slots") || path.endsWith("/api/booking")) {
+      if (origin && !cors) return json({ ok: false, error: "origin" }, 403);
+      return path.endsWith("/slots") ? bookingSlots(request, env, cors) : bookingCreate(request, env, cors);
     }
     if (request.method !== "POST") return json({ ok: false, error: "method" }, 405, cors);
     if (origin && !cors) return json({ ok: false, error: "origin" }, 403);
@@ -103,7 +110,7 @@ export function validate(b) {
   return Object.keys(errors).length ? { errors } : { lead };
 }
 
-function pickUtm(u) {
+export function pickUtm(u) {
   const out = { first: {}, last: {} };
   if (!u || typeof u !== "object") return out;
   for (const which of ["first", "last"]) {
@@ -124,14 +131,14 @@ export function corsHeaders(origin, allowed = "") {
   if (!ok) return null;
   return {
     "access-control-allow-origin": origin,
-    "access-control-allow-methods": "POST, OPTIONS",
+    "access-control-allow-methods": "GET, POST, OPTIONS",
     "access-control-allow-headers": "content-type",
     "access-control-max-age": "86400",
     vary: "origin",
   };
 }
 
-async function verifyTurnstile(secret, token, ip) {
+export async function verifyTurnstile(secret, token, ip) {
   if (!token) return false;
   const form = new FormData();
   form.append("secret", secret);
@@ -229,7 +236,7 @@ export function noteHtml(lead) {
   return `<p>Website contact form (aenix.io/contact/)</p><p>${list}</p>${context}`;
 }
 
-function json(data, status = 200, extra) {
+export function json(data, status = 200, extra) {
   return new Response(JSON.stringify(data), {
     status,
     headers: { "content-type": "application/json; charset=utf-8", "cache-control": "no-store", ...(extra || {}) },

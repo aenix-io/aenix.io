@@ -6,6 +6,10 @@
 *::before,
 *::after { box-sizing: border-box; }
 
+/* `hidden` always wins over component display rules (flex/grid links,
+   panels): several components toggle it from JS. */
+[hidden] { display: none !important; }
+
 html {
   -webkit-text-size-adjust: 100%;
   text-size-adjust: 100%;
