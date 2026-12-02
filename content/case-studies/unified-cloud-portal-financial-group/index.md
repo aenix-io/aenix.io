@@ -1,5 +1,5 @@
 ---
-title: "One portal over OpenNebula, VMware and Kubernetes"
+title: "Resilient Cloud Portal"
 description: "A financial group in Asia put one self-service portal over OpenNebula, VMware and Kubernetes-as-a-Service: four months to production, tickets became automation."
 hero_subtitle: "One catalogue over three infrastructures, four months to production"
 date: 2026-08-21

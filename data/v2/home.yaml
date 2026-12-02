@@ -10,7 +10,7 @@ hero:
   accent: Your cloud.
   lead: Build and operate your own cloud on Cozystack. Deliver public cloud services, run an enterprise cloud, or deploy AI workloads on infrastructure you control.
   primary: { label: Book a call, url: /contact/ }
-  secondary: { label: Explore live demo, url: /demo/ }
+  secondary: { label: Explore the live demo, url: /demo/ }
   diagram:
     title: Platform architecture
     products:
@@ -76,7 +76,7 @@ platform:
 cases:
   title: What customers built
   items:
-    - { category: Public cloud, title: "Resilient Cloud Portal for 10,000+ Users", text: "A financial group automated service requests across OpenNebula, VMware and Kubernetes through one portal.", link: Read the unified portal case, url: /case-studies/unified-cloud-portal-financial-group/, icon: layers }
+    - { category: Public cloud, title: Resilient Cloud Portal, text: "A financial group automated service requests across OpenNebula, VMware and Kubernetes through one portal.", link: Read the unified portal case, url: /case-studies/unified-cloud-portal-financial-group/, icon: layers }
     - { category: Public cloud, title: Swiss Sovereign Cloud with Three-Site Replication, text: "A Swiss provider built a public cloud with synchronous storage replication and recovered from an incident without losing data.", link: Read the Swiss cloud case, url: /case-studies/sovereign-public-cloud/, icon: network }
     - { category: Academic computing, title: Hybrid AI Cloud for Large-Scale Research, text: "An academic platform uses GPUs across its own hardware and public and sovereign clouds, with around 11,000 active users.", link: Read the academic GPU case, url: /case-studies/multicloud-academic-gpu/, icon: cpu }
     - { category: Hosting providers, title: Hyperscaler-Grade Services via WHMCS, text: "Hosters can offer cloud services in their existing storefront, meter usage and bill customers through WHMCS.", link: Explore the WHMCS integration, url: /products/whmcs-integration/, icon: file-text }

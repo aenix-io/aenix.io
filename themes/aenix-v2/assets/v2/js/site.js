@@ -314,6 +314,32 @@ function initSequences() {
 }
 
 /* ---------------------------------------------------------------------
+   Events: the page is built with the dates still ahead, but the site is
+   not rebuilt daily. Hide what has ended since; when nothing is left,
+   swap the list for the empty state.
+   ------------------------------------------------------------------ */
+function initEvents() {
+  const root = document.querySelector("[data-events]");
+  if (!root) return;
+  const now = Date.now();
+  const ended = (el) => {
+    const t = Date.parse(el.dataset.eventEnd);
+    return !Number.isNaN(t) && t <= now;
+  };
+  document.querySelectorAll("[data-event-end]").forEach((el) => {
+    if (ended(el)) el.hidden = true;
+  });
+  const series = document.querySelector(".events-series");
+  if (series && series.hidden) series.parentElement.classList.add("events-hero__grid--solo");
+  const list = root.querySelector("[data-events-list]");
+  if (list && !list.querySelector("[data-event-end]:not([hidden])")) {
+    list.hidden = true;
+    root.querySelector("[data-events-details]")?.setAttribute("hidden", "");
+    root.querySelector("[data-events-empty]")?.removeAttribute("hidden");
+  }
+}
+
+/* ---------------------------------------------------------------------
    Booking: the live zcal invite is framed only when the card comes near
    the viewport (zcal is slow to load); it fades in over a placeholder.
    The direct link under the card always works without it.
@@ -934,6 +960,7 @@ function init() {
   initCarousels();
   initSpotlight();
   initSequences();
+  initEvents();
   if (!initOwnBooking()) initBooking();
   initSearch();
   initLeadForm();

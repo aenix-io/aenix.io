@@ -4,7 +4,7 @@ title: Launch your own
 accent: public cloud.
 lead: Give customers a cloud they can buy and manage themselves. Launch a branded portal and billing on infrastructure you operate, with Cozystack and engineering support from Ænix.
 primary: { label: Discuss your cloud, url: /contact/ }
-secondary: { label: Open live demo, url: /demo/ }
+secondary: { label: Open the live demo, url: /demo/ }
 visual:
   type: window
   caption: Customer portal

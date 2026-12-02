@@ -1,6 +1,5 @@
 ---
-title: "From public cloud to bare metal — and bursting compute on demand"
-seo_title: "Public cloud to bare metal, with GPU bursting"
+title: "Hybrid AI Cloud for Large-Scale Research"
 description: "An academic-computing SaaS moved from a hyperscaler to owned bare metal on Cozystack, kept one Cluster API across three clouds and cut GPU cost about 5x."
 hero_subtitle: "Off hyperscaler onto bare metal, GPU cost cut ~5x"
 date: 2026-06-15

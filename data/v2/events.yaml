@@ -1,0 +1,37 @@
+# /events/ — Figma page "11 · Events": dark 322:4135, light 322:3993,
+# mobile 322:4279 / 322:4400.
+#
+# The schedule is not typed here. It is read from the `cities:` list of each
+# page in `upcoming.sources` (the same list that drives that page's
+# registration tabs and Event JSON-LD), so a date changes in one place only.
+# A city needs date_iso + end_iso; past dates drop out at build time and, as
+# the site is not rebuilt daily, again in the browser (site.js initEvents).
+title: Events
+lead: Join the engineers behind Cozystack for hands-on workshops, live webinars and conference talks.
+cta: { label: See upcoming events, url: "#upcoming" }
+
+# Shown while its source page still has a date ahead.
+feature:
+  label: Cozystack Tour 2026 · USA
+  title: Your AI. Your GPUs.
+  accent: Your Cloud.
+  text: Bring a SaaS stack onto infrastructure you control and run an AI feature on your own GPU.
+  button: { label: View workshop programme, url: /workshops/cozystack-tour-2026-usa/ }
+  source: /workshops/cozystack-tour-2026-usa
+
+upcoming:
+  title: Upcoming events
+  details: Free, hands-on workshops
+  register: Register
+  sources:
+    - /workshops/cozystack-tour-2026-usa
+    - /workshops/cozystack-tour-2026-europe
+  empty:
+    title: No dates announced right now
+    text: New workshops and talks appear here once their dates are set. Want us at your event?
+    link: { label: Invite us, url: /contact/ }
+
+recordings:
+  title: Recordings and recaps
+  text: Find session recordings and write-ups from past Ænix events in the blog.
+  button: { label: Browse the blog, url: /blog/ }

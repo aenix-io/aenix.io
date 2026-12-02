@@ -1,0 +1,166 @@
+/* ==========================================================================
+   Events: /events/ (Figma page "11 · Events", 322:4135 / 322:3993 / 322:4279)
+   Desktop sizes from the 1440 frames, phone sizes from the 390 frames.
+   ========================================================================== */
+
+.events-hero { padding-block: clamp(41px, 26px + 3.05vw, 70px); background: var(--surface-page); overflow: clip; }
+.events-upcoming { padding-block: clamp(50px, 34px + 2.95vw, 76px); background: var(--surface-subtle); }
+.events-recordings { padding-block: clamp(42px, 28px + 2.65vw, 66px); background: var(--surface-page); }
+
+/* ---- Hero --------------------------------------------------------------- */
+.events-hero__grid { display: grid; gap: 26px; align-items: center; }
+@media (min-width: 1100px) {
+  .events-hero__grid { grid-template-columns: minmax(0, 540px) minmax(0, 615px); justify-content: space-between; }
+  .events-hero__grid--solo { grid-template-columns: minmax(0, 640px); }
+}
+.events-hero__intro { display: grid; gap: clamp(16px, 1.45vw, 21px); justify-items: start; }
+.events-hero__title {
+  font-size: clamp(3.125rem, 2.6rem + 2.4vw, 4.75rem);    /* 50 → 76 */
+  line-height: 1.066;
+  letter-spacing: -0.0222em;
+  font-weight: 800;
+}
+.events-hero__lead {
+  max-width: 540px;
+  font-size: clamp(1.0625rem, 0.97rem + 0.36vw, 1.3125rem); /* 17 → 21 */
+  line-height: 1.48;
+}
+
+/* Featured series: same accent surface as the Cases hero feature */
+.events-series {
+  display: grid;
+  gap: clamp(13px, 1.05vw, 15px);
+  justify-items: start;
+  padding: clamp(21px, 1.9vw, 27px) clamp(20px, 2.1vw, 30px);
+  border-radius: 20px;
+  background: var(--surface-accent);
+}
+.events-series__label {
+  color: var(--text-link);
+  font-size: 0.8125rem;
+  line-height: 19px;
+  letter-spacing: 0.054em;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+.events-series__title {
+  font-size: clamp(1.8125rem, 1.6rem + 0.85vw, 2.375rem);  /* 29 → 38 */
+  line-height: 1.16;
+  letter-spacing: -0.0222em;
+  font-weight: 800;
+}
+.events-line { display: block; }
+.events-accent {
+  background: var(--offer-accent);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  padding-bottom: 0.06em;
+}
+.events-series__text { max-width: 555px; font-size: clamp(0.9375rem, 0.88rem + 0.25vw, 1.0625rem); line-height: 1.47; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .events-hero__intro > *, .events-series {
+    animation: hero-rise var(--dur-enter) var(--ease-out-expo) both;
+  }
+  .events-hero__lead { animation-delay: 80ms; }
+  .events-hero__intro > .btn { animation-delay: 160ms; }
+  .events-series { animation-delay: 220ms; }
+}
+
+/* ---- Upcoming ----------------------------------------------------------- */
+.events-head { display: grid; gap: 7px; margin-bottom: clamp(24px, 2.4vw, 34px); }
+.events-head__title {
+  font-size: clamp(2rem, 1.7rem + 1.25vw, 2.75rem);         /* 32 → 44 */
+  line-height: 1.18;
+  letter-spacing: -0.0222em;
+  font-weight: 800;
+}
+.events-head__details { font-size: clamp(1rem, 0.95rem + 0.2vw, 1.125rem); line-height: 1.45; }
+
+.events-list { display: grid; gap: clamp(12px, 1vw, 14px); margin: 0; padding: 0; list-style: none; }
+.event-row {
+  display: grid;
+  gap: 15px;
+  padding: 16px;
+  border-radius: 16px;
+}
+.event-row__place { display: flex; align-items: center; gap: 14px; min-width: 0; }
+.event-row__where { display: grid; gap: 4px; min-width: 0; }
+.event-row__city {
+  font-size: clamp(1.3125rem, 1.15rem + 0.65vw, 1.75rem);   /* 21 → 28 */
+  line-height: 1.22;
+  letter-spacing: -0.0222em;
+  font-weight: 800;
+}
+.event-row__venue { font-size: var(--fs-button); line-height: 21px; }
+.event-row__when { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.event-row__time { color: var(--text-heading); font-size: var(--fs-button); line-height: 21px; font-weight: 700; }
+/* Buttons sit above the card's spotlight layers */
+.event-row .btn, .events-series .btn { position: relative; z-index: 2; }
+
+/* Date tile */
+.event-date {
+  flex: none;
+  display: grid;
+  justify-items: center;
+  width: 60px;
+  padding-block: 9px;
+  border-radius: 11px;
+  background: var(--surface-accent);
+  color: var(--text-link);
+  font-weight: 800;
+  text-align: center;
+}
+.event-date__day { font-size: 2rem; line-height: 35px; letter-spacing: -0.0222em; font-variant-numeric: tabular-nums; }
+.event-date__dow { font-size: 0.8125rem; line-height: 19px; letter-spacing: 0.054em; }
+
+@media (min-width: 760px) {
+  .event-row {
+    grid-template-columns: minmax(0, 798px) minmax(0, 1fr);
+    align-items: center;
+    gap: 24px;
+    padding: 19px;
+  }
+  .event-row__place { gap: 24px; }
+  .event-row__when { gap: 24px; }
+  .event-date { width: 76px; padding-block: 10px; }
+  .event-date__day { font-size: 2.625rem; line-height: 44px; }
+  .event-row__time { width: 250px; }
+}
+@media (min-width: 760px) and (max-width: 1099px) {
+  .event-row { grid-template-columns: minmax(0, 1fr) auto; }
+  .event-row__time { width: auto; }
+}
+
+/* Nothing ahead: shown by the template, or by initEvents once the last
+   date passes on a page that was built earlier. */
+.events-empty {
+  display: grid;
+  gap: 10px;
+  justify-items: start;
+  padding: clamp(20px, 2.1vw, 30px);
+  border-radius: 16px;
+}
+.events-empty__title { font-size: clamp(1.3125rem, 1.15rem + 0.65vw, 1.75rem); line-height: 1.22; letter-spacing: -0.0222em; font-weight: 800; }
+.events-empty .btn { margin-top: 6px; }
+
+/* ---- Recordings panel --------------------------------------------------- */
+.events-panel {
+  display: grid;
+  gap: 18px;
+  justify-items: start;
+  padding: clamp(20px, 2.1vw, 30px);
+  border-radius: 18px;
+}
+@media (min-width: 900px) {
+  .events-panel { grid-template-columns: minmax(0, 780px) auto; align-items: center; justify-content: space-between; gap: 32px; }
+}
+.events-panel__copy { display: grid; gap: 8px; }
+.events-panel__title {
+  font-size: clamp(1.625rem, 1.4rem + 0.85vw, 2.1875rem);   /* 26 → 35 */
+  line-height: 1.2;
+  letter-spacing: -0.0222em;
+  font-weight: 800;
+}
+.events-panel__copy p { font-size: clamp(1rem, 0.95rem + 0.2vw, 1.125rem); line-height: 1.45; }

@@ -28,6 +28,8 @@
   reason: "Event page; German event pages were deliberately removed."
 - path: "content/workshops/**"
   reason: "Event pages; German event pages were deliberately removed."
+- path: "content/events/_index.md"
+  reason: "Event hub (2026 design); German event pages were deliberately removed, and /de/webinare/ redirects here."
 - path: "content/workshop/**"
   reason: "Workshop lab environment for event attendees."
 - path: "content/webinars/**"

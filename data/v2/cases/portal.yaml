@@ -1,7 +1,9 @@
 # /case-studies/unified-cloud-portal-financial-group/ — Figma 314:7641
 industry: Public cloud · Financial services
-title: Resilient Cloud Portal
-accent: "for 10,000+ Users"
+# "for 10,000+ Users" (Figma) is held back until the number is confirmed;
+# the H1 keeps its two-line rhythm by putting the accent on "Cloud Portal".
+title: Resilient
+accent: Cloud Portal
 lead: "A financial group brought OpenNebula, VMware and Kubernetes into one self-service portal. Customers and internal teams could order services, track usage and get support in one place."
 outcome: { value: "4", label: Months to production, scope: From project kickoff }
 stats: [ { value: "3", label: Infrastructure systems }, { value: "1", label: Catalogue and sign-in } ]

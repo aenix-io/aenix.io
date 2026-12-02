@@ -1,5 +1,5 @@
 ---
-title: "A sovereign public cloud on bare metal"
+title: "Swiss Sovereign Cloud with Three-Site Replication"
 description: "A provider replaced a hypervisor stack with a commercial public cloud on Cozystack across three data centres, with synchronous replication and encryption."
 hero_subtitle: "A commercial public cloud on bare metal, multi-region"
 date: 2026-06-15

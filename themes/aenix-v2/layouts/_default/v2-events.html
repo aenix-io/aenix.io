@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+{{- /* /events/, 2026 theme (Figma "11 · Events", 322:4135). Copy:
+       data/v2/events.yaml. The schedule comes from the `cities:` front matter
+       of the tour pages listed in upcoming.sources, so dates live in one
+       place. Past dates are dropped here and hidden again in the browser
+       (initEvents), since the site is not rebuilt every day. */ -}}
+{{- $d := site.Data.v2.events -}}
+{{- $now := now -}}
+
+{{- /* Collect the dates still ahead, from every source page. */ -}}
+{{- $events := slice -}}
+{{- $lastEnd := dict -}}
+{{- range $d.upcoming.sources -}}
+  {{- $src := site.GetPage . -}}
+  {{- if not $src }}{{ errorf "v2-events: source page %q not found" . }}{{ end -}}
+  {{- range $src.Params.cities -}}
+    {{- if and .date_iso .end_iso (ne (.status | default "") "cancelled") -}}
+      {{- $start := time.AsTime .date_iso -}}
+      {{- $end := time.AsTime .end_iso -}}
+      {{- if $end.After $now -}}
+        {{- /* "WeWork, Room 5E, 1701 Rhode Island Ave, Washington, DC" →
+               "WeWork · 1701 Rhode Island Ave" (first part + street). */ -}}
+        {{- $venue := .venue_short | default "" -}}
+        {{- if and (not $venue) .venue -}}
+          {{- $parts := split .venue ", " -}}
+          {{- $street := "" -}}
+          {{- range $parts }}{{ if and (not $street) (findRE `^\d` .) }}{{ $street = . }}{{ end }}{{ end -}}
+          {{- $venue = cond (ne $street "") (printf "%s · %s" (index $parts 0) $street) .venue -}}
+        {{- end -}}
+        {{- $time := .time | default (index (last 1 (split .date ", ")) 0) -}}
+        {{- $events = $events | append (dict
+              "city" .city
+              "venue" $venue
+              "time" $time
+              "start" $start
+              "end" $end
+              "sort" $start.Unix
+              "url" (printf "%s#register-%s" $src.RelPermalink (.city | urlize))) -}}
+        {{- $prev := index $lastEnd $src.Path -}}
+        {{- if or (not $prev) ($end.After $prev) }}{{ $lastEnd = merge $lastEnd (dict $src.Path $end) }}{{ end -}}
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- $events = sort $events "sort" -}}
+
+{{- /* "December 2026", or "November – December 2026" for a longer run. */ -}}
+{{- $months := "" -}}
+{{- with $events -}}
+  {{- $a := (index . 0).start -}}
+  {{- $b := (index (last 1 .) 0).start -}}
+  {{- $months = $a.Format "January 2006" -}}
+  {{- if ne ($a.Format "2006-01") ($b.Format "2006-01") -}}
+    {{- $months = cond (eq $a.Year $b.Year) (printf "%s – %s" ($a.Format "January") ($b.Format "January 2006")) (printf "%s – %s" $months ($b.Format "January 2006")) -}}
+  {{- end -}}
+{{- end -}}
+
+{{- $f := $d.feature -}}
+{{- $featureEnd := "" -}}
+{{- with $f }}{{ with site.GetPage .source }}{{ with index $lastEnd .Path }}{{ $featureEnd = . }}{{ end }}{{ end }}{{ end -}}
+<html lang="{{ site.LanguageCode | default "en" }}" data-theme="dark">
+<head>
+  {{ partial "v2/head.html" . }}
+</head>
+<body class="v2 v2-events">
+  <a class="skip-link" href="#content">Skip to content</a>
+  {{ partial "v2/header.html" . }}
+  <main id="content" class="events-main" data-pagefind-body data-pagefind-meta="title:{{ .Title }}">
+    <section class="events-hero" aria-labelledby="events-title">
+      <div class="container events-hero__grid{{ if not $featureEnd }} events-hero__grid--solo{{ end }}">
+        <div class="events-hero__intro">
+          <h1 class="events-hero__title" id="events-title">{{ $d.title }}</h1>
+          <p class="events-hero__lead">{{ $d.lead }}</p>
+          <a class="btn btn--primary btn--signal" href="{{ $d.cta.url }}">{{ $d.cta.label }}</a>
+        </div>
+        {{- if $featureEnd }}
+        <aside class="card events-series" data-spotlight data-event-end="{{ $featureEnd.Format "2006-01-02T15:04:05Z07:00" }}" aria-labelledby="series-title">
+          <p class="events-series__label">{{ $f.label }}</p>
+          <h2 class="events-series__title" id="series-title">
+            <span class="events-line">{{ $f.title }}</span>
+            <span class="events-line events-accent">{{ $f.accent }}</span>
+          </h2>
+          <p class="events-series__text">{{ $f.text }}</p>
+          <a class="btn btn--secondary" href="{{ $f.button.url }}">{{ $f.button.label }}</a>
+        </aside>
+        {{- end }}
+      </div>
+    </section>
+
+    <section class="events-upcoming" id="upcoming" aria-labelledby="upcoming-title" data-events>
+      <div class="container">
+        <div class="events-head">
+          <h2 class="events-head__title" id="upcoming-title">{{ $d.upcoming.title }}</h2>
+          {{- with $events }}
+          <p class="events-head__details" data-events-details>{{ $months }} · {{ $d.upcoming.details }}</p>
+          {{- end }}
+        </div>
+        {{- with $events }}
+        <ol class="events-list" role="list" data-reveal data-events-list>
+          {{- range . }}
+          <li class="card event-row" data-spotlight data-event-end="{{ .end.Format "2006-01-02T15:04:05Z07:00" }}">
+            <div class="event-row__place">
+              <time class="event-date" datetime="{{ .start.Format "2006-01-02T15:04:05Z07:00" }}">
+                <span class="event-date__day" aria-hidden="true">{{ .start.Format "02" }}</span>
+                <span class="event-date__dow" aria-hidden="true">{{ upper (.start.Format "Mon") }}</span>
+                <span class="sr-only">{{ .start.Format "Monday, 2 January 2006" }}</span>
+              </time>
+              <div class="event-row__where">
+                <h3 class="event-row__city">{{ .city }}</h3>
+                {{- with .venue }}<p class="event-row__venue">{{ . }}</p>{{ end }}
+              </div>
+            </div>
+            <div class="event-row__when">
+              <p class="event-row__time">{{ .time }}</p>
+              <a class="btn btn--secondary event-row__register" href="{{ .url }}">{{ $d.upcoming.register }}<span class="sr-only"> for {{ .city }}, {{ .start.Format "2 January" }}</span></a>
+            </div>
+          </li>
+          {{- end }}
+        </ol>
+        {{- end }}
+        {{- with $d.upcoming.empty }}
+        <div class="card events-empty" data-events-empty{{ if $events }} hidden{{ end }}>
+          <h3 class="events-empty__title">{{ .title }}</h3>
+          <p>{{ .text }}</p>
+          <a class="btn btn--secondary" href="{{ .link.url }}">{{ .link.label }}</a>
+        </div>
+        {{- end }}
+      </div>
+    </section>
+
+    {{- with $d.recordings }}
+    <section class="events-recordings" aria-labelledby="recordings-title">
+      <div class="container">
+        <div class="card events-panel">
+          <div class="events-panel__copy">
+            <h2 class="events-panel__title" id="recordings-title">{{ .title }}</h2>
+            <p>{{ .text }}</p>
+          </div>
+          <a class="btn btn--secondary" href="{{ .button.url }}">{{ .button.label }}</a>
+        </div>
+      </div>
+    </section>
+    {{- end }}
+  </main>
+  {{ partial "v2/footer.html" . }}
+  {{ partial "v2/scripts.html" . }}
+</body>
+</html>
