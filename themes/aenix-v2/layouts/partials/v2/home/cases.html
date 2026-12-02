@@ -1,0 +1,19 @@
+<section class="section cases" aria-labelledby="cases-title">
+  <div class="container">
+    {{ partial "v2/section-head.html" (dict "id" "cases-title" "kicker" .kicker "title" .title) }}
+    <ul class="cases__grid" role="list" data-reveal>
+      {{- range .items }}
+      <li class="card card--link case-card" data-spotlight>
+        <span class="icon-tile case-card__icon">{{ partial "v2/icon.html" (dict "name" .icon "size" 20) }}</span>
+        <div class="case-card__body">
+          <p class="case-card__cat">{{ .category }}</p>
+          <h3 class="case-card__title">{{ .title }}</h3>
+          <p>{{ .text }}</p>
+        </div>
+        <a class="link-arrow link-arrow--forward case-card__link card__stretch" href="{{ .url }}">{{ .link }}{{ partial "v2/icon.html" (dict "name" "arrow-right" "size" 16) }}</a>
+      </li>
+      {{- end }}
+    </ul>
+    <a class="link-arrow section-more" href="{{ .more.url }}">{{ .more.label }}{{ partial "v2/icon.html" (dict "name" "arrow-up-right" "size" 16) }}</a>
+  </div>
+</section>

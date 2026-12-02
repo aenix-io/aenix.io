@@ -1,7 +1,7 @@
 baseURL: https://aenix.io/
 languageCode: en-us
 title: "Ænix — Turnkey cloud platform on Cozystack (CNCF)"
-theme: aenix
+theme: [aenix-v2, aenix]
 enableRobotsTXT: true
 canonicalizeURLs: false
 

@@ -1,0 +1,32 @@
+{{- $f := site.Data.v2.nav.footer -}}
+<footer class="site-footer">
+  <div class="container">
+    <div class="site-footer__top">
+      <div class="site-footer__brand">
+        <a href="/" aria-label="Ænix home">{{ partial "v2/logo.html" . }}</a>
+        <p>{{ $f.tagline }}</p>
+      </div>
+      <nav class="site-footer__cols" aria-label="Footer">
+        {{- range $f.columns }}
+        <div class="site-footer__col">
+          <h2 class="site-footer__title">{{ .title }}</h2>
+          <ul role="list">
+            {{- range .links }}
+            <li><a href="{{ .url }}"{{ if .external }} rel="noopener"{{ end }}>{{ .label }}</a></li>
+            {{- end }}
+          </ul>
+        </div>
+        {{- end }}
+      </nav>
+    </div>
+    <div class="site-footer__bottom">
+      <p>© {{ now.Year }} Ænix</p>
+      <ul class="site-footer__legal" role="list">
+        {{- range $f.legal }}
+        <li><a href="{{ .url }}">{{ .label }}</a></li>
+        {{- end }}
+        <li><button type="button" class="site-footer__consent" data-aenix-consent-open>Cookie settings</button></li>
+      </ul>
+    </div>
+  </div>
+</footer>

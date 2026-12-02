@@ -1,0 +1,18 @@
+{{- /* Customer logos: white artwork (site's /images/clients) on dark tiles,
+       colour artwork from the Figma light frame on light tiles. */ -}}
+<section class="section--subtle logos" aria-labelledby="logos-title">
+  <div class="container">
+    <div class="logos__head">
+      <h2 class="logos__title" id="logos-title">{{ .title }}</h2>
+      <p>{{ .text }}</p>
+    </div>
+    <ul class="logos__row" role="list">
+      {{- range .items }}
+      <li class="logo-tile">
+        <img class="logo-tile__dark" src="/images/clients/{{ .file }}.svg" width="330" height="160" alt="{{ .name }}" loading="lazy" decoding="async">
+        <img class="logo-tile__light" src="/v2/img/logo-{{ .file }}-light.png" width="122" height="42" alt="" aria-hidden="true" loading="lazy" decoding="async">
+      </li>
+      {{- end }}
+    </ul>
+  </div>
+</section>

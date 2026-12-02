@@ -155,6 +155,11 @@
 {{/* SEO extensions stylesheet (badge / callout / card / 404)        */}}
 {{/* ============================================================ */}}
 
+{{- /* Pages already rebuilt in the 2026 theme (themes/aenix-v2) load their
+       own stylesheet and set .Store "v2". They skip every legacy sheet below;
+       the meta tags above and the JSON-LD after this block stay shared. */ -}}
+{{- $isV2 := .Store.Get "v2" -}}
+{{- if not $isV2 }}
 {{ $seoCss := resources.Get "css/aenix-seo-extensions.css" | minify | fingerprint }}
 {{ with $seoCss }}<link rel="stylesheet" href="{{ .RelPermalink }}">{{ end }}
 {{- /* Page-type sheets, split out of the global one so other pages do not
@@ -187,6 +192,7 @@
 {{- if or (eq .Section "blog") (hasPrefix $rp "/de/blog/") (hasPrefix $rp "/ru/blog/") }}
 {{ with resources.Get "css/aenix-blog.css" | minify | fingerprint }}<link rel="stylesheet" href="{{ .RelPermalink }}">{{ end }}
 {{- end }}
+{{- end }}{{/* not $isV2 */}}
 
 {{/* ============================================================ */}}
 {{/* JSON-LD                                                         */}}

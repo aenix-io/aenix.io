@@ -1,0 +1,96 @@
+# Navigation for the 2026 theme (header, mobile menu, footer).
+# Structure follows the 2026-11-27 team call and the Figma redesign.
+
+main:
+  - label: Solutions
+    menu: solutions
+  - label: Cases
+    url: /case-studies/
+  - label: Pricing
+    url: /pricing/
+  - label: Blog
+    url: /blog/
+  - label: Company
+    menu: company
+  - label: Contact
+    url: /contact/
+
+demo:
+  label: Live demo
+  url: /demo/
+
+solutions:
+  groups:
+    - title: Cloud Providers
+      icon: cloud
+      text: Run a commercial cloud with billing and tenant management.
+      links:
+        - label: Public Cloud Platform
+          url: /products/public-cloud-platform/
+        - label: WHMCS-backed Public Cloud
+          url: /products/whmcs-integration/
+    - title: Enterprises
+      icon: shield-check
+      text: Run a private cloud and give teams self-service access to infrastructure.
+      links:
+        - label: Enterprise Cloud Platform
+          url: /products/private-cloud-platform/
+        - label: Internal Developer Platform
+          url: /services/internal-developer-platform/
+    - title: AI
+      icon: cpu
+      text: Offer models, AI applications and GPU compute from your own cloud.
+      links:
+        - label: AI Cloud Platform
+          url: /products/ai-platform/
+  foundation:
+    text: The open-source foundation of all solutions
+    links:
+      - label: Cozystack
+        url: /products/cozystack/
+      - label: Enterprise Support
+        url: /products/cozystack-enterprise-support/
+  foot:
+    text: Not sure which fits? Tell us what you run today.
+    cta:
+      label: Book a call
+      url: /contact/
+
+company:
+  links:
+    - label: About Ænix
+      url: /about/
+      text: The team that created and maintains Cozystack.
+      icon: building
+    - label: Partners
+      url: /partners/
+      text: Resell, integrate or deliver Cozystack projects.
+      icon: network
+
+footer:
+  tagline: Turnkey cloud infrastructure built on Cozystack.
+  columns:
+    - title: Solutions
+      links:
+        - { label: Cozystack, url: /products/cozystack/ }
+        - { label: Public Cloud, url: /products/public-cloud-platform/ }
+        - { label: Enterprise Cloud, url: /products/private-cloud-platform/ }
+        - { label: AI Platform, url: /products/ai-platform/ }
+    - title: Support
+      links:
+        - { label: VMware migration, url: /migration/vmware/ }
+        - { label: Readiness assessment, url: /services/platform-readiness-assessment/ }
+        - { label: Enterprise support, url: /products/cozystack-enterprise-support/ }
+    - title: Resources
+      links:
+        - { label: Case Studies, url: /case-studies/ }
+        - { label: Guides and checklists, url: /resources/ }
+        - { label: Cozystack docs, url: "https://cozystack.io/docs/", external: true }
+        - { label: Certification, url: /certification/ }
+    - title: Company
+      links:
+        - { label: About Ænix, url: /about/ }
+        - { label: Partners, url: /partners/ }
+        - { label: Contact, url: /contact/ }
+  legal:
+    - { label: Privacy policy, url: /privacy-policy/ }

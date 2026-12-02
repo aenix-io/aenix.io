@@ -1,0 +1,99 @@
+{{- $nav := site.Data.v2.nav -}}
+{{- $page := . -}}
+<header class="site-header" data-site-header>
+  <div class="container site-header__bar">
+    <a class="site-header__brand" href="/" aria-label="Ænix home">{{ partial "v2/logo.html" . }}</a>
+
+    <nav class="nav" aria-label="Main">
+      <ul class="nav__list" role="list">
+        {{- range $nav.main }}
+        {{- if eq .menu "solutions" }}
+        <li class="nav__item nav__item--wide" data-menu-item>
+          <button class="nav__link" type="button" data-menu-trigger aria-expanded="false" aria-controls="menu-solutions">
+            {{ .label }}{{ partial "v2/icon.html" (dict "name" "chevron-down" "size" 16) }}
+          </button>
+          {{ partial "v2/menu-solutions.html" $nav.solutions }}
+        </li>
+        {{- else if eq .menu "company" }}
+        <li class="nav__item" data-menu-item>
+          <button class="nav__link" type="button" data-menu-trigger aria-expanded="false" aria-controls="menu-company">
+            {{ .label }}{{ partial "v2/icon.html" (dict "name" "chevron-down" "size" 16) }}
+          </button>
+          <div class="nav-panel" id="menu-company" data-open="false">
+            <ul class="nav-panel__grid" role="list">
+              {{- range $nav.company.links }}
+              <li>
+                <a class="nav-panel__link" href="{{ .url }}">
+                  <span class="icon-tile">{{ partial "v2/icon.html" (dict "name" .icon "size" 18) }}</span>
+                  <span><span class="nav-panel__title">{{ .label }}</span><span class="nav-panel__desc">{{ .text }}</span></span>
+                </a>
+              </li>
+              {{- end }}
+            </ul>
+          </div>
+        </li>
+        {{- else }}
+        <li class="nav__item">
+          <a class="nav__link" href="{{ .url }}"{{ if hasPrefix $page.RelPermalink .url }} aria-current="page"{{ end }}>{{ .label }}</a>
+        </li>
+        {{- end }}
+        {{- end }}
+      </ul>
+    </nav>
+
+    <div class="site-header__actions">
+      <a class="btn btn--primary btn--sm site-header__demo" href="{{ $nav.demo.url }}">{{ $nav.demo.label }}</a>
+      <button class="icon-btn icon-btn--round theme-toggle" type="button" data-theme-toggle aria-pressed="false" aria-label="Switch to light theme">
+        {{ partial "v2/icon.html" (dict "name" "sun" "size" 18 "class" "icon--sun") }}
+        {{ partial "v2/icon.html" (dict "name" "moon" "size" 18 "class" "icon--moon") }}
+      </button>
+      <button class="icon-btn site-header__burger" type="button" data-mobile-open aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
+        {{ partial "v2/icon.html" (dict "name" "menu" "size" 20) }}
+      </button>
+    </div>
+  </div>
+</header>
+
+<dialog class="mobile-menu" id="mobile-menu" data-mobile-menu aria-label="Menu">
+  <div class="mobile-menu__inner">
+    <div class="mobile-menu__top">
+      <a href="/" aria-label="Ænix home">{{ partial "v2/logo.html" . }}</a>
+      <button class="icon-btn" type="button" data-mobile-close aria-label="Close menu">{{ partial "v2/icon.html" (dict "name" "x" "size" 20) }}</button>
+    </div>
+    <nav class="mobile-menu__nav" aria-label="Main">
+      {{- $i := 0 }}
+      {{- range $nav.solutions.groups }}
+      <div class="mobile-menu__group" style="--i: {{ $i }}">
+        <span class="mobile-menu__label t-label">{{ .title }}</span>
+        <div class="mobile-menu__sub">
+          {{- range .links }}
+          <a href="{{ .url }}">{{ .label }}</a>
+          {{- end }}
+        </div>
+      </div>
+      {{- $i = add $i 1 }}
+      {{- end }}
+      <div class="mobile-menu__group" style="--i: {{ $i }}">
+        <span class="mobile-menu__label t-label">Open source</span>
+        <div class="mobile-menu__sub">
+          {{- range $nav.solutions.foundation.links }}
+          <a href="{{ .url }}">{{ .label }}</a>
+          {{- end }}
+        </div>
+      </div>
+      {{- $i = add $i 1 }}
+      <div class="mobile-menu__group" style="--i: {{ $i }}">
+        {{- range $nav.main }}{{ if .url }}
+        <a class="mobile-menu__link" href="{{ .url }}">{{ .label }}{{ partial "v2/icon.html" (dict "name" "chevron-right") }}</a>
+        {{- end }}{{ end }}
+        {{- range $nav.company.links }}
+        <a class="mobile-menu__link" href="{{ .url }}">{{ .label }}{{ partial "v2/icon.html" (dict "name" "chevron-right") }}</a>
+        {{- end }}
+      </div>
+    </nav>
+    <div class="mobile-menu__foot">
+      <a class="btn btn--primary" href="{{ $nav.demo.url }}">{{ $nav.demo.label }}</a>
+      <a class="btn btn--secondary" href="{{ $nav.solutions.foot.cta.url }}">{{ $nav.solutions.foot.cta.label }}</a>
+    </div>
+  </div>
+</dialog>

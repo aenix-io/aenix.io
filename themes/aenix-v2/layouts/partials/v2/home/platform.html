@@ -1,0 +1,38 @@
+{{- /* Product tour: ARIA tabs; each panel = copy + a real product screen. */ -}}
+<section class="section section--subtle platform" aria-labelledby="platform-title">
+  <div class="container">
+    {{ partial "v2/section-head.html" (dict "id" "platform-title" "kicker" .kicker "title" .title "intro" .intro) }}
+    <div class="tour" data-tabs>
+      <div class="tour__tabs" role="tablist" aria-label="Platform areas">
+        <span class="tour__indicator" data-tab-indicator aria-hidden="true"></span>
+        {{- range $i, $t := .tabs }}
+        <button class="tour__tab" type="button" role="tab" id="tour-tab-{{ $i }}" aria-controls="tour-panel-{{ $i }}" aria-selected="{{ if eq $i 0 }}true{{ else }}false{{ end }}"{{ if ne $i 0 }} tabindex="-1"{{ end }}><span>{{ $t.tab }}</span></button>
+        {{- end }}
+      </div>
+      {{- range $i, $t := .tabs }}
+      <div class="tour__panel" role="tabpanel" id="tour-panel-{{ $i }}" aria-labelledby="tour-tab-{{ $i }}"{{ if ne $i 0 }} hidden{{ end }}>
+        <div class="tour__details">
+          <span class="t-label">{{ $t.kicker }}</span>
+          <h3 class="tour__title">{{ $t.title }}</h3>
+          <ul class="tour__points" role="list">
+            {{- range $t.points }}
+            <li>{{ partial "v2/icon.html" (dict "name" "check" "size" 15 "stroke" 2) }}<span>{{ . }}</span></li>
+            {{- end }}
+          </ul>
+          <div class="tour__actions">
+            <a class="btn btn--primary" href="{{ $t.button.url }}"{{ if $t.button.external }} rel="noopener"{{ end }}>{{ $t.button.label }}</a>
+            <a class="link-arrow tour__link" href="{{ $t.link.url }}"{{ if $t.link.external }} rel="noopener"{{ end }}>{{ $t.link.label }}{{ partial "v2/icon.html" (dict "name" "arrow-up-right" "size" 16) }}</a>
+          </div>
+        </div>
+        <figure class="window">
+          <div class="window__bar" aria-hidden="true"><span class="window__dots"><i></i><i></i><i></i></span><span>{{ $t.window }}</span></div>
+          {{- with resources.Get $t.image.src }}
+          {{- $sm := .Process "resize 720x webp q82" }}{{ $lg := .Process "resize 1440x webp q82" }}
+          <img class="window__screen{{ if eq $t.image.fit "cover" }} window__screen--cover{{ end }}" src="{{ $lg.RelPermalink }}" srcset="{{ $sm.RelPermalink }} 720w, {{ $lg.RelPermalink }} 1440w" sizes="(min-width: 1000px) 640px, 92vw" width="{{ $lg.Width }}" height="{{ $lg.Height }}" alt="{{ $t.image.alt }}"{{ if ne $i 0 }} loading="lazy"{{ end }} decoding="async">
+          {{- else }}{{ errorf "platform tour: image %q not found in assets" $t.image.src }}{{ end }}
+        </figure>
+      </div>
+      {{- end }}
+    </div>
+  </div>
+</section>

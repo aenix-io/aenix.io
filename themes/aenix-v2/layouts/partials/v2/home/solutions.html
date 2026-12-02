@@ -1,0 +1,17 @@
+<section class="section solutions" aria-labelledby="solutions-title">
+  <div class="container">
+    {{ partial "v2/section-head.html" (dict "id" "solutions-title" "kicker" .kicker "title" .title "intro" .intro) }}
+    <ul class="solutions__grid" role="list" data-reveal>
+      {{- range .items }}
+      <li class="card card--link solution-card" data-spotlight>
+        <span class="icon-tile icon-tile--lg">{{ partial "v2/icon.html" (dict "name" .icon "size" 23) }}</span>
+        <div class="solution-card__body">
+          <h3 class="t-card">{{ .title }}</h3>
+          <p>{{ .text }}</p>
+        </div>
+        <a class="link-arrow solution-card__link card__stretch" href="{{ .url }}">{{ .link }}{{ partial "v2/icon.html" (dict "name" "arrow-up-right" "size" 16) }}</a>
+      </li>
+      {{- end }}
+    </ul>
+  </div>
+</section>
