@@ -1,0 +1,41 @@
+# /products/public-cloud-platform/ — Figma 165:2682. Button labels ≤ 3 words.
+kicker: Public Cloud Platform
+title: Launch your own
+accent: public cloud.
+lead: Give customers a cloud they can buy and manage themselves. Launch a branded portal and billing on infrastructure you operate, with Cozystack and engineering support from Ænix.
+primary: { label: Discuss your cloud, url: /contact/ }
+secondary: { label: Open live demo, url: /demo/ }
+visual:
+  type: window
+  caption: Customer portal
+  context: Marketplace demo
+  image: { src: v2/img/portal-marketplace.png, alt: "Ænix Platform customer portal: the marketplace with VMs, Kubernetes, S3 buckets, AI Gateway and managed databases" }
+onpage:
+  - { label: Customer portal, target: overview }
+  - { label: Platform stack, target: details }
+  - { label: Case study, target: case-study }
+overview:
+  title: A cloud storefront under your brand.
+  intro: For hosting providers, cloud operators and data centres launching a cloud or replacing an existing portal.
+  cards:
+    - { label: "01", title: Self-service catalogue, text: "Customers sign up, create projects and order VMs, Kubernetes, databases and storage." }
+    - { label: "02", title: Usage and billing, text: "Customers track spending and top up their balance. Operators manage usage, payments and invoices." }
+    - { label: "03", title: Operations and access, text: "Manage users, roles, quotas and support tickets in the portal, or integrate through the API." }
+details:
+  title: What powers Public Cloud Platform.
+  intro: Cozystack runs the infrastructure services. Ænix Platform provides the customer panel and billing.
+  cards:
+    - { label: Foundation, title: Cozystack, text: "Run VMs, managed Kubernetes, databases and storage on your own hardware." }
+    - { label: Commercial panel, title: Ænix Platform, text: "Give customers a branded storefront, self-service portal and billing." }
+    - { label: Vendor support, title: Ænix engineering, text: "Get help with rollout and operations from the team that builds the platform.", link: { label: Explore Enterprise Support, url: /products/cozystack-enterprise-support/ } }
+case:
+  category: Case study · Swiss cloud provider
+  title: Swiss Sovereign Cloud with Three-Site Replication
+  text: A Swiss provider launched a sovereign public cloud on its own hardware. Its team recovered from a storage incident without losing data.
+  url: /case-studies/sovereign-public-cloud/
+  metric: "3"
+  context: Swiss data centres
+contact:
+  title: Already using WHMCS?
+  text: Add cloud services to the storefront and billing workflow your customers already know.
+  button: { label: Explore WHMCS integration, url: /products/whmcs-integration/ }

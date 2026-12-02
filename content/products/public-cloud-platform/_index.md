@@ -1,4 +1,6 @@
 ---
+layout: "v2-product"
+v2_data: "public-cloud"   # copy for the 2026 design: data/v2/products/public-cloud.yaml
 title: "Ænix Public Cloud Platform — for everyone who sells cloud"
 description: "Ænix Public Cloud Platform: a complete public-cloud product for hosting providers, MSPs and operators: billing, WHMCS, customer portal. From $1,250 / 10 nodes."
 type: "page"

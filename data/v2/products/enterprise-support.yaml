@@ -1,0 +1,39 @@
+# /products/cozystack-enterprise-support/ — Figma 189:7569. Table values await confirmation (handoff note).
+kicker: Enterprise Support
+title: Enterprise
+accent: Support
+lead: "Get direct access to the Ænix engineers who maintain Cozystack. Choose a support tier for incident response, upgrades and migration, with access to Ænix Enterprise extensions."
+primary: { label: Discuss support, url: /contact/ }
+secondary: { label: Compare support tiers, url: "#details" }
+visual:
+  type: arch
+  title: Enterprise Support for Cozystack
+  services: [Incident response, Engineering hours, Upgrade planning]
+  main: { title: Ænix Engineering, role: Contracted support and enterprise extensions }
+  base: { title: Your Cozystack deployment, role: Run by your own team }
+overview:
+  title: Help when your team needs it.
+  intro: "For teams that operate Cozystack themselves and need guaranteed access to an engineer. Coverage and response targets depend on the tier."
+  cards:
+    - { label: "01", title: Incident response, text: Get a contracted response time and help from engineers who know Cozystack. }
+    - { label: "02", title: Installation and upgrades, text: "Plan upgrades and bring in engineering help with installation and migration, depending on your tier." }
+    - { label: "03", title: Ænix Enterprise extensions, text: "Get access to additional Cozystack modules with your support agreement. Discuss the extensions your deployment needs." }
+details:
+  title: Compare support tiers.
+  intro: Confirm coverage and response targets with Ænix for your deployment.
+  special: tiers
+  tiers:
+    head: [Support feature, Basic, Standard, Plus, Enterprise]
+    rows:
+      - [Coverage, Business hours, Business hours, 24/7, 24/7]
+      - [Emergency response, 8 h, 4 h, 4 h, 1 h]
+      - [Standard request, 2 business days, 2 business days, 8 h, 4 h]
+      - [Incidents, "5", Unlimited, Unlimited, Unlimited]
+      - [Engineering per month, 2 h, 4 h, 15 h, 40 h]
+      - [Installation, "—", Included, Included, Included]
+      - [Migration, Documentation, Documentation, Ænix assistance, Ænix-led]
+      - [Training per month, 1 h, 2 h, 3 h, 5 h]
+contact:
+  title: Find the right support tier.
+  text: "Tell us what you run, how your team operates and which workloads need support."
+  button: { label: Ask an engineer, url: /contact/ }

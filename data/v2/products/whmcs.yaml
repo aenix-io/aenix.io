@@ -1,0 +1,31 @@
+# /products/whmcs-integration/ — Figma 189:8394.
+kicker: WHMCS-backed Public Cloud
+title: Sell cloud services
+accent: through WHMCS.
+lead: "Add cloud services to the WHMCS storefront your customers already use. Ænix connects Cozystack to your existing panel, measures usage, and lets you invoice in WHMCS."
+primary: { label: Discuss WHMCS setup, url: /contact/ }
+secondary: { label: Explore the integration, url: "#details" }
+visual:
+  type: arch
+  title: How the integration works
+  services: [Order services, Measure usage, Invoice customers]
+  main: { title: WHMCS, role: Your existing storefront and billing }
+  base: { title: Cozystack + Ænix module, role: Ænix Enterprise modules and support }
+overview:
+  title: Keep the storefront your customers know.
+  intro: Orders and billing stay in WHMCS. Cozystack provisions the cloud services on infrastructure you run.
+  cards:
+    - { label: "01", title: Customers order in WHMCS, text: Offer cloud services alongside the hosting products already in your storefront. }
+    - { label: "02", title: Cozystack provisions services, text: Connect cloud resources to your existing workflow using the Ænix WHMCS module. }
+    - { label: "03", title: WHMCS handles invoices, text: Meter consumption and invoice customers through the billing system you already use. }
+details:
+  title: What’s included.
+  intro: "A cloud backend for your existing WHMCS, with engineering support from Ænix."
+  cards:
+    - { label: Foundation, title: Cozystack, text: Run the cloud services behind your WHMCS storefront. }
+    - { label: Integration, title: Ænix WHMCS module, text: "Connect orders, resource provisioning and usage-based billing." }
+    - { label: Support, title: Ænix Enterprise, text: Get enterprise modules and engineering support for your deployment., link: { label: Explore Enterprise Support, url: /products/cozystack-enterprise-support/ } }
+contact:
+  title: Planning a new storefront?
+  text: Public Cloud Platform includes the Ænix customer portal and billing.
+  button: { label: Explore Public Cloud, url: /products/public-cloud-platform/ }

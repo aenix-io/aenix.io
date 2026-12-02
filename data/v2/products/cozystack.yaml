@@ -1,0 +1,31 @@
+# /products/cozystack/ — Figma 189:6898.
+kicker: Cozystack
+title: Build your cloud
+accent: with Cozystack.
+lead: "A CNCF Incubating project for running virtual machines, Kubernetes, databases and storage on your own infrastructure. Install it yourself and get help from the Cozystack community."
+primary: { label: Visit the project, url: "https://cozystack.io/", external: true }
+secondary: { label: Read the docs, url: "https://cozystack.io/docs/", external: true }
+visual:
+  type: arch
+  title: Cozystack architecture
+  services: [Virtual machines, Kubernetes, Databases]
+  main: { title: Cozystack, role: Open-source cloud platform }
+  base: { title: Your infrastructure, role: "Compute · networking · storage" }
+overview:
+  title: One platform for your own cloud.
+  intro: Cozystack is the open-source foundation behind every Ænix platform.
+  cards:
+    - { label: "01", title: Run infrastructure services, text: "Provision virtual machines, Kubernetes clusters, databases and storage from the same platform." }
+    - { label: "02", title: Deploy on your hardware, text: Install and configure Cozystack on infrastructure your team operates. }
+    - { label: "03", title: Get community help, text: Ask questions and share what you learn with people building and running Cozystack. }
+details:
+  title: Get started with Cozystack.
+  intro: "Find the installation guide, browse the source or visit the project."
+  cards:
+    - { label: Project, title: Visit Cozystack, text: Learn how the project works and find the community., link: { label: Visit cozystack.io, url: "https://cozystack.io/", external: true } }
+    - { label: Docs, title: Read the docs, text: Follow the installation guide and explore the architecture., link: { label: Read the documentation, url: "https://cozystack.io/docs/", external: true } }
+    - { label: Source, title: View on GitHub, text: "Inspect the code, releases and issues.", link: { label: View the source on GitHub, url: "https://github.com/cozystack/cozystack", external: true } }
+contact:
+  title: Need support for production?
+  text: Get guaranteed response times and engineering help from the team behind Cozystack.
+  button: { label: Get Enterprise Support, url: /products/cozystack-enterprise-support/ }

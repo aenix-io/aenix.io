@@ -1,4 +1,6 @@
 ---
+layout: "v2-product"
+v2_data: "ai-platform"   # copy for the 2026 design: data/v2/products/ai-platform.yaml
 title: "Ænix AI Platform — sovereign AI and GPU infrastructure"
 description: "Ænix AI Platform: self-hosted AI infrastructure on your own NVIDIA GPUs — multi-tenant GPU scheduling, HAMi sharing, model serving, vector databases."
 type: "page"

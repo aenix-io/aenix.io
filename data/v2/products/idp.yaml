@@ -1,0 +1,30 @@
+# /services/internal-developer-platform/ — Figma 231:9770.
+kicker: Internal Developer Platform
+title: Give developers
+accent: self-service.
+lead: Let development teams provision environments and launch applications from a single portal, with Cozystack underneath and engineering support from Ænix.
+primary: { label: Request a quote, url: /contact/ }
+secondary: { label: Open IDP demo, url: /idp/ }
+visual:
+  type: window
+  caption: Ænix Developer Platform
+  context: Interface prototype
+  image: { src: v2/img/products/idp-my-applications.png, alt: "Ænix Developer Platform: the My Applications view where developers request environments and deploy services" }
+overview:
+  title: A portal built for development teams.
+  intro: For enterprises that want development teams to get what they need directly from the platform.
+  cards:
+    - { label: "01", title: Self-service environments, text: Give developers a place to request resources and environments for their applications. }
+    - { label: "02", title: Application catalogue, text: Help teams find and deploy the applications and services they use from a shared portal. }
+    - { label: "03", title: Infrastructure you control, text: "Run the portal on your own Cozystack cloud, supported by Ænix engineers." }
+details:
+  title: What’s included.
+  intro: "Ænix Developer Platform, Cozystack and engineering support come as a single solution."
+  cards:
+    - { label: Included, title: Developer portal, text: The Ænix Developer Platform interface is where developers request resources and deploy applications. }
+    - { label: Included, title: Cozystack cloud, text: Cozystack provides the cloud services that power the developer portal. }
+    - { label: Included, title: Ænix engineering support, text: Work with Ænix on rollout and get engineering help when you need it. }
+contact:
+  title: Plan your developer platform.
+  text: "Tell us how your teams work and which environments they need. We’ll scope the solution with you."
+  button: { label: Request a quote, url: /contact/ }

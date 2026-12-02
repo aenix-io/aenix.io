@@ -1,4 +1,7 @@
 ---
+layout: "v2-product"
+v2_data: "enterprise-support"   # copy for the 2026 design: data/v2/products/enterprise-support.yaml
+faq_skip: [1]   # hidden in the 2026 design: answer quotes prices
 title: "Enterprise support for Cozystack from its maintainers"
 description: "Enterprise support for self-run Cozystack from $1,250 per 10 nodes per month: incident response SLAs, upgrades, security fixes and architecture help."
 hero_subtitle: "SLA-backed support for the Cozystack you already run, from the engineers who maintain it"

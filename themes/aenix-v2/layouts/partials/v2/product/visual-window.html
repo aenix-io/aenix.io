@@ -1,0 +1,10 @@
+<figure class="offer-window">
+  <figcaption class="offer-window__caption"><span>{{ .caption }}</span><span class="offer-window__context">{{ .context }}</span></figcaption>
+  <div class="window">
+    <div class="window__bar" aria-hidden="true"><span class="window__dots"><i></i><i></i><i></i></span></div>
+    {{- with resources.Get .image.src }}
+    {{- $sm := .Process "resize 640x webp q82" }}{{ $lg := .Process "resize 1280x webp q82" }}
+    <img class="window__screen offer-window__screen{{ if eq $.image.position "top" }} window__screen--cover{{ end }}" src="{{ $lg.RelPermalink }}" srcset="{{ $sm.RelPermalink }} 640w, {{ $lg.RelPermalink }} 1280w" sizes="(min-width: 1100px) 568px, 92vw" width="{{ $lg.Width }}" height="{{ $lg.Height }}" alt="{{ $.image.alt }}" fetchpriority="high" decoding="async">
+    {{- else }}{{ errorf "offer window: image %q not found in assets" .image.src }}{{ end }}
+  </div>
+</figure>

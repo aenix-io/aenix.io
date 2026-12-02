@@ -1,0 +1,30 @@
+{{- /* Layered offering diagram (Figma §3.0). Services on top feed one bus
+       into the main layer, which sits on the base layer. Same glass
+       materials and motion as the home hero diagram. */ -}}
+<figure class="oarch" aria-labelledby="oarch-title">
+  <div class="oarch__atmosphere" aria-hidden="true"></div>
+  <figcaption class="oarch__title" id="oarch-title">{{ .title }}</figcaption>
+  <ul class="oarch__services" role="list">
+    {{- range $i, $s := .services }}
+    <li style="--i: {{ $i }}">{{ $s }}</li>
+    {{- end }}
+  </ul>
+  <svg class="oarch__bus" viewBox="0 0 554 37" aria-hidden="true" focusable="false">
+    <path class="oarch__trace" pathLength="100" d="M88.33 0 V37"/>
+    <path class="oarch__trace" pathLength="100" d="M277 0 V37"/>
+    <path class="oarch__trace" pathLength="100" d="M465.67 0 V37"/>
+    <path class="oarch__trace oarch__trace--shared" pathLength="100" d="M88.33 10 H465.67"/>
+    <path class="oarch__flow oarch__flow--1" pathLength="100" d="M88.33 0 V37"/>
+    <path class="oarch__flow oarch__flow--2" pathLength="100" d="M277 0 V37"/>
+    <path class="oarch__flow oarch__flow--3" pathLength="100" d="M465.67 0 V37"/>
+  </svg>
+  <div class="oarch__main">
+    <span class="oarch__main-title">{{ .main.title }}</span>
+    <span class="oarch__role">{{ .main.role }}</span>
+  </div>
+  <div class="oarch__link" aria-hidden="true"><span></span></div>
+  <div class="oarch__base">
+    <span class="oarch__base-title">{{ .base.title }}</span>
+    <span class="oarch__role">{{ .base.role }}</span>
+  </div>
+</figure>

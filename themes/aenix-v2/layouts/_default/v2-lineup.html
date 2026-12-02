@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+{{- /* /products/ hub, 2026 theme (Figma "Product lineup" 159:2575): what
+       each offering is made of. Copy: data/v2/products/lineup.yaml. */ -}}
+{{- $l := site.Data.v2.products.lineup -}}
+<html lang="{{ site.LanguageCode | default "en" }}" data-theme="dark">
+<head>
+  {{ partial "v2/head.html" . }}
+</head>
+<body class="v2 v2-lineup">
+  <a class="skip-link" href="#content">Skip to content</a>
+  {{ partial "v2/header.html" . }}
+  <main id="content" data-pagefind-body>
+    <section class="lineup" aria-labelledby="lineup-title">
+      <div class="container">
+        <div class="lineup__intro">
+          <h1 class="t-display lineup__title" id="lineup-title">{{ $l.title }}</h1>
+          <p class="t-lead">{{ $l.lead }}</p>
+        </div>
+
+        <div class="lineup__grid" data-reveal>
+          {{- with $l.foundation }}
+          <article class="card lineup-panel lineup-panel--foundation" data-spotlight>
+            {{ partial "v2/lineup-head.html" . }}
+            <ul class="lineup-pills lineup-pills--narrow" role="list">{{ range .includes }}{{ partial "v2/lineup-pill.html" . }}{{ end }}</ul>
+          </article>
+          {{- end }}
+
+          <div class="lineup__pair">
+            {{- range $l.pair }}
+            <article class="card lineup-panel" data-spotlight>
+              {{ partial "v2/lineup-head.html" . }}
+              <div class="lineup-configs">
+                {{- range .configs }}
+                <div class="lineup-config">
+                  <h3 class="lineup-config__title"><a href="{{ .url }}">{{ .title }}</a></h3>
+                  <ul class="lineup-pills" role="list">{{ range .includes }}{{ partial "v2/lineup-pill.html" . }}{{ end }}</ul>
+                </div>
+                {{- end }}
+              </div>
+            </article>
+            {{- end }}
+          </div>
+
+          {{- with $l.ai }}
+          <article class="card lineup-panel" data-spotlight>
+            {{ partial "v2/lineup-head.html" . }}
+            <div class="lineup-configs">
+              <div class="lineup-config">
+                <h3 class="lineup-config__title">{{ .components.title }}</h3>
+                <ul class="lineup-pills" role="list">{{ range .components.includes }}{{ partial "v2/lineup-pill.html" . }}{{ end }}</ul>
+              </div>
+              <div class="lineup-config">
+                <h3 class="lineup-config__title">{{ .workloads.title }}</h3>
+                <ul class="lineup-checks" role="list">
+                  {{- range .workloads.items }}<li>{{ partial "v2/icon.html" (dict "name" "check" "size" 20 "stroke" 2) }}{{ . }}</li>{{ end }}
+                </ul>
+              </div>
+            </div>
+          </article>
+          {{- end }}
+        </div>
+      </div>
+    </section>
+    {{ partial "v2/product/faq.html" . }}
+    {{ partial "v2/product/contact.html" (dict "title" "Not sure which fits?" "text" "Tell us what you run today and who will use the cloud. We’ll suggest the configuration." "button" (dict "label" "Book a call" "url" "/contact/")) }}
+  </main>
+  {{ partial "v2/footer.html" . }}
+  {{ partial "v2/scripts.html" . }}
+</body>
+</html>

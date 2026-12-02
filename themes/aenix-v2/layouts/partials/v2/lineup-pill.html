@@ -1,0 +1,8 @@
+{{- $name := . -}}
+{{- $hl := eq $name "Cozystack" -}}
+{{- $url := "" -}}
+{{- if $hl }}{{ $url = "/products/cozystack/" }}{{ else if eq $name "Enterprise support from Ænix" }}{{ $url = site.Data.v2.products.lineup.support_url }}{{ end -}}
+<li class="lineup-pill{{ if $hl }} lineup-pill--core{{ end }}">
+  <span class="lineup-pill__dot" aria-hidden="true"></span>
+  {{- if $url }}<a href="{{ $url }}">{{ $name }}</a>{{ else }}<span>{{ $name }}</span>{{ end }}
+</li>

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+{{- /* Product / offering page, 2026 theme (Figma page "08 · Solutions").
+       Copy: data/v2/products/<v2_data>.yaml. The page's markdown body is
+       not rendered; its front-matter FAQ is (minus `faq_skip` entries).
+       Standalone document: does not inherit the legacy baseof. */ -}}
+{{- $key := .Params.v2_data -}}
+{{- $p := index site.Data.v2.products $key -}}
+{{- if not $p }}{{ errorf "v2-product: missing data/v2/products/%s.yaml (%s)" $key .File.Path }}{{ end -}}
+<html lang="{{ site.LanguageCode | default "en" }}" data-theme="dark">
+<head>
+  {{ partial "v2/head.html" . }}
+</head>
+<body class="v2 v2-product">
+  <a class="skip-link" href="#content">Skip to content</a>
+  {{ partial "v2/header.html" . }}
+  <main id="content" data-pagefind-body>
+    {{ partial "v2/product/hero.html" $p }}
+    {{ with $p.onpage }}{{ partial "v2/product/onpage.html" . }}{{ end }}
+
+    <section class="offer-section section--subtle{{ if $p.onpage }} offer-section--after-bar{{ end }}" id="overview" aria-labelledby="overview-title">
+      <div class="container">
+        {{ partial "v2/product/heading.html" (dict "id" "overview-title" "title" $p.overview.title "intro" $p.overview.intro) }}
+        {{- if eq $p.overview.special "ai-map" }}
+          {{ partial "v2/product/ai-map.html" $p.overview.map }}
+        {{- else }}
+          {{ partial "v2/product/cards.html" $p.overview.cards }}
+        {{- end }}
+      </div>
+    </section>
+
+    <section class="offer-section" id="details" aria-labelledby="details-title">
+      <div class="container">
+        {{ partial "v2/product/heading.html" (dict "id" "details-title" "title" $p.details.title "intro" $p.details.intro) }}
+        {{- if eq $p.details.special "ai-fit" }}
+          {{ partial "v2/product/ai-fit.html" $p.details }}
+        {{- else if eq $p.details.special "tiers" }}
+          {{ partial "v2/product/tiers.html" $p.details.tiers }}
+        {{- else }}
+          {{ partial "v2/product/cards.html" $p.details.cards }}
+        {{- end }}
+      </div>
+    </section>
+
+    {{ with $p.case }}{{ partial "v2/product/case.html" . }}{{ end }}
+    {{ partial "v2/product/faq.html" . }}
+    {{ partial "v2/product/contact.html" $p.contact }}
+  </main>
+  {{ partial "v2/footer.html" . }}
+  {{ partial "v2/scripts.html" . }}
+</body>
+</html>

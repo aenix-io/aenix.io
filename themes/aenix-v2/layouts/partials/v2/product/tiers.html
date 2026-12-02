@@ -1,0 +1,30 @@
+{{- /* Support tiers. Desktop: one comparison table. Phones: one card per
+       tier (the designer drew separate cards), built from the same data. */ -}}
+{{- $head := .head -}}{{- $rows := .rows -}}
+<div class="tiers">
+  <table class="tier-table">
+    <thead>
+      <tr>{{ range $i, $h := $head }}<th scope="col">{{ $h }}</th>{{ end }}</tr>
+    </thead>
+    <tbody>
+      {{- range $rows }}
+      <tr>
+        <th scope="row">{{ index . 0 }}</th>
+        {{- range after 1 . }}<td>{{ . }}</td>{{ end }}
+      </tr>
+      {{- end }}
+    </tbody>
+  </table>
+  <ul class="tier-cards" role="list">
+    {{- range $c, $tier := after 1 $head }}
+    <li class="tier-card">
+      <h3 class="tier-card__name">{{ $tier }}</h3>
+      <dl>
+        {{- range $rows }}
+        <div><dt>{{ index . 0 }}</dt><dd>{{ index . (add $c 1) }}</dd></div>
+        {{- end }}
+      </dl>
+    </li>
+    {{- end }}
+  </ul>
+</div>
