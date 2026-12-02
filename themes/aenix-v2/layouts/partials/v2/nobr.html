@@ -1,0 +1,4 @@
+{{- /* Keeps hyphenated words whole at line ends (never "Three-" / "Site"):
+       escapes the text and wraps each hyphenated word in a nowrap span.
+       Usage: {{ partial "v2/nobr.html" .title }} */ -}}
+{{- return (replaceRE `(\S+-\S+)` `<span class="nobr">$1</span>` (htmlEscape (string .)) | safeHTML) -}}

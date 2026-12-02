@@ -1,0 +1,35 @@
+{{- /* Architecture diagram (Figma "editable architecture"): rows of node
+       cards, bands and 1px connector strips, then supporting boxes.
+       Connectors: "join" (cards above → one band below), "split" (one band
+       above → cards below), "vertical" (band → band). They draw in when the
+       diagram scrolls into view (initSequences). */ -}}
+<figure class="cdiag" data-sequence>
+  <figcaption class="cdiag__title">{{ .diagram }}</figcaption>
+  <div class="cdiag__main">
+    {{- range $i, $r := .rows }}{{ with $r }}
+    {{- if eq .type "cards" }}
+    <div class="cdiag__row{{ if .keep }} cdiag__row--keep{{ end }}" style="--cols: {{ len .items }}">
+      {{- range .items }}{{ partial "v2/cases/node.html" (dict "node" .) }}{{ end }}
+    </div>
+    {{- else if eq .type "band" }}
+    {{ partial "v2/cases/node.html" (dict "node" . "band" true) }}
+    {{- else }}
+    <div class="cdiag__link cdiag__link--{{ .type }}{{ if .keep }} cdiag__link--keep{{ end }}" style="--cols: {{ .cols | default 1 }}; --i: {{ $i }}" aria-hidden="true">
+      {{- if ne .type "vertical" }}
+      <span class="cdiag__bus"></span>
+      {{- range seq (.cols | default 1) }}<span class="cdiag__tick" style="--c: {{ . }}"></span>{{ end }}
+      {{- end }}
+      <span class="cdiag__tick cdiag__tick--mid"></span>
+    </div>
+    {{- end }}
+    {{- end }}{{ end }}
+  </div>
+  {{- with .support }}
+  <div class="cdiag__row cdiag__row--support" style="--cols: {{ len . }}">
+    {{- range . }}{{ partial "v2/cases/node.html" (dict "node" .) }}{{ end }}
+  </div>
+  {{- end }}
+  {{- with .support_band }}
+  {{ partial "v2/cases/node.html" (dict "node" . "band" true) }}
+  {{- end }}
+</figure>

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+{{- /* /case-studies/ hub, 2026 theme (Figma "Cases / Dark / 1440" 285:4171).
+       Copy and the shared case cards: data/v2/cases/hub.yaml. The page's
+       markdown body is not rendered. Standalone document. */ -}}
+{{- $h := site.Data.v2.cases.hub -}}
+<html lang="{{ site.LanguageCode | default "en" }}" data-theme="dark">
+<head>
+  {{ partial "v2/head.html" . }}
+</head>
+<body class="v2 v2-cases">
+  <a class="skip-link" href="#content">Skip to content</a>
+  {{ partial "v2/header.html" . }}
+  <main id="content" class="cases-main" data-pagefind-body data-pagefind-meta="title:{{ .Title }}">
+    <section class="cases-hero" aria-labelledby="cases-title">
+      <div class="container cases-hero__inner">
+        <div class="cases-hero__grid">
+          <div class="cases-hero__intro">
+            <p class="cases-label">{{ $h.label }}</p>
+            <h1 class="cases-hero__title" id="cases-title">
+              <span class="cases-line">{{ partial "v2/nobr.html" $h.title }}</span>
+              <span class="cases-line cases-accent">{{ partial "v2/nobr.html" $h.accent }}</span>
+            </h1>
+            <p class="cases-hero__lead">{{ $h.lead }}</p>
+          </div>
+          {{- with $h.featured }}
+          <article class="card cases-featured" data-spotlight>
+            <div class="cases-featured__story">
+              <p class="cases-label">{{ .category }}</p>
+              <h2 class="cases-featured__title"><a class="card__stretch" href="{{ .url }}">{{ partial "v2/nobr.html" .title }}</a></h2>
+              <p class="cases-featured__text">{{ .text }}</p>
+              <span class="cases-featured__more" aria-hidden="true">{{ .link }} {{ partial "v2/icon.html" (dict "name" "arrow-right" "size" 16) }}</span>
+            </div>
+            <div class="cases-proof">
+              <span class="icon-tile icon-tile--lg" aria-hidden="true">{{ partial "v2/icon.html" (dict "name" .icon "size" 23 "stroke" 1.58) }}</span>
+              <span class="cases-proof__value">{{ .metric }}</span>
+              <span class="cases-proof__label">{{ .metric_label }}</span>
+            </div>
+          </article>
+          {{- end }}
+        </div>
+        <nav class="cases-topics" aria-labelledby="topics-label">
+          <p class="cases-topics__label" id="topics-label">{{ $h.topics_label }}</p>
+          <ul class="cases-topics__list" role="list">
+            {{- range $h.sections }}
+            <li><a class="cases-chip" href="#{{ .id }}">{{ .chip }}</a></li>
+            {{- end }}
+          </ul>
+        </nav>
+      </div>
+    </section>
+
+    {{- range $h.sections }}
+    <section class="case-section cases-topic" id="{{ .id }}" aria-labelledby="{{ .id }}-title">
+      <div class="container">
+        <div class="case-head">
+          <h2 class="case-head__title" id="{{ .id }}-title">{{ partial "v2/nobr.html" .title }}</h2>
+          <p class="case-head__intro">{{ .text }}</p>
+        </div>
+        <div class="case-grid" data-reveal>
+          {{- range .cards }}{{ partial "v2/cases/card.html" (dict "card" (index $h.cards .)) }}{{ end }}
+        </div>
+      </div>
+    </section>
+    {{- end }}
+
+    {{ partial "v2/cases/cta.html" $h.cta }}
+  </main>
+  {{ partial "v2/footer.html" . }}
+  {{ partial "v2/scripts.html" . }}
+</body>
+</html>

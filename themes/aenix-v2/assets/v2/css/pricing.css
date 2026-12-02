@@ -199,6 +199,8 @@
 }
 .nav__item--company { position: static; }
 .company-links { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; margin: 0; padding: 0; list-style: none; }
+.nav-panel--resources { width: min(1010px, 100%); }
+.nav-panel--resources .company-link__label { white-space: nowrap; }
 .company-link {
   display: flex;
   align-items: center;

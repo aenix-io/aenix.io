@@ -8,8 +8,8 @@ main:
     url: /case-studies/
   - label: Pricing
     url: /pricing/
-  - label: Blog
-    url: /blog/
+  - label: Resources
+    menu: resources
   - label: Company
     menu: company
   - label: Contact
@@ -55,6 +55,17 @@ solutions:
     cta:
       label: Request a quote
       url: /contact/
+
+# Figma "Navigation · Resources · Cases" (323:28984): Blog moved in here.
+resources:
+  links:
+    - { label: Blog, url: /blog/, text: "Technical articles, guides and talks." }
+    - { label: Cozystack documentation, url: "https://cozystack.io/docs/", text: "Install, operate and extend Cozystack.", external: true }
+    - { label: Events, url: /conferences/, text: "Find workshops, webinars and conferences." }   # no /events/ page yet
+    - { label: Kubernetes Deep Dive, url: /kubernetes-deep-dive/, text: Training for platform and infrastructure teams. }
+    - { label: Certification, url: /certification/, text: Find training and certification information. }
+    - { label: Open-source contributions, url: /oss-contribution/, text: See how we contribute to the projects we build on. }
+    - { label: Guides and checklists, url: /resources/, text: Practical checklists for planning your cloud. }
 
 company:
   links:

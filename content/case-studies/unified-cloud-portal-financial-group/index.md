@@ -5,6 +5,8 @@ hero_subtitle: "One catalogue over three infrastructures, four months to product
 date: 2026-08-21
 lastmod: 2026-08-21
 page_type: "case-study"
+layout: "v2-case"
+v2_data: "portal"
 language: "en"
 hreflang_de: "/de/case-studies/unified-cloud-portal-financial-group/"
 images: ["img/og/og-case-unified-cloud-portal-financial-group.jpg"]

@@ -6,6 +6,8 @@ hero_subtitle: "Off hyperscaler onto bare metal, GPU cost cut ~5x"
 date: 2026-06-15
 lastmod: 2026-06-15
 page_type: "case-study"
+layout: "v2-case"
+v2_data: "hybrid"
 language: "en"
 hreflang_de: "/de/case-studies/multicloud-academic-gpu/"
 images: ["img/og/og-case-multicloud-academic-gpu.jpg"]

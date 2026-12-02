@@ -14,20 +14,22 @@
           </button>
           {{ partial "v2/menu-solutions.html" $nav.solutions }}
         </li>
-        {{- else if eq .menu "company" }}
+        {{- else if in (slice "company" "resources") .menu }}
+        {{- $menu := index $nav .menu }}
+        {{- $id := printf "menu-%s" .menu }}
         <li class="nav__item nav__item--company" data-menu-item>
-          <button class="nav__link" type="button" data-menu-trigger aria-expanded="false" aria-controls="menu-company">
+          <button class="nav__link" type="button" data-menu-trigger aria-expanded="false" aria-controls="{{ $id }}">
             {{ .label }}{{ partial "v2/icon.html" (dict "name" "chevron-down" "size" 16) }}
           </button>
-          <div class="nav-panel nav-panel--company" id="menu-company" data-open="false">
+          <div class="nav-panel nav-panel--company nav-panel--{{ .menu }}" id="{{ $id }}" data-open="false">
             <div class="nav-panel__head">
               <p class="nav-panel__heading">{{ .label }}</p>
               <button class="icon-btn nav-panel__close" type="button" data-menu-close aria-label="Close {{ .label }} menu">{{ partial "v2/icon.html" (dict "name" "x" "size" 18) }}</button>
             </div>
             <ul class="company-links" role="list">
-              {{- range $nav.company.links }}
+              {{- range $menu.links }}
               <li>
-                <a class="company-link" href="{{ .url }}">
+                <a class="company-link" href="{{ .url }}"{{ if .external }} rel="noopener"{{ end }}>
                   <span class="company-link__text"><span class="company-link__label">{{ .label }}</span><span class="company-link__desc">{{ .text }}</span></span>
                   {{ partial "v2/icon.html" (dict "name" "arrow-right" "size" 20) }}
                 </a>
@@ -98,6 +100,15 @@
         {{- range $nav.company.links }}
         <a class="mobile-menu__link" href="{{ .url }}">{{ .label }}{{ partial "v2/icon.html" (dict "name" "chevron-right") }}</a>
         {{- end }}
+      </div>
+      {{- $i = add $i 1 }}
+      <div class="mobile-menu__group" style="--i: {{ $i }}">
+        <span class="mobile-menu__label t-label">Resources</span>
+        <div class="mobile-menu__sub">
+          {{- range $nav.resources.links }}
+          <a href="{{ .url }}"{{ if .external }} rel="noopener"{{ end }}>{{ .label }}</a>
+          {{- end }}
+        </div>
       </div>
     </nav>
     <div class="mobile-menu__foot">

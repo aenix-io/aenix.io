@@ -1,0 +1,55 @@
+# /case-studies/sovereign-public-cloud/ — Figma 285:4913
+industry: Public cloud · Switzerland
+title: Swiss Sovereign Cloud
+accent: with Three-Site Replication
+lead: A Swiss provider moved off its hypervisor stack and launched a commercial public cloud on its own hardware, with data replicated synchronously across three sites.
+outcome: { value: "0", label: Data lost, scope: During the storage incident }
+stats: [ { value: "3", label: Swiss data centres }, { value: "10+", label: Production tenants } ]
+challenge:
+  title: Build a commercial cloud in Switzerland.
+  paragraphs:
+    - "The provider’s previous hypervisor stack made licensing and feature development harder. The team wanted a cloud it could operate and sell under its own brand."
+    - Customers in finance and the public sector needed in-country data, encryption and a contractual SLA. The operator also wanted an on-premises option for larger organisations.
+  panel: What the provider needed
+  needs:
+    - { title: Owned infrastructure, text: Keep workloads and data in Switzerland. }
+    - { title: Self-service catalogue, text: "Offer VMs, Kubernetes, databases, S3 and GPUs." }
+    - { title: Tenant separation, text: Let the operator manage customer and sub-tenant access. }
+architecture:
+  title: One cloud across three data centres.
+  text: The compute cluster spans three Swiss sites. Replicated volumes keep one copy per site, and the control plane has an etcd member at each site.
+  diagram: Switzerland · Cozystack public cloud
+  rows:
+    # keep: the three sites stay side by side on phones, with the short copy (Figma 285:5355).
+    - type: cards
+      keep: true
+      items:
+        - { icon: server, title: Data centre 1, text: "Compute nodes · DRBD replica · etcd member", short: { title: Site 1, text: Compute nodes } }
+        - { icon: server, title: Data centre 2, text: "Compute nodes · DRBD replica · etcd member", short: { title: Site 2, text: Compute nodes } }
+        - { icon: server, title: Data centre 3, text: "Compute nodes · DRBD replica · etcd member", short: { title: Site 3, text: Compute nodes } }
+    - { type: join, cols: 3, keep: true }
+    - { type: band, tone: page, center: true, title: Synchronous volume replication, text: "LINSTOR / DRBD · one replica and one etcd member per site" }
+  support: [ { title: Separate object-storage cluster, text: SeaweedFS S3 with versioning and immutable backup copies. }, { title: Encryption, text: Volume encryption at rest and encrypted traffic between sites. } ]
+  note: "The platform runs virtual machines on KubeVirt and tenant Kubernetes control planes on Kamaji. Kube-OVN, Cilium and MetalLB handle networking. Separate object storage serves S3 workloads and backup copies."
+incident:
+  title: What happened during a major upgrade
+  stages:
+    - { title: During the upgrade, text: Storage and networking faults cascaded across the cloud. }
+    - { title: During recovery, text: The team worked for about 20 hours to restore service. The incident ended with no data loss. }
+    - { title: After recovery, text: "Fixes went upstream to LINSTOR and the storage drivers. The team added staging rehearsals, runbooks and more recovery drills." }
+  outcome: { icon: shield-check, value: "0", label: Data lost in this incident, text: The incident prompted the provider to rehearse upgrades in staging and test recovery against real failures. }
+results:
+  title: What changed for the operator
+  items:
+    - { icon: cloud, title: A public cloud in production, text: "The provider sells VMs, Kubernetes and GPUs and brings customers on under its own brand." }
+    - { icon: receipt-text, title: Metering and backups in use, text: "Billing tracks dedicated resources. Velero, immutable backup copies and volume encryption are in operation." }
+    - { icon: layers, title: Ongoing open-source work, text: "The provider’s engineers became Cozystack maintainers and continue to develop the platform with Ænix." }
+  roadmap: { title: Roadmap at publication, text: "The provider planned customer-managed keys and bucket encryption, more tenant controls and GPU inference as a service." }
+  disclosure: This case is published anonymously. For an active project, ask about a reference call under NDA.
+related:
+  text: Explore another public cloud deployment or see how a team used Cozystack to pool GPU resources.
+  cards: [portal, hybrid]
+cta:
+  title: Planning a public cloud?
+  text: Talk through your deployment, from the first service to availability and support across sites.
+  secondary: { label: Explore Public Cloud, url: /products/public-cloud-platform/ }

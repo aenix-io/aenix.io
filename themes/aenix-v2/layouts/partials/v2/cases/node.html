@@ -1,0 +1,17 @@
+{{- /* One box of an architecture diagram: a node card (optional icon) or a
+       full-width band (tone "page" = the darker layer, "card" = top layer).
+       Optional `short` copy replaces title/text on phones. */ -}}
+{{- $n := .node -}}
+{{- $band := .band -}}
+<div class="cdiag__node{{ if $band }} cdiag__node--band cdiag__node--{{ $n.tone | default "page" }}{{ end }}{{ if $n.center }} cdiag__node--center{{ end }}">
+  {{- with $n.icon }}
+  <span class="icon-tile icon-tile--lg cdiag__icon" aria-hidden="true">{{ partial "v2/icon.html" (dict "name" . "size" 23 "stroke" 1.58) }}</span>
+  {{- end }}
+  {{- if $n.short }}
+  <p class="cdiag__name"><span class="cdiag__full">{{ partial "v2/nobr.html" $n.title }}</span><span class="cdiag__short">{{ $n.short.title }}</span></p>
+  <p class="cdiag__text"><span class="cdiag__full">{{ $n.text }}</span><span class="cdiag__short">{{ $n.short.text }}</span></p>
+  {{- else }}
+  <p class="cdiag__name">{{ partial "v2/nobr.html" $n.title }}</p>
+  <p class="cdiag__text">{{ $n.text }}</p>
+  {{- end }}
+</div>

@@ -4,6 +4,7 @@ seo_title: "Case studies: Cozystack platforms in production"
 description: "Nine anonymised Ænix deployments with numbers: GPU inference, Proxmox consolidation, a sovereign public cloud, a bank private cloud and an AI platform."
 hero_subtitle: "Anonymised deployments across hosting, regulated finance, telecom, AI and academia"
 hide_child_cards: true
+layout: "v2-case-hub"
 language: "en"
 hreflang_de: /de/case-studies/
 aliases:

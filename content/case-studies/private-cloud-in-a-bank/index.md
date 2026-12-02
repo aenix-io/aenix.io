@@ -5,6 +5,8 @@ hero_subtitle: "Self-service environments for internal teams, three months to pr
 date: 2026-08-21
 lastmod: 2026-08-21
 page_type: "case-study"
+layout: "v2-case"
+v2_data: "bank"
 language: "en"
 hreflang_de: "/de/case-studies/private-cloud-in-a-bank/"
 images: ["img/og/og-case-private-cloud-in-a-bank.jpg"]

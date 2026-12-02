@@ -10,6 +10,9 @@
    panels): several components toggle it from JS. */
 [hidden] { display: none !important; }
 
+/* Hyphenated words never break at a line end (partial "v2/nobr.html"). */
+.nobr { white-space: nowrap; }
+
 html {
   -webkit-text-size-adjust: 100%;
   text-size-adjust: 100%;
