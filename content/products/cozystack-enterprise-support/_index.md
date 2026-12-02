@@ -1,7 +1,10 @@
 ---
-layout: "v2-product"
-v2_data: "enterprise-support"   # copy for the 2026 design: data/v2/products/enterprise-support.yaml
-faq_skip: [1]   # hidden in the 2026 design: answer quotes prices
+# Merged into /pricing/ in the 2026 design (Figma "04 · Pricing · Enterprise
+# Support"). Not rendered; /pricing/ owns this URL as an alias. The text stays
+# here until the copy review.
+build:
+  render: never
+  list: never
 title: "Enterprise support for Cozystack from its maintainers"
 description: "Enterprise support for self-run Cozystack from $1,250 per 10 nodes per month: incident response SLAs, upgrades, security fixes and architecture help."
 hero_subtitle: "SLA-backed support for the Cozystack you already run, from the engineers who maintain it"
@@ -47,8 +50,6 @@ faq:
     a: "Community support is GitHub issues, the #cozystack channel on Kubernetes Slack and the Telegram group: best-effort answers from maintainers and other operators, and often good ones. What it cannot give you is a response time you can put in a risk register, engineers who know your topology, or an upgrade you can schedule."
   - q: "Does support include compliance work?"
     a: "Compliance audit support is included from the Plus tier. Formal certification of your organization is not something a support contract delivers; ISO 27001 or DORA programme work is scoped as a separate service."
-aliases:
-  - /enterprise-support/
 ---
 
 **Already running Cozystack? Ænix enterprise support puts the engineers who maintain it on call for your clusters, priced from the published list: from $1,250 per 10 physical nodes per month.**

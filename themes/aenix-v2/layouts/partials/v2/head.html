@@ -31,6 +31,7 @@
   (resources.Get "v2/css/footer.css")
   (resources.Get "v2/css/home.css")
   (resources.Get "v2/css/product.css")
+  (resources.Get "v2/css/pricing.css")
   (resources.Get "v2/css/consent.css")
   | resources.Concat "v2/css/site.css" | minify | fingerprint }}
 <link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">

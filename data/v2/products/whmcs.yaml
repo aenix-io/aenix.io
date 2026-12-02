@@ -24,7 +24,7 @@ details:
   cards:
     - { label: Foundation, title: Cozystack, text: Run the cloud services behind your WHMCS storefront. }
     - { label: Integration, title: Ænix WHMCS module, text: "Connect orders, resource provisioning and usage-based billing." }
-    - { label: Support, title: Ænix Enterprise, text: Get enterprise modules and engineering support for your deployment., link: { label: Explore Enterprise Support, url: /products/cozystack-enterprise-support/ } }
+    - { label: Support, title: Ænix Enterprise, text: Get enterprise modules and engineering support for your deployment., link: { label: Explore Enterprise Support, url: /pricing/ } }
 contact:
   title: Planning a new storefront?
   text: Public Cloud Platform includes the Ænix customer portal and billing.

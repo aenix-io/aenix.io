@@ -49,7 +49,7 @@ solutions:
       - label: Cozystack
         url: /products/cozystack/
       - label: Enterprise Support
-        url: /products/cozystack-enterprise-support/
+        url: /pricing/
   foot:
     text: Not sure which fits? Tell us what you run today.
     cta:
@@ -60,12 +60,10 @@ company:
   links:
     - label: About Ænix
       url: /about/
-      text: The team that created and maintains Cozystack.
-      icon: building
+      text: Meet the company behind Cozystack.
     - label: Partners
       url: /partners/
-      text: Resell, integrate or deliver Cozystack projects.
-      icon: network
+      text: Find out how to work with Ænix.
 
 footer:
   tagline: Turnkey cloud infrastructure built on Cozystack.
@@ -80,7 +78,7 @@ footer:
       links:
         - { label: VMware migration, url: /migration/vmware/ }
         - { label: Readiness assessment, url: /services/platform-readiness-assessment/ }
-        - { label: Enterprise support, url: /products/cozystack-enterprise-support/ }
+        - { label: Enterprise support, url: /pricing/ }
     - title: Resources
       links:
         - { label: Case Studies, url: /case-studies/ }

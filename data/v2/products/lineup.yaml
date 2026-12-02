@@ -29,4 +29,4 @@ ai:
   url: /products/ai-platform/
   components: { title: Platform components, includes: [Ænix Platform, Enterprise support from Ænix, Cozystack] }
   workloads: { title: Workload types, items: [Inference as a Service, AI workloads, Agent sandboxes, Serverless jobs] }
-support_url: /products/cozystack-enterprise-support/
+support_url: /pricing/

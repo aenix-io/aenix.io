@@ -27,7 +27,7 @@ details:
   cards:
     - { label: Foundation, title: Cozystack, text: "Run VMs, managed Kubernetes, databases and storage on your own hardware." }
     - { label: Commercial panel, title: Ænix Platform, text: "Give customers a branded storefront, self-service portal and billing." }
-    - { label: Vendor support, title: Ænix engineering, text: "Get help with rollout and operations from the team that builds the platform.", link: { label: Explore Enterprise Support, url: /products/cozystack-enterprise-support/ } }
+    - { label: Vendor support, title: Ænix engineering, text: "Get help with rollout and operations from the team that builds the platform.", link: { label: Explore Enterprise Support, url: /pricing/ } }
 case:
   category: Case study · Swiss cloud provider
   title: Swiss Sovereign Cloud with Three-Site Replication

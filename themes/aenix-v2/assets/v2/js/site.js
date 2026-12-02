@@ -76,6 +76,7 @@ function initHeader() {
     trigger.setAttribute("aria-expanded", "false");
     if (panel) panel.dataset.open = "false";
     header.classList.remove("has-open-menu");
+    doc.classList.remove("has-menu-open");
     if (focusBack) trigger.focus();
   }
   function closeAll(except) {
@@ -87,6 +88,7 @@ function initHeader() {
     trigger.setAttribute("aria-expanded", "true");
     if (panel) panel.dataset.open = "true";
     header.classList.add("has-open-menu");
+    doc.classList.add("has-menu-open");
   }
 
   triggers.forEach((trigger) => {
@@ -122,7 +124,15 @@ function initHeader() {
     }
   });
   document.addEventListener("click", (e) => {
+    // Anywhere outside the header, including the page scrim (body::after).
     if (!header.contains(e.target)) closeAll();
+  });
+  header.querySelectorAll("[data-menu-close]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const panel = btn.closest(".nav-panel");
+      const trigger = panel && header.querySelector(`[aria-controls="${panel.id}"]`);
+      if (trigger) close(trigger, true);
+    });
   });
 
   /* Mobile sheet uses <dialog> for focus trapping and Escape for free. */

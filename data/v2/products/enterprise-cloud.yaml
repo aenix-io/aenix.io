@@ -39,4 +39,4 @@ case:
 contact:
   title: Already running Cozystack?
   text: Explore contracted support and Ænix Enterprise extensions for the infrastructure your team already operates.
-  button: { label: Explore Enterprise Support, url: /products/cozystack-enterprise-support/ }
+  button: { label: Explore Enterprise Support, url: /pricing/ }

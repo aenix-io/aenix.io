@@ -15,17 +15,21 @@
           {{ partial "v2/menu-solutions.html" $nav.solutions }}
         </li>
         {{- else if eq .menu "company" }}
-        <li class="nav__item" data-menu-item>
+        <li class="nav__item nav__item--company" data-menu-item>
           <button class="nav__link" type="button" data-menu-trigger aria-expanded="false" aria-controls="menu-company">
             {{ .label }}{{ partial "v2/icon.html" (dict "name" "chevron-down" "size" 16) }}
           </button>
-          <div class="nav-panel" id="menu-company" data-open="false">
-            <ul class="nav-panel__grid" role="list">
+          <div class="nav-panel nav-panel--company" id="menu-company" data-open="false">
+            <div class="nav-panel__head">
+              <p class="nav-panel__heading">{{ .label }}</p>
+              <button class="icon-btn nav-panel__close" type="button" data-menu-close aria-label="Close {{ .label }} menu">{{ partial "v2/icon.html" (dict "name" "x" "size" 18) }}</button>
+            </div>
+            <ul class="company-links" role="list">
               {{- range $nav.company.links }}
               <li>
-                <a class="nav-panel__link" href="{{ .url }}">
-                  <span class="icon-tile">{{ partial "v2/icon.html" (dict "name" .icon "size" 18) }}</span>
-                  <span><span class="nav-panel__title">{{ .label }}</span><span class="nav-panel__desc">{{ .text }}</span></span>
+                <a class="company-link" href="{{ .url }}">
+                  <span class="company-link__text"><span class="company-link__label">{{ .label }}</span><span class="company-link__desc">{{ .text }}</span></span>
+                  {{ partial "v2/icon.html" (dict "name" "arrow-right" "size" 20) }}
                 </a>
               </li>
               {{- end }}
