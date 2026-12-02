@@ -92,3 +92,14 @@ footer:
         - { label: Contact, url: /contact/ }
   legal:
     - { label: Privacy policy, url: /privacy-policy/ }
+
+# Header search dialog (Figma "Search · Pricing" 294:5109 / 294:5207).
+search:
+  title: Search Ænix
+  placeholder: Search products, docs, or guides
+  popular_label: Popular searches
+  popular: [VMware migration]
+  links:
+    - { label: Public Cloud Platform, url: /products/public-cloud-platform/ }
+    - { label: Cozystack documentation, url: "https://cozystack.io/docs/", external: true }
+  empty: No results for

@@ -46,6 +46,9 @@
     </nav>
 
     <div class="site-header__actions">
+      <button class="icon-btn site-header__search" type="button" data-search-open aria-haspopup="dialog" aria-controls="site-search" aria-label="Search (⌘K)">
+        {{ partial "v2/icon.html" (dict "name" "search" "size" 18) }}
+      </button>
       <a class="btn btn--primary btn--sm site-header__demo" href="{{ $nav.demo.url }}">{{ $nav.demo.label }}</a>
       <button class="icon-btn icon-btn--round theme-toggle" type="button" data-theme-toggle aria-pressed="false" aria-label="Switch to light theme">
         {{ partial "v2/icon.html" (dict "name" "sun" "size" 18 "class" "icon--sun") }}
@@ -57,6 +60,8 @@
     </div>
   </div>
 </header>
+
+{{ partial "v2/search.html" . }}
 
 <dialog class="mobile-menu" id="mobile-menu" data-mobile-menu aria-label="Menu">
   <div class="mobile-menu__inner">

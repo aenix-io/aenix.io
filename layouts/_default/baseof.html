@@ -76,7 +76,11 @@
 
   {{ partial "header.html" . }}
 
-  <main id="content">
+  {{/* Site search (Pagefind) indexes <main> only, so header, footer and the
+       cookie banner stay out of results. Noindex pages and tag pages are left
+       out of the index entirely. */}}
+  {{- $searchable := and (not (partial "seo/noindex.html" .).noindex) (not (in (slice "taxonomy" "term") .Kind)) -}}
+  <main id="content"{{ if $searchable }} data-pagefind-body{{ end }}>
     {{ block "main" . }}{{ end }}
   </main>
 

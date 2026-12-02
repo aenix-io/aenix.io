@@ -339,6 +339,157 @@ function initBooking() {
   });
 }
 
+/* ---------------------------------------------------------------------
+   Search (Pagefind). The index is fetched only when the dialog opens.
+   ⌘K / Ctrl+K or "/" opens it; arrows move through results, Enter opens.
+   ------------------------------------------------------------------ */
+function initSearch() {
+  const dialog = document.querySelector("[data-search]");
+  if (!dialog || typeof dialog.showModal !== "function") return;
+  const input = dialog.querySelector("[data-search-input]");
+  const idle = dialog.querySelector("[data-search-idle]");
+  const results = dialog.querySelector("[data-search-results]");
+  const list = dialog.querySelector("[data-search-list]");
+  const count = dialog.querySelector("[data-search-count]");
+  const empty = dialog.querySelector("[data-search-empty]");
+  const term = dialog.querySelector("[data-search-term]");
+  const hint = dialog.querySelector("[data-search-hint]");
+  const isMac = /Mac|iPhone|iPad/.test(navigator.platform || navigator.userAgent);
+  if (hint && !isMac) hint.textContent = "Ctrl K";
+  let menuPages = [];
+  try { menuPages = JSON.parse(dialog.querySelector("[data-search-pages]").textContent); } catch (e) { /* none */ }
+
+  let pagefind = null;
+  let failed = false;
+  let opener = null;
+  let active = -1;
+  let seq = 0;
+
+  async function loadIndex() {
+    if (pagefind || failed) return pagefind;
+    try {
+      const url = "/pagefind/pagefind.js";
+      pagefind = await import(url);
+      await pagefind.options({ excerptLength: 0 });
+      pagefind.init();
+    } catch (e) {
+      failed = true;
+    }
+    return pagefind;
+  }
+
+  function open(from) {
+    opener = from || document.activeElement;
+    dialog.showModal();
+    doc.classList.add("has-modal");
+    input.focus();
+    input.select();
+    loadIndex();
+  }
+  function shut() {
+    if (!dialog.open) return;
+    dialog.dataset.closing = "true";
+    const done = () => { dialog.removeAttribute("data-closing"); dialog.close(); };
+    if (reduceMotion.matches) done(); else setTimeout(done, 160);
+  }
+  dialog.addEventListener("close", () => {
+    doc.classList.remove("has-modal");
+    if (opener && opener.focus) opener.focus();
+  });
+  dialog.addEventListener("cancel", (e) => { e.preventDefault(); shut(); });
+  dialog.addEventListener("click", (e) => { if (e.target === dialog) shut(); });
+  dialog.querySelectorAll("[data-search-close]").forEach((b) => b.addEventListener("click", shut));
+  document.querySelectorAll("[data-search-open]").forEach((b) => b.addEventListener("click", () => open(b)));
+  document.addEventListener("keydown", (e) => {
+    const typing = /^(INPUT|TEXTAREA|SELECT)$/.test(document.activeElement.tagName) || document.activeElement.isContentEditable;
+    if ((e.key === "k" || e.key === "K") && (e.metaKey || e.ctrlKey)) { e.preventDefault(); dialog.open ? shut() : open(); }
+    else if (e.key === "/" && !typing && !dialog.open) { e.preventDefault(); open(); }
+  });
+
+  function rows() { return Array.from(list.querySelectorAll(".search__row")); }
+  function setActive(i) {
+    const r = rows();
+    if (!r.length) { active = -1; return; }
+    active = (i + r.length) % r.length;
+    r.forEach((el, j) => el.setAttribute("aria-selected", String(j === active)));
+    r[active].scrollIntoView({ block: "nearest" });
+    input.setAttribute("aria-activedescendant", r[active].id);
+  }
+
+  function render(items, q) {
+    list.innerHTML = "";
+    items.forEach((it, i) => {
+      const li = document.createElement("li");
+      li.setAttribute("role", "presentation");
+      const a = document.createElement("a");
+      a.className = "search__row";
+      a.id = `search-row-${i}`;
+      a.href = it.url;
+      a.setAttribute("role", "option");
+      a.setAttribute("aria-selected", "false");
+      a.style.setProperty("--i", i);
+      const span = document.createElement("span");
+      span.textContent = it.title;
+      a.appendChild(span);
+      a.insertAdjacentHTML("beforeend", '<svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>');
+      li.appendChild(a);
+      list.appendChild(li);
+    });
+    const n = items.length;
+    count.textContent = n === 1 ? "1 result" : `${n} results`;
+    count.hidden = n === 0;
+    empty.hidden = n !== 0;
+    term.textContent = q;
+    active = -1;
+    input.removeAttribute("aria-activedescendant");
+  }
+
+  async function run(q) {
+    const mine = ++seq;
+    const query = q.trim();
+    if (hint) hint.textContent = query ? "↵" : (isMac ? "⌘ K" : "Ctrl K");
+    if (!query) { idle.hidden = false; results.hidden = true; return; }
+    idle.hidden = true;
+    results.hidden = false;
+    const ql = query.toLowerCase();
+    const seen = new Set();
+    const found = [];
+    menuPages.forEach((p) => {
+      if (p.t.toLowerCase().includes(ql) && !seen.has(p.u)) { seen.add(p.u); found.push({ title: p.t, url: p.u }); }
+    });
+    const pf = await loadIndex();
+    if (pf) {
+      const search = await pf.debouncedSearch(query, {}, 140);
+      if (search === null || mine !== seq) return;
+      const data = await Promise.all(search.results.slice(0, 10).map((r) => r.data()));
+      if (mine !== seq) return;
+      data.forEach((d) => {
+        const url = d.url.replace(/index\.html$/, "");
+        if (seen.has(url)) return;
+        seen.add(url);
+        found.push({ title: (d.meta && d.meta.title) || url, url });
+      });
+    }
+    render(found.slice(0, 8), query);
+  }
+
+  input.addEventListener("input", () => run(input.value));
+  input.addEventListener("keydown", (e) => {
+    // A search input spends Escape on clearing itself; here it closes.
+    if (e.key === "Escape") { e.preventDefault(); e.stopPropagation(); shut(); return; }
+    if (e.key === "ArrowDown") { e.preventDefault(); setActive(active + 1); }
+    else if (e.key === "ArrowUp") { e.preventDefault(); setActive(active - 1); }
+    else if (e.key === "Enter") {
+      const r = rows();
+      const target = r[active >= 0 ? active : 0];
+      if (target && !results.hidden) { e.preventDefault(); window.location.href = target.href; }
+    }
+  });
+  dialog.querySelectorAll("[data-search-chip]").forEach((chip) => {
+    chip.addEventListener("click", () => { input.value = chip.textContent.trim(); run(input.value); input.focus(); });
+  });
+}
+
 function init() {
   initTheme();
   initHeader();
@@ -347,6 +498,7 @@ function init() {
   initSpotlight();
   initSequences();
   initBooking();
+  initSearch();
 }
 
 if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init);
