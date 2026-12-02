@@ -53,7 +53,7 @@ solutions:
   foot:
     text: Not sure which fits? Tell us what you run today.
     cta:
-      label: Book a call
+      label: Request a quote
       url: /contact/
 
 company:

@@ -2,7 +2,7 @@
   <div class="container roadmap__grid">
     <div class="roadmap__copy">
       <div>
-        <span class="t-label section-head__kicker">{{ .kicker }}</span>
+        {{- with .kicker }}<span class="t-label section-head__kicker">{{ . }}</span>{{ end }}
         <h2 class="t-section" id="roadmap-title">{{ .title }}</h2>
       </div>
       <p class="t-lead">{{ .lead }}</p>
