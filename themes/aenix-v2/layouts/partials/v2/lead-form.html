@@ -1,0 +1,63 @@
+{{- /* The site's own lead form (replaces the Pipedrive embed once the
+       Cloudflare Worker in workers/contact/ is live). Same fields and options
+       as the Pipedrive "discovery" form. Posts JSON to .endpoint. */ -}}
+{{- $f := .fields -}}{{- $e := .errors -}}
+<form class="lead-form" data-lead-form data-endpoint="{{ .endpoint }}"{{ with .turnstile_sitekey }} data-turnstile="{{ . }}"{{ end }} novalidate
+      data-msg-required="{{ $e.required }}" data-msg-email="{{ $e.email }}" data-msg-interests="{{ $e.interests }}" data-msg-size="{{ $e.size }}" data-msg-consent="{{ $e.consent }}" data-msg-send="{{ $e.send }}" data-msg-sending="{{ .sending }}">
+  <div class="lead-form__grid">
+    {{- range slice (slice "name" "text" "name") (slice "email" "email" "email") (slice "company" "text" "organization") (slice "title" "text" "organization-title") }}
+    {{- $key := index . 0 }}{{ $fld := index $f $key }}
+    <div class="lead-field" data-field="{{ $key }}">
+      <label class="lead-field__label" for="lf-{{ $key }}">{{ $fld.label }} <span aria-hidden="true">*</span></label>
+      <input class="lead-field__control" id="lf-{{ $key }}" name="{{ $key }}" type="{{ index . 1 }}" autocomplete="{{ index . 2 }}" placeholder="{{ $fld.placeholder }}" required aria-describedby="lf-{{ $key }}-err" maxlength="200"{{ if eq $key "email" }} inputmode="email" spellcheck="false"{{ end }}>
+      <p class="lead-field__error" id="lf-{{ $key }}-err" aria-live="polite"></p>
+    </div>
+    {{- end }}
+  </div>
+
+  <fieldset class="lead-field lead-field--group" data-field="interests" aria-describedby="lf-interests-err">
+    <legend class="lead-field__label">{{ $f.interests.label }} <span aria-hidden="true">*</span> <span class="lead-field__hint">{{ $f.interests.hint }}</span></legend>
+    <div class="lead-chips">
+      {{- range $i, $o := $f.interests.options }}
+      <label class="lead-chip"><input type="checkbox" name="interests" value="{{ $o }}"><span>{{ $o }}</span></label>
+      {{- end }}
+    </div>
+    <p class="lead-field__error" id="lf-interests-err" aria-live="polite"></p>
+  </fieldset>
+
+  <fieldset class="lead-field lead-field--group" data-field="size" aria-describedby="lf-size-err">
+    <legend class="lead-field__label">{{ $f.size.label }} <span aria-hidden="true">*</span></legend>
+    <div class="lead-chips">
+      {{- range $f.size.options }}
+      <label class="lead-chip lead-chip--radio"><input type="radio" name="size" value="{{ . }}"><span>{{ . }}</span></label>
+      {{- end }}
+    </div>
+    <p class="lead-field__error" id="lf-size-err" aria-live="polite"></p>
+  </fieldset>
+
+  <div class="lead-field" data-field="context">
+    <label class="lead-field__label" for="lf-context">{{ $f.context.label }}</label>
+    <textarea class="lead-field__control lead-field__control--area" id="lf-context" name="context" rows="3" maxlength="3000" placeholder="{{ $f.context.placeholder }}"></textarea>
+  </div>
+
+  <div class="lead-field" data-field="consent">
+    <label class="lead-check"><input type="checkbox" name="consent" value="yes" aria-describedby="lf-consent-err"><span>{{ $f.consent }} <span aria-hidden="true">*</span></span></label>
+    <p class="lead-field__error" id="lf-consent-err" aria-live="polite"></p>
+  </div>
+
+  {{- /* Honeypot: real people never see or fill it. */}}
+  <div class="lead-form__trap" aria-hidden="true"><label>Website <input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+  {{- with .turnstile_sitekey }}<div class="lead-form__turnstile" data-turnstile-slot></div>{{ end }}
+
+  <div class="lead-form__send">
+    <button class="btn btn--primary lead-form__submit" type="submit"><span class="lead-form__spinner" aria-hidden="true"></span><span data-submit-label>{{ .submit }}</span></button>
+    <a class="lead-form__privacy" href="/privacy-policy/">Privacy policy</a>
+  </div>
+  <p class="lead-form__status" role="alert" data-lead-status></p>
+</form>
+<div class="lead-done" data-lead-done hidden tabindex="-1">
+  <span class="lead-done__icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>
+  <h4 class="lead-done__title">{{ .done.title }}</h4>
+  <p>{{ .done.text }} <a href="{{ .done.link.url }}">{{ .done.link.label }}</a>.</p>
+  <p class="lead-done__preview" data-lead-preview-note hidden>{{ .done.preview }}</p>
+</div>

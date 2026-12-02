@@ -48,12 +48,19 @@
           </article>
           {{- end }}
           {{- with $d.form }}
-          <article class="card contact-card contact-form" id="contact-form" aria-labelledby="form-title">
+          {{- $native := ne .endpoint "" }}
+          <article class="card contact-card contact-form{{ if $native }} contact-form--native{{ end }}" id="contact-form" aria-labelledby="form-title" data-contact-form>
             <div class="contact-card__head">
               <span class="icon-tile icon-tile--40">{{ partial "v2/icon.html" (dict "name" "mail" "size" 20) }}</span>
               <div><h3 class="contact-card__title" id="form-title">{{ .title }}</h3><p>{{ .text }}</p></div>
             </div>
-            <div class="contact-form__embed">{{ "{{< pipedrive-form type=\"discovery\" >}}" | $.RenderString }}</div>
+            {{- if not $native }}
+            {{- /* Until the Worker is live, Pipedrive keeps taking leads. */}}
+            <div class="contact-form__embed" data-form-embed>{{ "{{< pipedrive-form type=\"discovery\" >}}" | $.RenderString }}</div>
+            {{- end }}
+            <div class="contact-form__native" data-form-native{{ if not $native }} hidden{{ end }}>
+              {{ partial "v2/lead-form.html" . }}
+            </div>
           </article>
           {{- end }}
         </div>

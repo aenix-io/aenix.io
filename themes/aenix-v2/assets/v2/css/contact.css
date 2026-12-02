@@ -173,11 +173,138 @@
 /* Pipedrive's form is styled in Pipedrive for a dark page (light labels on a
    transparent background). The iframe must share the light colour scheme of
    its own document, or the browser paints an opaque white canvas under it and
-   the labels vanish. In the light site theme the form keeps a dark inset so
-   its colours stay readable; contrast itself is set in Pipedrive. */
+   the labels vanish. */
 .contact-form__embed iframe { color-scheme: light; }
-:root[data-theme="light"] .contact-form__embed .pipedriveWebForms {
-  padding: 16px;
-  border-radius: 12px;
+
+/* Third-party widgets (zcal, the Pipedrive form) draw their own dark theme.
+   In the light site theme their cards switch to the dark tokens, so the pair
+   reads as one deliberate dark block instead of dark islands on white. The
+   site's own form (.contact-form--native) follows the theme normally. */
+:root[data-theme="light"] .booking,
+:root[data-theme="light"] .contact-form:not(.contact-form--native) {
+  color-scheme: dark;
+  --surface-card: #151d30;
+  --surface-subtle: #101729;
+  --surface-accent: #18314e;
+  --border-default: #2a3750;
+  --border-strong: #3a4a68;
+  --text-heading: #f1f5ff;
+  --text-body: #b7c4dc;
+  --text-muted: #8f9db8;
+  --text-link: #8fc8ff;
+  --text-link-hover: #c2e0ff;
+  --icon-default: #dee9fc;
+  --text-accent: #3b9bff;
   background: #151d30;
+  border-color: #2a3750;
+  color: var(--text-body);
 }
+
+/* ---- The site's own lead form ---------------------------------------- */
+.contact-form__native[hidden] { display: none; }
+.lead-form { display: grid; gap: 14px; }
+.lead-form[hidden] { display: none; }
+.lead-form__grid { display: grid; gap: 14px 12px; }
+@media (min-width: 560px) { .lead-form__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.lead-field { display: grid; gap: 4px; min-width: 0; margin: 0; padding: 0; border: 0; }
+.lead-field__label { padding: 0; color: var(--text-heading); font-size: var(--fs-nav); line-height: 20px; font-weight: 700; }
+.lead-field__label > span[aria-hidden] { color: var(--text-link); }
+.lead-field__hint { margin-left: 4px; color: var(--text-muted); font-size: var(--fs-caption); font-weight: 700; }
+.lead-field__control {
+  width: 100%;
+  min-height: 48px;
+  padding: 12px;
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-control);
+  background: var(--surface-card);
+  color: var(--text-heading);
+  font-size: var(--fs-body);
+  line-height: 24px;
+  transition: border-color var(--dur-fast) var(--ease-out), box-shadow var(--dur-fast) var(--ease-out), background-color var(--dur-fast) var(--ease-out);
+}
+.contact-form--native .lead-field__control { background: var(--surface-subtle); }
+.lead-field__control::placeholder { color: var(--text-muted); opacity: 1; }
+.lead-field__control:hover { border-color: var(--border-strong); }
+.lead-field__control:focus { outline: none; border-color: var(--focus-ring); box-shadow: 0 0 0 3px color-mix(in srgb, var(--focus-ring) 22%, transparent); }
+.lead-field__control--area { min-height: 88px; resize: vertical; }
+.lead-field__error { min-height: 0; color: #ff8a8a; font-size: var(--fs-caption); line-height: 19px; font-weight: 700; }
+.lead-field__error:empty { display: none; }
+:root[data-theme="light"] .lead-field__error { color: #c62828; }
+.lead-field.is-invalid .lead-field__control { border-color: #ff8a8a; }
+:root[data-theme="light"] .lead-field.is-invalid .lead-field__control { border-color: #c62828; }
+@media (prefers-reduced-motion: no-preference) {
+  .lead-field.is-invalid .lead-field__control, .lead-field.is-invalid .lead-chips { animation: nudge 260ms var(--ease-out); }
+}
+@keyframes nudge { 25% { transform: translateX(-3px); } 75% { transform: translateX(3px); } }
+
+.lead-chips { display: flex; flex-wrap: wrap; gap: 8px; padding-top: 4px; }
+.lead-chip { position: relative; }
+.lead-chip input { position: absolute; inset: 0; opacity: 0; margin: 0; cursor: pointer; }
+.lead-chip span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 38px;
+  padding: 8px 12px;
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-pill);
+  background: var(--surface-subtle);
+  color: var(--text-body);
+  font-size: var(--fs-small);
+  line-height: 20px;
+  font-weight: 700;
+  transition: background-color var(--dur-fast) var(--ease-out), border-color var(--dur-fast) var(--ease-out), color var(--dur-fast) var(--ease-out), transform var(--dur-press) var(--ease-out);
+}
+.lead-chip span::before {
+  content: "";
+  width: 0;
+  height: 10px;
+  border: solid currentColor;
+  border-width: 0 2px 2px 0;
+  opacity: 0;
+  transform: rotate(45deg) translateY(-1px);
+  transition: width var(--dur-fast) var(--ease-out), opacity var(--dur-fast) var(--ease-out);
+}
+.lead-chip--radio span::before { display: none; }
+.lead-chip input:hover + span { border-color: var(--border-strong); color: var(--text-heading); }
+.lead-chip input:active + span { transform: scale(0.97); }
+.lead-chip input:checked + span { border-color: color-mix(in srgb, var(--text-link) 55%, transparent); background: var(--surface-accent); color: var(--text-link); }
+.lead-chip input:checked + span::before { width: 5px; opacity: 1; }
+.lead-chip input:focus-visible + span { outline: 2px solid var(--focus-ring); outline-offset: 2px; }
+.lead-field.is-invalid .lead-chip span { border-color: color-mix(in srgb, #ff8a8a 60%, var(--border-default)); }
+
+.lead-check { display: flex; gap: 10px; align-items: flex-start; min-height: 44px; padding-top: 4px; color: var(--text-heading); cursor: pointer; }
+.lead-check input { flex: none; width: 20px; height: 20px; margin: 2px 0 0; accent-color: var(--action-primary); cursor: pointer; }
+.lead-form__trap { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.lead-form__send { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px 16px; }
+.lead-form__privacy { font-size: var(--fs-nav); line-height: 20px; font-weight: 700; }
+.lead-form__submit { gap: 10px; }
+.lead-form__spinner { display: none; width: 16px; height: 16px; border: 2px solid rgb(255 255 255 / 0.35); border-top-color: #fff; border-radius: 50%; }
+.lead-form.is-sending .lead-form__spinner { display: inline-block; }
+@media (prefers-reduced-motion: no-preference) { .lead-form.is-sending .lead-form__spinner { animation: spin 800ms linear infinite; } }
+.lead-form__submit[disabled] { cursor: progress; opacity: 0.85; }
+.lead-form__status { color: #ff8a8a; font-size: var(--fs-small); font-weight: 700; }
+.lead-form__status:empty { display: none; }
+:root[data-theme="light"] .lead-form__status { color: #c62828; }
+
+.lead-done {
+  display: grid;
+  justify-items: start;
+  gap: 10px;
+  padding: 24px;
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-panel);
+  background: var(--surface-subtle);
+  outline: none;
+  opacity: 0;
+  transform: translateY(8px);
+  transition: opacity var(--dur-slow) var(--ease-out), transform var(--dur-slow) var(--ease-out-expo);
+}
+.lead-done[hidden] { display: none; }
+.lead-done.is-in { opacity: 1; transform: none; }
+.lead-done__icon { display: grid; place-items: center; width: 48px; height: 48px; border-radius: 50%; background: var(--surface-accent); color: var(--text-link); }
+.lead-done__icon path { stroke-dasharray: 24; stroke-dashoffset: 24; }
+.lead-done.is-in .lead-done__icon path { stroke-dashoffset: 0; transition: stroke-dashoffset 480ms var(--ease-out) 160ms; }
+.lead-done__title { color: var(--text-heading); font-size: var(--fs-card); line-height: var(--lh-card); letter-spacing: var(--ls-card); font-weight: 800; }
+.lead-done__preview { padding: 8px 10px; border-radius: 8px; background: var(--surface-accent); color: var(--text-link); font-size: var(--fs-caption); font-weight: 700; }
+@media (prefers-reduced-motion: reduce) { .lead-done__icon path { stroke-dashoffset: 0; } }

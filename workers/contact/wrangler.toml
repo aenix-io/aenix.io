@@ -1,0 +1,18 @@
+# Cloudflare Worker for the aenix.io contact form. Deploy: see README.md.
+name = "aenix-contact"
+main = "src/index.js"
+compatibility_date = "2026-11-01"
+
+# Served on the site's own domain, so the form posts same-origin.
+routes = [{ pattern = "aenix.io/api/contact", zone_name = "aenix.io" }]
+
+[vars]
+ALLOWED_ORIGINS = "https://aenix.io,https://www.aenix.io,https://deploy-preview-*--aenix-website.netlify.app"
+PIPEDRIVE_DOMAIN = ""
+PIPEDRIVE_OWNER_ID = ""
+PIPEDRIVE_LABEL_IDS = ""
+DRY_RUN = "false"
+
+# Secrets (never in git): wrangler secret put PIPEDRIVE_API_TOKEN
+#                         wrangler secret put TURNSTILE_SECRET
+#                         wrangler secret put PIPEDRIVE_FIELD_MAP   (JSON, optional)

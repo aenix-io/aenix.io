@@ -20,6 +20,40 @@ form:
   title: Send a message
   text: Tell us what you need. We usually reply within one business day.
   jump: Send a message
+  # The site's own form posts here (Cloudflare Worker, workers/contact/).
+  # Empty = keep the Pipedrive embed; the native form is then only visible
+  # with ?form=preview, which validates but sends nothing.
+  endpoint: ""
+  # Cloudflare Turnstile site key (public). Empty = no challenge widget.
+  turnstile_sitekey: ""
+  fields:
+    name: { label: Full name, placeholder: Jane Smith }
+    email: { label: Work email, placeholder: you@company.com }
+    company: { label: Company name, placeholder: Company name }
+    title: { label: Job title, placeholder: Your role }
+    interests:
+      label: I’m interested in
+      hint: Select all that apply
+      options: [Public Cloud Edition, ISP Edition, Enterprise Edition, IDP Edition, AI/ML Edition, Pure Cozystack Support, Not sure yet]
+    size:
+      label: Company size
+      options: ["1–50", "50–500", "500–5000", "5000+ employees"]
+    context: { label: Brief context (optional), placeholder: Tell us what you’re working on }
+    consent: I agree to be contacted by Ænix about its services
+  submit: Send message
+  sending: Sending…
+  errors:
+    required: Fill in this field.
+    email: Enter a work email like you@company.com.
+    interests: Choose at least one option.
+    size: Choose your company size.
+    consent: Tick the box so we can reply.
+    send: "We couldn’t send your message. Try again, or email info@aenix.io."
+  done:
+    title: Thank you — we have your message
+    text: We usually reply within one business day. Want to talk sooner?
+    link: { label: Book a call, url: "#booking-title" }
+    preview: "Preview mode: the form was checked, nothing was sent."
 
 call:
   title: What we’ll discuss
