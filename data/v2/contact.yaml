@@ -43,7 +43,7 @@ booking:
     invite: We sent a calendar invite to
     meet: Join on Google Meet
     preview: "Preview mode: demo times, nothing was booked."
-  email_fallback: { label: Prefer email? info@aenix.io, url: "mailto:info@aenix.io" }
+  email_fallback: { label: "Prefer email? info@aenix.io", url: "mailto:info@aenix.io" }
 
 form:
   title: Send a message
