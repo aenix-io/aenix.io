@@ -57,8 +57,7 @@
 .tier-hint__link:hover { color: #fff; }
 .tier-hint__link .icon { transition: transform var(--dur-fast) var(--ease-out); }
 @media (max-width: 767px) {
-  .tier-hint { gap: 6px; }
-  .tier-hint__text { display: none; }
+  .tier-hint { gap: 8px; }   /* Figma 113:62559: the text shows on phones too */
   .tier-hint__link { padding-top: 0; border-top: 0; }
 }
 

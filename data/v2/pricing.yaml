@@ -10,8 +10,8 @@ intro:
   primary: { label: See support plans, url: "#support-plans" }
   secondary: { label: Request a quote, url: /contact/ }
   card:
-    title: Choose a tier
-    text: Tell us what you run, what you plan to deploy and the coverage your team needs.
+    title: How to get a quote
+    text: Tell us what you plan to deploy and what support you need. We’ll use that to scope your quote.
     link: { label: Talk to us about your deployment, url: /contact/ }
 
 plans:
