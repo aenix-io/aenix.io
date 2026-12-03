@@ -200,7 +200,7 @@ Browse all posts at [/blog/](https://aenix.io/blog/). Highlights of long-form te
 - [Case: MetalLB L2 routing and EVPN address mobility](https://aenix.io/case-studies/metallb-evpn-address-mobility/): A hosting provider's public addresses were pinned to a rack and return traffic left through the wrong gateway; vlan-router made the routing declarative and announces EVPN Type-2 routes per node so an address follows its workload (anonymized)
 - [About](https://aenix.io/about/): company facts, legal entities, founders, team, certifications
 - [Contact](https://aenix.io/contact/): discovery call, registered offices
-- [Conferences](https://aenix.io/conferences/): upcoming events (NVIDIA GTC Berlin, KubeCon North America, NVIDIA GTC Washington, DC) and past talks
+- [Events](https://aenix.io/events/): upcoming workshops, AenixCon, past conference appearances and talk recordings
 
 ## Events, webinars and training
 

@@ -424,7 +424,7 @@
   to: "/contact/"
   note: "The Impressum is a German legal requirement; it is withdrawn with the German site (owner, 2026-12-03). No English counterpart."
 - from: "/de/konferenzen/"
-  to: "/conferences/"
+  to: "/events/"
 - from: "/de/kontakt/"
   to: "/contact/"
 - from: "/de/kontakt/thank-you/"

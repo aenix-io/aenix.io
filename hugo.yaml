@@ -441,8 +441,8 @@ menus:
       url: /partners/
       parent: company
       weight: 2
-    - name: Conferences
-      url: /conferences/
+    - name: Events
+      url: /events/
       parent: company
       weight: 3
     - name: Case Studies
