@@ -17,7 +17,6 @@ related_pages:
   - /products/private-cloud-platform/
   - /services/platform-readiness-assessment/
   - /migration/vmware/
-hreflang_de: /de/migration/cloud/
 direct_answer: |
   **The right question in a 2026 cloud migration is which workloads run best where — and increasingly the answer is a mix of public cloud, private cloud, and repatriated on-premises capacity, not a mandate to move everything to public cloud. Ænix runs structured cloud migrations across three common patterns: public-cloud repatriation driven by cost or sovereignty, VMware exit under Broadcom subscription pressure, and greenfield private-cloud builds. Each starts with a Platform Readiness Assessment — workload classification, honest TCO modelling, and a target architecture — before a single workload moves. The team that ships your migration created and co-maintains Cozystack, the open-source platform most migrations land on.**
 quick_facts:

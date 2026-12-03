@@ -9,7 +9,6 @@ hero_cta: {secondary_text: "GPU as a Service for providers", secondary_url: "/so
 primary_keyword: "sovereign ai infrastructure"
 secondary_keywords: ["private gpu cloud", "self-hosted llm infrastructure", "multi-tenant gpu scheduling", "on-premise ai platform", "kubernetes ai conformance"]
 images: ["img/og/ai-platform.jpg"]
-hreflang_de: /de/produkte/ai-platform/
 related_pages: ["/products/private-cloud-platform/", "/products/public-cloud-platform/", "/solutions/sovereign-ai/", "/solutions/private-llm/", "/case-studies/bare-metal-gpu-inference/"]
 quick_facts_style: "rows"
 faq_style: "rows"

@@ -44,9 +44,6 @@ faq:
     a: "Yes. Ænix created Cozystack and sells enterprise support for it: tiers start at Basic $1,250 per 10 nodes per month (billed annually), then Standard $3,000 and Plus $5,500, with a custom Enterprise tier. Ænix Private Cloud Platform for regulated enterprises is quoted per RFP after a Platform Readiness Assessment."
   - q: "What networking and storage does Cozystack use?"
     a: "Cozystack uses Cilium (eBPF) for networking and LINSTOR with DRBD for replicated block storage, both running on commodity hardware. This contrasts with Nutanix's integrated proprietary stack tied to its appliance model."
-hreflang_de: /de/alternativen/nutanix-alternative/
-# Former calculator URLs (calculators removed in the 2026 redesign) redirect here.
-aliases: ["/tco-calculator/vs-nutanix/"]
 ---
 
 **Nutanix HCI is operationally simple, mature, and integrated. The trade-offs: closed source, appliance-led lock-in, and a subscription model that follows similar pressure dynamics to VMware. For organizations seeking comparable VM-platform capabilities with open-source foundations and multi-tenant cloud-builder features — Cozystack is the realistic alternative.**

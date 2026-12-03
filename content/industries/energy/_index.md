@@ -45,7 +45,6 @@ faq:
     a: "Cozystack is the open-source CNCF platform foundation, created and co-maintained by Ænix. Ænix sells platform subscriptions (support, commercial modules and services) — Ænix Private Cloud Platform is quoted per RFP after a Platform Readiness Assessment — plus platform-engineering services."
   - q: "How does an engagement start?"
     a: "It starts with a fixed-price 14- or 28-day Platform Readiness Assessment that maps NIS2 and sectoral compliance gaps, multi-site architecture, OT/IT boundary design, smart-grid consolidation, and AI infrastructure for grid use cases. The build then typically runs 3–12 months depending on scope, with multi-site rollouts phased site by site."
-hreflang_de: /de/branchen/energie/
 ---
 
 **Energy operators in 2026 face a specific combination of pressures: NIS2 essential-entity classification (energy is in scope), sovereign-cloud requirements for critical-infrastructure data, edge compute at substations and generation sites, AI-driven grid optimization and forecasting, and the operational reality that hardware refresh cycles for grid infrastructure are measured in decades, not years. The architectural answer is a coherent platform that runs at HQ, regional control centres, and substation edge — under one operational model with NIS2-aligned controls.**

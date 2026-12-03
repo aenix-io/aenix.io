@@ -8,7 +8,6 @@ quick_facts_style: "rows"
 faq_style: "rows"
 primary_keyword: "nis2 kubernetes platform"
 secondary_keywords: ["nis2 article 21 technical measures", "nis2 article 23 incident reporting evidence", "nis2 supply chain security open source", "nis2 implementing regulation 2024/2690 cloud"]
-hreflang_de: /de/compliance/nis2/
 related_pages:
   - /solutions/nis2-compliance/
   - /resources/nis2-compliance-checklist/
@@ -145,7 +144,7 @@ No platform feature fills that role. A platform can make the measures cheaper to
 
 <div class="cta-row">
   <a class="cta-primary" href="/solutions/nis2-compliance/">NIS2 readiness engagement</a>
-  <a class="cta-secondary" href="/compliance/">All compliance evidence →</a>
+  <a class="cta-secondary" href="/certification/#security-compliance">All compliance evidence →</a>
 </div>
 
 ---

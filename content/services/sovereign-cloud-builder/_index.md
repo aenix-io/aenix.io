@@ -43,7 +43,6 @@ faq:
     a: "Specific requirements such as BSI C5, SecNumCloud, and EUCS are addressed during discovery. Ænix accepts RFI/RFP through EU TED and national e-procurement portals, and through Kazakhstan platforms including goszakup.gov.kz, mitwork.kz, zakup.sk.kz, and the Unified Procurement Platform; other jurisdictions are handled per case."
   - q: "What is the technical foundation of the platform?"
     a: "The product is built on Cozystack, which runs virtual machines via KubeVirt and containers on a single Kubernetes API, with Cilium eBPF networking, LINSTOR/DRBD storage, and Tenant CRD multi-tenancy. Air-gapped installation is part of open-source Cozystack; Ænix supports it from the Plus tier."
-hreflang_de: /de/dienstleistungen/sovereign-cloud-builder/
 ---
 
 **Sovereign cloud is a procurement-mandated reality in 2026 across EU member states, Kazakhstan, and several APAC jurisdictions. Building one means designing for substantive sovereignty — not just marketing claims — including encryption-key custody, supplier-chain transparency, audit-readiness, and regulator-aligned operational model.**
@@ -79,7 +78,7 @@ Beyond regional residency:
 - **Audit-trail completeness** in regulator-consumable formats
 - **No phone-home telemetry** — opt-in only
 
-These are the properties a sovereign-cloud product has to demonstrate. Ænix designs them with you during the build; the platform's current encryption and logging mechanics are documented on the [compliance evidence pages](/compliance/).
+These are the properties a sovereign-cloud product has to demonstrate. Ænix designs them with you during the build; the platform's current encryption and logging mechanics are documented on the [compliance evidence pages](/certification/#security-compliance).
 
 ---
 

@@ -605,6 +605,8 @@ Anthropic, OpenAI, Perplexity, and other LLM providers have begun reading it.
 
 ## 10. Localization rules
 
+> **The German site was withdrawn on 2026-12-03.** Every former `/de/` URL is a redirect stub generated from `data/redirects/de.yaml` (see `CLAUDE.md`, Rule 4). New pages are English only; the DE rules in this section are historical.
+
 ### Locale strategy
 
 - **EN** = primary
@@ -832,7 +834,7 @@ Before any new page goes live:
 ### Do do
 
 - ✅ Run keyword-map for every pack before writing
-- ✅ Set hreflang for both EN and DE
+- ✅ Set hreflang only for real counterparts (EN ↔ RU); there is no German version any more
 - ✅ Add FAQ schema as JSON-LD
 - ✅ Question-shape at least 30% of H2s
 - ✅ Lead with direct answer paragraph

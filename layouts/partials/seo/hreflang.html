@@ -2,9 +2,10 @@
   seo/hreflang.html — Emits <link rel="alternate" hreflang="..."/> tags.
 
   Resolves locale pairs from frontmatter:
-    - EN page declares  hreflang_de: /de/<de-slug>/   and/or  hreflang_ru: /ru/<ru-slug>/
-    - DE page declares  hreflang_en: /<en-slug>/
+    - EN page declares  hreflang_ru: /ru/<ru-slug>/
     - RU page declares  hreflang_en: /<en-slug>/
+  German alternates are not emitted: the German site was withdrawn on
+  2026-12-03 and /de/ URLs are redirect stubs (seo/locale-counterparts.html).
 
   A pair is emitted only when the counterpart page exists and declares this
   page back (seo/locale-counterparts.html). One-way declarations — a DE URL
@@ -41,9 +42,6 @@
 {{- else -}}
   {{/* EN page (default) — emit EN self + verified counterparts + x-default → EN */}}
   <link rel="alternate" hreflang="en" href="{{ $self }}" />
-  {{- with $c.de }}
-  <link rel="alternate" hreflang="de" href="{{ printf "%s%s" $base . }}" />
-  {{- end }}
   {{- with $c.ru }}
   <link rel="alternate" hreflang="ru" href="{{ printf "%s%s" $base . }}" />
   {{- end }}

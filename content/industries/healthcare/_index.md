@@ -20,7 +20,6 @@ related_pages:
   - /services/platform-readiness-assessment/
   - /resources/nis2-compliance-checklist/
   - /case-studies/sovereign-public-cloud/
-hreflang_de: /de/branchen/gesundheitswesen/
 service:
   type: "Sovereign Cloud for Healthcare"
   areaServed: ["EU", "DACH"]

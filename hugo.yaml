@@ -408,7 +408,7 @@ menus:
       weight: 4
 
     - name: Compliance evidence
-      url: /compliance/
+      url: /certification/#security-compliance
       parent: resources
       weight: 7
     - name: ISO 27001 certificate
@@ -453,10 +453,6 @@ menus:
       url: /products/cozystack-enterprise-support/
       parent: company
       weight: 5
-    - name: VMware Exit for Partners
-      url: /partners/vmware-exit/
-      parent: company
-      weight: 6
     - name: Workshops
       url: /workshops/
       parent: company
@@ -816,10 +812,6 @@ menus:
       url: /de/produkte/cozystack-enterprise-support/
       parent: company-de
       weight: 5
-    - name: VMware-Ausstieg für Partner
-      url: /de/partner/vmware-exit/
-      parent: company-de
-      weight: 6
     - name: Kontakt
       url: /de/kontakt/
       weight: 80

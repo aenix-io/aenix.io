@@ -12,7 +12,6 @@ secondary_keywords: ["cloud platform for hosting providers", "openstack alternat
 direct_answer_image: "/images/screens/public-cloud-marketplace.jpg"
 direct_answer_image_alt: "Ænix Public Cloud Platform customer portal: the service marketplace with VMs, Kubernetes, S3, AI Gateway and VMware Cloud Director tenants"
 images: ["img/og/public-cloud-platform.jpg"]
-hreflang_de: /de/produkte/public-cloud-platform/
 related_pages: ["/products/private-cloud-platform/", "/products/ai-platform/", "/products/whmcs-integration/", "/migration/vmware/", "/alternatives/openstack-alternative/"]
 direct_answer: |
   **Ænix Public Cloud Platform is a complete, Kubernetes-native public-cloud product for organizations that sell cloud capacity to someone else — hosting providers, MSPs and regional clouds at one end, telcos, national operators and banks running a commercial cloud at the other. It is the productized, supported distribution of Cozystack (Apache 2.0, a CNCF project that Ænix created and maintains with maintainers from other companies), adding the commercial surfaces a cloud business needs: full billing back-end and front-end, WHMCS integration, a brandable customer portal, payment processing, automatic tenant lock and suspension, and service-creation wizards for VMs, Kubernetes clusters, managed databases, S3 storage and GPU workloads. It runs multi-region and alongside an existing VMware or OpenStack estate during migration, rather than forcing a rip-and-replace. A subscription starts at $1,250 per 10 physical nodes per month (Basic support tier plus the proprietary Ænix commercial modules); national multi-region programmes are quoted per RFP.**
@@ -49,7 +48,6 @@ aliases:
   - /products/aenix-platform/isp-edition/
   - /products/aenix-platform/public-cloud-edition/
   - /managed-kubernetes/
-  - "/isp-calculator/"
 ---
 
 **A modern alternative to OpenStack for everyone who sells cloud — from a regional hoster with forty nodes to a national operator with several data centres. A complete public-cloud product for hosting providers: hosting panel, billing, customer portal, payments, support. Install, plug in users, start operating.**

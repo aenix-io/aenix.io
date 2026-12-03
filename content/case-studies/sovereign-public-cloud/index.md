@@ -8,7 +8,6 @@ page_type: "case-study"
 layout: "v2-case"
 v2_data: "swiss"
 language: "en"
-hreflang_de: "/de/case-studies/sovereign-public-cloud/"
 images: ["img/og/og-case-sovereign-public-cloud.jpg"]
 related_pages:
   - /products/public-cloud-platform/

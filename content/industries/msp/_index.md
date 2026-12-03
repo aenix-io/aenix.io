@@ -34,7 +34,6 @@ faq:
     a: "Yes. Because the platform is self-hosted on infrastructure the MSP controls, it supports data-sovereignty and residency positioning for finance, healthcare, and government customers. The MSP decides where data lives and which services to expose."
   - q: "What does an engagement cost?"
     a: "Support tiers for Ænix Public Cloud Platform subscriptions are Basic $1,250, Standard $3,000 and Plus $5,500 per 10 nodes per month (billed annually), Enterprise quoted individually; support for white-label configuration starts at Standard. Ænix Public Cloud Platform adds the reseller model and billing (WHMCS integration); partners can earn up to 40% margin on platform subscriptions and support. See the pricing page."
-hreflang_de: /de/branchen/msp/
 ---
 
 **Managed Service Providers (MSPs) in 2026 are asked by enterprise customers for cloud capabilities that combine MSP managed-service relationship with hyperscaler-class capabilities. Cozystack-based platform with white-label branding is the realistic path — and what Ænix delivers.**

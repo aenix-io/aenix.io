@@ -8,7 +8,6 @@ secondary_keywords:
 description: "A free 8-dimension self-assessment that scores your platform engineering practice on a 5-stage maturity scale, with the full rubric and a scoring sheet."
 type: "page"
 related_pages: ["/services/platform-engineering/", "/services/internal-developer-platform/", "/products/private-cloud-platform/", "/for/head-of-platform-engineering/"]
-hreflang_de: /de/ressourcen/platform-engineering-maturity-assessment/
 language: "en"
 quick_facts_style: "rows"
 faq_style: "rows"

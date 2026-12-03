@@ -1,12 +1,14 @@
 ---
 name: new-content
-description: Create a new aenix.io blog post or page end to end - pick the author by the rule, write the English and German files with correct slugs, hreflang pair and front matter, generate covers/OG cards, run the build and all content checks, and open one PR with both languages. Use whenever someone asks for a new blog post, article, news item, release announcement or landing page on aenix.io.
+description: Create a new aenix.io blog post or page end to end - pick the author by the rule, write the English file with the correct slug and front matter (English only; the German site was withdrawn on 2026-12-03), generate covers/OG cards, run the build and all content checks, and open one PR. Use whenever someone asks for a new blog post, article, news item, release announcement or landing page on aenix.io.
 ---
 
-# New blog post or page (EN + DE)
+# New blog post or page
+
+> **English only since 2026-12-03.** The German site was withdrawn (every `/de/` URL is a redirect stub from `data/redirects/de.yaml`; `CLAUDE.md`, Rule 4). Skip every German step below: no German file, no `hreflang_de`, no German cover or OG card. The locale-parity check is retired.
 
 The rules are in the repo; this skill is the order of work. Read before writing:
-`CLAUDE.md` (especially "Content rules (enforced by CI)" and Rule 10), `docs/CANONICAL_FACTS.md`, `docs/GERMAN_TRANSLATION.md`, and for posts `docs/BLOG_AUTHORING.md`, for landings `docs/PAGE_CREATION_PLAYBOOK.md`.
+`CLAUDE.md` (especially "Content rules (enforced by CI)" and Rule 10), `docs/CANONICAL_FACTS.md`, and for posts `docs/BLOG_AUTHORING.md`, for landings `docs/PAGE_CREATION_PLAYBOOK.md`.
 
 ## 1. Decide
 

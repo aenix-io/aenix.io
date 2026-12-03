@@ -8,7 +8,6 @@ author: "Timur Tukaev"
 type: "article"
 topics: ["VMware", "Kubernetes", "Sovereignty", "AI and ML", "Multi-tenancy", "Hosting"]
 language: "en"
-hreflang_de: "/de/blog/2026/05/cloud-produkt-starten-playbook-hosting-anbieter/"
 companion_landing: "/services/public-cloud-builder/"
 companion_label: "See the public cloud builder service →"
 primary_topic: "cloud-providers"

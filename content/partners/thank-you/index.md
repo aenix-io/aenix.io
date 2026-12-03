@@ -5,7 +5,6 @@ robots: "noindex, nofollow"
 language: "en"
 page_type: "flag-page"
 hide_closing_cta: true
-hreflang_de: /de/partner/thank-you/
 ---
 
 **Thank you — your partner application reached the Ænix team.** We reply by email with next steps and a time for an intro call.

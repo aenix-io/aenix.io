@@ -1,20 +1,22 @@
 {{/*
   lang-switch.html — language links for pages that have a counterpart in
-  another locale (hreflang_en / hreflang_de / hreflang_ru in frontmatter,
-  verified by seo/locale-counterparts.html: the other page exists and
-  declares this one back). Nothing renders when there is no counterpart.
+  another locale (hreflang_en / hreflang_ru in frontmatter, verified by
+  seo/locale-counterparts.html: the other page exists and declares this one
+  back). Nothing renders when there is no counterpart.
 
   Three placements:
     {{ partial "lang-switch.html" . }}
-        Hero pill (_default/list.html, _default/event-landing.html). Shown
-        for EN↔RU pairs (the RU workshop pages), listing DE too when the
-        page has one. EN↔DE switching lives in the header.
+        Hero pill (_default/list.html, _default/event-landing.html, the
+        certification pages). Shown for EN↔RU pairs.
     {{ partial "lang-switch.html" (dict "page" . "mode" "header") }}
-        Desktop header: a compact "DE" / "EN" link next to the GitHub icon.
+        Desktop header: a compact language link next to the GitHub icon.
     {{ partial "lang-switch.html" (dict "page" . "mode" "mobile") }}
-        Last item of the mobile menu: "Deutsch" / "English".
+        Last item of the mobile menu.
 
-  The DE locale is content under /de/ flagged with language: "de".
+  The header and mobile placements served EN↔DE only. The German site was
+  withdrawn on 2026-12-03 (/de/ URLs are redirect stubs), so English pages
+  offer no German link and these two placements render nothing today; the
+  DE→EN branch below is kept, like the other legacy German branches.
 */}}
 {{- $p := . -}}
 {{- $mode := "hero" -}}
@@ -29,18 +31,13 @@
   <span class="lang-switch__item lang-switch__item--active" aria-current="page" lang="ru">Русский</span>
     {{- else }}
   <span class="lang-switch__item lang-switch__item--active" aria-current="page" lang="en">English</span>
-      {{- with $c.de }}
-  <a class="lang-switch__item" href="{{ . | relURL }}" hreflang="de" lang="de">Deutsch</a>
-      {{- end }}
   <a class="lang-switch__item" href="{{ $c.ru | relURL }}" hreflang="ru" lang="ru">Русский</a>
     {{- end }}
 </nav>
   {{- end -}}
 {{- else -}}
   {{- $target := "" }}{{ $code := "" }}{{ $label := "" }}{{ $title := "" -}}
-  {{- if and (eq $lang "en") $c.de -}}
-    {{- $target = $c.de }}{{ $code = "de" }}{{ $label = "DE" }}{{ $title = "Deutsch" -}}
-  {{- else if and (eq $lang "de") $c.en -}}
+  {{- if and (eq $lang "de") $c.en -}}
     {{- $target = $c.en }}{{ $code = "en" }}{{ $label = "EN" }}{{ $title = "English" -}}
   {{- end -}}
   {{- with $target -}}

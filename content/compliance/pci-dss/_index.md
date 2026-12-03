@@ -7,7 +7,6 @@ quick_facts_style: "rows"
 faq_style: "rows"
 primary_keyword: "pci dss kubernetes platform"
 secondary_keywords: ["pci dss 4.0.1 requirements kubernetes", "cardholder data environment kubernetes segmentation", "pci dss vmware replacement", "pci dss audit scope container platform"]
-hreflang_de: /de/compliance/pci-dss/
 related_pages:
   - /compliance/cis-benchmark/
   - /compliance/gdpr/
@@ -52,7 +51,7 @@ Others ship but are not switched on, because most clusters do not need them: sin
 
 <div class="cta-row">
   <a class="cta-primary" href="/contact/">Talk to an engineer</a>
-  <a class="cta-secondary" href="/compliance/">All compliance evidence →</a>
+  <a class="cta-secondary" href="/certification/#security-compliance">All compliance evidence →</a>
 </div>
 
 ---

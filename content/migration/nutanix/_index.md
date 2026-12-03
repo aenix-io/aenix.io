@@ -9,7 +9,6 @@ quick_facts_style: "rows"
 faq_style: "rows"
 primary_keyword: "nutanix migration"
 secondary_keywords: ["nutanix alternative", "leaving nutanix", "nutanix ahv migration"]
-hreflang_de: "/de/migration/nutanix/"
 hreflang_en: "/migration/nutanix/"
 related_pages:
   - /alternatives/nutanix-alternative/

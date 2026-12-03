@@ -7,7 +7,6 @@ hero_subtitle: "Hands-on advanced training on the Cozystack stack"
 language: "en"
 aliases:
   - /kubernetes-deep-dive-course/
-hreflang_de: /de/kubernetes-deep-dive/
 faq:
   - q: "Is this for beginners?"
     a: "No. This is an advanced course. Prerequisites: production Kubernetes experience, comfort with Linux administration, experience with containerization and orchestration. Engineers without this background should start with foundational Kubernetes courses first."

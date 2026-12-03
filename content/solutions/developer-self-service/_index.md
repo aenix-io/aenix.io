@@ -35,7 +35,6 @@ faq:
     a: "Discovery is a free 30-minute call. The fixed-price assessment runs 14 or 28 days within a Platform Readiness Assessment. Adding self-service to a platform you already run takes 1-6 months, depending on how many golden paths are in scope and the maturity of that platform. Where there is no platform yet, self-service is part of an Ænix Private Cloud Platform build of 3-12 months."
   - q: "Is there vendor lock-in?"
     a: "No. The capability is built on Cozystack, an open-source CNCF Sandbox project licensed under Apache 2.0 with no per-CPU or per-core licensing. The golden paths and platform layer use standard Kubernetes APIs, so the foundation remains portable."
-hreflang_de: /de/loesungen/developer-self-service/
 ---
 
 **One of the most expensive things in most engineering organizations is the wait time between "team needs an environment" and "team has an environment." When that gap is days or weeks, product velocity decays measurably; when it's hours, the platform investment compounds for years.**

@@ -10,7 +10,6 @@ language: "en"
 cover_image: "/img/blog/medium/what-dozens-of-ai-agents-taught-me-how-i-wrote-the-blockstor-storage-system-as-an-experiment/cover.jpg"
 hide_body_cover: true
 source_url: "https://blog.aenix.io/what-dozens-of-ai-agents-taught-me-how-i-wrote-the-blockstor-storage-system-as-an-experiment-921f7d3a1137"
-hreflang_de: /de/blog/2026/08/was-mich-dutzende-ki-agenten-gelehrt-haben-blockstor-speichersystem/
 primary_topic: "open-source-research"
 blog_topics: ["open-source-research", "networking-storage"]
 cover_title: "Blockstor: what dozens of AI agents taught me"

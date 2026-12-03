@@ -44,7 +44,6 @@ faq:
     a: "Yes. Cozystack has a documented air-gapped installation workflow, used where a regulator or security policy forbids outbound connectivity — for example in public-sector and critical-infrastructure environments."
   - q: "Does Ænix have a model-provider bias?"
     a: "No. Ænix has no commercial relationship with any LLM provider. The architecture recommends the open-weight model and serving stack — vLLM, Triton, or alternatives — that fit the customer's data class, regulator, and inference economics."
-hreflang_de: /de/loesungen/sovereign-ai/
 ---
 
 <!-- BLOCK 1: HERO -->

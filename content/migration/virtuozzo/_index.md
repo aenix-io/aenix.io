@@ -5,7 +5,6 @@ description: "Migrating off Virtuozzo: Application Management (ex-Jelastic) is a
 date: 2026-09-03
 lastmod: 2026-09-03
 language: "en"
-hreflang_de: /de/migration/virtuozzo/
 quick_facts_style: "rows"
 faq_style: "rows"
 primary_keyword: "virtuozzo migration"

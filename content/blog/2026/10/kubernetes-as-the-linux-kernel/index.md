@@ -5,7 +5,6 @@ description: "kuberoot builds Kubernetes distributions the way Buildroot builds 
 date: "2026-10-11"
 cover_image: "/img/blog/covers/kubernetes-as-the-linux-kernel-phoenix.jpg"
 author: "Timur Tukaev"
-hreflang_de: "/de/blog/2026/10/kubernetes-als-linux-kernel-distributionen-paketmanager/"
 type: "article"
 topics: ["Kubernetes", "Open Source", "Talos", "Platform Engineering", "KubeVirt", "AI/ML"]
 language: "en"

@@ -19,7 +19,6 @@ images: ["img/og/og-ibm-migration.jpg"]
 language: "en"
 quick_facts_style: "rows"
 faq_style: "rows"
-hreflang_de: /de/migration/ibm/
 related_pages:
   - /alternatives/openshift-alternative/
   - /compare/cozystack-vs-openshift/

@@ -20,7 +20,7 @@ Plus **enterprise support for Cozystack** (https://aenix.io/products/cozystack-e
 
 ## Compliance evidence
 
-- [Compliance hub](https://aenix.io/compliance/): what Aenix measures, what it claims, and what it does not claim
+- [Compliance evidence](https://aenix.io/certification/#security-compliance): what Aenix measures, what it claims, and what it does not claim
 - [CIS Kubernetes Benchmark results](https://aenix.io/compliance/cis-benchmark/): full kube-bench run with the architectural failures sorted from the real ones
 - [PCI DSS](https://aenix.io/compliance/pci-dss/): requirement-by-requirement platform coverage
 - [GDPR](https://aenix.io/compliance/gdpr/): Article 32 measures, erasure from backups, audit logs as personal data
@@ -63,7 +63,6 @@ Every published benchmark was run against Cozystack, the open-source engine, bec
 - [For Heads of Alliances](https://aenix.io/for/head-of-alliances/): Add an open cloud line with deal protection and up to 40% margin; resell or co-deliver.
 - [For CISOs & Compliance Leads](https://aenix.io/for/ciso/): Sovereignty and DORA/NIS2 you can evidence — your hardware, your jurisdiction, published control evidence.
 - [For Heads of AI/ML](https://aenix.io/for/head-of-ai-ml/): GPU training and inference on customer-controlled hardware; sovereign AI, no model-endpoint lock-in.
-- [VMware exit for integrators & MSPs](https://aenix.io/partners/vmware-exit/): Post-Broadcom partner offer — resell or co-deliver an open cloud, up to 40% margin, Aenix as your engineering bench.
 
 ## Services (engagement-led)
 
@@ -212,19 +211,6 @@ Browse all posts at [/blog/](https://aenix.io/blog/). Highlights of long-form te
 - [Certification](https://aenix.io/certification/): Ænix Certification for Cozystack — Fundamentals; free exam, 60 questions, 90 minutes, in English (study materials in English, with a Russian version at https://aenix.io/ru/certification/); the certificate is earned by passing the exam, workshop labs earn a separate badge
 - [Hands-on VMware migration workshop, August 2026](https://aenix.io/workshops/vmware-to-cozystack/): past workshops in Tashkent, Bishkek, Almaty and Astana, delivered in Russian
 - [Atelier migration VMware à Paris](https://aenix.io/fr/atelier-migration-vmware-paris/): French-language page for the free hands-on VMware migration workshop in Paris on Monday 19 October 2026, 10:00–14:00 CEST, at MyCowork (54 rue Greneta, 75002 Paris), in person or online. Same program as the Cozystack Tour 2026 Europe; delivered in English, questions in French welcome.
-
-## German (DACH locale)
-
-A subset of pages is mirrored in German for the DACH market under `/de/`. Includes the platforms, key solutions (DORA / NIS2 / Datensouveränität / cloud repatriation / sovereign AI), services, industries, and a German blog at `/de/blog/`. Hreflang annotations link EN ↔ DE versions where both exist.
-
-Sample DE entries:
-- [Produkte / Cozystack Übersicht](https://aenix.io/de/produkte/)
-- [DORA Compliance](https://aenix.io/de/loesungen/dora-compliance/)
-- [VMware-Alternative](https://aenix.io/de/alternativen/vmware-alternative/)
-- [IBM AIX / Power Migration](https://aenix.io/de/migration/ibm/)
-- [Hosting-Anbieter](https://aenix.io/de/branchen/hosting-anbieter/)
-- [Managed Services verkaufen und abrechnen](https://aenix.io/de/loesungen/managed-services-abrechnung/)
-- [NIS2-Plattformnachweise](https://aenix.io/de/compliance/nis2/)
 
 ## Authoritative facts (citation-ready)
 

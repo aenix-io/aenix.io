@@ -5,7 +5,6 @@ language: "en"
 primary_keyword: "aenix pricing"
 secondary_keywords: ["cozystack pricing", "cozystack support pricing", "kubernetes cloud platform cost", "private cloud platform pricing", "vmware alternative cost"]
 images: ["img/og/pricing.jpg"]
-hreflang_de: /de/preise/
 page_type: "flag-page"
 layout: "v2-pricing"   # 2026 design: data/v2/pricing.yaml (Figma 04 · Pricing · Enterprise Support)
 hero_title: "Pricing"
@@ -14,6 +13,25 @@ hero_title: "Pricing"
 aliases:
   - /products/cozystack-enterprise-support/
   - /enterprise-support/
+  # Former calculator URLs (calculators removed in the 2026 redesign): every
+  # calculator goes to /pricing/ (site owner's decision of 2026-12-03). The
+  # German calculator URLs are in data/redirects/de.yaml.
+  - /tco-calculator/
+  - /tco-calculator/methodology/
+  - /tco-calculator/vs-cloudstack/
+  - /tco-calculator/vs-harvester/
+  - /tco-calculator/vs-nutanix/
+  - /tco-calculator/vs-opennebula/
+  - /tco-calculator/vs-openshift/
+  - /tco-calculator/vs-openstack/
+  - /tco-calculator/vs-proxmox/
+  - /tco-calculator/vs-rancher/
+  - /tco-calculator/vs-virtuozzo/
+  - /tco-calculator/vs-vmware/
+  - /roi-calculator/
+  - /cloud-calculator/
+  - /isp-calculator/
+  - /resources/vmware-cost-calculator/
 # Shown as "Questions before you buy" and emitted as FAQPage JSON-LD.
 faq:
   - q: "What does Ænix support cover?"

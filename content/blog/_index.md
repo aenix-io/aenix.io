@@ -8,7 +8,6 @@ layout: "v2-blog"
 lead: "Engineering notes, tutorials and product updates from the Ænix team."
 bodyClass: "page-blog"
 language: "en"
-hreflang_de: /de/blog/
 # JSON = /blog/index.json, the post index the filters and "Load more" read.
 outputs: ["HTML", "RSS", "JSON"]
 # Every English post renders with the 2026 article template. Posts set

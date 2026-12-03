@@ -7,7 +7,6 @@ quick_facts_style: "rows"
 faq_style: "rows"
 primary_keyword: "kubernetes conformance cozystack"
 secondary_keywords: ["cncf certified kubernetes conformance results", "sonobuoy certified-conformance talos", "is it real kubernetes vendor dialect", "kubernetes conformance hosted platform listing"]
-hreflang_de: /de/compliance/kubernetes-conformance/
 related_pages:
   - /compliance/cis-benchmark/
   - /compliance/pci-dss/
@@ -56,7 +55,7 @@ Two independent sets of results are recorded below, from the two shapes the plat
 
 <div class="cta-row">
   <a class="cta-primary" href="/contact/">Talk to an engineer</a>
-  <a class="cta-secondary" href="/compliance/">All compliance evidence →</a>
+  <a class="cta-secondary" href="/certification/#security-compliance">All compliance evidence →</a>
 </div>
 
 ---

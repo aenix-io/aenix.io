@@ -8,7 +8,6 @@ page_type: "case-study"
 layout: "v2-case"
 v2_data: "bank"
 language: "en"
-hreflang_de: "/de/case-studies/private-cloud-in-a-bank/"
 images: ["img/og/og-case-private-cloud-in-a-bank.jpg"]
 primary_keyword: "private cloud for banks"
 secondary_keywords:

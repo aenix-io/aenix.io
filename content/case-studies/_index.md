@@ -6,7 +6,6 @@ hero_subtitle: "Anonymised deployments across hosting, regulated finance, teleco
 hide_child_cards: true
 layout: "v2-case-hub"
 language: "en"
-hreflang_de: /de/case-studies/
 aliases:
   - /kubefarm/
 ---

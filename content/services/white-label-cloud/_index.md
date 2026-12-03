@@ -38,7 +38,6 @@ faq:
     a: "Cozystack runs virtual machines and containers on one Kubernetes API using KubeVirt for VMs, Cilium (eBPF) for networking, and LINSTOR/DRBD for storage. Multi-tenancy is handled through the Tenant CRD, which underpins the reseller hierarchy."
   - q: "How is billing handled for my customers?"
     a: "White-label clouds built by Ænix use the WHMCS integration, a proprietary Ænix module included in every Public Cloud Platform tier, in one of two modes: WHMCS as the customer-facing front, or Cozystack Dashboard as the front with WHMCS as the billing back-end. You bill your own customers under your brand."
-hreflang_de: /de/dienstleistungen/white-label-cloud/
 ---
 
 **Managed Service Providers (MSPs) and resellers in 2026 face customer demand for cloud capabilities that are price-competitive with hyperscalers but with the customer-relationship advantages MSPs already have. White-label cloud — branded with the MSP's identity, run on shared or dedicated infrastructure — is the realistic answer. Ænix builds these end-to-end.**

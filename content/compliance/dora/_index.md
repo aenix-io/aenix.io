@@ -7,7 +7,6 @@ quick_facts_style: "rows"
 faq_style: "rows"
 primary_keyword: "dora ict third-party risk platform"
 secondary_keywords: ["dora article 12 backup restore", "dora exit strategy kubernetes", "dora register of information open source", "dora resilience testing tenant"]
-hreflang_de: /de/compliance/dora/
 related_pages:
   - /solutions/dora-compliance/
   - /compliance/cis-benchmark/
@@ -50,7 +49,7 @@ faq:
 
 <div class="cta-row">
   <a class="cta-primary" href="/solutions/dora-compliance/">DORA readiness engagement</a>
-  <a class="cta-secondary" href="/compliance/">All compliance evidence →</a>
+  <a class="cta-secondary" href="/certification/#security-compliance">All compliance evidence →</a>
 </div>
 
 ---

@@ -41,9 +41,12 @@
         {{- $crumbs = $crumbs | append (dict "name" ($.Title | default (. | humanize | title)) "url" (printf "%s/" $cumulative)) -}}
       {{- else -}}
         {{- /* only segments that are real pages: a blog post's /blog/2026/09/ has
-               none and is a 404, and humanize made "2026th" and "9th" of them */ -}}
+               none and is a 404, and humanize made "2026th" and "9th" of them.
+               A section that is only a redirect stub (/compliance/,
+               /webinars/) is left out too: a crumb must not point at a
+               noindex redirect. */ -}}
         {{- $seg := site.GetPage $cumulative -}}
-        {{- if $seg -}}
+        {{- if and $seg (ne (string (or $seg.Params.layout $seg.Layout "")) "redirect") -}}
           {{- $crumbs = $crumbs | append (dict "name" $seg.LinkTitle "url" $seg.RelPermalink) -}}
         {{- end -}}
       {{- end -}}

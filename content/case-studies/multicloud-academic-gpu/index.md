@@ -8,7 +8,6 @@ page_type: "case-study"
 layout: "v2-case"
 v2_data: "hybrid"
 language: "en"
-hreflang_de: "/de/case-studies/multicloud-academic-gpu/"
 images: ["img/og/og-case-multicloud-academic-gpu.jpg"]
 related_pages:
   - /solutions/gpu-cloud-bursting/

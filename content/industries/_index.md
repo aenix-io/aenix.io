@@ -4,7 +4,6 @@ seo_title: "Cloud platforms by industry: finance, telco, hosting"
 description: "Ænix industry pages: the regulatory trigger, the architecture pattern and the Ænix platform that fits finance, public sector, telco, industry and hosting."
 hero_subtitle: "Regulatory triggers and architecture patterns, mapped to your sector"
 language: "en"
-hreflang_de: /de/branchen/
 ---
 
 **Vertical proof points and engagement patterns by industry. Find your sector — the regulatory triggers, the architectural patterns, and the Ænix platform that fits. Bank engagements stay anonymous, but [nine published case studies](/case-studies/) give their architecture and numbers.**

@@ -9,7 +9,6 @@ quick_facts_style: "rows"
 faq_style: "rows"
 primary_keyword: "whmcs kubernetes"
 secondary_keywords: ["whmcs cloud", "sell kubernetes via whmcs", "kubernetes billing", "whmcs cozystack integration"]
-hreflang_de: /de/produkte/whmcs-integration/
 related_pages:
   - /products/public-cloud-platform/
   - /industries/hosting-providers/

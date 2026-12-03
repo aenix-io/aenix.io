@@ -41,7 +41,6 @@ faq:
     a: "Ænix created Cozystack and co-maintains it — an open-source CNCF Kubernetes-native platform with deployments across hosting, regulated finance, telecom, AI and academia. Recommendations come from systems Ænix builds and operates, delivered by senior engineers rather than analysts, with no licensed-distribution sales incentive."
   - q: "Can consulting expand into a productized platform engagement?"
     a: "Yes. Stand-alone consulting is available, and scope can expand into an Ænix platform when the work moves toward a productized cloud platform: Public Cloud Platform and support for self-run Cozystack from $1,250 per 10 nodes per month, Private Cloud and AI Platform quoted per RFP."
-hreflang_de: /de/dienstleistungen/kubernetes-consulting/
 ---
 
 <!-- BLOCK 1 -->

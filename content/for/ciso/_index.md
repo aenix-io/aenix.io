@@ -6,7 +6,6 @@ hero_subtitle: "Sovereignty you can evidence for DORA and NIS2"
 type: "page"
 language: "en"
 images: ["img/og/og-ciso.jpg"]
-hreflang_de: /de/fuer/ciso/
 primary_keyword: "sovereign compliant cloud platform for CISOs"
 related_pages:
   - /solutions/dora-compliance/
@@ -52,7 +51,7 @@ Move regulated workloads onto infrastructure where sovereignty is a property of 
 
 ## Two ways Ænix helps you
 
-**1. Run a turnkey platform.** [Ænix Private Cloud Platform](/products/private-cloud-platform/) runs on your hardware in your jurisdiction, with opt-in volume encryption whose key handling is designed with you, backups to storage outside the cluster, and an air-gapped option — the regulated cloud you operate, with Ænix support behind it. The measured evidence for each control is on the [compliance evidence pages](/compliance/).
+**1. Run a turnkey platform.** [Ænix Private Cloud Platform](/products/private-cloud-platform/) runs on your hardware in your jurisdiction, with opt-in volume encryption whose key handling is designed with you, backups to storage outside the cluster, and an air-gapped option — the regulated cloud you operate, with Ænix support behind it. The measured evidence for each control is on the [compliance evidence pages](/certification/#security-compliance).
 
 **2. Assess and build with our team.** Cozystack is the framework; **Ænix is your engineering and assessment team** for [DORA](/solutions/dora-compliance/), [NIS2](/solutions/nis2-compliance/) and [data-sovereignty](/solutions/data-sovereignty/) work — a control-level map of where data lives today, the gaps, and the remediation build.
 
@@ -75,7 +74,7 @@ Move regulated workloads onto infrastructure where sovereignty is a property of 
 ## Why CISOs pick Ænix
 
 - **Sovereignty is structural.** Your hardware, your jurisdiction and your access rules — not a contractual promise on a hyperscaler.
-- **Evidence, not assertions.** Control-level results (CIS Benchmark, PCI DSS, GDPR, DORA) are published on the [compliance pages](/compliance/), including what the platform does not do.
+- **Evidence, not assertions.** Control-level results (CIS Benchmark, PCI DSS, GDPR, DORA) are published on the [compliance pages](/certification/#security-compliance), including what the platform does not do.
 - **No provider bias.** We aren't tied to any cloud; the report's bias is toward what we can demonstrate.
 - **Engineers who also build.** The same team that assesses runs the remediation. Engineering teams in the EU and Central Asia; EU contracts through AENIX s.r.o. (Czech Republic).
 

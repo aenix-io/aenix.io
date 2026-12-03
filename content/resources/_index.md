@@ -5,9 +5,6 @@ seo_title: "Guides and checklists"
 description: "Free Ænix resources — checklists, decision guides, TCO worksheets, maturity assessments. The same frameworks used in paid engagements, free to self-assess."
 hero_subtitle: "Free checklists, TCO worksheets, and decision guides to self-assess"
 language: "en"
-hreflang_de: /de/ressourcen/
-# Former calculator URLs (calculators removed in the 2026 redesign) redirect here.
-aliases: ["/roi-calculator/"]
 ---
 
 **Free downloadable assets — checklists, decision guides, TCO worksheets, maturity assessments. The same frameworks Ænix uses during paid engagements, available free for your team's self-assessment.**

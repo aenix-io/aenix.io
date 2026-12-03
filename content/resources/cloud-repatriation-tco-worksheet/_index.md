@@ -8,7 +8,6 @@ secondary_keywords:
 description: "A free worksheet that takes your actual public-cloud spend and turns it into an honest five-year TCO comparison against private cloud. PDF plus editable CSV."
 type: "page"
 related_pages: ["/solutions/cloud-repatriation/", "/solutions/cloud-cost-optimization/", "/products/"]
-hreflang_de: /de/ressourcen/cloud-repatriation-tco-worksheet/
 language: "en"
 quick_facts_style: "rows"
 faq_style: "rows"
@@ -42,8 +41,6 @@ faq:
     a: "A platform built on Cozystack, an Apache 2.0 CNCF Sandbox project. It runs virtual machines via KubeVirt and containers on a single Kubernetes API, with Cilium eBPF networking, LINSTOR/DRBD storage, and Tenant-CRD multi-tenancy. Which platform fits depends on buyer profile: Ænix Public Cloud Platform if you sell cloud to customers, Ænix Private Cloud Platform if you run it for your own organisation, with Ænix AI Platform added for GPU-heavy estates."
   - q: "What happens after I download and fill in the worksheet?"
     a: "The worksheet gives you the analytical foundation. For full TCO modelling and architecture design, Ænix offers Cloud repatriation services and a Platform Readiness Assessment, where the worksheet feeds the cost workstream."
-# Former calculator URLs (calculators removed in the 2026 redesign) redirect here.
-aliases: ["/cloud-calculator/"]
 ---
 
 **A nine-page worksheet — PDF plus an editable CSV that opens in Excel or Google Sheets — that takes your actual public-cloud spend and produces an honest five-year TCO comparison against private cloud. Models hidden costs (egress, idle resources, commitment underutilization, hyperscaler-managed-service premiums) plus realistic destination costs (hardware, datacenter, platform-team capacity, ops). Used by Ænix during the cost workstream of a Platform Readiness Assessment.**

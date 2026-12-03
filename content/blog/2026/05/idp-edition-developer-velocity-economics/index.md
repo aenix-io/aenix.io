@@ -8,7 +8,6 @@ author: "Timur Tukaev"
 type: "article"
 topics: ["Platform Engineering", "Cozystack", "DevOps", "Multi-tenancy"]
 language: "en"
-hreflang_de: "/de/blog/2026/05/developer-self-service-oekonomie-entwicklungsgeschwindigkeit/"
 companion_landing: "/products/private-cloud-platform/"
 companion_label: "See Private Cloud Platform (incl. developer self-service) →"
 quiz:

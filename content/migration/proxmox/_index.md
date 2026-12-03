@@ -9,7 +9,6 @@ secondary_keywords:
   - "migrate from Proxmox"
 related_pages: ["/alternatives/proxmox-alternative/", "/compare/cozystack-vs-proxmox/", "/products/public-cloud-platform/", "/products/cozystack/", "/services/platform-readiness-assessment/"]
 language: "en"
-hreflang_de: /de/migration/proxmox/
 quick_facts_style: "rows"
 faq_style: "rows"
 direct_answer: |

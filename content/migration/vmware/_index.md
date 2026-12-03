@@ -8,9 +8,8 @@ secondary_keywords:
   - "Forklift VMware migration"
   - "VCF exit"
 description: "VMware migration end to end: Forklift cold and warm transfer, VDDK and virt-v2v realities, cohort cutover with parallel-run validation, VCF decommission."
-related_pages: ["/alternatives/vmware-alternative/", "/compare/cozystack-vs-vmware/", "/alternatives/vmware-alternatives/", "/solutions/cloud-repatriation/", "/services/platform-readiness-assessment/", "/products/", "/products/cozystack/", "/partners/vmware-exit/", "/for/head-of-infrastructure/"]
+related_pages: ["/alternatives/vmware-alternative/", "/compare/cozystack-vs-vmware/", "/alternatives/vmware-alternatives/", "/solutions/cloud-repatriation/", "/services/platform-readiness-assessment/", "/products/", "/products/cozystack/", "/partners/", "/for/head-of-infrastructure/"]
 language: "en"
-hreflang_de: /de/migration/vmware/
 quick_facts_style: "rows"
 faq_style: "rows"
 direct_answer: |
@@ -53,8 +52,6 @@ faq:
     a: "In the engagements Ænix has modelled, a structured migration produces a 30-60% cost reduction on the workloads that move, driven by removing per-core VMware licensing. That is our own engagement data rather than a published industry benchmark, and VCF pricing is quote-driven and non-public, so the number is recomputed on your estate before anything is committed."
   - q: "How does Ænix engage on a VMware migration?"
     a: "It starts with a fixed-price Platform Readiness Assessment of 14 or 28 days (estate inventory, destination architecture, workload classification, cutover sequencing), followed by an implementation phase with Ænix engineers integrated into your team — a 100-VM estate typically completes in 8-12 months, a 1,000-VM estate in 18-24 months — and optional managed Cozystack operations afterward. Implementation is quoted after the assessment."
-# Former calculator URLs (calculators removed in the 2026 redesign) redirect here.
-aliases: ["/resources/vmware-cost-calculator/"]
 ---
 
 <!-- BLOCK 1: HERO -->

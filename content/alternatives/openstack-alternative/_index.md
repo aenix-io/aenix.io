@@ -45,7 +45,6 @@ faq:
     a: "Licence is not the driver. Organizations migrate because OpenStack engineering talent is shrinking while Kubernetes expertise is plentiful, because a 50-100+ service footprint can outweigh the value for a mostly modern workload portfolio, and because a Kubernetes-native foundation runs VMs and containers on one API."
   - q: "Does Ænix offer commercial support for the migration?"
     a: "Yes. Ænix created Cozystack and offers Ænix Public Cloud Platform alongside private-cloud consulting and migration services; migration work is quoted after scoping. Support tiers start at Basic $1,250 per 10 nodes per month, with Standard, Plus and Enterprise options."
-hreflang_de: /de/alternativen/openstack-alternative/
 ---
 
 **OpenStack is mature, broad, and proven at telco / government scale. It also requires significant operational expertise to run well, and finding OpenStack engineers in 2026 is harder than it was 5 years ago. Many organizations now ask whether the operational footprint matches the actual workload portfolio — and whether a Kubernetes-native alternative is the right next platform.**

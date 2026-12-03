@@ -41,9 +41,6 @@ faq:
     a: "For VMs, Harvester is ahead: besides PCI passthrough it shares SR-IOV-capable NVIDIA GPUs as vGPUs, including MIG-backed vGPUs on cards such as A100 and H100 since v1.7. Cozystack gives VMs whole GPUs through PCI passthrough, or NVIDIA vGPU with your NVIDIA vGPU licence. Inside tenant Kubernetes clusters, Cozystack's NVIDIA GPU Operator exposes MIG partitions and HAMi provides time-sliced sharing and oversubscription."
   - q: "What does Ænix offer on top of Cozystack?"
     a: "Ænix created Cozystack and co-maintains it. It sells support and services, and Ænix Public Cloud Platform for hosting providers and regional clouds, with billing, a WHMCS integration and a branded customer portal. Subscriptions start at $1,250 per 10 nodes per month (Basic, billed annually); Private Cloud Platform and AI Platform are quoted per RFP."
-hreflang_de: /de/vergleichen/cozystack-vs-harvester/
-# Former calculator URLs (calculators removed in the 2026 redesign) redirect here.
-aliases: ["/tco-calculator/vs-harvester/"]
 ---
 
 **Same hypervisor layer. Different products built on top of it.**

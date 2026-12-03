@@ -89,7 +89,7 @@
 {{- end }}
 
 {{/* ============================================================ */}}
-{{/* Hreflang (EN ↔ DE locale pair via hreflang_en/hreflang_de)     */}}
+{{/* Hreflang (EN ↔ RU locale pair via hreflang_en/hreflang_ru)     */}}
 {{/* ============================================================ */}}
 
 {{ partial "seo/hreflang.html" . }}
@@ -121,9 +121,6 @@
 <meta property="og:type" content="{{ if eq $type "blog-article" }}article{{ else }}website{{ end }}" />
 <meta property="og:locale" content="{{ if eq .Params.language "de" }}de_DE{{ else if eq .Params.language "ru" }}ru_RU{{ else if eq .Params.language "fr" }}fr_FR{{ else }}en_US{{ end }}" />
 {{- $pairs := partial "seo/locale-counterparts.html" . -}}
-{{- if $pairs.de }}
-<meta property="og:locale:alternate" content="de_DE" />
-{{- end }}
 {{- if $pairs.ru }}
 <meta property="og:locale:alternate" content="ru_RU" />
 {{- end }}

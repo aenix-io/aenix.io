@@ -5,7 +5,6 @@ description: "kuberoot router runs routing, NAT, firewall, DHCP and BGP from the
 date: "2026-11-28"
 cover_image: "/img/blog/covers/kubernetes-router-without-containers-phoenix.jpg"
 author: "Timur Tukaev"
-hreflang_de: "/de/blog/2026/11/kubernetes-router-ohne-container/"
 type: "article"
 topics: ["Kubernetes", "Open Source", "Networking", "Edge", "Platform Engineering"]
 language: "en"

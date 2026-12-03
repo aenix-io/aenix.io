@@ -43,7 +43,6 @@ faq:
     a: "Cozystack provides tenant isolation with Cilium (eBPF) and NetworkPolicy segmentation, opt-in volume encryption, air-gapped installation, and audit logging with configurable retention (30 days by default) that can be shipped to your own immutable store. These support the risk-management measures listed in Article 21(2) — access control, network security, business continuity, and the telemetry that makes Article 23 reporting windows achievable. What the platform does and does not provide by default is documented on the compliance evidence pages."
   - q: "Who delivers the engagement?"
     a: "Ænix engineers — engineering teams in the EU and Central Asia; EU contracts through AENIX s.r.o. (Czech Republic), which holds ISO/IEC 27001:2022 certification. Recommendations reflect technical fit and regulatory alignment, with no hyperscaler partnership bias."
-hreflang_de: /de/loesungen/nis2-compliance/
 ---
 
 <!-- BLOCK 1 -->
@@ -71,7 +70,7 @@ ISO/IEC 27001:2022 (AENIX s.r.o.) · Mutual NDA · No hyperscaler bias · Writte
 
 ## Who has NIS2 in scope
 
-> **The measured evidence behind these controls** — full CIS Kubernetes Benchmark results, Kubernetes conformance listings, and a plain statement of what Ænix does and does not claim — lives on the [compliance evidence pages](/compliance/). Those pages are run output and reasoning, published so an assessor can check it. AENIX s.r.o. itself holds [ISO/IEC 27001:2022 certification](/compliance/iso-27001/) for its own ISMS.
+> **The measured evidence behind these controls** — full CIS Kubernetes Benchmark results, Kubernetes conformance listings, and a plain statement of what Ænix does and does not claim — lives on the [compliance evidence pages](/certification/#security-compliance). Those pages are run output and reasoning, published so an assessor can check it. AENIX s.r.o. itself holds [ISO/IEC 27001:2022 certification](/compliance/iso-27001/) for its own ISMS.
 
 > **Reading as a CISO?** The [CISO guide](/for/ciso/) summarises what the platform does and does not provide.
 
@@ -177,7 +176,7 @@ Delivered by Ænix engineers with regulator-dialog experience (engineering teams
 
 - **Engineers who build the platforms** — teams in the EU and Central Asia, with experience inside the same regulatory frameworks as your customers.
 - **No hyperscaler bias.** Recommendations reflect technical fit and regulatory alignment, not partnership economics.
-- **Open-source platform foundation.** [Cozystack](/products/cozystack/) supports air-gapped installation, opt-in volume encryption and audit logging; the [compliance evidence pages](/compliance/) state what is and is not provided by default.
+- **Open-source platform foundation.** [Cozystack](/products/cozystack/) supports air-gapped installation, opt-in volume encryption and audit logging; the [compliance evidence pages](/certification/#security-compliance) state what is and is not provided by default.
 - **Cross-regulator engagement** — DORA + NIS2 + GDPR mapped together in 28-day variant.
 
 <!-- /BLOCK 6 -->

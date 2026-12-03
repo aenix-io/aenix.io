@@ -8,7 +8,6 @@ page_type: "case-study"
 layout: "v2-case"
 v2_data: "portal"
 language: "en"
-hreflang_de: "/de/case-studies/unified-cloud-portal-financial-group/"
 images: ["img/og/og-case-unified-cloud-portal-financial-group.jpg"]
 primary_keyword: "self-service cloud portal"
 secondary_keywords:

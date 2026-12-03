@@ -4,7 +4,6 @@ description: "Ænix builds cloud platforms on Cozystack (CNCF): public cloud for
 language: "en"
 hero_h1: "Your own cloud — for hosting providers, enterprises leaving VMware, and GPU clouds."
 hero_subtitle: "Hosting and cloud providers launch a public cloud with billing and WHMCS. Enterprises replace VMware with a private cloud they control. GPU and AI clouds turn the GPUs they own into a multi-tenant service. All three run on Cozystack, the CNCF project Ænix created and co-maintains."
-hreflang_de: /de/
 ---
 
 <div class="band band--tint">

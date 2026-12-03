@@ -7,7 +7,6 @@ cover_image: "/img/blog/covers/two-adas-red-and-green.jpg"
 lastmod: "2026-10-31"
 series: "Paleocomputing"
 author: "Timur Tukaev"
-hreflang_de: "/de/blog/2026/10/paleocomputing-teil-3-zwei-adas-pentagon-programmiersprachen/"
 type: "article"
 topics: ["Kubernetes", "Cozystack", "Open Source", "Retrocomputing", "Distributed Systems", "Programming Languages"]
 language: "en"

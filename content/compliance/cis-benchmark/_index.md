@@ -7,7 +7,6 @@ quick_facts_style: "rows"
 faq_style: "rows"
 primary_keyword: "cis kubernetes benchmark results"
 secondary_keywords: ["kube-bench talos linux", "cis benchmark kubernetes 1.12", "kubernetes hardening evidence", "cis kubernetes benchmark failures explained"]
-hreflang_de: /de/compliance/cis-benchmark/
 related_pages:
   - /compliance/pci-dss/
   - /compliance/kubernetes-conformance/
@@ -52,7 +51,7 @@ This page publishes the full run rather than the flattering part of it. A raw ku
 
 <div class="cta-row">
   <a class="cta-primary" href="/contact/">Talk to an engineer</a>
-  <a class="cta-secondary" href="/compliance/">All compliance evidence →</a>
+  <a class="cta-secondary" href="/certification/#security-compliance">All compliance evidence →</a>
 </div>
 
 ---

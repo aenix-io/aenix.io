@@ -46,9 +46,6 @@ faq:
     a: "Yes. Cozystack runs VMs through KubeVirt and containers through Kubernetes on a single API, so virtual machines and containers share the same control plane, networking (Cilium/eBPF), and storage (LINSTOR/DRBD)."
   - q: "Who supports a Cozystack migration from OpenStack?"
     a: "Ænix, which created the CNCF project Cozystack, offers Ænix Public Cloud Platform plus migration services. Public Cloud Platform covers both cases: hosting providers modernizing off OpenStack, and large operators consolidating OpenStack at scale with a multi-region control plane."
-hreflang_de: /de/vergleichen/cozystack-vs-openstack/
-# Former calculator URLs (calculators removed in the 2026 redesign) redirect here.
-aliases: ["/tco-calculator/vs-openstack/"]
 ---
 
 **Both are open-source private cloud platforms. Both Apache 2.0. Both production-proven. The difference is generation and operational footprint.**

@@ -47,9 +47,6 @@ faq:
     a: "Yes. Ænix Public Cloud Platform can run alongside an existing OpenNebula estate during migration, and one anonymised case study describes a financial group that put a single self-service portal over OpenNebula, VMware and Kubernetes rather than replacing them in one step."
   - q: "What does Ænix offer on top of Cozystack?"
     a: "Ænix created Cozystack and co-maintains it with maintainers from other companies. It sells subscriptions — support plus the proprietary Ænix commercial modules (billing system and WHMCS integration) — for Ænix Public Cloud Platform, from $1,250 per 10 nodes per month on the Basic tier billed annually. Private Cloud Platform and AI Platform are quoted per RFP."
-hreflang_de: /de/vergleichen/cozystack-vs-opennebula/
-# Former calculator URLs (calculators removed in the 2026 redesign) redirect here.
-aliases: ["/tco-calculator/vs-opennebula/"]
 ---
 
 **Same licence, different design centre. OpenNebula manages a VM cloud; Cozystack turns Kubernetes into one.**

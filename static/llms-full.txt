@@ -92,7 +92,7 @@ A 14- or 28-day fixed-price engagement with four parallel workstreams: inventory
 - Volume encryption is available and opt-in
 - Audit-log retention is configurable (default 30 days) and logs can be shipped to the customer's own immutable store
 - Stretched and multi-site designs exist (for example a three-data-centre production deployment with synchronous replication); there is no automated cross-site VM failover
-- Compliance evidence: https://aenix.io/compliance/ — CIS Kubernetes Benchmark (https://aenix.io/compliance/cis-benchmark/), PCI DSS (https://aenix.io/compliance/pci-dss/), GDPR Article 32 (https://aenix.io/compliance/gdpr/), DORA (https://aenix.io/compliance/dora/), Kubernetes conformance (https://aenix.io/compliance/kubernetes-conformance/), ISO 27001 (https://aenix.io/compliance/iso-27001/)
+- Compliance evidence: https://aenix.io/certification/#security-compliance — CIS Kubernetes Benchmark (https://aenix.io/compliance/cis-benchmark/), PCI DSS (https://aenix.io/compliance/pci-dss/), GDPR Article 32 (https://aenix.io/compliance/gdpr/), DORA (https://aenix.io/compliance/dora/), Kubernetes conformance (https://aenix.io/compliance/kubernetes-conformance/), ISO 27001 (https://aenix.io/compliance/iso-27001/)
 - Every published benchmark was run against Cozystack, the open-source engine the Ænix platforms are built from
 
 ## Regulation quick reference

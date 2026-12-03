@@ -3,7 +3,6 @@ title: "Ænix services: assess, build and operate cloud platforms"
 description: "Ænix services: a 14- or 28-day Platform Readiness Assessment, then platform engineering, private, public, sovereign and AI cloud builds and operations."
 hero_subtitle: "From readiness assessment to a fully built cloud platform"
 language: "en"
-hreflang_de: /de/dienstleistungen/
 ---
 
 **Assess, build, operate. Most engagements start the same way: a free 30-minute discovery call, then a fixed-price Platform Readiness Assessment of 14 or 28 days. The assessment names the platform that fits — or says none of ours does.**

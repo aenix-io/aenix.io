@@ -6,7 +6,6 @@ hero_subtitle: "Add an open cloud line, up to 40% margin"
 type: "page"
 language: "en"
 images: ["img/og/og-head-of-alliances.jpg"]
-hreflang_de: /de/fuer/leiter-allianzen/
 primary_keyword: "cloud partner program for alliances leaders"
 related_pages:
   - /partners/

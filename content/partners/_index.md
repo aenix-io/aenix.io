@@ -7,7 +7,9 @@ hero_subtitle: "Resell an open cloud platform, up to 40% margin"
 language: "en"
 aliases:
   - /our-partners/
-hreflang_de: /de/partner/
+  # VMware Exit for Partners was withdrawn (meeting of 2026-11-27); its URL
+  # redirects here. The German /de/partner/vmware-exit/ is in data/redirects/de.yaml.
+  - /partners/vmware-exit/
 ---
 
 **Sell the Ænix platforms and support for Cozystack with up to 40% margin, deal protection, and direct access to the Ænix core team. For integrators, resellers, distributors, and regional cloud / sovereign-cloud builders.**
@@ -208,7 +210,6 @@ Or email [sales@aenix.io](mailto:sales@aenix.io).
 
 ## Partner resources
 
-- **[VMware exit for integrators & MSPs](/partners/vmware-exit/)** — the post-Broadcom offer you resell or co-deliver.
 - **[For Heads of Alliances](/for/head-of-alliances/)** and **[For Heads of Cloud](/for/head-of-cloud/)** — role pages for your champions.
 
 ---

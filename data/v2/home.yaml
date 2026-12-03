@@ -129,7 +129,7 @@ reliability:
   title: Support, security and engineering
   items:
     - { icon: life-buoy, title: Support and SLA, text: "Compare coverage, incident response and engineering assistance across support tiers.", link: Explore support, url: /pricing/ }
-    - { icon: shield-check, title: Security and compliance, text: "Review security controls, compliance evidence and ISO/IEC 27001:2022 certification.", link: Review compliance, url: /compliance/ }
+    - { icon: shield-check, title: Security and compliance, text: "Review security controls, compliance evidence and ISO/IEC 27001:2022 certification.", link: Review compliance, url: /certification/#security-compliance }
     - { icon: code, title: Open-source engineering, text: Meet the team behind Cozystack and explore the work it maintains with the community., link: Explore Cozystack, url: "https://github.com/cozystack/cozystack", external: true }
 
 cta:

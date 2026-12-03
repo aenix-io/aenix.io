@@ -55,7 +55,6 @@ faq:
     a: "A subscription per 10 nodes per month, not a per-CPU licence: Basic $1,250, Standard $3,000, Plus $5,500 on annual billing, Enterprise quoted individually. For a branded product, plan on Standard or higher, which includes white-label configuration support and platform installation. Partners can earn up to 40% margin on resold subscriptions and support."
   - q: "When is this the wrong move for an MSP?"
     a: "When the MSP's value is hands-on work inside each customer's own data centre, when it has only a handful of customers on small estates, or when its customers are committed to a hyperscaler. It is also the wrong move without people or a support tier to cover on-call for a shared platform."
-hreflang_de: /de/blog/2026/05/msp-cloud-plattform-modernisierung/
 primary_topic: "cloud-providers"
 blog_topics: ["cloud-providers", "migration"]
 cover_title: "MSP cloud platform modernization"

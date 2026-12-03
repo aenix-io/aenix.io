@@ -115,7 +115,6 @@ community_champions:
       linkedin: "mattia-eleuteri"
 aliases:
   - /about-us/
-hreflang_de: /de/ueber-uns/
 ---
 
 ## What we do
@@ -170,7 +169,7 @@ Per CNCF community norms, **cozystack.io stays vendor-neutral** — no commercia
 
 - **ISO/IEC 27001:2022** — AENIX s.r.o., certificate SIC.MS.008.ISO/IEC27001.5719, valid through 26 February 2027. [Certificate details and scope →](/compliance/iso-27001/)
 - **CNCF Certified Kubernetes** and **CNCF Kubernetes AI Conformance** — for Cozystack, the engine of all three platforms. [Evidence →](/compliance/kubernetes-conformance/)
-- There is no SOC 2 report. The platforms themselves are not certified; they supply controls and evidence for your own ISO 27001, DORA, NIS2 and GDPR work. [Compliance evidence →](/compliance/)
+- There is no SOC 2 report. The platforms themselves are not certified; they supply controls and evidence for your own ISO 27001, DORA, NIS2 and GDPR work. [Compliance evidence →](/certification/#security-compliance)
 
 ---
 

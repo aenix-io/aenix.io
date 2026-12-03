@@ -4,7 +4,6 @@ seo_title: "Ænix at conferences — talks, events and the 2026 tour"
 description: "Meet Ænix at NVIDIA GTC Berlin, KubeCon North America and Cozystack workshops across Europe and the US in autumn 2026, and watch earlier talks."
 hero_subtitle: "Meet us at NVIDIA GTC Berlin (20–22 October) and on the Cozystack tour through Europe and the US"
 language: "en"
-hreflang_de: /de/konferenzen/
 videos:
   - id: "7sx7oV25zYc"
     title: "Platformize It! Building a Unified and Extensible Platform Framework"

@@ -56,7 +56,6 @@ faq:
     a: "No. Signalling, interlocking and crane control stay on their own network under their own safety case. The platform sits above them, takes data across defined conduits enforced by Cilium network policy, and can run air-gapped where the site security concept requires it."
   - q: "How is it priced?"
     a: "Ænix Private Cloud Platform and Ænix AI Platform are quoted per RFP after a fixed-price 14- or 28-day Platform Readiness Assessment. Ænix Public Cloud Platform, for providers selling capacity, starts at $1,250 per 10 nodes per month on the published support tiers."
-hreflang_de: /de/blog/2026/05/transport-logistik-cloud-architektur-nis2/
 primary_topic: "compliance-sovereignty"
 blog_topics: ["compliance-sovereignty", "networking-storage"]
 cover_title: "Transport and logistics cloud architecture"
