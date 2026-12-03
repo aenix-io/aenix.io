@@ -137,45 +137,17 @@
         <p class="footer-tagline">{{ index $f "tagline" | safeHTML }}</p>
       </div>
       <div class="footer-nav">
+        {{- /* The same columns as the 2026 footer (data/v2/nav.yaml, Figma).
+               The sections waiting for a decision are in no menu (owner,
+               2026-12-04); Figma's footer keeps two links into them. */}}
+        {{- range site.Data.v2.nav.footer.columns }}
         <div class="footer-nav-group">
-          <h2>{{ index $f "product" }}</h2>
-          <a href="{{ index $f "platformUrl" }}">{{ index $f "platform" }}</a>
-          <a href="{{ index $f "cozystackUrl" }}">{{ index $f "cozystack" }}</a>
-          <a href="{{ index $f "pricingUrl" }}">{{ index $f "pricing" }}</a>
+          <h2>{{ .title }}</h2>
+          {{- range .links }}
+          <a href="{{ .url }}"{{ if .external }} target="_blank" rel="noopener"{{ end }}>{{ .label }}</a>
+          {{- end }}
         </div>
-        <div class="footer-nav-group">
-          <h2>{{ index $f "solutions" }}</h2>
-          <a href="{{ index $f "solutionsUrl" }}">{{ index $f "allSolutions" }}</a>
-          <a href="{{ index $f "doraUrl" }}">DORA</a>
-          <a href="{{ index $f "nis2Url" }}">NIS2</a>
-          <a href="{{ index $f "aiUrl" }}">{{ index $f "ai" }}</a>
-        </div>
-        <div class="footer-nav-group">
-          <h2>{{ index $f "engagement" }}</h2>
-          <a href="{{ index $f "servicesUrl" }}">{{ index $f "services" }}</a>
-          <a href="{{ index $f "industriesUrl" }}">{{ index $f "industries" }}</a>
-          <a href="{{ index $f "alternativesUrl" }}">{{ index $f "alternatives" }}</a>
-          <a href="{{ index $f "migrationUrl" }}">{{ index $f "migration" }}</a>
-        </div>
-        <div class="footer-nav-group">
-          <h2>{{ index $f "resources" }}</h2>
-          <a href="{{ index $f "resourcesUrl" }}">{{ index $f "leadMagnets" }}</a>
-          <a href="{{ index $f "blogUrl" }}">{{ index $f "blog" }}</a>
-          <a href="{{ index $f "courseUrl" }}">{{ index $f "course" }}</a>
-          <a href="{{ index $f "eventsUrl" }}">{{ index $f "events" }}</a>
-          <a href="{{ index $f "webinarsUrl" }}">{{ index $f "webinars" }}</a>
-          <a href="{{ index $f "certUrl" }}">{{ index $f "cert" }}</a>
-          <a href="{{ index $f "complianceUrl" }}">{{ index $f "compliance" }}</a>
-          <a href="/oss-contribution/">{{ index $f "oss" }}</a>
-        </div>
-        <div class="footer-nav-group">
-          <h2>{{ index $f "company" }}</h2>
-          <a href="{{ index $f "aboutUrl" }}">{{ index $f "about" }}</a>
-          <a href="{{ index $f "partnersUrl" }}">{{ index $f "partners" }}</a>
-          <a href="{{ index $f "conferencesUrl" }}">{{ index $f "conferences" }}</a>
-          <a href="{{ index $f "casesUrl" }}">{{ index $f "cases" }}</a>
-          <a href="{{ index $f "contactUrl" }}">{{ index $f "contact" }}</a>
-        </div>
+        {{- end }}
         <div class="footer-nav-group">
           <h2>{{ index $f "community" }}</h2>
           <a href="https://github.com/cozystack/cozystack" target="_blank" rel="noopener">GitHub</a>
