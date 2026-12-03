@@ -49,6 +49,9 @@ aliases:
 primary_topic: "platform-operations"
 blog_topics: ["platform-operations"]
 cover_title: "Platform engineering vs DevOps vs SRE"
+# dateModified as before the 2026 redesign (front-matter-only edits on
+# 2026-12-03 are not content changes).
+lastmod: "2026-10-09T07:27:00+05:00"
 ---
 
 
@@ -73,7 +76,7 @@ All three care about:
 - **Velocity** — making it faster for product teams to ship.
 - **Operational excellence** — automation, runbooks, post-mortems.
 
-Where they diverge: **who owns what**, and **whose problem is it when the abstraction breaks**.
+Where they diverge: **who owns what**, and **whose problem it is when the abstraction breaks**.
 
 ## Where they don't overlap
 
@@ -83,11 +86,11 @@ Where they diverge: **who owns what**, and **whose problem is it when the abstra
 | **Customer** | The team itself | Product teams that operate the service | Other engineering teams |
 | **Output** | Software in production with operational ownership | SLO compliance, reliable production, error budgets | Self-service paths product teams consume |
 | **Measured by** | Software shipped + operational quality | SLO/error budget metrics, incident rate, MTTR | Time-to-environment, golden-path adoption, internal-NPS |
-| **Centralized?** | No — distributed in product teams | Sometimes (Google model) sometimes (embedded) | Yes — separate platform team |
+| **Centralized?** | No — distributed in product teams | Sometimes (Google model), sometimes not (embedded) | Yes — separate platform team |
 | **Scale fit** | All sizes | Mid-to-large with dedicated reliability function | Mid-to-large with multiple product teams |
 | **Tooling shared with** | SRE, platform engineering | DevOps, platform engineering | DevOps, SRE — and provided to them |
 
-The cleanest way to remember: DevOps is a *practice*, SRE is a *discipline*, platform engineering is a *function*. They can coexist; they answer different questions; they're not in opposition.
+The cleanest way to remember it: DevOps is a *practice*, SRE is a *discipline*, platform engineering is a *function*. They can coexist; they answer different questions; they're not in opposition.
 
 ## When each is appropriate
 
@@ -101,11 +104,11 @@ Mid-size organizations with reliability concerns that justify a dedicated functi
 
 ### DevOps + platform engineering without separate SRE
 
-Mid-size to large organizations where the leverage is in making infrastructure self-service rather than in keeping individual services reliable. SRE-style practices (SLOs, error budgets) get baked into the platform; reliability concerns are addressed at platform level rather than per-service.
+Mid-size to large organizations where the leverage is in making infrastructure self-service rather than in keeping individual services reliable. SRE-style practices (SLOs, error budgets) get baked into the platform; reliability concerns are addressed at the platform level rather than per service.
 
 ### All three
 
-Large organizations with both reliability requirements and self-service platform needs. SREs work on reliability of critical services; platform engineering provides the substrate; product teams practice DevOps within the constraints both establish.
+Large organizations with both reliability requirements and self-service platform needs. SREs work on the reliability of critical services; platform engineering provides the substrate; product teams practice DevOps within the constraints both establish.
 
 The mistake to avoid: hiring a "DevOps engineer" who actually does platform engineering work, or hiring an "SRE" who actually does general infrastructure. The titles increasingly mean specific things.
 
@@ -116,6 +119,7 @@ For organizations that need a platform engineering function, the question become
 ### 1. Internal developer platform (IDP)
 
 A self-service surface that product teams use without filing tickets. Common scope:
+
 - Environment provisioning (dev / staging / prod)
 - Application deployment (Helm / Argo CD / Flux)
 - Observability onboarding (metrics / logs / traces)
@@ -128,6 +132,7 @@ The IDP is consumed via a UI (often Backstage or similar), via APIs, or via IaC.
 ### 2. Golden paths
 
 Opinionated, well-supported paths for common product-team needs. "Golden" because they're the recommended way; teams can deviate but pay for it in support effort. Examples:
+
 - Standard service template (HTTP API, batch job, scheduled job)
 - Standard deployment pattern (canary, blue-green)
 - Standard observability stack (auto-instrumented)
@@ -145,24 +150,30 @@ This is where many platform teams underperform. Engineering excellence without p
 
 ## Tools that matter
 
-Platform engineering tools fall in five buckets:
+Platform engineering tools fall into six buckets:
 
 ### Compute and orchestration
+
 Kubernetes is the de facto orchestration layer for most modern platforms. Distributions: vanilla, OpenShift, Rancher, Cozystack (open-source Kubernetes-native virtualization), vendor-led variants. The choice is largely determined by the operational model.
 
 ### Infrastructure-as-Code
-Terraform, OpenTofu, Pulumi — for cloud and infrastructure provisioning. Crossplane — for Kubernetes-native infrastructure abstraction. Choice depends on team familiarity and target environments.
+
+Terraform, OpenTofu, Pulumi — for cloud and infrastructure provisioning. Crossplane — for Kubernetes-native infrastructure abstraction. The choice depends on team familiarity and target environments.
 
 ### GitOps
+
 Argo CD and Flux are the two production-grade GitOps engines. Both work; Flux is closer to the upstream Kubernetes way; Argo CD has stronger UI ergonomics. Cozystack uses Flux as the default.
 
 ### Internal developer portal
+
 Backstage (CNCF Incubating) is the dominant choice. Alternatives: Port, Cortex, Compass, custom. Important note: Backstage is a portal (catalog + UI), not a platform. The platform sits underneath; the portal exposes it.
 
 ### Observability
+
 VictoriaMetrics + VictoriaLogs (open-source, low-overhead — Cozystack default), Prometheus + Loki, or commercial (Datadog, New Relic). Self-hosted matters for sovereignty-sensitive workloads.
 
 ### Secrets and identity
+
 External Secrets Operator, HashiCorp Vault, customer-controlled HSMs. Workload identity via SPIFFE/SPIRE for service-to-service auth.
 
 The toolset is converging. The differentiation is in how these tools are wired together as a coherent platform — that's where platform engineering earns its keep.
@@ -206,7 +217,7 @@ Several vendors sell "complete platform engineering solutions." These work for n
 
 A typical organization moves through these stages:
 
-1. **Pre-platform** — each team owns its own infrastructure. Tooling is fragmented. Shared services emerge ad-hoc.
+1. **Pre-platform** — each team owns its own infrastructure. Tooling is fragmented. Shared services emerge ad hoc.
 2. **Shared infrastructure** — central team owns shared infrastructure (Kubernetes, CI/CD, observability). No self-service yet; teams file tickets.
 3. **Self-service primitives** — central team exposes APIs / IaC modules. Teams self-serve common operations. Limited golden paths.
 4. **Internal developer platform** — opinionated platform with golden paths. Most operations are self-service. Platform team has product-team customers.
@@ -218,10 +229,10 @@ Most organizations sit between stages 2 and 3. The leverage of moving to stage 4
 
 External platform engineering help is the right call when:
 
-- A specific deadline (regulator, board mandate, scaling moment) makes internal-only build too slow.
-- Your team has the long-term capacity but lacks specific senior platform-engineering experience to start cleanly.
+- A specific deadline (regulator, board mandate, scaling moment) makes an internal-only build too slow.
+- Your team has the long-term capacity but lacks the specific senior platform-engineering experience to start cleanly.
 - You want a structured external assessment to validate or challenge internal direction.
-- A repatriation or migration program needs platform engineering velocity that exceeds internal hiring rate.
+- A repatriation or migration program needs platform engineering velocity that exceeds the internal hiring rate.
 
 It's the wrong call when:
 

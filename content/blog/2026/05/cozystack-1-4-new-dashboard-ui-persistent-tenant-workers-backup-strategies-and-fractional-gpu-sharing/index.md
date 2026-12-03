@@ -15,6 +15,9 @@ companion_label: "Need SLA-backed support for Cozystack? See enterprise support 
 primary_topic: "platform-operations"
 blog_topics: ["platform-operations", "ai-gpu", "networking-storage"]
 cover_title: "Cozystack 1.4: New Dashboard UI and GPU Sharing"
+# dateModified as before the 2026 redesign (front-matter-only edits on
+# 2026-12-03 are not content changes).
+lastmod: "2026-10-08T10:59:26+05:00"
 ---
 
 

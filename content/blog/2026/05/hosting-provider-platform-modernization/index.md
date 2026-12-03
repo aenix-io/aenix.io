@@ -63,11 +63,11 @@ cover_title: "Hosting provider platform modernization"
 
 ## The hosting provider opportunity
 
-Most hosting providers already have what a cloud business is hardest to build: direct customer relationships, a regional presence, pricing flexibility and a sovereignty story that a customer can check by driving to the data centre. Hyperscalers cannot copy that easily. What the provider usually lacks is the product to sell on top of it.
+Most hosting providers already have what is hardest to build for a cloud business: direct customer relationships, a regional presence, pricing flexibility and a sovereignty story that a customer can check by driving to the data centre. Hyperscalers cannot copy that easily. What the provider usually lacks is the product to sell on top of it.
 
 Selling VPS means competing on price per vCPU, and that race has one direction. Selling a managed PostgreSQL, a Kubernetes cluster or an S3 bucket means charging for a service, and that is where the margin of a hosting business moves. Getting there is less a question of buying new software than of changing four things in the business at the same time: the platform, the catalogue, billing and operations.
 
-This article walks through those four changes and the order in which to make them. Two neighbouring articles cover the rest of the decision: [when Public Cloud Platform pays back for hosting providers](/blog/2026/05/isp-edition-economics-hosting-providers/) does the unit economics, and the [playbook for launching a customer-facing cloud product](/blog/2026/05/launch-customer-facing-cloud-product/) covers go-to-market.
+This article walks through those four changes and the order in which to make them. Two neighbouring articles cover the rest of the decision: [when the Public Cloud Platform pays back for hosting providers](/blog/2026/05/isp-edition-economics-hosting-providers/) does the unit economics, and the [playbook for launching a customer-facing cloud product](/blog/2026/05/launch-customer-facing-cloud-product/) covers go-to-market.
 
 ## What changes when VPS becomes a cloud product
 

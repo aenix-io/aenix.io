@@ -9,7 +9,7 @@ type: "article"
 topics: ["Platform Engineering", "Cozystack", "DevOps", "Multi-tenancy"]
 language: "en"
 companion_landing: "/products/private-cloud-platform/"
-companion_label: "See Private Cloud Platform (incl. developer self-service) →"
+companion_label: "See Enterprise Cloud Platform (incl. developer self-service) →"
 quiz:
   title: "Test yourself: developer self-service economics"
   questions:
@@ -46,6 +46,9 @@ quiz:
 primary_topic: "platform-operations"
 blog_topics: ["platform-operations"]
 cover_title: "Developer self-service: the cost of developer drag"
+# dateModified as before the 2026 redesign (front-matter-only edits on
+# 2026-12-03 are not content changes).
+lastmod: "2026-10-09T07:27:00+05:00"
 ---
 
 
@@ -57,13 +60,13 @@ shallow, and has lost trust in the category.
 
 This article walks through both. What does the cost of developer drag
 actually look like in numbers? What does an IDP that *works* deliver?
-And what does the developer self-service layer of Ænix Private Cloud Platform do that you'd otherwise have
+And what does the developer self-service layer of Ænix Enterprise Cloud Platform do that you'd otherwise have
 to build?
 
 ## The cost of developer drag
 
 The most consistent finding across our platform-readiness assessments
-of 200-engineer-plus organisations is that **time-to-environment is
+of organisations with 200+ engineers is that **time-to-environment is
 2-6 weeks for what should be a 30-minute self-service action.**
 
 Where does the time go? Typically:
@@ -78,8 +81,8 @@ Each step requires a handoff, which means context loss, which means
 re-confirmation, which means more time. The standalone steps are
 small; the cumulative friction is large.
 
-At 5% of engineering productivity (rough estimate from our engagements
-matching the 200-engineer scale and 2-6 week time-to-environment), the
+At a 5% loss of engineering productivity (a rough estimate from our engagements
+at the 200-engineer scale with 2-6 week time-to-environment), the
 cost of drag on a 200-engineer organisation is **~10 engineers' worth
 of lost throughput per year** — roughly €1.5-2M at fully loaded rates.
 Compressing time-to-environment to hours captures most of that.
@@ -88,7 +91,7 @@ The internal-developer-platform investment that delivers this
 compression typically pays back inside 12 months for organisations of
 this scale.
 
-## What "platform that works" actually delivers
+## What a "platform that works" actually delivers
 
 For a credible IDP, five characteristics matter more than tool choice:
 
@@ -111,7 +114,7 @@ Real golden paths are simple by design.
 
 ### 4. Owned by a real team
 
-A team maintains the path, fields edge cases, ships improvements.
+A team maintains the path, fields edge cases and ships improvements.
 Without ownership, paths decay. The platform-engineering function
 must be a function, not a hobby.
 
@@ -121,24 +124,24 @@ Product teams can deviate when their case is special. The escape is
 to a real conversation with the platform team, not "use the path or
 fail."
 
-## What developer self-service on Private Cloud Platform ships
+## What developer self-service on Enterprise Cloud Platform ships
 
-The developer self-service layer of Ænix Private Cloud Platform is the productisation of these characteristics
+The developer self-service layer of Ænix Enterprise Cloud Platform is the productisation of these characteristics
 on top of the Cozystack foundation. Specifically:
 
 ### A multi-tenant Cozystack platform with Tenant CRD
 
 Every product team gets a Tenant — a Kubernetes-native object with
-its own namespace, quota, RBAC, observability scope. Per-tenant
+its own namespace, quota, RBAC and observability scope. Per-tenant
 isolation without per-team cluster overhead. Nested tenants support
 business-unit hierarchies.
 
 This solves the "soft multi-tenancy is too leaky, cluster-per-team is
-operationally expensive" trilemma without compromise.
+operationally expensive" dilemma without compromise.
 
 ### Golden-path-first Cozystack Dashboard
 
-The Cozystack Dashboard in Private Cloud Platform exposes opinionated paths for the 5-10
+The Cozystack Dashboard in Enterprise Cloud Platform exposes opinionated paths for the 5-10
 most common product-team needs: environment provisioning, application
 deployment, managed-database provisioning, observability onboarding,
 secrets management. Each path completes in minutes.
@@ -155,7 +158,7 @@ IaC; the platform reacts. No clicky-clicky for production changes.
 ### Pre-built service templates
 
 Standard service templates (HTTP API, batch worker, scheduled job)
-with embedded observability, deployment, alerting. New service =
+with embedded observability, deployment and alerting. New service =
 template instantiation. Time-to-first-production-deploy is hours, not
 weeks.
 
@@ -163,17 +166,17 @@ weeks.
 
 The platform team is treated as a function with product-team
 customers. The engagement includes platform-team RACI,
-internal-NPS metrics, deprecation policy templates, roadmap-management
+internal-NPS metrics, deprecation policy templates and roadmap-management
 patterns. The discipline is often the missing piece.
 
 ## What stays the customer's responsibility
 
-Developer self-service on Private Cloud Platform is the platform substrate plus the operational discipline.
+Developer self-service on Enterprise Cloud Platform is the platform substrate plus the operational discipline.
 Several things remain yours:
 
 - **Defining your specific golden paths** — the 5-10 you build first
   depend on what your product teams actually request most.
-- **Platform-engineering team sizing** — typical mature ratio is
+- **Platform-engineering team sizing** — the typical mature ratio is
   1 platform engineer per 10-20 product engineers; we recommend hiring
   ahead of demand.
 - **Adoption** — a great platform that nobody uses is a sunk cost.
@@ -191,14 +194,14 @@ don't outlast the engagement.
 
 DevOps without separate platform engineering scales linearly with team
 count — every product team figures out infrastructure, observability,
-identity, release engineering independently. Above ~50 engineers the
+identity and release engineering independently. Above ~50 engineers the
 duplication overwhelms the savings. Above ~200 engineers it's an
 operational drag.
 
-Developer self-service on Private Cloud Platform shifts the model: platform engineering compounds
+Developer self-service on Enterprise Cloud Platform shifts the model: platform engineering scales
 sublinearly with team count. Adding the 21st product team doesn't add
-21st-team's-worth of platform overhead — the existing platform absorbs
-them.
+a 21st team's worth of platform overhead — the existing platform absorbs
+it.
 
 ### Versus building it yourself on vanilla Kubernetes + Backstage
 
@@ -208,32 +211,32 @@ engineering capacity and clear architectural opinions. Trade-off:
 ready" for product teams; ongoing platform-component maintenance
 overhead.
 
-Ænix Private Cloud Platform, which includes developer self-service,
+Ænix Enterprise Cloud Platform, which includes developer self-service,
 delivers the platform substrate within a 3-12 month build, with
 ongoing Ænix support. For organisations not staffed for a 12-24
 month build, this is the difference between platform engineering
-happening this year or in 2028.
+happening this year and in 2028.
 
-### Versus Backstage-as-platform anti-pattern
+### Versus the Backstage-as-platform anti-pattern
 
 Backstage is a portal, not a platform. Buying Backstage before the
 underlying capabilities are self-service produces a beautiful catalog
 over the same operational chaos. Adoption stalls.
 
-Private Cloud Platform's Cozystack Dashboard can be replaced or augmented by Backstage if
+Enterprise Cloud Platform's Cozystack Dashboard can be replaced or augmented by Backstage if
 the customer prefers — but the underlying capabilities (environment
 provisioning, observability, secrets, identity) are self-service
 because the platform is, not because the portal pretends they are.
 
 ### Versus hyperscaler-managed Kubernetes (EKS / AKS / GKE)
 
-Hyperscaler managed Kubernetes is operationally simpler than self-
-managed clusters. Trade-off: vendor lock-in (control plane is the
-vendor's; you can't replicate exactly elsewhere); cost ceiling
+Hyperscaler-managed Kubernetes is operationally simpler than
+self-managed clusters. Trade-off: vendor lock-in (the control plane is the
+vendor's; you can't replicate it exactly elsewhere); cost ceiling
 (hyperscaler economics on sustained workloads); sovereignty
 implications.
 
-Private Cloud Platform fits when the cost or sovereignty trade-offs make
+Enterprise Cloud Platform fits when the cost or sovereignty trade-offs make
 self-managed worth the operational investment. For early-stage
 companies without sovereignty pressure, hyperscaler-managed is still
 the right call.
@@ -254,26 +257,26 @@ Strong fit:
 Marginal fit:
 
 - 100-200 engineers with growing platform pain but limited budget;
-  start with Cozystack Enterprise Support and scale into the Ænix
-  Private Cloud Platform as the team grows
+  start with an Ænix support subscription for self-run Cozystack and
+  scale into the Ænix Enterprise Cloud Platform as the team grows
 - Strong existing in-house platform with specific gaps — partial
-  engagement may fit better than a full Private Cloud Platform build
+  engagement may fit better than a full Enterprise Cloud Platform build
 
 Poor fit:
 
 - Under 50 engineers, single product team; DevOps-only is right
 - Hyperscaler-managed Kubernetes meets all requirements; sovereignty
-  not a concern
+  is not a concern
 
 ## Engagement structure
 
 - **Discovery call** (30 min, free) — fit assessment
-- **Platform Readiness Assessment** (14- or 28-day, IDP workstream
+- **Platform Readiness Assessment** (14 or 28 days, with the IDP workstream
   emphasised) — current-state time-to-environment, maturity score,
   recommended golden paths
 - **Pilot deployment** (3-6 months) — Cozystack platform + 3-5 golden
   paths + 2-3 pilot product teams onboarded
-- **Full build** (within the 3-12 month Private Cloud Platform build,
+- **Full build** (within the 3-12 month Enterprise Cloud Platform build,
   depending on scope) — platform expanded to the full engineering
   organisation, all targeted golden paths shipped
 - **Support subscription** (ongoing) — Plus or Enterprise support tier
@@ -283,7 +286,7 @@ Engagement size: project plus support subscription, quoted per RFP.
 
 ## Where to dig deeper
 
-- **[Private Cloud Platform landing](/products/private-cloud-platform/)** —
+- **[Enterprise Cloud Platform landing](/products/private-cloud-platform/)** —
   feature list, product-specific FAQ
 - **[Internal Developer Platform services](/services/internal-developer-platform/)** —
   engagement details

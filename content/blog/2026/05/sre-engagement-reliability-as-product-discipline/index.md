@@ -46,6 +46,9 @@ quiz:
 primary_topic: "platform-operations"
 blog_topics: ["platform-operations"]
 cover_title: "SRE as a product discipline"
+# dateModified as before the 2026 redesign (front-matter-only edits on
+# 2026-12-03 are not content changes).
+lastmod: "2026-10-09T07:27:00+05:00"
 ---
 
 
@@ -77,9 +80,9 @@ team's prioritisation shifts — feature work pauses, reliability work
 becomes the priority. When the error budget is healthy, feature work
 can proceed.
 
-Crucially, this is a *contract*, not a suggestion. SLO breach has
-real consequences for product roadmap. Organisations that have SLOs
-but don't let them affect roadmap have observability, not SRE
+Crucially, this is a *contract*, not a suggestion. An SLO breach has
+real consequences for the product roadmap. Organisations that have SLOs
+but don't let them affect the roadmap have observability, not SRE
 practice.
 
 ### 3. Operational toil is capped (often at 50%)
@@ -101,14 +104,14 @@ In 2026, three structurally different SRE models exist in production:
 ### Model 1: embedded SRE
 
 SREs sit inside product teams. The product team includes 2-5
-engineers, one of whom holds the SRE function. Same team owns
+engineers, one of whom holds the SRE function. The same team owns
 features and reliability; the SRE shapes the architecture and
 on-call from inside.
 
 Strengths: alignment between SRE and product priorities, fast
 feedback, no cross-team friction.
 
-Weaknesses: SRE-quality varies per team, depending on the embedded
+Weaknesses: SRE quality varies per team, depending on the embedded
 person. Centralised SRE expertise doesn't compound. Hard to scale
 across many product teams without losing consistency.
 
@@ -136,27 +139,27 @@ with platform engineering as a sister function.
 ### Model 3: hybrid (embedded + centralised)
 
 Embedded SREs in product teams handle team-specific reliability.
-Centralised SRE function operates shared infrastructure, sets
-standards, escalates for cross-team incidents.
+A centralised SRE function operates shared infrastructure, sets
+standards and handles escalation for cross-team incidents.
 
-Strengths: gets benefits of both. Most common pattern at large
+Strengths: gets the benefits of both. Most common pattern at large
 organisations (Google, Netflix, large fintech).
 
 Weaknesses: requires substantial scale to justify the dual
 investment. Below 500 engineers, the overhead is hard to amortise.
 
 Fits: 500+-engineer organisations with multiple business units and
-substantial reliability-sensitive workload portfolio.
+a substantial portfolio of reliability-sensitive workloads.
 
 ## Where SRE shows up as theatre
 
 Patterns we see in assessments:
 
-### Theatre 1: SLOs exist, but don't affect roadmap
+### Theatre 1: SLOs exist, but don't affect the roadmap
 
 SLOs are documented. Dashboards show SLO compliance. Quarterly
 reviews mention SLO trends. But product team prioritisation
-proceeds independently of error-budget state. When SLO breach
+proceeds independently of error-budget state. When an SLO breach
 happens, the response is incident-specific firefighting, not a
 roadmap re-prioritisation.
 
@@ -168,13 +171,13 @@ model.
 ### Theatre 2: SRE title applied to traditional ops
 
 Operations engineers get retitled "SRE" without a change in job
-content. They still spend 90% of their time on ticket queue. They
+content. They still spend 90% of their time on the ticket queue. They
 write no code beyond shell scripts. They have no error-budget
 authority.
 
-This is a label change, not a discipline shift. Often happens
-during DevOps-to-SRE transitions that didn't get executive sponsor
-investment.
+This is a label change, not a discipline shift. It often happens
+during DevOps-to-SRE transitions that didn't get executive
+sponsorship.
 
 ### Theatre 3: error budgets defined but never invoked
 
@@ -197,20 +200,20 @@ Fix: post-mortem action items go into the same backlog as feature
 work, with named owners, due dates, and explicit prioritisation.
 The post-mortem hasn't worked if its action items don't ship.
 
-## What Ænix SRE engagement delivers
+## What an Ænix SRE engagement delivers
 
-We typically engage with organisations where SRE practice is at
+We typically engage with organisations where SRE practice is in
 one of three states:
 
-- **Pre-SRE** — no formal SRE function; reliability is incident-
-  driven firefighting. Engagement covers function definition,
-  hiring plan, initial SLO definition for critical services.
+- **Pre-SRE** — no formal SRE function; reliability is
+  incident-driven firefighting. Engagement covers function definition,
+  a hiring plan and initial SLO definition for critical services.
 - **Theatre-state SRE** — SRE titles and dashboards exist, but
   discipline hasn't landed. Engagement diagnoses which theatre
-  patterns are operating, designs corrections, often involves
+  patterns are operating, designs corrections and often involves
   cross-functional governance work.
 - **Mature SRE needing expansion** — discipline works in one
-  business unit, needs to scale across the organisation or pick up
+  business unit and needs to scale across the organisation or pick up
   new service families (AI/GPU workloads, edge compute, sovereign
   cloud). Engagement focuses on consistency and expertise transfer.
 
@@ -239,22 +242,22 @@ multiplies the effectiveness of every future incident.
 ### Workstream 3 — Toil measurement and reduction
 
 Inventory current SRE / ops team work. Categorise: toil (repetitive,
-manual, automatable) versus engineering (durable, automation-
-generating). Measure toil ratio.
+manual, automatable) versus engineering (durable,
+automation-generating). Measure the toil ratio.
 
 Recommend the 3-5 automations that reduce the most toil. Stage
-them by ROI. Hand off to engineering team for implementation; we
+them by ROI. Hand off to the engineering team for implementation; we
 support if needed.
 
 ### Workstream 4 — Observability stack
 
 Ænix's default observability recommendation: VictoriaMetrics for
 metrics, VictoriaLogs for logs, OpenTelemetry for tracing where
-applicable. Self-hosted (sovereignty-friendly, lower-overhead than
+applicable. Self-hosted (sovereignty-friendly, lower overhead than
 Prometheus + Loki at scale, no SaaS vendor data-residency leak).
 
 For organisations already on a different stack, we work with what's
-in place rather than push replacement. Observability stack matters;
+in place rather than push a replacement. The observability stack matters;
 SRE discipline matters more.
 
 ### Workstream 5 — Function design
@@ -262,7 +265,7 @@ SRE discipline matters more.
 Embedded / centralised / hybrid model recommendation per the
 engineering organisation's profile. Headcount planning. Hiring
 priorities. Reporting line. Interface with platform engineering
-(if separate function) and product teams.
+(if it is a separate function) and product teams.
 
 ## The Cozystack reliability defaults
 
@@ -289,9 +292,9 @@ governance) rather than rebuilding the technical substrate.
 
 Strong fit:
 
-- Engineering organisation 200+ engineers with reliability
+- Engineering organisations of 200+ engineers with reliability
   becoming a board-level concern
-- Recent incident pattern that exposed reliability gaps
+- A recent incident pattern that exposed reliability gaps
 - Regulator-driven RTO/RPO obligations (DORA Articles 11-12, NIS2
   Article 21(2)(c))
 - Existing observability investment but no clear SRE discipline
@@ -301,15 +304,15 @@ Strong fit:
 Marginal fit:
 
 - Smaller organisations (<100 engineers) — usually embedded SRE
-  rather than separate function; Ænix engagement can be lighter
-  (workshop + advisory rather than full multi-month engagement)
+  rather than a separate function; an Ænix engagement can be lighter
+  (workshop + advisory rather than a full multi-month engagement)
 - Organisations with mature SRE in one BU needing expansion —
   scope can be narrower
 
 Poor fit:
 
 - Pure firefighting culture without engineering leadership
-  sponsorship for the discipline shift — SRE engagement without
+  sponsorship for the discipline shift — an SRE engagement without
   executive backing degrades to incident response training, which
   is helpful but not what we sell
 

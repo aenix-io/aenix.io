@@ -49,6 +49,9 @@ quiz:
 primary_topic: "migration"
 blog_topics: ["migration", "virtual-machines"]
 cover_title: "VMware replacement after Broadcom"
+# dateModified as before the 2026 redesign (front-matter-only edits on
+# 2026-12-03 are not content changes).
+lastmod: "2026-10-09T07:27:00+05:00"
 ---
 
 
@@ -62,14 +65,14 @@ If you're scoping the market, here is how Cozystack compares to the most-cited a
 
 - **Cozystack (this page)** — open-source, Kubernetes-native, multi-tenant. VMs + containers + databases + object storage + GPU on one platform. Best for service providers and regulated enterprises that need sovereignty and want one stack.
 - **Nutanix AHV** — proprietary KVM-based hypervisor inside Nutanix HCI. Strong VM-only story, weak on Kubernetes-native multi-tenancy, expensive at scale.
-- **Proxmox VE** — open-source KVM + LXC. Excellent for SMB and labs; thin on managed databases, multi-tenancy, and enterprise support model.
+- **Proxmox VE** — open-source KVM + LXC. Excellent for SMB and labs; thin on managed databases, multi-tenancy, and an enterprise support model.
 - **Scale Computing HC3** — appliance-based hyperconverged stack. Good for ROBO/edge; closed ecosystem.
 - **Red Hat OpenShift Virtualization** — KubeVirt-based, similar foundations to Cozystack. Heavier OpenShift footprint and Red Hat licensing model.
 - **OpenStack** — broad, mature, large operational surface area. Best when you have a dedicated team running it.
 - **Microsoft Azure Stack HCI** — Hyper-V on validated hardware. Locks into Microsoft licensing.
 - **Verge.io / Spectro Cloud / Platform9** — vendor-led KubeVirt or hyperconverged stacks; comparable to Cozystack on architecture, different commercial models.
 
-The rest of this page goes deep on Cozystack as a Cozystack-specific VMware replacement. For a head-to-head comparison of VMware alternatives, see [VMware alternatives](/alternatives/vmware-alternatives/).
+The rest of this page goes deep on Cozystack as a VMware replacement. For a head-to-head comparison of VMware alternatives, see [VMware alternatives](/alternatives/vmware-alternatives/).
 
 ---
 
@@ -81,11 +84,11 @@ The technical case for moving off VMware existed before Broadcom. Broadcom turne
 
 VCF subscription pricing replaced perpetual licensing. Renewal quotes have come back at 2× to 5× prior spend across our pipeline. ELAs have been broken or restructured mid-term. Standalone vSphere SKUs were retired in favour of bundled VCF tiers that include components most customers do not need.
 
-For service providers, this collapses margin: end-customer prices are sticky, licence costs are not. For banks and regulated enterprises, it breaks multi-year capex planning that was built around perpetual entitlements.
+For service providers, this collapses margin: end-customer prices are sticky; licence costs are not. For banks and regulated enterprises, it breaks multi-year capex planning that was built around perpetual entitlements.
 
 ### 2. Vendor lock-in across the stack
 
-VMware's strength was integration: vSphere, vSAN, NSX, vRealize, Horizon, vCD, all assumed each other. That same integration is now the lock-in surface. Replacing one component meant rebuilding adjacent ones, so most teams stayed.
+VMware's strength was integration: vSphere, vSAN, NSX, vRealize, Horizon and vCD all assumed each other. That same integration is now the lock-in surface. Replacing one component meant rebuilding adjacent ones, so most teams stayed.
 
 Cozystack inverts this. Each layer is an independent open-source project (KubeVirt, LINSTOR/DRBD, Cilium, Kube-OVN, KubeVirt CDI, SeaweedFS, Velero, Flux, etc.), composed by a Kubernetes operator. You can replace any layer without rewriting the rest, and you can audit every line.
 
@@ -93,11 +96,11 @@ Cozystack inverts this. Each layer is an independent open-source project (KubeVi
 
 DORA (in force across the EU since January 2025) and NIS2 require demonstrable control over critical ICT third parties. For European banks, telcos, and government workloads, depending on a US-headquartered closed-source hypervisor stack is a documented operational risk.
 
-Cozystack is open source under Apache 2.0. Your binaries, your hardware, your data plane. Ænix ships air-gap install workflows and an advisory support model that does not require direct customer-environment access.
+Cozystack is open source under Apache 2.0. Your binaries, your hardware, your data plane. Cozystack includes air-gapped install workflows, and Ænix offers an advisory support model that does not require direct customer-environment access.
 
 ### 4. Pricing isn't the only cliff — capability is
 
-VMware's roadmap is now Broadcom's roadmap. KubeVirt and the Kubernetes-native virtualization stack have a community of hundreds of contributors and a release cadence VMware can no longer match in the open. GPU support, multi-tenant tenancy, modern storage replication, GitOps-native ops — all moved to Kubernetes-native projects years ago. VMware tries to retro-fit them through Tanzu and VCF.
+VMware's roadmap is now Broadcom's roadmap. KubeVirt and the Kubernetes-native virtualization stack have a community of hundreds of contributors and a release cadence VMware can no longer match in the open. GPU support, multi-tenancy, modern storage replication, GitOps-native ops — all moved to Kubernetes-native projects years ago. VMware tries to retrofit them through Tanzu and VCF.
 
 ---
 
@@ -132,12 +135,12 @@ The questions every VMware admin asks first: *"What replaces vSphere? What's a r
 | **vCloud Director (vCD)** | Tenant CRD + Cozystack Dashboard | vCloud Director alternative — multi-tenancy, self-service, quotas, RBAC |
 | **vRealize / Aria Operations** | VictoriaMetrics + VictoriaLogs + Grafana | Aria Operations alternative — open-source observability stack |
 | **Site Recovery Manager (SRM)** | Velero + S3 + PostgreSQL PITR | Backup and restore with rehearsed runbooks; replication for stateful services. No SRM-style orchestrated cross-site failover |
-| **Horizon (VDI)** | Not in scope of Cozystack | Pair with KasmWorkspaces or similar; talk to us about reference designs |
+| **Horizon (VDI)** | Not in scope of Cozystack | Pair with Kasm Workspaces or similar; talk to us about reference designs |
 | **Tanzu Kubernetes Grid** | Tenant Kubernetes (native) | Tanzu alternative — each tenant gets a real K8s control plane |
 | **vRealize Automation / vRA** | ApplicationDefinition + portal catalog | vRA alternative — self-service service catalog, GitOps-native |
 | **VMware Cloud Foundation (VCF)** | Cozystack | VCF alternative — whole-stack equivalent, single open-source distribution |
 
-Two areas need redesign rather than one-for-one mapping: **networking** (Cilium is fundamentally different from NSX) and **multi-tenancy model** (Cozystack tenants are Kubernetes-native; vCD orgs are vSphere-native). For both, we run an architecture review before any migration commits.
+Two areas need redesign rather than one-for-one mapping: **networking** (Cilium is fundamentally different from NSX) and the **multi-tenancy model** (Cozystack tenants are Kubernetes-native; vCD orgs are vSphere-native). For both, we run an architecture review before any migration commits.
 
 ---
 
@@ -147,7 +150,7 @@ Migration paths are workload-dependent. For most teams, this is the realistic se
 
 ### 1. Discovery and assessment
 
-We run a structured assessment of the current vSphere / VCF / vCD inventory: workload count, OS mix, vSAN / NSX dependencies, integrations (backup, identity, monitoring), and tenancy model. Output is a migration plan with workload buckets, risk flags, and timing.
+We run a structured assessment of the current vSphere / VCF / vCD inventory: workload count, OS mix, vSAN / NSX dependencies, integrations (backup, identity, monitoring), and tenancy model. The output is a migration plan with workload buckets, risk flags, and timing.
 
 ### 2. Cozystack deployed in parallel
 
@@ -167,9 +170,9 @@ Each migrated workload runs in parallel on Cozystack until validated by the appl
 
 ### 6. VMware decommission
 
-Licences end on their own terms. Hardware repurposed into the Cozystack cluster (we run on commodity x86 — your existing servers usually qualify).
+Licences end on their own terms. Hardware is repurposed into the Cozystack cluster (we run on commodity x86 — your existing servers usually qualify).
 
-For OpenStack, CloudStack, and Proxmox sources the same playbook applies, with different image-import and network-mapping steps.
+For OpenStack, CloudStack, and Proxmox sources, the same playbook applies, with different image-import and network-mapping steps.
 
 > **Looking for a checklist?** Use the [VMware migration checklist](/resources/vmware-migration-checklist/). A structured assessment is part of the engagement — [book a call](/contact/) to scope it.
 
@@ -228,7 +231,7 @@ Yes. KubeVirt runs Windows. We have an automated cleanup step that removes VMwar
 
 ### What happens to our existing VMware operational skills?
 
-The hypervisor concepts (VMs, snapshots, templates, networking) carry over. The control-plane shifts from vCenter to Kubernetes — for most teams this is a 4–8 week ramp with the right training and runbooks. Ænix runs the training as part of professional services.
+The hypervisor concepts (VMs, snapshots, templates, networking) carry over. The control plane shifts from vCenter to Kubernetes — for most teams this is a 4–8 week ramp with the right training and runbooks. Ænix runs the training as part of professional services.
 
 ### What about VMware Cloud Foundation specifically — is the migration different?
 
@@ -236,8 +239,8 @@ VCF migrations are larger (more components, more integrations). The discovery ph
 
 ### What if we use vCloud Director for our customers?
 
-vCD migration is the most common path for service providers. Tenant model maps to Cozystack Tenant CRD, service catalog maps to ApplicationDefinition, billing maps to the Ænix WHMCS integration or your own billing system. We are happy to walk through the architecture in a call.
+vCD migration is the most common path for service providers. The tenant model maps to the Cozystack Tenant CRD, the service catalog maps to ApplicationDefinition, and billing maps to the Ænix WHMCS integration or your own billing system. We are happy to walk through the architecture in a call.
 
 ### Is GPU live migration supported?
 
-No — industry-wide limitation, not Cozystack-specific. VMware vGPU live migration has known caveats too. For inference workloads we recommend designing for stateless restart rather than relying on GPU live migration.
+No — it's an industry-wide limitation, not Cozystack-specific. VMware vGPU live migration has known caveats too. For inference workloads we recommend designing for stateless restart rather than relying on GPU live migration.

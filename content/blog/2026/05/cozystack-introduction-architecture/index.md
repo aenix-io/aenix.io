@@ -45,12 +45,15 @@ quiz:
 primary_topic: "platform-operations"
 blog_topics: ["platform-operations", "virtual-machines"]
 cover_title: "Cozystack: what it is and how it fits in 2026"
+# dateModified as before the 2026 redesign (front-matter-only edits on
+# 2026-12-03 are not content changes).
+lastmod: "2026-10-09T07:27:00+05:00"
 ---
 
 
 *Component facts below reflect the Cozystack v1.6 release line (current as of September 2026).*
 
-Cozystack is an open-source cloud platform — Apache 2.0 licensed, a CNCF Sandbox project (its Incubation application is in due diligence). Ænix created it and is one of its maintainers, alongside maintainers from other companies. It started as an internal platform for service-provider customers and was open-sourced in 2023 because the architectural pattern proved generally useful.
+Cozystack is an open-source cloud platform — Apache 2.0 licensed, a CNCF Sandbox project (its Incubation application is in due diligence). Ænix created it and co-maintains it with maintainers from other companies. It started as an internal platform for service-provider customers and was open-sourced in 2023 because the architectural pattern proved generally useful.
 
 ## What Cozystack is, technically
 
@@ -58,7 +61,7 @@ A single Kubernetes-based platform that runs on bare metal and provides:
 
 - KubeVirt-based virtualization (VMs alongside containers)
 - Multi-tenant control plane via Tenant CRD
-- Managed database, queue, cache services
+- Managed database, queue and cache services
 - S3-compatible object storage
 - GPU as a service (passthrough of whole GPUs or NVIDIA vGPU for VMs, where vGPU requires your NVIDIA vGPU licence; MIG partitions on MIG-capable cards and HAMi time-sliced sharing for containers in tenant Kubernetes clusters)
 - Self-service portal (Cozystack Dashboard)
@@ -66,13 +69,13 @@ A single Kubernetes-based platform that runs on bare metal and provides:
 - Backup and DR (Velero + per-app PITR)
 - WHMCS billing integration for the service-provider model (an Ænix [product](/products/whmcs-integration/) on top of Cozystack, not an upstream component)
 
-All controlled by a cohesive operational model — single platform team running one stack rather than integrating ten.
+All controlled by a cohesive operational model — a single platform team running one stack rather than integrating ten.
 
 ## Architectural choices and why
 
 ### Choice 1: KubeVirt for virtualization
 
-KubeVirt runs VMs as Kubernetes resources. Pods that wrap qemu/KVM, with all the Kubernetes ecosystem benefits — declarative config, GitOps, observability, RBAC, networking integration — extending to VMs naturally.
+KubeVirt runs VMs as Kubernetes resources: each VM runs in a pod that wraps QEMU/KVM, so all the Kubernetes ecosystem benefits — declarative config, GitOps, observability, RBAC, networking integration — extend to VMs naturally.
 
 The alternative would be a parallel virtualization stack (libvirt directly, OpenStack, vendor hypervisor). KubeVirt unifies; alternatives fragment.
 
@@ -80,7 +83,7 @@ The alternative would be a parallel virtualization stack (libvirt directly, Open
 
 Talos is a minimal, immutable Linux designed for Kubernetes. No SSH; configuration via API; no package manager; no shell. Operationally simpler and more secure than general-purpose Linux for Kubernetes hosts.
 
-Talos is the default, not a requirement. Since Cozystack v1.0 the platform also installs onto an existing Kubernetes cluster running a general-purpose distribution (Ubuntu, Debian, RHEL-family, openSUSE) via the `isp-full-generic` variant or the `cozystack.installer` Ansible collection.
+Talos is the default, not a requirement. Since Cozystack v1.0, the platform also installs onto an existing Kubernetes cluster running a general-purpose distribution (Ubuntu, Debian, RHEL-family, openSUSE) via the `isp-full-generic` variant or the `cozystack.installer` Ansible collection.
 
 ### Choice 3: LINSTOR as default storage
 
@@ -88,11 +91,11 @@ LINSTOR (DRBD-based, deployed through the Piraeus operator) provides replicated 
 
 ### Choice 4: Cilium for networking
 
-eBPF-based networking with native L4/L7 policies, observability, and service-mesh capabilities. Replaces what NSX did in VMware deployments without licensing.
+eBPF-based networking with native L4/L7 policies, observability, and service-mesh capabilities. Replaces what NSX did in VMware deployments without the NSX licensing.
 
 ### Choice 5: Tenant CRD for multi-tenancy
 
-Native Kubernetes resource defining tenant boundaries. Nested tenants for resellers / business units. Per-tenant quotas, RBAC, audit trail. Service-provider model is structural rather than bolted-on.
+Native Kubernetes resource defining tenant boundaries. Nested tenants for resellers / business units. Per-tenant quotas, RBAC, audit trail. The service-provider model is structural rather than bolted on.
 
 ### Choice 6: Flux for GitOps
 
@@ -100,7 +103,7 @@ Lightweight, upstream-Kubernetes-aligned GitOps engine. Flux is the platform's o
 
 ### Choice 7: VictoriaMetrics + VictoriaLogs for observability
 
-Lower-overhead than Prometheus + Loki at scale. Important for sovereignty (self-hosted, no SaaS observability dependency).
+Lower overhead than Prometheus + Loki at scale. Important for sovereignty (self-hosted, no SaaS observability dependency).
 
 ## How Cozystack compares
 
@@ -110,19 +113,19 @@ Both open source. Both private cloud platforms. Different generations.
 
 OpenStack: 2010s-era architecture. Comprehensive but operationally heavy. Strong in telco / large government use cases. Operational footprint: 50-100+ services, distinct teams maintaining each component.
 
-Cozystack: 2020s-era architecture. Kubernetes-native. Single platform abstraction. Operational footprint: 5-15 components running as Kubernetes operators, single platform team.
+Cozystack: 2020s-era architecture. Kubernetes-native. Single platform abstraction. Operational footprint: 5-15 components running as Kubernetes operators, a single platform team.
 
-For new deployments in 2026, Cozystack is increasingly the default. For existing OpenStack deployments where operational expertise lives, OpenStack remains valid.
+For new deployments in 2026, Cozystack is increasingly the default. For existing OpenStack deployments where the operational expertise already lives, OpenStack remains valid.
 
 ### Cozystack vs OpenShift Virtualization
 
 Both KubeVirt-based.
 
-OpenShift Virtualization: Red Hat commercial subscription. Strong enterprise tooling. Tied to Red Hat / IBM relationship.
+OpenShift Virtualization: Red Hat commercial subscription. Strong enterprise tooling. Tied to the Red Hat / IBM relationship.
 
 Cozystack: Apache 2.0 open source. Ænix commercial support optional. Lighter operational footprint without the OpenShift surface area.
 
-For Red Hat customers, OpenShift Virtualization fits naturally. For organizations preferring open-source-first, Cozystack.
+For Red Hat customers, OpenShift Virtualization fits naturally. For organizations that prefer an open-source-first approach, Cozystack.
 
 ### Cozystack vs Proxmox VE
 
@@ -130,20 +133,20 @@ Both open source. Different scales.
 
 Proxmox: SMB-friendly, single-tenant, mature. Excellent under ~50 hosts.
 
-Cozystack: Multi-tenant scale, service-provider-friendly. Better above ~50 hosts and where multi-tenancy matters.
+Cozystack: multi-tenant scale, service-provider-friendly. Better above ~50 hosts and where multi-tenancy matters.
 
 ## The Ænix relationship
 
 Cozystack and Ænix are intentionally separate:
 
-- **Cozystack** is community-governed CNCF Project. Apache 2.0. Anyone can deploy, contribute, or fork.
-- **Ænix** is the commercial entity. It created Cozystack and co-maintains it with maintainers from other companies. Provides paid support tiers and professional services.
+- **Cozystack** is a community-governed CNCF Sandbox project. Apache 2.0. Anyone can deploy, contribute, or fork.
+- **Ænix** is the commercial entity. It created Cozystack and co-maintains it with maintainers from other companies. It provides paid support tiers and professional services.
 
 The separation matters because:
 
 - **Customer choice** — you can deploy Cozystack independently. You don't need Ænix to use the platform.
-- **Project longevity** — Cozystack survives Ænix-business decisions because it's CNCF-governed and Apache-licensed.
-- **Ænix focus** — Ænix sells engagement (assessment, build, support), not licences.
+- **Project longevity** — Cozystack survives Ænix's business decisions because it's CNCF-governed and Apache-licensed.
+- **Ænix focus** — Ænix sells engagements (assessment, build, support), not licences.
 
 For organizations seeking commercial support, Ænix is one option (the primary one in 2026 because Ænix is the largest contributor). Other commercial support providers may emerge as the project matures.
 
@@ -153,7 +156,7 @@ For organizations seeking commercial support, Ænix is one option (the primary o
 - Regulated multi-tenant — banks, insurers, public sector
 - AI/GPU at scale — sustained workloads, sovereignty for data residency
 - Greenfield private cloud — new infrastructure, modern architecture
-- VMware exit — Cozystack as destination for KubeVirt-based migration
+- VMware exit — Cozystack as the destination for KubeVirt-based migration
 
 ## When Cozystack is not the right answer
 

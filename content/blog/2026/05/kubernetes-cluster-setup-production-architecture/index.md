@@ -45,6 +45,9 @@ quiz:
 primary_topic: "platform-operations"
 blog_topics: ["platform-operations", "networking-storage"]
 cover_title: "Production Kubernetes cluster setup"
+# dateModified as before the 2026 redesign (front-matter-only edits on
+# 2026-12-03 are not content changes).
+lastmod: "2026-10-09T07:27:00+05:00"
 ---
 
 
@@ -63,8 +66,8 @@ The question "which Kubernetes distribution" looks like a tooling decision. It's
 Common 2026 options:
 
 - **Vanilla Kubernetes (kubeadm / Cluster API)** — maximum control, maximum operational responsibility. Right for organizations with strong platform-engineering capability.
-- **Cozystack** — open-source, CNCF Project, multi-tenant + virtualization (KubeVirt). Right for service providers, sovereign-cloud builders, regulated multi-tenant.
-- **OpenShift / OKD** — Red Hat commercial / community. Right for enterprises already on Red Hat with established procurement relationship.
+- **Cozystack** — open-source CNCF Sandbox project, multi-tenant + virtualization (KubeVirt). Right for service providers, sovereign-cloud builders and regulated multi-tenant environments.
+- **OpenShift / OKD** — Red Hat commercial / community. Right for enterprises already on Red Hat with an established procurement relationship.
 - **Rancher / RKE2** — SUSE-backed, multi-cluster management. Right for distributed cluster fleets.
 - **Talos** — minimal Linux + Kubernetes only. Right as the OS layer underneath Cozystack or vanilla Kubernetes.
 - **Hyperscaler-managed (EKS / AKS / GKE)** — control plane managed; you operate workloads. Right when sovereignty isn't a constraint and operational simplicity beats cost.
@@ -77,11 +80,11 @@ Kubernetes ships with namespaces, not multi-tenancy. The question is how to brid
 
 Patterns:
 
-- **Soft multi-tenancy (namespaces + RBAC)** — single cluster, multiple namespaces, RBAC to separate. Simplest, least isolation. Acceptable for trusting tenants (BUs of one organization).
-- **Hard multi-tenancy (Tenant CRD)** — Kubernetes-native tenant abstraction, with namespace, quotas, RBAC, observability scope, audit trail. Right for service-provider model or regulated multi-tenancy. **Cozystack** ships this out of the box.
+- **Soft multi-tenancy (namespaces + RBAC)** — single cluster, multiple namespaces, RBAC for separation. Simplest, least isolation. Acceptable for mutually trusting tenants (business units of one organization).
+- **Hard multi-tenancy (Tenant CRD)** — Kubernetes-native tenant abstraction, with namespace, quotas, RBAC, observability scope, audit trail. Right for the service-provider model or regulated multi-tenancy. **Cozystack** ships this out of the box.
 - **Cluster per tenant** — physical isolation. Highest assurance, highest operational cost. Right for customers requiring full isolation (high-stakes regulated, classified).
 
-The choice depends on the trust model and isolation requirements. Most multi-tenant deployments in 2026 use Tenant CRD pattern — strong isolation without per-tenant cluster overhead.
+The choice depends on the trust model and isolation requirements. Most multi-tenant deployments in 2026 use the Tenant CRD pattern — strong isolation without per-tenant cluster overhead.
 
 ## Decision 3: networking (CNI)
 
@@ -101,7 +104,7 @@ Storage in Kubernetes is a separate operational discipline. Options:
 - **LINSTOR (DRBD)** — replicated block storage. Production-grade for stateful workloads. Cozystack default.
 - **Rook + Ceph** — object + block + file storage. Heavier operational footprint; powerful when justified.
 - **Longhorn** — Rancher-led replicated block storage. Easier than Ceph, less mature than LINSTOR.
-- **Vendor SAN / hyperconverged** — VMware vSAN, NetApp, Pure Storage. Operational handoff to vendor; cost ceiling.
+- **Vendor SAN / hyperconverged** — VMware vSAN, NetApp, Pure Storage. Operational handoff to the vendor; cost ceiling.
 - **Cloud-provider storage** — EBS, Azure Disks, GCP PD — when cloud-managed.
 
 For production stateful workloads on bare metal, LINSTOR/DRBD are the realistic choices. Cozystack ships LINSTOR; it's been validated in production.
@@ -110,7 +113,7 @@ For production stateful workloads on bare metal, LINSTOR/DRBD are the realistic 
 
 Workload identity in Kubernetes:
 
-- **SPIFFE/SPIRE** — open-source, workload identity standard. Increasingly default for service-to-service auth.
+- **SPIFFE/SPIRE** — open-source workload identity standard. Increasingly default for service-to-service auth.
 - **Cloud-provider workload identity** — AWS IAM Roles for Service Accounts, Azure AD Workload Identity, GCP Workload Identity. Locks identity to the cloud provider.
 - **OIDC + service accounts** — Kubernetes-native, federated with workforce identity (Keycloak, Okta).
 
@@ -133,13 +136,13 @@ Both are CNCF Graduated. Cozystack uses Flux. The choice depends on team familia
 
 ## Decision 7: observability stack
 
-Three serious options for self-hosted:
+Three serious options, two of them self-hosted:
 
 - **VictoriaMetrics + VictoriaLogs** — low-overhead, single-binary, performant at scale. Cozystack default.
 - **Prometheus + Loki** — Grafana ecosystem standard. More memory-intensive; complex at scale.
 - **Commercial (Datadog, New Relic, Splunk)** — SaaS, sovereignty implications.
 
-For sovereignty-sensitive or cost-sensitive deployments, VictoriaMetrics + VictoriaLogs has been our default recommendation since ~2024.
+For sovereignty-sensitive or cost-sensitive deployments, VictoriaMetrics + VictoriaLogs has been our default recommendation since around 2024.
 
 ## Decision 8: backup and DR
 
@@ -147,12 +150,12 @@ For sovereignty-sensitive or cost-sensitive deployments, VictoriaMetrics + Victo
 - **Stash / Kanister** — backup operators with stronger app-aware features.
 - **Cloud-provider backup** — managed backup services on hyperscaler clusters.
 
-For DR specifically: per-app patterns (PostgreSQL PITR, etc.) on top of Velero infrastructure is the production pattern.
+For DR specifically: per-app patterns (PostgreSQL PITR, etc.) on top of Velero infrastructure are the production pattern.
 
 ## Decision 9: ingress and load balancing
 
 - **Cloud LB + ingress controller (NGINX / Traefik / Contour)** — when running in cloud.
-- **MetalLB + ingress controller** — bare metal layer-2 load balancing.
+- **MetalLB + ingress controller** — bare-metal layer-2 load balancing.
 - **Cilium L7 load balancing** — when Cilium is the CNI.
 - **Service mesh (Istio / Linkerd)** — for advanced traffic management.
 
@@ -163,11 +166,11 @@ Bare-metal deployments default to MetalLB + Cilium today.
 How clusters get upgraded, scaled, and recovered:
 
 - **Cluster API** — Kubernetes-native cluster lifecycle. Used by Cozystack.
-- **Kubeadm + manual upgrades** — works for small fleet.
+- **kubeadm + manual upgrades** — works for small fleets.
 - **Vendor-managed lifecycle** — OpenShift, Rancher, vendor-led.
-- **Hyperscaler-managed** — control plane upgrades automatic.
+- **Hyperscaler-managed** — control-plane upgrades are automatic.
 
-For production fleets >5 clusters, Cluster API or vendor-managed lifecycle pay back the operational cost.
+For production fleets of more than 5 clusters, Cluster API or vendor-managed lifecycle pays back the operational cost.
 
 ## Operational practices that matter
 
@@ -199,24 +202,24 @@ Cluster started for dev; workloads moved to prod without re-architecting. Falls 
 ### Failure 2: no observability budget
 Prometheus runs out of memory at production scale; metrics retention dropped to 7 days; observability becomes useless. Should have been planned upfront.
 
-### Failure 3: security as afterthought
+### Failure 3: security as an afterthought
 Pod Security Standards not enforced; network policies absent; secrets in plain ConfigMaps. Audit findings drive emergency remediation.
 
 ### Failure 4: upgrade debt
-Kubernetes 3-4 minor versions behind; upgrades are big-bang projects; technical debt compounds.
+Kubernetes 3–4 minor versions behind; upgrades are big-bang projects; technical debt compounds.
 
 ### Failure 5: no platform team
 Cluster is "owned" by everyone, operated by no one. Drift accumulates; nobody can confidently change anything.
 
 ## How to assess what you have
 
-Before building or scaling, an architecture review is the cheapest insurance. The output is a written assessment of where you stand, where the gaps are, and what production-readiness looks like for your scale.
+Before building or scaling, an architecture review is the cheapest insurance. The output is a written report of where you stand, where the gaps are, and what production readiness looks like for your scale.
 
-Ænix runs Kubernetes architecture reviews as part of the fixed-price **[Platform Readiness Assessment](/services/platform-readiness-assessment/)**: 14 days for a focused review, 28 days for the full assessment.
+Ænix runs Kubernetes architecture reviews as part of the fixed-price **[Platform Readiness Assessment](/services/platform-readiness-assessment/)**: 14 days (focused) or 28 days (full).
 
 ## Want to dig deeper?
 
 - **[Kubernetes consulting services](/services/kubernetes-consulting/)** — engagement details
 - **[Platform engineering services](/services/platform-engineering/)** — broader scope
-- **[Internal developer platform](/services/internal-developer-platform/)** — IDP layer
+- **[Internal Developer Platform](/services/internal-developer-platform/)** — IDP layer
 - **[Cozystack](/products/cozystack/)** — open-source platform foundation

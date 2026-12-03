@@ -109,7 +109,7 @@ This choice feeds back into model selection. A small team that will operate the 
 
 ## How the decisions interlock
 
-The seven are not a checklist you can fill in any order. The trigger profile decides which regulators matter; the regulators decide which sovereignty controls you need; the controls decide who is allowed to operate the platform; and the operating model limits which models and how many of them you can realistically run. When a decision late in the chain feels impossible, the cause is usually an earlier one that was left vague.
+The seven decisions are not a checklist you can complete in any order. The trigger profile decides which regulators matter; the regulators decide which sovereignty controls you need; the controls decide who is allowed to operate the platform; and the operating model limits which models and how many of them you can realistically run. When a decision late in the chain feels impossible, the cause is usually an earlier one that was left vague.
 
 ## Combinations that recur
 
@@ -127,4 +127,4 @@ If no regulator binds your AI processing, your data class allows a model API, an
 
 ## Where to start
 
-Answer the seven questions in order and write the answers down; the architecture options narrow quickly. The [Platform Readiness Assessment](/services/platform-readiness-assessment/) does this with you in 14 or 28 days at a fixed price and ends with a written architecture, GPU strategy and sovereignty controls. Delivery then runs as an [AI platform build](/services/ai-platform-build/) on the [Ænix AI Platform](/products/ai-platform/), typically 3–12 months depending on scope and quoted per RFP. For the serving side in more detail, read the [private LLM deployment guide](/blog/2026/05/private-llm-deployment-guide/); for the open-source project itself, see the [Cozystack documentation](https://cozystack.io/docs/).
+Answer the seven questions in order and write the answers down; the architecture options narrow quickly. The [Platform Readiness Assessment](/services/platform-readiness-assessment/) does this with you in 14 or 28 days at a fixed price and ends with a written architecture, GPU strategy and sovereignty controls. Delivery then runs as an [AI platform build](/services/ai-platform-build/) on the [Ænix AI Cloud Platform](/products/ai-platform/), typically 3–12 months depending on scope and quoted per RFP. For the serving side in more detail, read the [private LLM deployment guide](/blog/2026/05/private-llm-deployment-guide/); for the open-source project itself, see the [Cozystack documentation](https://cozystack.io/docs/).

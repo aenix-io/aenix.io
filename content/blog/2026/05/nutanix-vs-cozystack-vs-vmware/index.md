@@ -20,7 +20,7 @@ faq:
   - q: "How long does a migration to Cozystack take?"
     a: "From VMware, about 8-12 months for an estate of roughly 100 VMs and 18-24 months for roughly 1,000 VMs, including planning and migration waves. A full Nutanix estate typically takes 9-18 months, depending on scope. Both start with a fixed-price Platform Readiness Assessment of 14 or 28 days."
   - q: "What does Cozystack cost compared with Nutanix and VMware?"
-    a: "Cozystack is Apache 2.0 open source with no per-node, per-CPU or per-core licence. Ænix sells a support subscription priced per 10 nodes per month; the published tiers start at $1,250 on annual billing. Ænix Private Cloud Platform and Ænix AI Platform are quoted per RFP. Nutanix and VMware pricing is quote-driven, so the comparison is computed for your estate rather than printed as a single number."
+    a: "Cozystack is Apache 2.0 open source with no per-node, per-CPU or per-core licence. Ænix sells a support subscription priced per 10 nodes per month; the published tiers start at $1,250 on annual billing. Ænix Enterprise Cloud Platform and Ænix AI Cloud Platform are quoted per RFP. Nutanix and VMware pricing is quote-driven, so the comparison is computed for your estate rather than printed as a single number."
 quiz:
   title: "Test yourself: Nutanix vs Cozystack vs VMware"
   questions:
@@ -115,13 +115,13 @@ Cozystack is strongest where the organisation runs cloud for someone else, or mu
 
 **Service providers and multi-tenant cloud builders.** The Tenant CRD gives each customer an isolated tenant with its own quotas, RBAC and audit scope, and tenants can nest — a customer can split its tenant into production, development and test. The service catalogue offers VMs, tenant Kubernetes clusters and managed databases from the same dashboard, which can be white-labelled. Nutanix projects delegate well inside one company; a customer-facing model with untrusted tenants needs more. This is the ground of the **[Ænix Public Cloud Platform](/products/public-cloud-platform/)**, and one anonymised example is a provider that moved off its previous hypervisor stack to a **[sovereign public cloud on Cozystack](/case-studies/sovereign-public-cloud/)** across three data centres.
 
-**Sovereignty and open-source-first procurement.** The code is public, the licence is Apache 2.0, and the platform runs on hardware you own, including air-gapped installs. That makes it easier to show where data lives and who can change the stack; see **[data sovereignty](/solutions/data-sovereignty/)**. For regulated organisations running cloud for themselves, the **[Ænix Private Cloud Platform](/products/private-cloud-platform/)** is built to support DORA and NIS2 work and runs alongside existing VMware estates while workloads move.
+**Sovereignty and open-source-first procurement.** The code is public, the licence is Apache 2.0, and the platform runs on hardware you own, including air-gapped installs. That makes it easier to show where data lives and who can change the stack; see **[data sovereignty](/solutions/data-sovereignty/)**. For regulated organisations running cloud for themselves, the **[Ænix Enterprise Cloud Platform](/products/private-cloud-platform/)** is built to support DORA and NIS2 work and runs alongside existing VMware estates while workloads move.
 
 **Mixed VM and container workloads.** If you already run Kubernetes next to your hypervisor, consolidating both onto one platform removes a parallel stack and a parallel operations model.
 
 **GPU workloads.** Virtual machines get whole GPUs through PCI passthrough, or NVIDIA vGPU with your own NVIDIA vGPU licence.
 
-In tenant Kubernetes clusters, the NVIDIA GPU Operator exposes MIG partitions on cards that support it, and HAMi adds time-sliced sharing. The **[Ænix AI Platform](/products/ai-platform/)** builds on this.
+In tenant Kubernetes clusters, the NVIDIA GPU Operator exposes MIG partitions on cards that support it, and HAMi adds time-sliced sharing. The **[Ænix AI Cloud Platform](/products/ai-platform/)** builds on this.
 
 ## What Cozystack does not give you
 
@@ -139,11 +139,11 @@ Moving between these platforms is a project, not a weekend. The durations below 
 
 **VMware to Nutanix** is a well-trodden path with Nutanix's own migration tooling, Nutanix Move. It is outside the scope of this article, and we do not quote a duration for it.
 
-Both migrations to Cozystack start with a **[Platform Readiness Assessment](/services/platform-readiness-assessment/)**: a fixed price, 14 or 28 days, ending in a written plan and destination architecture. Support for self-run Cozystack and the Ænix Public Cloud Platform starts at $1,250 per 10 nodes per month on annual billing (see **[pricing](/pricing/)**); Private Cloud and AI Platform programmes are quoted per RFP.
+Both migrations to Cozystack start with a **[Platform Readiness Assessment](/services/platform-readiness-assessment/)**: a fixed price, 14 or 28 days, ending in a written plan and destination architecture. Support for self-run Cozystack and the Ænix Public Cloud Platform starts at $1,250 per 10 nodes per month on annual billing (see **[pricing](/pricing/)**); Enterprise Cloud Platform and AI Cloud Platform programmes are quoted per RFP.
 
 ## How to decide
 
-Work through these in order and stop at the first that applies:
+Work through these in order and stop at the first one that applies:
 
 1. **Your current platform runs well, your team knows it, and the renewal is affordable?** Stay, and revisit at the next renewal.
 2. **You sell cloud to customers or need hard multi-tenancy?** Cozystack.

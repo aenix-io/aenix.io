@@ -94,7 +94,7 @@ No MSP moves its whole customer base in one go, and it should not try. In practi
 
 The first group wants something new: a Kubernetes cluster for a product team, a managed database, a GPU for an AI pilot. These customers can start on the platform as soon as it is live, and they are the best first cohort, because nothing has to be migrated.
 
-The second group runs on VMware or another hypervisor that the MSP manages today. They move in waves. During the migration the platform runs alongside existing VMware, OpenStack or OpenNebula infrastructure, and Ænix provides migration tooling and runbooks. The [VMware migration guide](/migration/vmware/) is the reference for timing: including planning and waves, a ~100-VM estate typically takes about 8–12 months, a ~1,000-VM estate 18–24 months. Plan customer contracts and notice periods around those ranges, not around the date the platform goes live.
+The second group runs on VMware or another hypervisor that the MSP manages today. They move in waves. During the migration the platform runs alongside the existing VMware, OpenStack or OpenNebula infrastructure, and Ænix provides migration tooling and runbooks. The [VMware migration guide](/migration/vmware/) is the reference for timing: including planning and waves, a ~100-VM estate typically takes about 8–12 months, a ~1,000-VM estate 18–24 months. Plan customer contracts and notice periods around those ranges, not around the date the platform goes live.
 
 The third group needs hardware inside its own building, for latency, regulation or habit. For them the MSP keeps managing on-site infrastructure, and the platform simply does not apply. Being honest about that group early avoids forcing a migration nobody benefits from.
 

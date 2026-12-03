@@ -63,7 +63,7 @@ cover_title: "White-label cloud playbook"
 
 A managed service provider already has the hard part of a cloud business: customers who trust it, contracts, a support desk and an invoice they pay every month. What it usually lacks is a cloud product of its own to put on that invoice. Reselling a hyperscaler fills the gap on paper, but the account, the console, the quotas and the support path all live with someone else, and the margin is whatever the partner tier allows.
 
-A white-label cloud flips that. The customer logs into a portal with your name on it, orders virtual machines, Kubernetes clusters or a managed PostgreSQL, and gets an invoice from you. This playbook is about the mechanics of running that business: who owns which part, how branding actually works, how billing is wired, and how support is split between you and Ænix. Why MSPs are adding cloud in the first place, and how to sequence that change inside a managed-services business, is covered in the companion piece on [MSP cloud platform modernization](/blog/2026/05/msp-cloud-platform-modernization/).
+A white-label cloud flips that. The customer logs into a portal with your name on it, orders virtual machines, Kubernetes clusters or a managed PostgreSQL, and gets an invoice from you. This playbook is about the mechanics of running that business: who owns which part, how branding actually works, how billing is wired, and how support is split between you and Ænix. Why MSPs are adding cloud in the first place, and how to sequence that change inside a managed-services business, are covered in the companion piece on [MSP cloud platform modernization](/blog/2026/05/msp-cloud-platform-modernization/).
 
 ## Who owns what
 
@@ -115,7 +115,7 @@ Whichever path you choose, the tenant lifecycle stays on the platform: overdue a
 
 Your customers call you. That is the point of a white-label cloud, and it means you own first-line support: account questions, "my VM is slow", onboarding, and the triage that decides whether a problem sits in the customer's workload or in the platform.
 
-Ænix sits behind you on the platform. What that looks like depends on the tier you buy, and the [pricing page](/pricing/#support) is the single source for the details: incident coverage, service-desk hours, response times and the out-of-scope rate. From Standard, the subscription includes platform installation, supervised upgrades and remote access to your clusters with your approval. If you need round-the-clock coverage without staffing a full on-call rota yourself, Plus adds 24×7 support. Organisations that want even less operational load can choose a hybrid model in which Ænix operates the control plane under SLA while you own the data plane.
+Ænix sits behind you on the platform. What that looks like depends on the tier you buy, and the [pricing page](/pricing/#compare-support) is the single source for the details: incident coverage, service-desk hours, response times and the out-of-scope rate. From Standard, the subscription includes platform installation, supervised upgrades and remote access to your clusters with your approval. If you need round-the-clock coverage without staffing a full on-call rota yourself, Plus adds 24×7 support. Organisations that want even less operational load can choose a hybrid model in which Ænix operates the control plane under SLA while you own the data plane.
 
 Write the split down in your own customer contracts. Your SLA to customers should be one you can keep given the response times you have bought, plus the time your own team needs to triage.
 

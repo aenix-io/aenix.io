@@ -73,7 +73,7 @@ So the infrastructure has to run old VMs and new containers side by side, keep l
 
 A single plant rarely builds a cloud. In practice, three kinds of operator do, and the architecture should fit the one you are.
 
-**Group IT of a multi-site manufacturer.** A central team runs a private cloud for its own plants, regional sites and headquarters. Its problem is consistency: twenty sites that drift apart become twenty platforms. This is the [Ænix Private Cloud Platform](/products/private-cloud-platform/) case — multi-site, air-gap-capable, with developer self-service for the teams building inspection models and data pipelines.
+**Group IT of a multi-site manufacturer.** A central team runs a private cloud for its own plants, regional sites and headquarters. Its problem is consistency: twenty sites that drift apart become twenty platforms. This is the [Ænix Enterprise Cloud Platform](/products/private-cloud-platform/) case — multi-site, air-gap-capable, with developer self-service for the teams building inspection models and data pipelines.
 
 **A regional cloud or hosting provider.** Industrial mid-market companies often do not want to run infrastructure at all, but they also do not want their design data in a hyperscaler region. A regional provider can sell them a sovereign cloud with VMs, Kubernetes and managed databases, and place an edge cluster at the customer's plant. That is the [Ænix Public Cloud Platform](/products/public-cloud-platform/) case: the same engine plus billing, a branded customer portal and the WHMCS integration.
 
@@ -133,7 +133,7 @@ This is also why a hyperscaler edge service is a poor fit for a factory. If the 
 
 Visual inspection has a specific shape: many small models, each watching one station, running continuously. Giving each a whole GPU wastes most of the card.
 
-NVIDIA data-centre GPUs are supported through the NVIDIA GPU Operator. In tenant Kubernetes clusters, the operator exposes MIG partitions on MIG-capable cards as schedulable resources, which separates workloads in hardware, while HAMi provides time-sliced sharing with memory and compute limits per workload. Virtual machines take whole GPUs by passthrough, or NVIDIA vGPU with your own NVIDIA vGPU licence. Training for these models usually belongs at headquarters, where the GPUs can be pooled; the [Ænix AI Platform](/products/ai-platform/) covers that side. The [internal data and AI platform](/case-studies/internal-data-and-ai-platform/) case study shows GPU pools with per-tenant quotas and one scheduler for pods and VMs — not in manufacturing, but the same pattern.
+NVIDIA data-centre GPUs are supported through the NVIDIA GPU Operator. In tenant Kubernetes clusters, the operator exposes MIG partitions on MIG-capable cards as schedulable resources, which separates workloads in hardware, while HAMi provides time-sliced sharing with memory and compute limits per workload. Virtual machines take whole GPUs by passthrough, or NVIDIA vGPU with your own NVIDIA vGPU licence. Training for these models usually belongs at headquarters, where the GPUs can be pooled; the [Ænix AI Cloud Platform](/products/ai-platform/) covers that side. The [internal data and AI platform](/case-studies/internal-data-and-ai-platform/) case study shows GPU pools with per-tenant quotas and one scheduler for pods and VMs — not in manufacturing, but the same pattern.
 
 ## Sovereignty for industrial IP
 
@@ -163,6 +163,6 @@ No manufacturing customer is named on this site. The closest published deploymen
 
 ## How to start
 
-For group IT, the path is a free 30-minute discovery call, then the fixed-price [Platform Readiness Assessment](/services/platform-readiness-assessment/) of 14 or 28 days, then a build of 3–12 months depending on scope — often starting with one site or one workload class. Private Cloud Platform is quoted per RFP.
+For group IT, the path is a free 30-minute discovery call, then the fixed-price [Platform Readiness Assessment](/services/platform-readiness-assessment/) of 14 or 28 days, then a build of 3–12 months depending on scope — often starting with one site or one workload class. Enterprise Cloud Platform is quoted per RFP.
 
 For providers and integrators, Public Cloud Platform is a productized installer that goes live in weeks once the hardware is ready. Subscriptions start at $1,250 per 10 nodes per month on the Basic tier with annual billing; the full matrix is on the [pricing page](/pricing/). The open-source project documentation lives at [cozystack.io](https://cozystack.io).

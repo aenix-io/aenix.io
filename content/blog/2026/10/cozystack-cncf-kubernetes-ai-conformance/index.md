@@ -10,7 +10,7 @@ type: "announcement"
 topics: ["Cozystack", "CNCF", "AI and ML", "GPU", "Kubernetes"]
 language: "en"
 companion_landing: "/products/ai-platform/"
-companion_label: "See Ænix AI Platform →"
+companion_label: "See Ænix AI Cloud Platform →"
 direct_answer: "**Cozystack was accepted into the CNCF Kubernetes AI Conformance program on 14 September 2026: version 1.6.1, on Kubernetes v1.35, with all 12 requirements of the program implemented.** It is listed alongside GKE, EKS, AKS, OpenShift, RKE2 and other platforms. The program checks that a Kubernetes platform provides what AI and ML workloads rely on — accelerator access, inference traffic management, gang scheduling, operators for training frameworks, and observability — and Cozystack's evidence, including two limitations, is published on cozystack.io."
 quick_facts:
   - label: "Program"
@@ -27,7 +27,7 @@ faq:
   - q: "Is this the same as being a Certified Kubernetes distribution?"
     a: "No, it builds on it. Certified Kubernetes checks that the API behaves like Kubernetes; AI Conformance checks that the platform offers the capabilities AI and ML workloads need on top of that. Cozystack holds both."
   - q: "Does it mean any GPU and any AI framework is supported?"
-    a: "No. It confirms a set of platform capabilities. In tenant Kubernetes clusters, the NVIDIA GPU Operator exposes MIG partitions on cards that support MIG, and HAMi provides time-sliced sharing; virtual machines get whole GPUs through passthrough or NVIDIA vGPU with your NVIDIA licence. The details are on the Ænix AI Platform page."
+    a: "No. It confirms a set of platform capabilities. In tenant Kubernetes clusters, the NVIDIA GPU Operator exposes MIG partitions on cards that support MIG, and HAMi provides time-sliced sharing; virtual machines get whole GPUs through passthrough or NVIDIA vGPU with your NVIDIA licence. The details are on the Ænix AI Cloud Platform page."
   - q: "Who made the submission?"
     a: "Ænix engineers prepared the submission for the Cozystack project, which Ænix created and co-maintains with maintainers from other companies."
 primary_topic: "ai-gpu"

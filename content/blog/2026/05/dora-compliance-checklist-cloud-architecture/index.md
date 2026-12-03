@@ -51,12 +51,15 @@ aliases:
 primary_topic: "compliance-sovereignty"
 blog_topics: ["compliance-sovereignty"]
 cover_title: "A DORA compliance checklist for cloud infrastructure"
+# dateModified as before the 2026 redesign (front-matter-only edits on
+# 2026-12-03 are not content changes).
+lastmod: "2026-10-09T11:10:21+05:00"
 ---
 
 
-The Digital Operational Resilience Act (DORA) has been in force since 17 January 2025. Across the EU's financial sector — banks, insurers, investment firms, payment institutions, crypto-asset service providers, and the third-party ICT providers serving them — DORA replaced a fragmented patchwork of supervisory expectations with a single, directly applicable regulation.
+The Digital Operational Resilience Act (DORA) has applied since 17 January 2025. Across the EU's financial sector — banks, insurers, investment firms, payment institutions, crypto-asset service providers, and the third-party ICT providers serving them — DORA replaced a fragmented patchwork of supervisory expectations with a single, directly applicable regulation.
 
-Most coverage of DORA so far has concentrated on policy and procedural requirements: incident reporting timelines, governance, risk management process. That work matters, and your CISO and legal team have been doing it for two years.
+Most coverage of DORA so far has concentrated on policy and procedural requirements: incident reporting timelines, governance, risk-management processes. That work matters, and your CISO and legal team have been doing it for two years.
 
 This article is for the people on the other side of that conversation — the platform engineers, cloud architects, and infrastructure leads who now have to translate DORA's expectations into running systems. Specifically: what does DORA require of your *cloud infrastructure*, what does a DORA-compliant cloud architecture actually look like, and where do current public-cloud setups typically fall short? <!-- content-rules: allow compliant-claim -->
 
@@ -95,12 +98,12 @@ Article 28 sets the general principles for ICT third-party risk management. Seve
 
 Then Article 29, and the related RTS, target **concentration risk** specifically. A financial entity may not concentrate critical-function ICT supply on a single third party, or on multiple third parties that share underlying infrastructure dependencies, where this concentration would impair the entity's resilience.
 
-For most banks and insurers operating in 2026, that wording maps directly onto a familiar question: *we run our critical workloads in one hyperscaler region — does that satisfy DORA?* The honest answer is "depends" — but the work to demonstrate it didn't exist before DORA, and is non-trivial.
+For most banks and insurers operating in 2026, that wording maps directly onto a familiar question: *we run our critical workloads in one hyperscaler region — does that satisfy DORA?* The honest answer is "it depends" — but the work to demonstrate it didn't exist before DORA, and it is non-trivial.
 
 <!-- content-rules: allow compliant-claim (the regulated entity's architecture, not a platform claim) -->
 ## What "DORA-compliant cloud infrastructure" actually means
 
-There is no DORA certification stamp. DORA defines obligations that must be satisfied; how a financial entity demonstrates that satisfaction is open, subject to ESAs' supervisory expectations and the entity's own risk profile.
+There is no DORA certification stamp. DORA defines obligations that must be satisfied; how a financial entity demonstrates that satisfaction is open, subject to the ESAs' supervisory expectations and the entity's own risk profile.
 
 That said, supervisors and most large financial entities have converged on a similar set of architectural attributes that a DORA-aligned cloud setup should have.
 
@@ -195,9 +198,9 @@ For platform engineering and infrastructure leads, this is the working checklist
 
 ### Sovereignty and supervisory access
 - [ ] Data-residency stance is documented per data class — production, backup, observability, CI/CD artifacts.
-- [ ] Encryption is at-rest, in-transit, and (for the most sensitive data) in-use.
+- [ ] Data is encrypted at rest, in transit, and (for the most sensitive data) in use.
 - [ ] Encryption keys are under the financial entity's control, with documented rotation and emergency access.
-- [ ] Audit logs are exportable in standard formats, retained per regulator's requirement, and tamper-evident.
+- [ ] Audit logs are exportable in standard formats, retained per the regulator's requirements, and tamper-evident.
 - [ ] Supervisor access process is documented and tested.
 
 ### Third-party risk and contracting
@@ -212,12 +215,12 @@ A real-world DORA readiness assessment goes deeper than this checklist on each l
 
 A DORA-aligned cloud architecture does not require a specific product. It requires the architectural attributes above — portability, concentration-risk transparency, testable resilience, sovereignty, audit-readiness.
 
-Several architectural patterns make those attributes structurally easier rather than reliant on heroic operational discipline. Kubernetes-native virtualization platforms are one of them; Cozystack, the open-source CNCF Project Ænix builds, is one example.
+Several architectural patterns make those attributes structurally easier rather than reliant on heroic operational discipline. Kubernetes-native virtualization platforms are one of them; Cozystack, the open-source CNCF Sandbox project that Ænix created and co-maintains, is one example.
 
 What that pattern does for DORA:
 
 - **Portability is structural.** Workloads run as KubeVirt VMs and standard Kubernetes resources. The exit destination is "the same Kubernetes API, on different underlying hardware or cloud" — a substantially smaller migration than from a hyperscaler-proprietary service.
-- **Sovereignty is in the architecture, not in policy.** The platform runs on the financial entity's chosen hardware, in the chosen jurisdiction, with the entity holding encryption keys and root cluster access. There is no provider-controlled control plane to reason about.
+- **Sovereignty is in the architecture, not in policy.** The platform runs on the financial entity's chosen hardware, in the chosen jurisdiction, with the entity holding root cluster access and, where opt-in volume encryption is enabled, the passphrase. There is no provider-controlled control plane to reason about.
 - **Concentration risk is reduced** — the cloud provider relationship becomes hardware and bandwidth, not platform services. Sub-contractor mapping shortens.
 - **Operational resilience is testable** — the same Kubernetes primitives that allow controlled failure injection (chaos engineering) in development apply in production.
 - **Audit and supervisory access** are simpler because the financial entity owns the platform stack: telemetry, audit trails, configuration history, and change-management records all live in the entity's tooling.
@@ -241,7 +244,7 @@ DORA does not stand alone. In practice, financial entities operating in the EU a
 
 - **NIS2** — the EU directive on cybersecurity for essential and important entities, transposed across member states with sector-specific scoping. Many of NIS2's controls overlap with DORA Pillar 1 and Pillar 4; a single architectural posture can satisfy both, with mapping work.
 - **GDPR** — data residency and processing rules that pre-date DORA but interact with it on cross-border arrangements.
-- **Sectoral rules** — banking secrecy, insurance regulation, payments services. These vary by member state and overlay DORA without replacing it.
+- **Sectoral rules** — banking secrecy, insurance regulation, payment services. These vary by member state and overlay DORA without replacing it.
 - **Sovereign-cloud initiatives** — France's SecNumCloud, Germany's BSI C5, the EU's emerging EUCS scheme. Where applicable, these add specific certification expectations to DORA's outcome-based requirements.
 
 A useful working principle: design for the most demanding overlay, then map the same controls back to DORA. The architectural surface is largely shared.

@@ -1,6 +1,6 @@
 ---
-title: "Private Cloud Platform for regulated cloud — DORA and NIS2 obligations mapped to running architecture"
-seo_title: "Private Cloud Platform: DORA and NIS2 architecture"
+title: "Enterprise Cloud Platform for regulated cloud — DORA and NIS2 obligations mapped to running architecture"
+seo_title: "Enterprise Cloud Platform: DORA and NIS2 architecture"
 description: "Mapping DORA ICT-risk and third-party obligations and the NIS2 Article 21(2) measures onto a defensible cloud architecture for regulated enterprises."
 date: "2026-05-10"
 cover_image: "/img/blog/covers/enterprise-edition-dora-cloud-architecture.jpg"
@@ -9,7 +9,7 @@ type: "article"
 topics: ["DORA", "Financial Services", "Compliance", "Sovereignty", "Multi-tenancy", "Cozystack"]
 language: "en"
 companion_landing: "/products/private-cloud-platform/"
-companion_label: "See Private Cloud Platform product details →"
+companion_label: "See Enterprise Cloud Platform product details →"
 quiz:
   title: "Test yourself: DORA architecture and third-party risk"
   questions:
@@ -31,13 +31,13 @@ quiz:
         - { text: "A second backup hyperscaler signed under contract", correct: false }
         - { text: "Tested feasibility — a rehearsal in the past 24 months", correct: true }
       explanation: "Pattern 2 in the Article 28 section explains that most entities have an exit plan on paper but few have rehearsed it, and supervisors are now asking for rehearsal within the last 24 months."
-    - q: "What access model does the article describe for Ænix engineers in a Private Cloud Platform engagement?"
+    - q: "What access model does the article describe for Ænix engineers in a Enterprise Cloud Platform engagement?"
       options:
         - { text: "The bank chooses: advisory and GitOps PR review need no cluster access; remote access is granted only with its approval", correct: true }
         - { text: "Ænix requires standing root access to every production cluster", correct: false }
         - { text: "The customer must hire its own consultancy for cluster changes", correct: false }
       explanation: "Access is the customer's choice. Advisory, runbooks and GitOps PR review need no access to production; where the support tier includes it, remote access to the clusters happens only with the customer's approval. That matters for banks where vendor-side access is a structural risk."
-    - q: "After the 14- or 28-day Platform Readiness Assessment, how long does a Private Cloud Platform build take?"
+    - q: "After the 14- or 28-day Platform Readiness Assessment, how long does a Enterprise Cloud Platform build take?"
       options:
         - { text: "About one week", correct: false }
         - { text: "3 to 12 months, depending on scope", correct: true }
@@ -45,15 +45,18 @@ quiz:
       explanation: "The engagement structure section states a 3-12 month build depending on scope, after a free discovery call and a 14- or 28-day assessment. TLPT readiness and supervisor-evidence work at a tier-1 bank continue after the platform is in production."
 primary_topic: "compliance-sovereignty"
 blog_topics: ["compliance-sovereignty"]
-cover_title: "Private Cloud Platform for regulated cloud"
+cover_title: "Enterprise Cloud Platform for regulated cloud"
+# dateModified as before the 2026 redesign (front-matter-only edits on
+# 2026-12-03 are not content changes).
+lastmod: "2026-10-09T07:27:00+05:00"
 ---
 
 
 Regulated-enterprise cloud architecture in 2026 is a different
-conversation than it was in 2022. DORA went into force on 17 January
-2025. NIS2 transposition deadline passed in October 2024. Supervisory
+conversation from what it was in 2022. DORA has applied since 17 January
+2025. The NIS2 transposition deadline passed in October 2024. Supervisory
 expectations are sharpening with each TLPT cycle. The pre-DORA pattern
-— hyperscaler region with a few contractual clauses — does not survive
+— a hyperscaler region with a few contractual clauses — does not survive
 realistic audit scrutiny.
 
 ## The ten measure areas — NIS2 Article 21(2), and where DORA meets them
@@ -89,7 +92,7 @@ competent authority under Article 19 — on deadlines fixed by the
 implementing standards rather than by the article text. Build detection
 to the tighter of the two; the architecture is the same either way.
 The bottleneck in practice is detection telemetry — alert fatigue
-masks signal. Private Cloud Platform ships with VictoriaMetrics +
+masks signal. Enterprise Cloud Platform ships with VictoriaMetrics +
 VictoriaLogs and curated alert rules tuned for security, not just
 performance.
 
@@ -97,7 +100,7 @@ performance.
 
 RTO and RPO are documented per critical workload, *and tested annually*
 with telemetry that proves the test outcome. Backup-only is
-insufficient. Private Cloud Platform includes Velero + per-application
+insufficient. Enterprise Cloud Platform includes Velero + per-application
 patterns (PostgreSQL PITR, Kafka snapshots, etc.) plus chaos-engineering
 hooks for controlled failure injection.
 
@@ -106,35 +109,35 @@ hooks for controlled failure injection.
 The most demanding requirement in DORA's third-party chapter
 (Articles 28-30): ICT third-party arrangements inventoried, classified
 by criticality, with the sub-contracting chain mapped to the *second
-hop* under Article 30(2)(a). Private Cloud Platform gives you the
+hop* under Article 30(2)(a). Enterprise Cloud Platform gives you the
 provider relationship Ænix can attest to (we are the platform vendor);
 the open-source substrate (Cozystack) gives you transparency to the
-upstream-component level. Beyond that, the customer's responsibility.
+upstream-component level. Beyond that, it is the customer's responsibility.
 
-### 5. Security in acquisition, development, maintenance
+### 5. Security in acquisition, development and maintenance
 
 SAST/DAST in CI, container scanning + SBOM, vulnerability handling
-with documented SLA, disclosure policy published. Private Cloud Platform
+with a documented SLA, and a published disclosure policy. Enterprise Cloud Platform
 provides the operator-side discipline; customer pipelines integrate.
 
 ### 6. Effectiveness assessment
 
 Annual external assessment is the supervisor expectation for essential
-entities. Private Cloud Platform documentation aligns with the working
+entities. Enterprise Cloud Platform documentation aligns with the working
 formats supervisors consume — control-level mapping, evidence
 catalogue, audit-trail completeness.
 
 ### 7. Cyber hygiene and training
 
 Out of scope for the platform itself; in scope for the customer's
-operations team. Ænix can deliver Kubernetes Deep Dive Course as
+operations team. Ænix can deliver the Kubernetes Deep Dive Course as
 part of the engagement (separate product).
 
 ### 8. Cryptography
 
 Supervisors expect customer-controlled encryption for production
 storage, backups, observability data and audit logs, with key rotation
-and emergency-access procedures documented. On Private Cloud Platform,
+and emergency-access procedures documented. On Enterprise Cloud Platform,
 volume encryption is opt-in per storage class, and the key-management
 process — including integration with a key store or HSM you already
 operate — is designed with you during the engagement.
@@ -143,8 +146,8 @@ operate — is designed with you during the engagement.
 
 Workload identity via SPIFFE/SPIRE or equivalent. Privileged access
 management. Joiner-mover-leaver process automated. Asset register
-complete and current. Private Cloud Platform ships with cozystack-controller
-that maintains the asset register as a Kubernetes-native object — no
+complete and current. Enterprise Cloud Platform ships with the cozystack-controller,
+which maintains the asset register as a Kubernetes-native object — no
 drift between policy and running state.
 
 ### 10. MFA / continuous authentication / secured comms
@@ -155,8 +158,8 @@ via the support channel itself.
 
 ## DORA Articles 28-30 — the supplier-risk dimension that breaks most setups
 
-DORA's third-party chapter is where most banks and insurers we engage with have the
-biggest gaps. Three patterns recur:
+DORA's third-party chapter is where most banks and insurers we engage with have
+the biggest gaps. Three patterns recur:
 
 ### Pattern 1 — observability data quietly leaving the regulator perimeter
 
@@ -165,15 +168,15 @@ regulatory mandate. The application running on top sends logs and
 metrics to a SaaS observability vendor — Datadog, New Relic, Splunk
 Cloud — whose data-processing region defaults to US. Application logs
 containing transaction details, customer identifiers, and protected
-data move to non-compliant jurisdiction every minute the application
+data move to a non-compliant jurisdiction every minute the application
 runs.
 
 DORA's third-party requirements apply to the *entire ICT
 third-party arrangement* — observability tools included. Supervisor
 audits increasingly catch this; legacy "data classification policies"
-do not. Private Cloud Platform replaces SaaS observability with self-hosted
+do not. Enterprise Cloud Platform replaces SaaS observability with self-hosted
 VictoriaMetrics + VictoriaLogs running on the same customer
-infrastructure. Eliminates the most common residency leak.
+infrastructure. That eliminates the most common residency leak.
 
 ### Pattern 2 — exit plans on paper, never tested
 
@@ -182,7 +185,7 @@ arrangements with *tested feasibility*. Most entities have a plan;
 fewer have rehearsed it. Supervisors are now asking for the rehearsal
 within the last 24 months.
 
-Private Cloud Platform's open-source substrate makes the exit-test
+Enterprise Cloud Platform's open-source substrate makes the exit test
 mechanically simpler: the workloads are standard KubeVirt VMs and
 Kubernetes resources. The exit destination can be "the same
 Kubernetes API, different underlying hardware or provider" rather
@@ -191,18 +194,18 @@ documented exit-drill playbook customers run annually.
 
 ### Pattern 3 — concentration risk treated as a procurement question
 
-Concentration risk often gets flagged then "mitigated" by contractual
+Concentration risk often gets flagged and then "mitigated" by contractual
 diversity clauses. The substantive condition — workloads architecturally
 diversified across multiple providers — typically isn't met. Article 29
 assesses concentration risk on the substantive condition, not on the
 procurement formality.
 
-Private Cloud Platform's architecture inherently breaks the concentration:
+Enterprise Cloud Platform's architecture inherently breaks the concentration:
 the cloud provider relationship becomes hardware and bandwidth, not
 platform services. Sub-contractor mapping shortens dramatically. The
 sovereignty story becomes architectural rather than contractual.
 
-## What a regulated Private Cloud Platform build adds
+## What a regulated Enterprise Cloud Platform build adds
 
 Several layers that matter specifically to regulated builds:
 
@@ -228,7 +231,7 @@ Several layers that matter specifically to regulated builds:
 
 ## What stays the customer's responsibility
 
-Private Cloud Platform is *architecture-aligned with DORA / NIS2*. It is
+Enterprise Cloud Platform is *architecture-aligned with DORA / NIS2*. It is
 not a certification. Several obligations remain on the customer:
 
 - **Internal governance** — board reporting, RM committee, ICT risk
@@ -236,14 +239,14 @@ not a certification. Several obligations remain on the customer:
 - **Sectoral overlays** — banking secrecy, insurance regulation,
   healthcare data laws. Customer's responsibility to interpret
   alongside DORA.
-- **The audit itself** — Private Cloud Platform gives you defensible
+- **The audit itself** — Enterprise Cloud Platform gives you defensible
   architecture and evidence; running the audit cycle is your audit
   team's work.
-- **Workload-specific risk decisions** — Private Cloud Platform supplies
+- **Workload-specific risk decisions** — Enterprise Cloud Platform supplies
   the substrate; which workloads are critical, how they're classified,
   and what residual risk you accept is your call.
 
-## When Private Cloud Platform is the right answer
+## When Enterprise Cloud Platform is the right answer
 
 Strong fit:
 
@@ -251,7 +254,7 @@ Strong fit:
   healthcare, energy, telco) with DORA, NIS2, or sectoral overlay
   obligations.
 - You have a board-level decision to bring critical-function workloads
-  off hyperscaler.
+  off hyperscalers.
 - You can budget for a platform programme, sized at scoping.
 - You have or can hire a 5-10 engineer platform team to operate the
   infrastructure.
@@ -261,14 +264,14 @@ Strong fit:
 Marginal fit:
 
 - Mid-size organisations where the regulatory pressure is real but
-  the budget for a full programme isn't yet there. A narrower Private
+  the budget for a full programme isn't yet there. A narrower Enterprise
   Cloud Platform scope, or self-run Cozystack with Ænix enterprise
-  support, may bridge.
+  support, may bridge the gap.
 
 Poor fit:
 
 - Organisations without regulatory pressure. Use self-run Cozystack
-  with [Ænix enterprise support](/products/cozystack-enterprise-support/) — Private Cloud Platform's
+  with [Ænix enterprise support](/products/cozystack-enterprise-support/) — Enterprise Cloud Platform's
   compliance overhead doesn't pay back without the regulator driver.
 
 ## Engagement structure
@@ -277,7 +280,7 @@ Poor fit:
 - **Platform Readiness Assessment** (14- or 28-day, DORA / NIS2
   workstream emphasised) — control-level gap analysis against current
   architecture
-- **Private Cloud Platform build** (3-12 months, depending on scope) —
+- **Enterprise Cloud Platform build** (3-12 months, depending on scope) —
   starts with a defined pilot slice, then production-grade multi-DC
   deployment with compliance documentation
 - **Support subscription** (ongoing) — advisory, runbooks, GitOps PR
@@ -290,7 +293,7 @@ track rather than as part of the build.
 
 ## Where to dig deeper
 
-- **[Private Cloud Platform landing](/products/private-cloud-platform/)** —
+- **[Enterprise Cloud Platform landing](/products/private-cloud-platform/)** —
   feature list, product-specific FAQ, customer evidence
 - **[DORA compliance services](/solutions/dora-compliance/)** —
   DORA-aligned engagement details

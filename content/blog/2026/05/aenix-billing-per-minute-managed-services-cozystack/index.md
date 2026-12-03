@@ -15,6 +15,9 @@ companion_label: "See Public Cloud Platform →"
 primary_topic: "cloud-providers"
 blog_topics: ["cloud-providers", "platform-operations"]
 cover_title: "Ænix Billing: per-minute billing for managed services"
+# dateModified as before the 2026 redesign (front-matter-only edits on
+# 2026-12-03 are not content changes).
+lastmod: "2026-10-08T10:54:20+05:00"
 ---
 
 

@@ -29,7 +29,7 @@ Parts of this file are enforced by `scripts/check-content-rules.py` (marked **[C
 
 ## Products
 
-- Three platforms: **Ænix Public Cloud Platform**, **Ænix Private Cloud Platform** (includes developer self-service), **Ænix AI Platform**. The AI Platform is the third platform, not an add-on module.
+- Three platforms: **Ænix Public Cloud Platform**, **Ænix Enterprise Cloud Platform** (includes developer self-service), **Ænix AI Cloud Platform**. Renamed in the 2026 redesign from "Private Cloud Platform" and "AI Platform"; the URLs (/products/private-cloud-platform/, /products/ai-platform/) are unchanged. The AI Cloud Platform is the third platform, not an add-on module.
 
 ## Certifications and conformance
 
@@ -37,7 +37,7 @@ Parts of this file are enforced by `scripts/check-content-rules.py` (marked **[C
 - No SOC 2. Platforms are not "certified".
 - DORA / NIS2 / GDPR: "built to support" / "aligned with", never "compliant" / "konform"; never "pre-validated against ISO 27001 / SOC 2" ("vorvalidiert"). **[CI]**
 - Cozystack is a **CNCF Certified Kubernetes distribution** (use this one form).
-- **CNCF Kubernetes AI Conformance**: accepted September 2026. List it wherever certifications are listed (AI Platform, AI solutions, compliance hub, trust strips).
+- **CNCF Kubernetes AI Conformance**: accepted September 2026. List it wherever certifications are listed (AI Cloud Platform, AI solutions, compliance hub, trust strips).
 - **NVIDIA**: partner validation of the GPU Operator stack was submitted in October 2026 and is pending. No "NVIDIA-validated" badge or claim. **[CI]**
 
 ## GPUs
@@ -65,7 +65,7 @@ Align product pages with the compliance evidence pages.
 **Single source: `data/pricing.yaml` and `/pricing/`.** Pages link there instead of restating numbers.
 
 - Support tiers are priced per 10 nodes per month as in `data/pricing.yaml`. Every tier includes the commercial modules it lists (billing, WHMCS integration). The price list is the Ænix Public Cloud Platform subscription; a team running self-run Cozystack buys the same subscription and may simply not use the commercial modules. Never say self-run support "comes without" the commercial layer.
-- Private Cloud Platform and AI Platform are quoted per RFP; their pages must not quote the Public Cloud list price as their price.
+- Enterprise Cloud Platform and AI Cloud Platform are quoted per RFP; their pages must not quote the Public Cloud list price as their price.
 - Annual billing: the list prices are the annual-billing prices; monthly prices are in `data/pricing.yaml`. Never market annual billing as "months free" or "−20%". **[CI]**
 - Out-of-scope work: hourly rate as in `data/pricing.yaml`. No "pay-per-incident". **[CI]**
 - Features and support hours per tier: only what `data/pricing.yaml` says. If it is internally inconsistent, fix the wording there, not the numbers.
@@ -77,7 +77,7 @@ Align product pages with the compliance evidence pages.
 - **Platform Readiness Assessment:** fixed price, 14 days (focused) or 28 days (full).
 - **Architecture reviews** of 5–10 days on consulting pages are separate, smaller services: call them "architecture review", never "assessment", and link the Platform Readiness Assessment.
 - **Public Cloud Platform** at provider scale: productized installer, live in weeks once hardware is ready. Multi-region national/operator programmes: 3–6 month pilot, then 9–18 months to full multi-region.
-- **Private Cloud Platform:** free 30-minute discovery, 14–28 day assessment, then a 3–12 month build depending on scope.
+- **Enterprise Cloud Platform:** free 30-minute discovery, 14–28 day assessment, then a 3–12 month build depending on scope.
 - **VMware migration:** `/migration/vmware/` is the source — about 8–12 months for ~100 VMs, 18–24 months for ~1,000 VMs, including planning and waves. OpenStack / Proxmox / Nutanix: the respective `/migration/*` page is the source.
 - Blog posts and quizzes follow these pages.
 
