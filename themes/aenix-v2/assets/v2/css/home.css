@@ -334,6 +334,32 @@
 .solution-card__link { font-size: var(--fs-button); line-height: 20px; }
 .solution-card .icon-tile { transition: transform var(--dur-base) var(--ease-out), background-color var(--dur-base) var(--ease-out), color var(--dur-base) var(--ease-out); }
 
+/* Proof strip under the solution cards (Figma 369:3800): one link to the
+   Swiss case. Quiet surface, the arrow nudges on hover. */
+.solutions-story {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+  margin-top: clamp(29px, 25.3px + 0.95vw, 40px);
+  padding: 14px 16px;
+  border-radius: 12px;
+  background: var(--surface-subtle);
+  color: inherit;
+  transition: background-color var(--dur-fast) var(--ease-out);
+  -webkit-tap-highlight-color: transparent;
+}
+.solutions-story:hover { color: inherit; background: color-mix(in srgb, var(--surface-accent) 55%, var(--surface-subtle)); }
+.solutions-story__copy { display: grid; gap: 4px; flex: 1; min-width: 0; }
+.solutions-story__kicker { color: var(--text-link); font-size: 0.6875rem; line-height: 16px; font-weight: 800; }
+.solutions-story__title { color: var(--text-heading); font-size: clamp(1.125rem, 1.06rem + 0.29vw, 1.3125rem); line-height: 1.3; font-weight: 800; letter-spacing: -0.01em; }
+.solutions-story__more { display: inline-flex; align-items: center; gap: 6px; color: var(--text-link); font-size: 0.875rem; line-height: 20px; font-weight: 800; white-space: nowrap; }
+.solutions-story__more svg { flex: none; transition: transform var(--dur-fast) var(--ease-out); }
+.solutions-story:hover .solutions-story__more svg { transform: translateX(3px); }
+@media (min-width: 760px) {
+  .solutions-story { flex-direction: row; align-items: center; gap: 24px; padding: 14px 21px; }
+}
+
 /* ---- Platform tour ---------------------------------------------------- */
 .tour { display: grid; gap: 12px; }
 .tour__tabs {

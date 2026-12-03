@@ -13,5 +13,14 @@
       </li>
       {{- end }}
     </ul>
+    {{- with .story }}
+    <a class="solutions-story" href="{{ .url }}">
+      <span class="solutions-story__copy">
+        <span class="solutions-story__kicker">{{ upper .kicker }}</span>
+        <span class="solutions-story__title">{{ partial "v2/nobr.html" .title }}</span>
+      </span>
+      <span class="solutions-story__more">{{ .link }}{{ partial "v2/icon.html" (dict "name" "arrow-right" "size" 16) }}</span>
+    </a>
+    {{- end }}
   </div>
 </section>

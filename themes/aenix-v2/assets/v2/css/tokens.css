@@ -131,7 +131,7 @@
   --icon-muted: #a7b5cd;
 
   --action-primary: #0971eb;
-  --action-primary-hover: #1a80f5;
+  --action-primary-hover: #2387f3;   /* UI Kit Action/Hover */
   --action-primary-press: #0862cc;
   --on-primary: #ffffff;
   --action-secondary-bg: transparent;
@@ -141,7 +141,7 @@
   --chip-bg: #18314e;
   --chip-text: #8fc8ff;
 
-  --focus-ring: #8fc8ff;
+  --focus-ring: #75b4ff;   /* UI Kit Border/Focus */
   --spotlight: rgb(70 150 255 / 0.12);
   --spotlight-border: rgb(120 185 255 / 0.45);
   --glow-blue: rgb(9 113 235 / 0.35);
@@ -177,7 +177,7 @@
   --icon-muted: #66728a;
 
   --action-primary: #0971eb;
-  --action-primary-hover: #0862cc;
+  --action-primary-hover: #095abb;   /* UI Kit Action/Hover */
   --action-primary-press: #0754b0;
   --on-primary: #ffffff;
   --action-secondary-bg: #ffffff;
@@ -187,7 +187,7 @@
   --chip-bg: #eaf4ff;
   --chip-text: #075dbf;
 
-  --focus-ring: #0971eb;
+  --focus-ring: #0870e5;   /* UI Kit Border/Focus */
   --spotlight: rgb(9 113 235 / 0.06);
   --spotlight-border: rgb(9 113 235 / 0.35);
   --glow-blue: rgb(9 113 235 / 0.18);

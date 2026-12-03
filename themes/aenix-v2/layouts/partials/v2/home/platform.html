@@ -20,7 +20,7 @@
             {{- end }}
           </ul>
           <div class="tour__actions">
-            <a class="btn btn--primary" href="{{ $t.button.url }}"{{ if $t.button.external }} rel="noopener"{{ end }}>{{ $t.button.label }}</a>
+            <a class="btn btn--primary" href="{{ $t.button.url }}"{{ if $t.button.external }} rel="noopener"{{ end }}{{ if $t.button.new_tab }} target="_blank" rel="noopener"{{ end }}>{{ $t.button.label }}</a>
             <a class="link-arrow tour__link" href="{{ $t.link.url }}"{{ if $t.link.external }} rel="noopener"{{ end }}>{{ $t.link.label }}{{ partial "v2/icon.html" (dict "name" "arrow-up-right" "size" 16) }}</a>
           </div>
         </div>
