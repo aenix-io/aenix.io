@@ -1,8 +1,11 @@
 ---
 title: OSS Contribution Report
+seo_title: Open-source contributions report
 description: Ænix open source contribution report — PRs, hours, and value across Cozystack ecosystem and external upstream projects.
 url: /oss-contribution/
-layout: oss-contribution
+# 2026 design: data/v2/oss.yaml (Figma 12 · Resources). The figures below fed
+# the legacy layout and are no longer rendered.
+layout: v2-oss
 aliases:
 - /oss-contribution.html
 last_updated: '2026-06-01'

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+{{- /* /resources/ "Guides and checklists", 2026 theme (Figma "12 · Resources",
+       335:4559). Copy: data/v2/resources.yaml. The cards open each
+       resource's own page, where the download form lives. */ -}}
+{{- $d := site.Data.v2.resources -}}
+<html lang="{{ site.LanguageCode | default "en" }}" data-theme="dark">
+<head>
+  {{ partial "v2/head.html" . }}
+</head>
+<body class="v2 v2-guides">
+  <a class="skip-link" href="#content">Skip to content</a>
+  {{ partial "v2/header.html" . }}
+  <main id="content" class="rs-main" data-pagefind-body data-pagefind-meta="title:{{ $d.title }} {{ $d.accent }}">
+    <section class="rs-hero" aria-labelledby="page-title">
+      <div class="container rs-hero__grid">
+        <div class="rs-hero__intro">
+          <h1 class="rs-hero__title" id="page-title">
+            <span class="rs-line">{{ partial "v2/nobr.html" $d.title }}</span>
+            <span class="rs-line rs-accent">{{ partial "v2/nobr.html" $d.accent }}</span>
+          </h1>
+          <p class="rs-hero__lead">{{ partial "v2/nobr.html" $d.lead }}</p>
+          <p class="rs-hero__note">{{ $d.note }}</p>
+        </div>
+        <nav class="card rs-panel rs-panel--topics" aria-labelledby="topics-title">
+          <h2 class="rs-panel__heading" id="topics-title">{{ $d.topics_label }}</h2>
+          <ul class="rs-jump" role="list">
+            {{- range $d.topics }}
+            <li><a class="rs-jump__link" href="#{{ .id }}">{{ .title }}{{ partial "v2/icon.html" (dict "name" "chevron-right" "size" 20) }}</a></li>
+            {{- end }}
+          </ul>
+        </nav>
+      </div>
+    </section>
+
+    {{- range $d.topics }}
+    <section class="rs-section" id="{{ .id }}" aria-labelledby="{{ .id }}-title">
+      <div class="container rs-topic">
+        <div class="rs-topic__head">
+          <h2 class="rs-topic__title" id="{{ .id }}-title">{{ .title }}</h2>
+          <p>{{ .text }}</p>
+        </div>
+        <div class="rs-cards" data-reveal>
+          {{- range .cards }}
+          <article class="card rs-card" data-spotlight>
+            <p class="rs-card__meta">
+              <span class="rs-card__badge" aria-hidden="true">{{ partial "v2/icon.html" (dict "name" "download" "size" 16) }}</span>
+              {{ upper .meta }}
+            </p>
+            <h3 class="rs-card__title"><a class="card__stretch" href="{{ .url }}">{{ .title }}</a></h3>
+            <p class="rs-card__text">{{ partial "v2/nobr.html" .text }}</p>
+            <span class="rs-card__more" aria-hidden="true">{{ $d.link_label }}{{ partial "v2/icon.html" (dict "name" "download" "size" 20) }}</span>
+          </article>
+          {{- end }}
+        </div>
+      </div>
+    </section>
+    {{- end }}
+  </main>
+  {{ partial "v2/footer.html" . }}
+  {{ partial "v2/scripts.html" . }}
+</body>
+</html>

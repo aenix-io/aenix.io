@@ -1,0 +1,48 @@
+# /resources/ "Guides and checklists" — Figma page "12 · Resources":
+# light 335:4007, dark 335:4559, mobile 335:5109 / 335:5613.
+# Each card opens the resource's own page (still the legacy design), where
+# the download form lives.
+title: Guides and
+accent: checklists
+lead: Practical resources for compliance reviews, cloud migration and platform architecture.
+note: The materials are free. The download pages ask for an email address.
+topics_label: Browse by topic
+link_label: View resource
+
+topics:
+  - id: compliance
+    title: Compliance
+    text: Review cloud architecture against DORA and NIS2 requirements.
+    cards:
+      - meta: Checklist · PDF
+        title: DORA cloud architecture checklist
+        text: Review ICT risk, third-party oversight, incident processes and resilience testing.
+        url: /resources/dora-compliance-checklist/
+      - meta: Checklist · PDF
+        title: NIS2 cloud architecture checklist
+        text: Review risk controls, incident reporting, continuity, supplier security and access.
+        url: /resources/nis2-compliance-checklist/
+  - id: migration-and-cost
+    title: Migration and cost
+    text: Plan a move and compare the operating costs.
+    cards:
+      - meta: Checklist · PDF
+        title: VMware migration checklist
+        text: Inventory workloads and dependencies, then assess storage, networking and migration readiness.
+        url: /resources/vmware-migration-checklist/
+      - meta: Worksheet · PDF + CSV
+        title: Cloud repatriation TCO worksheet
+        text: Compare five-year costs for your current public cloud and a private-cloud deployment.
+        url: /resources/cloud-repatriation-tco-worksheet/
+  - id: architecture-and-maturity
+    title: Architecture and maturity
+    text: Choose an AI architecture or assess your platform engineering practice.
+    cards:
+      - meta: Guide · PDF
+        title: Sovereign AI architecture guide
+        text: Use a decision tree, reference architectures and GPU sizing tables to plan an AI deployment.
+        url: /resources/sovereign-ai-decision-guide/
+      - meta: Assessment · PDF
+        title: Platform engineering maturity
+        text: Score your platform across eight dimensions and identify where to invest next.
+        url: /resources/platform-engineering-maturity-assessment/

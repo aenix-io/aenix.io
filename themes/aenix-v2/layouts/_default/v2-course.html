@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+{{- /* /kubernetes-deep-dive/, 2026 theme (Figma "12 · Resources", 335:4761).
+       Copy: data/v2/course.yaml; FAQ: front matter. The enrolment form is
+       the Pipedrive "course" form, kept closed until asked for: the
+       Pipedrive loader only runs once the form is visible, and #enroll
+       links from other pages open it. */ -}}
+{{- $d := site.Data.v2.course -}}
+<html lang="{{ site.LanguageCode | default "en" }}" data-theme="dark">
+<head>
+  {{ partial "v2/head.html" . }}
+</head>
+<body class="v2 v2-course">
+  <a class="skip-link" href="#content">Skip to content</a>
+  {{ partial "v2/header.html" . }}
+  <main id="content" class="rs-main" data-pagefind-body data-pagefind-meta="title:{{ $d.title }} {{ $d.accent }}">
+    <section class="rs-hero" aria-labelledby="page-title">
+      <div class="container rs-hero__grid">
+        <div class="rs-hero__intro">
+          <h1 class="rs-hero__title" id="page-title">
+            <span class="rs-line">{{ partial "v2/nobr.html" $d.title }}</span>
+            <span class="rs-line rs-accent">{{ partial "v2/nobr.html" $d.accent }}</span>
+          </h1>
+          <p class="rs-hero__lead">{{ partial "v2/nobr.html" $d.lead }}</p>
+          <div class="rs-actions">
+            <a class="btn btn--primary btn--signal" href="{{ $d.primary.url }}">{{ $d.primary.label }}</a>
+            <a class="btn btn--secondary" href="{{ $d.secondary.url }}">{{ $d.secondary.label }}</a>
+          </div>
+        </div>
+        {{- with $d.format }}
+        <aside class="card rs-panel rs-format" aria-label="Course format">
+          <p class="rs-eyebrow">{{ upper .label }}</p>
+          <p class="rs-format__title">{{ .title }}</p>
+          <p>{{ .delivery }}</p>
+          <hr class="rs-divider">
+          <p class="rs-format__audience">{{ .audience }}</p>
+          <p class="rs-format__small">{{ .prerequisites }}</p>
+        </aside>
+        {{- end }}
+      </div>
+    </section>
+
+    {{- with $d.programme }}
+    <section class="rs-section" id="programme" aria-labelledby="programme-title">
+      <div class="container">
+        <div class="rs-head">
+          <h2 class="rs-head__title" id="programme-title">{{ .title }}</h2>
+          <p class="rs-head__text">{{ partial "v2/nobr.html" .text }}</p>
+        </div>
+        <ul class="rs-modules" role="list" data-reveal>
+          {{- range .modules }}
+          <li class="card rs-module" data-spotlight>
+            <span class="icon-tile icon-tile--lg" aria-hidden="true">{{ partial "v2/icon.html" (dict "name" .icon "size" 23 "stroke" 1.58) }}</span>
+            <h3 class="rs-module__title">{{ .title }}</h3>
+            <p>{{ partial "v2/nobr.html" .text }}</p>
+          </li>
+          {{- end }}
+        </ul>
+      </div>
+    </section>
+    {{- end }}
+
+    {{ partial "v2/product/faq.html" . }}
+
+    {{- with $d.enrol }}
+    <section class="rs-section rs-enrol" id="enroll" aria-labelledby="enrol-title" data-enrol>
+      <div class="container rs-enrol__inner">
+        <div class="rs-head">
+          <h2 class="rs-head__title" id="enrol-title">{{ .title }}</h2>
+          <p class="rs-head__text">{{ partial "v2/nobr.html" .text }}</p>
+        </div>
+        <button class="btn btn--primary rs-enrol__open" type="button" aria-expanded="false" aria-controls="enrol-form" data-enrol-open>{{ .button }}</button>
+        {{- /* The Pipedrive form carries its own title. */}}
+        <div class="card rs-enrol__form" id="enrol-form" role="region" aria-label="{{ .form_label }}" tabindex="-1" hidden>
+          <div class="contact-form__embed">{{ "{{< pipedrive-form type=\"course\" >}}" | $.RenderString }}</div>
+        </div>
+        {{- with .certification }}
+        <div class="card rs-cert">
+          <div class="rs-cert__copy">
+            <h3 class="rs-cert__title">{{ .title }}</h3>
+            <p>{{ .text }}</p>
+          </div>
+          <a class="btn btn--secondary" href="{{ .button.url }}">{{ .button.label }}</a>
+        </div>
+        {{- end }}
+      </div>
+    </section>
+    {{- end }}
+  </main>
+  {{ partial "v2/footer.html" . }}
+  {{ partial "v2/scripts.html" . }}
+</body>
+</html>

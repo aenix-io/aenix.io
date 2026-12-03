@@ -9,7 +9,7 @@
 {{- range $nav.solutions.foundation.links }}{{ $pages = $pages | append (dict "t" .label "u" .url) }}{{ end -}}
 {{- range $nav.main }}{{ if .url }}{{ $pages = $pages | append (dict "t" .label "u" .url) }}{{ end }}{{ end -}}
 {{- range $nav.company.links }}{{ $pages = $pages | append (dict "t" .label "u" .url) }}{{ end -}}
-{{- range $nav.resources.links }}{{ $pages = $pages | append (dict "t" .label "u" .url) }}{{ end -}}
+{{- range $nav.resources.groups }}{{ range .links }}{{ $pages = $pages | append (dict "t" .label "u" .url) }}{{ end }}{{ end -}}
 {{- range $nav.footer.columns }}{{ range .links }}{{ $pages = $pages | append (dict "t" .label "u" .url) }}{{ end }}{{ end -}}
 <dialog class="search" id="site-search" data-search aria-labelledby="search-title">
   <div class="search__panel">

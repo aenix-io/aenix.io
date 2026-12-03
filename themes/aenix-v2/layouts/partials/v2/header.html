@@ -14,7 +14,33 @@
           </button>
           {{ partial "v2/menu-solutions.html" $nav.solutions }}
         </li>
-        {{- else if in (slice "company" "resources") .menu }}
+        {{- else if eq .menu "resources" }}
+        <li class="nav__item nav__item--wide" data-menu-item>
+          <button class="nav__link" type="button" data-menu-trigger aria-expanded="false" aria-controls="menu-resources">
+            {{ .label }}{{ partial "v2/icon.html" (dict "name" "chevron-down" "size" 16) }}
+          </button>
+          {{- /* Same link rows as Solutions (Figma 342:26993), three groups. */}}
+          <div class="nav-panel nav-panel--wide nav-panel--resources" id="menu-resources" data-open="false">
+            <div class="nav-panel__head">
+              <p class="nav-panel__heading">{{ .label }}</p>
+              <button class="icon-btn nav-panel__close" type="button" data-menu-close aria-label="Close {{ .label }} menu">{{ partial "v2/icon.html" (dict "name" "x" "size" 18) }}</button>
+            </div>
+            <div class="solutions-menu solutions-menu--groups">
+              {{- range $nav.resources.groups }}
+              <section class="solutions-menu__group">
+                <h2 class="solutions-menu__title">{{ partial "v2/icon.html" (dict "name" .icon "size" 16) }}{{ .title }}</h2>
+                <p class="solutions-menu__text">{{ .text }}</p>
+                <ul class="solutions-menu__links" role="list">
+                  {{- range .links }}
+                  <li><a class="solutions-menu__link" href="{{ .url }}"{{ if .external }} rel="noopener"{{ end }}>{{ .label }}{{ partial "v2/icon.html" (dict "name" "chevron-right" "size" 16) }}</a></li>
+                  {{- end }}
+                </ul>
+              </section>
+              {{- end }}
+            </div>
+          </div>
+        </li>
+        {{- else if eq .menu "company" }}
         {{- $menu := index $nav .menu }}
         {{- $id := printf "menu-%s" .menu }}
         <li class="nav__item nav__item--company" data-menu-item>
@@ -105,9 +131,9 @@
       <div class="mobile-menu__group" style="--i: {{ $i }}">
         <span class="mobile-menu__label t-label">Resources</span>
         <div class="mobile-menu__sub">
-          {{- range $nav.resources.links }}
+          {{- range $nav.resources.groups }}{{ range .links }}
           <a href="{{ .url }}"{{ if .external }} rel="noopener"{{ end }}>{{ .label }}</a>
-          {{- end }}
+          {{- end }}{{ end }}
         </div>
       </div>
     </nav>

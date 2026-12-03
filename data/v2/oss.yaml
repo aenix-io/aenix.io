@@ -1,0 +1,53 @@
+# /oss-contribution/ — Figma page "12 · Resources": light 335:4350,
+# dark 335:4899, mobile 335:5408 / 335:5911.
+# Numbers come from the Jan 2025 – Jun 2026 report (the figures in
+# content/oss-contribution.md front matter, which the legacy layout used).
+# The category counts must add up to `total`: the bars are drawn as shares.
+period: Jan 2025 – Jun 2026
+title: Open-source
+accent: contributions
+lead: A snapshot of what Ænix engineers contributed to Cozystack, its upstream dependencies and personal open-source projects.
+button: { label: View project contributions, url: "#projects" }
+summary:
+  label: Merged pull requests
+  engineers: 12 engineers tracked
+  window: January 2025 to June 2026
+total: 1896
+
+breakdown:
+  title: Where contributions went
+  text: Merged pull requests as a share of the report total.
+  categories:
+    - { name: Cozystack repositories, count: 1476, text: Pull requests across Cozystack and its ecosystem repositories. }
+    - { name: External upstream, count: 64, text: Changes to upstream dependencies and related open-source projects. }
+    - { name: Personal open source, count: 356, text: Personal projects maintained by Ænix engineer lexfrei. }
+
+projects:
+  title: Upstream project highlights
+  text: Selected work on storage, networking, operators and related tooling. Counts show merged pull requests.
+  rows:
+    - { name: SeaweedFS, tag: Storage, count: 10, text: "Object lock, named volumes, COSI integration and bucket configuration." }
+    - { name: etcd-operator, tag: Operator, count: 6, text: "Metrics, TLS client certificates, vertical autoscaling and proxy changes." }
+    - { name: SeaweedFS COSI driver, tag: Storage, count: 5, text: "Object retention, bucket policies and concurrent storage operations." }
+    - { name: Kilo, tag: Networking, count: 5, text: "WireGuard MTU detection, Cilium encapsulation and topology handling." }
+    - { name: Piraeus and LINSTOR, tag: Storage, count: 4, text: "Scheduler configuration, version handling and block-volume validation." }
+    - { name: Homebrew and NixOS, tag: Packaging, count: 3, text: "Packaging for talm and cozyhr, including shell completions." }
+    - { name: CNCF projects, tag: Ecosystem, count: 3, text: "Landscape, foundation and contributor affiliation updates." }
+    - { name: Kamaji, tag: Operator, count: 2, text: "Startup probe settings and preservation of third-party labels." }
+    - { name: Kubernetes COSI, tag: Storage, count: 2, text: "Reconciliation and bucket naming fixes." }
+    - { name: ExternalDNS, tag: Networking, count: 1, text: "Retries for failed controller events." }
+    - { name: VictoriaMetrics Operator, tag: Operator, count: 1, text: "Preserve custom service labels during reconciliation." }
+    - { name: "KubeVirt, Kube-OVN and other projects", tag: Ecosystem, count: 6, text: "CSI, Helm and operator fixes in several related projects." }
+
+activity:
+  title: Activity beyond pull requests
+  metrics:
+    - { value: "677+", label: Issues }
+    - { value: "1,654+", label: Reviews }
+    - { value: "2,366+", label: Threads commented on }
+  method_title: How we counted
+  method:
+    - "Each engineer’s contribution window starts at their first commit to the organisation, with January 2025 as the earliest date. Non-PR totals are lower bounds due to GitHub API coverage."
+    - "The report estimates 8,228 engineering hours, equivalent to about $441,000. Estimates use assumed effort per pull request and a standard engineering cost rate."
+  # Figma: "View Cozystack on GitHub" (4 words; buttons are capped at 3).
+  button: { label: Cozystack on GitHub, url: "https://github.com/cozystack/cozystack" }

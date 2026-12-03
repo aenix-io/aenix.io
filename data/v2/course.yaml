@@ -1,0 +1,40 @@
+# /kubernetes-deep-dive/ — Figma page "12 · Resources": light 335:4213,
+# dark 335:4761, mobile 335:5289 / 335:5791. FAQ: the page's front matter.
+title: Kubernetes
+accent: Deep Dive
+lead: Hands-on training on the stack behind Cozystack, led by its maintainers and Ænix engineers.
+primary: { label: Request enrolment, url: "#enroll" }
+secondary: { label: View course programme, url: "#programme" }
+format:
+  label: Advanced training
+  title: Multi-week intensive
+  delivery: Online or hybrid · Individual or team enrolment
+  audience: For platform and DevOps engineers
+  prerequisites: Bring production Kubernetes experience and a working knowledge of Linux administration.
+
+programme:
+  title: What you’ll practise
+  text: Work through the tools used to operate a multi-tenant Kubernetes platform.
+  modules:
+    - icon: server
+      title: Run Kubernetes clusters
+      text: Deploy and operate Kubernetes on Talos Linux and manage cluster lifecycle with Cluster API.
+    - icon: network
+      title: Configure cloud networking
+      text: Set up Cilium networking, enforce network policies and keep tenant traffic isolated.
+    - icon: cloud
+      title: Run VMs and persistent workloads
+      text: Operate VMs alongside containers with KubeVirt and manage replicated storage with LINSTOR.
+    - icon: layers
+      title: Automate with GitOps
+      text: Use Flux to manage changes and build a workflow for teams sharing a platform.
+
+enrol:
+  title: Join a course cohort
+  text: Ask about the next dates and a quote for yourself or your team.
+  button: Open enrolment form
+  form_label: Enrolment form
+  certification:
+    title: Ænix Certification for Cozystack
+    text: The Fundamentals exam is offered separately. Explore its preparation materials and exam format.
+    button: { label: Explore certification, url: /certification/ }

@@ -181,7 +181,8 @@
    reads as one deliberate dark block instead of dark islands on white. The
    site's own form (.contact-form--native) follows the theme normally. */
 :root[data-theme="light"] .booking,
-:root[data-theme="light"] .contact-form:not(.contact-form--native) {
+:root[data-theme="light"] .contact-form:not(.contact-form--native),
+:root[data-theme="light"] .rs-enrol__form {
   color-scheme: dark;
   --surface-card: #151d30;
   --surface-subtle: #101729;

@@ -70,7 +70,7 @@
       <div class="container events-hero__grid{{ if not $featureEnd }} events-hero__grid--solo{{ end }}">
         <div class="events-hero__intro">
           <h1 class="events-hero__title" id="events-title">{{ $d.title }}</h1>
-          <p class="events-hero__lead">{{ $d.lead }}</p>
+          <p class="events-hero__lead">{{ partial "v2/nobr.html" $d.lead }}</p>
           <a class="btn btn--primary btn--signal" href="{{ $d.cta.url }}">{{ $d.cta.label }}</a>
         </div>
         {{- if $featureEnd }}
@@ -80,7 +80,7 @@
             <span class="events-line">{{ $f.title }}</span>
             <span class="events-line events-accent">{{ $f.accent }}</span>
           </h2>
-          <p class="events-series__text">{{ $f.text }}</p>
+          <p class="events-series__text">{{ partial "v2/nobr.html" $f.text }}</p>
           <a class="btn btn--secondary" href="{{ $f.button.url }}">{{ $f.button.label }}</a>
         </aside>
         {{- end }}

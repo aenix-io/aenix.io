@@ -56,16 +56,29 @@ solutions:
       label: Request a quote
       url: /contact/
 
-# Figma "Navigation · Resources · Cases" (323:28984): Blog moved in here.
+# Figma "Navigation · Desktop · Resources · Shared navigation" (337:7201,
+# page 12 · Resources): three groups, link rows as in Solutions.
 resources:
-  links:
-    - { label: Blog, url: /blog/, text: "Technical articles, guides and talks." }
-    - { label: Cozystack documentation, url: "https://cozystack.io/docs/", text: "Install, operate and extend Cozystack.", external: true }
-    - { label: Events, url: /events/, text: "Find workshops, webinars and conferences." }
-    - { label: Kubernetes Deep Dive, url: /kubernetes-deep-dive/, text: Training for platform and infrastructure teams. }
-    - { label: Certification, url: /certification/, text: Find training and certification information. }
-    - { label: Open-source contributions, url: /oss-contribution/, text: See how we contribute to the projects we build on. }
-    - { label: Guides and checklists, url: /resources/, text: Practical checklists for planning your cloud. }
+  groups:
+    - title: Community
+      icon: globe
+      text: Follow the people and projects behind Cozystack.
+      links:
+        - { label: Blog, url: /blog/ }
+        - { label: Events, url: /events/ }
+        - { label: Open-source contributions, url: /oss-contribution/ }
+    - title: Docs & guides
+      icon: book-open
+      text: Plan, install and operate your cloud.
+      links:
+        - { label: Cozystack documentation, url: "https://cozystack.io/docs/", external: true }
+        - { label: Guides and checklists, url: /resources/ }
+    - title: Training & certification
+      icon: shield-check
+      text: Build hands-on skills and demonstrate them.
+      links:
+        - { label: Kubernetes Deep Dive, url: /kubernetes-deep-dive/ }
+        - { label: Certification, url: /certification/ }
 
 company:
   links:

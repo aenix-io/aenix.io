@@ -340,6 +340,34 @@ function initEvents() {
 }
 
 /* ---------------------------------------------------------------------
+   Course enrolment: the Pipedrive form stays closed until asked for, so
+   its loader (and reCAPTCHA) only run for people who want to enrol.
+   Links to #enroll from other pages open it straight away.
+   ------------------------------------------------------------------ */
+function initEnrol() {
+  const root = document.querySelector("[data-enrol]");
+  if (!root) return;
+  const btn = root.querySelector("[data-enrol-open]");
+  const form = btn && document.getElementById(btn.getAttribute("aria-controls"));
+  if (!form) return;
+  const setOpen = (open) => {
+    form.hidden = !open;
+    btn.setAttribute("aria-expanded", String(open));
+  };
+  btn.addEventListener("click", () => {
+    const open = form.hidden;
+    setOpen(open);
+    if (open) {
+      form.focus({ preventScroll: true });
+      form.scrollIntoView({ behavior: reduceMotion.matches ? "auto" : "smooth", block: "nearest" });
+    }
+  });
+  const fromHash = () => { if (location.hash === `#${root.id}`) setOpen(true); };
+  fromHash();
+  window.addEventListener("hashchange", fromHash);
+}
+
+/* ---------------------------------------------------------------------
    Booking: the live zcal invite is framed only when the card comes near
    the viewport (zcal is slow to load); it fades in over a placeholder.
    The direct link under the card always works without it.
@@ -961,6 +989,7 @@ function init() {
   initSpotlight();
   initSequences();
   initEvents();
+  initEnrol();
   if (!initOwnBooking()) initBooking();
   initSearch();
   initLeadForm();
