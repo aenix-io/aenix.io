@@ -31,7 +31,7 @@ faq:
   - q: "Who should be involved on the customer side?"
     a: "CIOs, CTOs, VP Engineering and platform leaders who decide workload placement and budgets, plus the architects and operators who run the affected systems. Compliance stakeholders join where sovereignty or regulatory requirements shape the architecture."
   - q: "Does Ænix implement the strategy as well as advise on it?"
-    a: "Yes. The Phase 2 implementation roadmap is an Ænix-deliverable build plan. Ænix sells three commercial platforms plus services on top. Public Cloud Platform subscriptions and support for self-run Cozystack use published tiers from $1,250 per 10 nodes per month; Private Cloud and AI Platform programmes are quoted per RFP."
+    a: "Yes. The Phase 2 implementation roadmap is an Ænix-deliverable build plan. Ænix sells three commercial platforms plus services on top. Public Cloud Platform subscriptions and support for self-run Cozystack use the support tiers on /pricing/, quoted on request; Private Cloud and AI Platform programmes are quoted per RFP."
   - q: "What platform does the recommended open-source path use?"
     a: "Cozystack, an Apache 2.0 CNCF project that runs VMs and containers on one Kubernetes API via KubeVirt, with Cilium (eBPF) networking, LINSTOR/DRBD storage, and Tenant CRD multi-tenancy. There is no per-CPU or per-core licensing."
 ---

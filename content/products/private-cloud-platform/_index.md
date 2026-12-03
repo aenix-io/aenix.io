@@ -117,7 +117,7 @@ Engineering team training as part of the engagement, plus monthly training hours
 
 ### Enterprise SLA and audit support
 
-The support tier is chosen during scoping, from the same [tiers](/pricing/#support) as the price list: response times down to 1 hour on Enterprise, 24×7 from Plus, compliance audit support from Plus. The platform supplies control evidence for your own ISO 27001 or SOC 2 work; Ænix does not certify your organization. Ænix itself holds [ISO/IEC 27001:2022](/compliance/iso-27001/) for its own information security management. Ænix engineering teams are in the EU and Central Asia; EU contracts are signed with AENIX s.r.o.
+The support tier is chosen during scoping, from the same [support tiers](/pricing/) as Public Cloud Platform: response times down to 1 hour on Enterprise, 24×7 from Plus, compliance audit support from Plus. The platform supplies control evidence for your own ISO 27001 or SOC 2 work; Ænix does not certify your organization. Ænix itself holds [ISO/IEC 27001:2022](/compliance/iso-27001/) for its own information security management. Ænix engineering teams are in the EU and Central Asia; EU contracts are signed with AENIX s.r.o.
 
 ---
 
@@ -168,7 +168,7 @@ The practical consequence: choosing Private Cloud Platform now does not foreclos
 
 ## Pricing
 
-Quoted per RFP after a discovery call and a Platform Readiness Assessment. The [published support tiers](/pricing/#support) are for Public Cloud Platform and self-run Cozystack; a Private Cloud programme includes the tier chosen during scoping.
+Quoted per RFP after a discovery call and a Platform Readiness Assessment. The [support tiers](/pricing/) are for Public Cloud Platform and self-run Cozystack; a Private Cloud programme includes the tier chosen during scoping.
 
 [Discuss Private Cloud Platform →](/contact/?platform=private-cloud)
 

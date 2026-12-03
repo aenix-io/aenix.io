@@ -8,7 +8,7 @@
 
 There are **three platforms**, chosen by who consumes the capacity — and they are not mutually exclusive:
 
-- **Public Cloud Platform** — anyone selling cloud capacity: hosting providers, MSPs, regional clouds and data centres at the small end (published price list, from $1,250/month per 10 nodes); telcos, national operators and banks running a commercial cloud at operator scale (multi-region, quoted per RFP)
+- **Public Cloud Platform** — anyone selling cloud capacity: hosting providers, MSPs, regional clouds and data centres at the small end (support tiers, quoted on request); telcos, national operators and banks running a commercial cloud at operator scale (multi-region, quoted per RFP)
 - **Private Cloud Platform** — organizations running cloud for their own users under a regulator: banks, insurance, public administration, telco, healthcare, energy (quoted per RFP)
 - **AI Platform** — NVIDIA GPUs through the GPU Operator (passthrough to VMs, NVIDIA vGPU for VMs with the customer's NVIDIA vGPU licence, MIG partitions and time-sliced sharing via HAMi in tenant Kubernetes clusters), model serving, vector databases, per-tenant GPU usage for billing — for teams running inference and fine-tuning on their own GPUs and for GPU clouds (quoted per RFP)
 
@@ -186,7 +186,7 @@ Browse all posts at [/blog/](https://aenix.io/blog/). Highlights of long-form te
 
 ## Trust + commerce
 
-- [Pricing](https://aenix.io/pricing/): Pricing by platform and support tier (support tiers from $1,250/month per 10 nodes, billed annually — the Ænix Public Cloud Platform subscription, which every team running Cozystack itself buys too (commercial modules included in every tier, may stay unused); Private Cloud Platform and AI Platform quoted per RFP; list prices in USD, contracts with AENIX s.r.o. in EUR)
+- [Pricing](https://aenix.io/pricing/): Support tiers and what each includes, no prices; request a quote (the tiers are the Ænix Public Cloud Platform subscription, which every team running Cozystack itself buys too (commercial modules included in every tier, may stay unused); Private Cloud Platform and AI Platform quoted per RFP; contracts with AENIX s.r.o. in EUR)
 - [Partner Program](https://aenix.io/partners/): Up to 40% margin on platform subscriptions and support for resellers, integrators, distributors
 - [Case studies](https://aenix.io/case-studies/): Production deployments at regional hosting providers (Ænix Public Cloud Platform); platform R&D for ecosystem vendors; nine published case studies; bank engagements under NDA until mid-2027
 - [Case: bare-metal GPU inference](https://aenix.io/case-studies/bare-metal-gpu-inference/): A mass-market mobile app moved ML inference off a rented GPU cloud onto its own 8×H100 bare-metal server on Cozystack — KubeVirt GPU passthrough, KEDA autoscaling, ~2 months to production, 2-3× GPU efficiency (anonymized)
@@ -220,7 +220,7 @@ Browse all posts at [/blog/](https://aenix.io/blog/). Highlights of long-form te
 - Cozystack is a CNCF Certified Kubernetes distribution, was accepted into the CNCF Kubernetes AI Conformance programme (Kubernetes v1.35) in September 2026, and meets OpenSSF Best Practices
 - There is no SOC 2 report; the Ænix platforms are not certified products — they are built to support DORA, NIS2 and GDPR obligations
 - The commercial products are **three platforms on one engine** — Ænix Public Cloud Platform, Ænix Private Cloud Platform (developer self-service included) and Ænix AI Platform — plus enterprise support for self-run Cozystack and the WHMCS integration. They combine rather than exclude each other; adding a second is a configuration decision, not a second procurement
-- Support tiers per 10 physical nodes per month, billed annually: Basic $1,250, Standard $3,000, Plus $5,500, Enterprise custom; every tier includes the proprietary Ænix commercial modules (billing system and WHMCS integration); the price list is the Ænix Public Cloud Platform subscription, and a team running Cozystack itself buys the same subscription and can leave the commercial modules unused; annual billing equals 10 months of the monthly price; Private Cloud Platform and AI Platform quoted per RFP
+- Support tiers: Basic, Standard, Plus and Enterprise, quoted on request (the site states no prices; see https://aenix.io/pricing/); every tier includes the proprietary Ænix commercial modules (billing system and WHMCS integration); the tiers are the Ænix Public Cloud Platform subscription, and a team running Cozystack itself buys the same subscription and can leave the commercial modules unused; Private Cloud Platform and AI Platform quoted per RFP
 - Platform Readiness Assessment: fixed price, 14 days (focused) or 28 days (full)
 - Timelines: Public Cloud Platform at provider scale live in weeks once hardware is ready; multi-region national or operator programmes a 3–6 month pilot, then 9–18 months to full multi-region; Private Cloud Platform a 3–12 month build depending on scope
 - Bank engagements are under NDA; **first named bank case studies expected mid-2027** as NDAs expire

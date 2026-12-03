@@ -14,7 +14,7 @@ Parts of this file are enforced by `scripts/check-content-rules.py` (marked **[C
 - **AENIX INC** — Delaware, USA. Write "Delaware, USA", never "(DE, USA)". **[CI]**
 - CEO Andrei Kvapil; COO Timur Tukaev. Founders: Andrei Kvapil and Timur Tukaev (JSON-LD `founder` lists both).
 - Team: "about 20 people, in the EU and Central Asia" (not "EU-based engineers only").
-- Currency: contracts with AENIX s.r.o. are in EUR; list prices on the site are shown in USD. Say exactly that; no conversion rates.
+- Currency: contracts with AENIX s.r.o. are in EUR. The site states no prices (see Commercial terms), so no currency conversions either.
 - The company's legal data in templates comes from `params.company` in `hugo.yaml`.
 
 ## Cozystack and vendor neutrality
@@ -62,15 +62,17 @@ Align product pages with the compliance evidence pages.
 
 ## Commercial terms
 
-**Single source: `data/pricing.yaml` and `/pricing/`.** Pages link there instead of restating numbers.
+**The site states no Ænix prices** (site owner's decision, 2026-12-03: "we removed prices everywhere"). `/pricing/` (`data/v2/pricing.yaml`) is the model: the support tiers and what each includes, then "Request a quote" / "Book a call". Pages that mention cost link to `/pricing/` and say "quoted on request"; they never restate an amount.
 
-- Support tiers are priced per 10 nodes per month as in `data/pricing.yaml`. Every tier includes the commercial modules it lists (billing, WHMCS integration). The price list is the Ænix Public Cloud Platform subscription; a team running self-run Cozystack buys the same subscription and may simply not use the commercial modules. Never say self-run support "comes without" the commercial layer.
-- Enterprise Cloud Platform and AI Cloud Platform are quoted per RFP; their pages must not quote the Public Cloud list price as their price.
-- Annual billing: the list prices are the annual-billing prices; monthly prices are in `data/pricing.yaml`. Never market annual billing as "months free" or "−20%". **[CI]**
-- Out-of-scope work: hourly rate as in `data/pricing.yaml`. No "pay-per-incident". **[CI]**
-- Features and support hours per tier: only what `data/pricing.yaml` says. If it is internally inconsistent, fix the wording there, not the numbers.
+- No Ænix list prices in any form: no tier prices ("$1,250", "Basic $1,250 · Standard $3,000 …"), no "from $… per 10 nodes", no monthly/annual amounts, no hourly rate for out-of-scope work, no indicative migration price, no course, workshop or certification fees as amounts (keep "free" where something is free), no discounts tied to our prices ("30% off"), no € equivalents. Also not in JSON-LD (`offers` with a price) or `static/llms*.txt`. The legacy `data/pricing.yaml` and the `pricing-table` shortcode were deleted. **[CI]** (rule `aenix-list-price`: "$1,250"-style tier prices and "$… per 10 nodes")
+- Third-party and market prices stay where they are sourced: VMware/Broadcom per-core costs, hyperscaler GPU rates, competitor licences (e.g. Platform9 per core), and cost models of the customer's own economics.
+- Support tiers: Basic, Standard, Plus and Enterprise, as `/pricing/` describes them. Every tier includes the commercial modules it lists (billing, WHMCS integration). The tiers are the Ænix Public Cloud Platform subscription; a team running self-run Cozystack buys the same subscription and may simply not use the commercial modules. Never say self-run support "comes without" the commercial layer.
+- Enterprise Cloud Platform and AI Cloud Platform are quoted per RFP.
+- Annual billing: never market it as "months free" or "−20%". **[CI]**
+- Out-of-scope work is billed hourly (no rate on the site). No "pay-per-incident". **[CI]**
+- Features and support hours per tier: only what `/pricing/` (`data/v2/pricing.yaml`) says.
 - Remote access: "remote access to your clusters with your approval" — never "SSH" (Talos has no SSH).
-- Migration price: the calculators' figure is indicative; service pages say "indicative from the calculator; final quote after scoping".
+- Migration: quoted after scoping; no indicative price on the site.
 
 ## Timelines
 

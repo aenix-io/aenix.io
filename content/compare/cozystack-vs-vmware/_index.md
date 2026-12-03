@@ -27,7 +27,7 @@ quick_facts:
   - label: "Migration timeline"
     value: "Cohort-based and aligned with VCF subscription expirations — a 100-VM estate typically completes in 8-12 months, a 1,000-VM estate in 18-24 months."
   - label: "Commercial offering"
-    value: "Ænix Private Cloud Platform quoted per RFP; support tiers for providers and self-run Cozystack from $1,250 per 10 nodes per month."
+    value: "Ænix Private Cloud Platform quoted per RFP; support tiers for providers and self-run Cozystack quoted on request (see /pricing/)."
 
 faq:
   - q: "How does Cozystack differ from VMware Cloud Foundation?"

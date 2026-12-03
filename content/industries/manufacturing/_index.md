@@ -40,7 +40,7 @@ faq:
   - q: "Can manufacturers run AI workloads like quality control and predictive maintenance on it?"
     a: "Yes. Cozystack provides GPU infrastructure (NVIDIA GPU Operator) for quality control, predictive maintenance, and supply-chain optimization, including running private LLMs on industrial data so sensitive inputs never leave the organization's environment."
   - q: "What does the platform cost and is there per-core licensing?"
-    a: "Cozystack is open source under Apache 2.0 with no per-CPU or per-core licensing. Ænix Private Cloud Platform for multi-site and edge deployments is quoted per RFP after a fixed-price 14- or 28-day Platform Readiness Assessment. Support tiers for self-run Cozystack start at $1,250 per 10 nodes per month (Basic, billed annually) — see the pricing page."
+    a: "Cozystack is open source under Apache 2.0 with no per-CPU or per-core licensing. Ænix Private Cloud Platform for multi-site and edge deployments is quoted per RFP after a fixed-price 14- or 28-day Platform Readiness Assessment. Support tiers for self-run Cozystack are quoted on request — see the pricing page."
   - q: "How does Cozystack run both VMs and containers for OT/IT convergence?"
     a: "Cozystack uses KubeVirt to run virtual machines and containers side by side on a single Kubernetes API, with Cilium eBPF networking and LINSTOR/DRBD storage. This lets legacy OT virtual machines and modern containerized IT workloads share one platform."
 ---

@@ -25,7 +25,7 @@ quick_facts:
   - label: "Key capability"
     value: "VMs and containers on one Kubernetes API (KubeVirt), Cilium eBPF networking, LINSTOR/DRBD storage, Tenant-CRD multi-tenancy for district/school/classroom isolation"
   - label: "Commercial offering"
-    value: "Ænix Private Cloud Platform plus services, quoted per RFP; support for self-run Cozystack from $1,250 per 10 nodes per month"
+    value: "Ænix Private Cloud Platform plus services, quoted per RFP; support for self-run Cozystack on the support tiers, quoted on request"
 faq:
   - q: "Does every K-12 school district need a sovereign cloud platform like Cozystack?"
     a: "No. Most K-12 districts are well-served by hyperscaler-managed services and standard EdTech tools. Cozystack fits the exception cases: large districts or consortia with sovereignty mandates, EdTech teams building their own platforms, or AI/analytics on student data that cannot use hyperscaler endpoints."
@@ -34,7 +34,7 @@ faq:
   - q: "Can one platform isolate a district, its schools, and individual classrooms?"
     a: "Yes. Cozystack's Tenant CRD provides hierarchical multi-tenancy, so a district can run central operations with per-school isolation and, where needed, classroom-level separation on shared infrastructure rather than provisioning separate clusters per school."
   - q: "What does it cost, and how does licensing affect long district budget cycles?"
-    a: "Cozystack itself is Apache 2.0 with no per-CPU or per-core licensing, which suits multi-year district budgets. Ænix Private Cloud Platform is quoted per RFP. Support tiers for self-run Cozystack start at $1,250 per 10 nodes per month (Basic, billed annually) — see the pricing page."
+    a: "Cozystack itself is Apache 2.0 with no per-CPU or per-core licensing, which suits multi-year district budgets. Ænix Private Cloud Platform is quoted per RFP. Support tiers for self-run Cozystack are quoted on request — see the pricing page."
   - q: "Can Cozystack run AI and analytics on student data on-premise?"
     a: "Yes. Cozystack provides GPU infrastructure (NVIDIA GPU Operator) for analytics and learning-pattern models that run on local, district-controlled data, which is the relevant option when hyperscaler AI endpoints are not acceptable for student-data handling."
   - q: "How is the K-12 case different from universities?"

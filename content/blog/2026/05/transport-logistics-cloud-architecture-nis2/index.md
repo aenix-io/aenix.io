@@ -55,7 +55,7 @@ faq:
   - q: "Does the platform touch safety-critical OT such as rail signalling?"
     a: "No. Signalling, interlocking and crane control stay on their own network under their own safety case. The platform sits above them, takes data across defined conduits enforced by Cilium network policy, and can run air-gapped where the site security concept requires it."
   - q: "How is it priced?"
-    a: "Ænix Enterprise Cloud Platform and Ænix AI Cloud Platform are quoted per RFP after a fixed-price 14- or 28-day Platform Readiness Assessment. Ænix Public Cloud Platform, for providers selling capacity, starts at $1,250 per 10 nodes per month on the published support tiers."
+    a: "Ænix Enterprise Cloud Platform and Ænix AI Cloud Platform are quoted per RFP after a fixed-price 14- or 28-day Platform Readiness Assessment. Ænix Public Cloud Platform, for providers selling capacity, is sold on the published support tiers, quoted on request."
 primary_topic: "compliance-sovereignty"
 blog_topics: ["compliance-sovereignty", "networking-storage"]
 cover_title: "Transport and logistics cloud architecture"
@@ -133,6 +133,6 @@ If your whole estate is a handful of SaaS applications and a TMS hosted by its v
 
 For operators and public-sector IT, the path is a free 30-minute discovery call, then the [Platform Readiness Assessment](/services/platform-readiness-assessment/) — fixed price, 14 days focused or 28 days full — with a transport workstream covering site topology, the OT boundary and NIS2 gaps. A [private cloud build](/services/build-private-cloud/) follows in 3 to 12 months depending on scope, often starting with one site or one business unit. Enterprise Cloud Platform and AI Cloud Platform are quoted per RFP.
 
-For regional providers, Public Cloud Platform is live in weeks once the hardware is ready, through the productized installer; subscriptions start at $1,250 per 10 nodes per month on the [published tiers](/pricing/). National multi-region programmes run a 3 to 6 month pilot, then 9 to 18 months to full multi-region. The [sovereign cloud builder](/services/sovereign-cloud-builder/) service covers that route.
+For regional providers, Public Cloud Platform is live in weeks once the hardware is ready, through the productized installer; subscriptions are sold on the [published tiers](/pricing/), quoted on request. National multi-region programmes run a 3 to 6 month pilot, then 9 to 18 months to full multi-region. The [sovereign cloud builder](/services/sovereign-cloud-builder/) service covers that route.
 
 The [transport and logistics](/industries/transport-logistics/) page summarises the platform side. Cozystack's own documentation is at [cozystack.io](https://cozystack.io/docs/).

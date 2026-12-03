@@ -45,7 +45,7 @@ faq:
   - q: "Does the checklist replace a formal DORA audit?"
     a: "No. It is a self-assessment working surface to evaluate your current cloud architecture and prepare for supervisor dialog. For a full engagement, see the DORA compliance services page on aenix.io."
   - q: "Is Cozystack open source and what is its licensing model?"
-    a: "Cozystack is open source under Apache 2.0 with no per-CPU or per-core licensing, and is a CNCF Sandbox project. Ænix Private Cloud Platform, built on it for regulated organisations, is quoted per RFP after a Platform Readiness Assessment; support tiers for self-run Cozystack start at $1,250 per 10 nodes per month."
+    a: "Cozystack is open source under Apache 2.0 with no per-CPU or per-core licensing, and is a CNCF Sandbox project. Ænix Private Cloud Platform, built on it for regulated organisations, is quoted per RFP after a Platform Readiness Assessment; support tiers for self-run Cozystack are quoted on request (see /pricing/)."
 ---
 
 **A 35-point checklist for financial entities and ICT third-party providers evaluating DORA compliance posture for their cloud infrastructure. Covers the ICT risk-management framework (Articles 5-16), incident classification and reporting (Articles 17-19), resilience testing and TLPT (Articles 24-27), ICT third-party risk, exit strategies and key contractual provisions (Articles 28-30), encryption and audit-readiness. Used by Ænix during DORA-aligned readiness engagements.**

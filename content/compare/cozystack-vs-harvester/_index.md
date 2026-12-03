@@ -40,7 +40,7 @@ faq:
   - q: "How do the two compare on GPUs?"
     a: "For VMs, Harvester is ahead: besides PCI passthrough it shares SR-IOV-capable NVIDIA GPUs as vGPUs, including MIG-backed vGPUs on cards such as A100 and H100 since v1.7. Cozystack gives VMs whole GPUs through PCI passthrough, or NVIDIA vGPU with your NVIDIA vGPU licence. Inside tenant Kubernetes clusters, Cozystack's NVIDIA GPU Operator exposes MIG partitions and HAMi provides time-sliced sharing and oversubscription."
   - q: "What does Ænix offer on top of Cozystack?"
-    a: "Ænix created Cozystack and co-maintains it. It sells support and services, and Ænix Public Cloud Platform for hosting providers and regional clouds, with billing, a WHMCS integration and a branded customer portal. Subscriptions start at $1,250 per 10 nodes per month (Basic, billed annually); Private Cloud Platform and AI Platform are quoted per RFP."
+    a: "Ænix created Cozystack and co-maintains it. It sells support and services, and Ænix Public Cloud Platform for hosting providers and regional clouds, with billing, a WHMCS integration and a branded customer portal. Subscriptions are sold on support tiers, quoted on request; Private Cloud Platform and AI Platform are quoted per RFP."
 ---
 
 **Same hypervisor layer. Different products built on top of it.**
@@ -128,7 +128,7 @@ Cozystack starts paying off when the requirements include any of the following:
 
 ## Cost
 
-Both platforms are free to use as open source; what you pay for is support and the people who run it. Ænix subscriptions start at $1,250 per 10 nodes per month on annual billing; see [pricing](/pricing/). For moving workloads off VMware or another platform, see the [migration hubs](/migration/).
+Both platforms are free to use as open source; what you pay for is support and the people who run it. Ænix subscriptions are quoted on request; see [pricing](/pricing/). For moving workloads off VMware or another platform, see the [migration hubs](/migration/).
 
 <div class="cta-row">
   <a class="cta-primary" href="/contact/">Book a call</a>

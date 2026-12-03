@@ -26,7 +26,7 @@ quick_facts:
   - label: "Engagement timeline"
     value: "Free 30-minute discovery call and a 14- or 28-day readiness assessment. Provider scale: live in weeks once hardware is ready. Multi-region operator programmes: 3-6 month pilot, then 9-18 months."
   - label: "Productized option"
-    value: "Ænix Public Cloud Platform — subscription from $1,250 per 10 nodes per month at provider scale; multi-region operator builds quoted per RFP"
+    value: "Ænix Public Cloud Platform — subscription on the support tiers at provider scale, quoted on request; multi-region operator builds quoted per RFP"
 faq:
   - q: "What does it take to launch a public cloud product on Cozystack?"
     a: "A multi-tenant architecture using the Tenant CRD, a self-service customer portal, a service catalog (VMs, Kubernetes, managed databases, S3, GPU), billing integration via WHMCS, and go-to-market design covering pricing, onboarding, and SLAs. Ænix delivers this through a discovery call and a 14- or 28-day readiness assessment; at provider scale the platform is live in weeks once the hardware is ready, while multi-region operator programmes run a 3-6 month pilot and then 9-18 months to full production."
@@ -37,7 +37,7 @@ faq:
   - q: "Is Cozystack open source and free of per-core licensing?"
     a: "Yes. Cozystack is licensed under Apache 2.0 with no per-CPU or per-core licensing. It runs VMs and containers on a single Kubernetes API via KubeVirt, with Cilium eBPF networking and LINSTOR/DRBD storage. Ænix sells the Ænix Public Cloud Platform subscription and services on top."
   - q: "What is the difference between this service and the Ænix Public Cloud Platform product?"
-    a: "The Public Cloud Platform is the productized foundation — multi-tenancy, the Cozystack Dashboard, the Ænix billing system and WHMCS integration, the installer — bought as a subscription from $1,250 per 10 nodes per month. The public cloud builder service is the engineering and go-to-market work around it: architecture for your estate, product-readiness, pricing and onboarding design. Multi-region operator builds are quoted per RFP."
+    a: "The Public Cloud Platform is the productized foundation — multi-tenancy, the Cozystack Dashboard, the Ænix billing system and WHMCS integration, the installer — bought as a subscription on the support tiers, quoted on request. The public cloud builder service is the engineering and go-to-market work around it: architecture for your estate, product-readiness, pricing and onboarding design. Multi-region operator builds are quoted per RFP."
   - q: "How long until first customers are onboarded?"
     a: "At provider scale, the platform is live in weeks once the hardware is ready, through the productized installer; pricing, onboarding workflows and the first customer cohort follow in parallel. Multi-region operator programmes run a 3-6 month pilot and then 9-18 months to full production. Both start with a free 30-minute discovery call and a 14- or 28-day readiness assessment. An optional managed-services phase can cover the early ramp."
 ---
@@ -46,7 +46,7 @@ faq:
 
 Ænix builds customer-facing public cloud products on Cozystack — the open-source Kubernetes-native platform that powers Ænix Public Cloud Platform deployments at regional hosting providers and several other regional cloud launches.
 
-> **Pairs with:** **[Ænix Public Cloud Platform](/products/public-cloud-platform/)** — WHMCS-integrated, productized installer, from $1,250 per 10 nodes per month for regional providers; the same platform at multi-region operator scale is a programme quoted per RFP.
+> **Pairs with:** **[Ænix Public Cloud Platform](/products/public-cloud-platform/)** — WHMCS-integrated, productized installer, on the [support tiers](/pricing/) for regional providers; the same platform at multi-region operator scale is a programme quoted per RFP.
 
 <div class="cta-row">
   <a class="cta-primary" href="/contact/">Book a call</a>

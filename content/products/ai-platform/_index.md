@@ -150,7 +150,7 @@ Migration planning from AWS Bedrock, Azure OpenAI Service or GCP Vertex AI to se
 
 ## Pricing
 
-Project plus optional managed retainer, quoted per RFP after a discovery call. GPU nodes are not priced from the published support list, which covers Public Cloud Platform and self-run Cozystack.
+Project plus optional managed retainer, quoted per RFP after a discovery call. GPU nodes are not priced from the support tiers, which cover Public Cloud Platform and self-run Cozystack.
 
 [Discuss AI Platform →](/contact/?platform=ai)
 

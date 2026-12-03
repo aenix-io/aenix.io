@@ -12,7 +12,11 @@ ERRORS (exit 1):
                   DE; RU and FR were never part of it.
   author          blog posts name an author from data/authors.yaml (never
                   "Aenix Team"); EN and DE counterparts share the author.
-  banned-phrase   wording that docs/CANONICAL_FACTS.md rules out.
+  banned-phrase   wording that docs/CANONICAL_FACTS.md rules out, including
+                  `aenix-list-price`: the site states no Ænix prices (tier
+                  prices such as "$1,250", a tier name followed by a dollar
+                  amount, a dollar amount next to "per 10 nodes"). That rule
+                  also scans data/**/*.yaml and themes/aenix-v2/layouts.
   quiz            every quiz question has exactly one `correct: true`.
 
 WARNINGS (printed, never fail) on files changed against the base branch:
@@ -62,6 +66,15 @@ PHRASE_SCAN_GLOBS = [
 # Locales the phrase rules apply to: everything except these trees.
 PHRASE_SKIP_PREFIXES = ("content/ru/", "content/fr/")
 
+# Extra files scanned ONLY for the rules in PRICE_ONLY_RULES: the 2026 theme
+# and its data (data/v2/pricing.yaml is where prices would most likely creep
+# back). The other phrase rules are not applied there yet.
+PRICE_ONLY_SCAN_GLOBS = [
+    "data/**/*.yaml",
+    "themes/aenix-v2/layouts/**/*.html",
+]
+PRICE_ONLY_RULES = ("aenix-list-price",)
+
 NON_EN_LOCALE_DIRS = ("de", "ru", "fr")
 
 # The EN <-> DE locale-parity rule is retired: the German site was withdrawn on
@@ -100,13 +113,27 @@ PHRASES = [
            "Cozystack is a CNCF project with maintainers from several companies; it is not \"our code\"."),
     Phrase("annual-minus-20",
            re.compile(r"[-−–]\s?20\s?%(?=.{0,80}(annual|year|jährlich|jahr))|(annual|year|jährlich|jahr).{0,80}[-−–]\s?20\s?%", re.I),
-           'Do not market annual billing as a discount ("-20%"). Prices: data/pricing.yaml.'),
+           'Do not market annual billing as a discount ("-20%"). The site states no prices; link /pricing/.'),
     Phrase("annual-months-free",
            re.compile(r"months?\s+free|monate?\s+gratis|monate?\s+kostenlos|10\s+monatspreise", re.I),
-           'Do not market annual billing as "months free". Prices: data/pricing.yaml.'),
+           'Do not market annual billing as "months free". The site states no prices; link /pricing/.'),
     Phrase("pay-per-incident",
            re.compile(r"pay[\s-]per[\s-]incident", re.I),
-           "Out-of-scope work is billed hourly as data/pricing.yaml states; there is no pay-per-incident offer."),
+           "Out-of-scope work is billed hourly (no rate on the site); there is no pay-per-incident offer."),
+    # The site states no Ænix prices (owner's decision, 2026-12-03). Kept
+    # narrow so third-party prices (VMware per core, GPU hourly rates,
+    # Platform9 per core) never match: the old tier prices $1,250 / $5,500,
+    # a Basic/Standard/Plus tier name followed by a dollar amount, any dollar
+    # amount next to "per 10 nodes", and the old indicative migration price.
+    Phrase("aenix-list-price",
+           re.compile(
+               r"\$\s?(?:1,250|5,500)\b"
+               r"|\b(?:Basic|Standard|Plus)\b(?:\s+(?:tier|is|at))?[\s:,(]{1,3}\$\s?\d[\d,.]*"
+               r"|\$\s?\d[\d,.]*\s?[kK]?\b[^.\n]{0,40}?(?i:\bper\s+(?:10|ten)\s+(?:physical\s+)?nodes\b)"
+               r"|(?i:\bper\s+(?:10|ten)\s+(?:physical\s+)?nodes\b)[^.\n]{0,40}?\$\s?\d"
+               r"|\$\s?8,000\s+plus\s+\$\s?140"),
+           'The site states no Ænix prices: say the support tiers are "quoted on request" and link /pricing/ '
+           '(docs/CANONICAL_FACTS.md, Commercial terms).'),
     Phrase("old-address",
            re.compile(r"sladkovsk", re.I),
            "The registered office is U Trojice 2661/1e, České Budějovice (see docs/CANONICAL_FACTS.md)."),
@@ -488,9 +515,9 @@ def line_allows(lines: list, idx: int, rule_id: str) -> bool:
     return False
 
 
-def check_phrases_in(path: str, lines: list, allow_all: set, rep: Report):
+def check_phrases_in(path: str, lines: list, allow_all: set, rep: Report, phrases=None):
     for idx, line in enumerate(lines):
-        for ph in PHRASES:
+        for ph in (PHRASES if phrases is None else phrases):
             if ph.rule_id in allow_all:
                 continue
             m = ph.pattern.search(line)
@@ -619,6 +646,16 @@ def main() -> int:
             else:
                 check_phrases_in(rel, f.read_text(encoding="utf-8", errors="replace").splitlines(),
                                  set(), rep)
+
+    price_rules = [ph for ph in PHRASES if ph.rule_id in PRICE_ONLY_RULES]
+    for g in PRICE_ONLY_SCAN_GLOBS:
+        for f in sorted(ROOT.glob(g)):
+            rel = f.relative_to(ROOT).as_posix()
+            if rel in scanned or not f.is_file():
+                continue
+            scanned.add(rel)
+            check_phrases_in(rel, f.read_text(encoding="utf-8", errors="replace").splitlines(),
+                             set(), rep, phrases=price_rules)
 
     if not args.no_diff:
         base = args.base or (f"origin/{os.environ['GITHUB_BASE_REF']}"

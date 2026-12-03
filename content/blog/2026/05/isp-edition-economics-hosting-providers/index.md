@@ -13,12 +13,12 @@ companion_label: "See Public Cloud Platform product details →"
 quiz:
   title: "Test yourself: Public Cloud Platform unit economics"
   questions:
-    - q: "What is the published entry price for Public Cloud Platform Basic support tier?"
+    - q: "How does the article say Ænix charges for Public Cloud Platform?"
       options:
-        - { text: "From $1,250 per month covering 10 nodes", correct: true }
-        - { text: "€500 per month for unlimited nodes and tenants", correct: false }
-        - { text: "Per-VM pricing starting around €5 per VM monthly", correct: false }
-      explanation: "The pricing section explicitly states 'from $1,250/month for the Basic support tier covering 10 nodes' — Ænix does not charge per VM, per CPU, or per GB."
+        - { text: "A subscription on support tiers; nothing per VM, per CPU or per GB", correct: true }
+        - { text: "Per-VM pricing, billed monthly", correct: false }
+        - { text: "Per-GB storage and egress fees", correct: false }
+      explanation: "The pricing section says subscriptions use the support tiers on /pricing/ and that Ænix does not charge per VM, per CPU, or per GB; the Cozystack platform itself is free under Apache 2.0."
     - q: "At a mid-size provider running 500 tenants, what is the all-in cost per typical tenant the article cites?"
       options:
         - { text: "Around €5 to €10 per tenant per month", correct: false }
@@ -30,7 +30,7 @@ quiz:
         - { text: "Roughly 100 to 200 paying tenants", correct: false }
         - { text: "Roughly 1,200 to 4,000 paying tenants", correct: true }
         - { text: "Roughly 10,000 or more paying tenants", correct: false }
-      explanation: "The break-even section adds Standard-tier support for 50 nodes ($15,000/month at list price) to €44-85k of team, hardware, colocation, support and sales cost. With €25-50/month margin per tenant, break-even sits at roughly 1,200-4,000 paying tenants. A smaller start on 10 nodes with existing staff changes this picture."
+      explanation: "The break-even section adds Standard-tier Ænix support for 50 nodes to €44-85k of team, hardware, colocation, support and sales cost. With €25-50/month margin per tenant, break-even sits at roughly 1,200-4,000 paying tenants. A smaller start on 10 nodes with existing staff changes this picture."
     - q: "Which of these is identified as the biggest single failure mode for Public Cloud Platform providers in the pipeline?"
       options:
         - { text: "Customer-facing portal getting under-invested", correct: false }
@@ -89,10 +89,9 @@ depth.
 
 ## Pricing model
 
-Public Cloud Platform subscriptions use the published support tiers,
-priced per 10 physical nodes per month on annual billing: **Basic
-$1,250**, **Standard $3,000**, **Plus $5,500**; Enterprise is quoted
-individually. Higher tiers add faster response times, unlimited
+Public Cloud Platform subscriptions use the published support tiers —
+**Basic**, **Standard**, **Plus** and **Enterprise** — quoted on
+request. Higher tiers add faster response times, unlimited
 incidents, 24×7 support (Plus and Enterprise) and a wider support
 scope — the full matrix is on [/pricing/](/pricing/). Ænix does not charge per VM,
 per CPU, or per GB — the Cozystack platform itself is free under
@@ -101,10 +100,9 @@ assurance. Every support tier includes the proprietary Ænix commercial
 modules (billing system and WHMCS integration).
 
 For a typical mid-size hosting provider running 30-100 customer-facing
-nodes, that is $3,750-12,500/month on Basic or $9,000-30,000/month on
-Standard at list price. Compare it with the recurring licence and
-subscription cost you pay VMware or an OpenStack distribution vendor
-today.
+nodes, ask for a quote at that scale and compare it with the recurring
+licence and subscription cost you pay VMware or an OpenStack
+distribution vendor today.
 
 ## Unit economics — per-tenant view
 
@@ -152,14 +150,14 @@ The fixed cost stack for a mid-size hosting provider on Public Cloud Platform:
 
 | Item | Monthly | Annual |
 |---|---|---|
-| Ænix support (Standard tier, 50 nodes = 5 × $3,000) | $15k | $180k |
+| Ænix support (Standard tier, 50 nodes) | Quoted on request | Quoted on request |
 | Platform operations (Ænix estimate: about 1.3 FTE at 10 nodes, about 2.6 at 40; more at 50 nodes and for 24×7 on-call) | €20-35k | €240-420k |
 | Hardware amortisation (50 nodes) | €5-8k | €60-100k |
 | Colocation / power / bandwidth | €4-7k | €50-85k |
 | Customer support team, separate from platform operations (2-4 FTE for cloud customers) | €10-20k | €120-240k |
 | Marketing / sales | €5-15k | €60-180k |
 
-**Total monthly fixed: €44-85k, plus $15k for Ænix support.**
+**Total monthly fixed: €44-85k, plus your Ænix support quote.**
 
 With €25-50/month margin per tenant (€40-80 ARPU after €15-30 direct
 infrastructure cost), break-even sits at **roughly 1,200-4,000 paying tenants** depending on ARPU

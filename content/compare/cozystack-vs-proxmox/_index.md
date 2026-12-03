@@ -37,12 +37,12 @@ faq:
   - q: "Does Cozystack support GPUs better than Proxmox VE?"
     a: "It goes further, but be precise about how far. Proxmox VE offers GPU passthrough, one card to one guest. Cozystack schedules GPUs through the NVIDIA GPU Operator and uses HAMi to share a card across container workloads, and passthrough or NVIDIA vGPU (where you hold the NVIDIA vGPU licence) is available for VMs. On MIG-capable cards, the GPU Operator also exposes MIG partitions to tenant Kubernetes clusters, which gives tenants that share a card hardware-level separation."
   - q: "What does Ænix offer on top of Cozystack?"
-    a: "Ænix created Cozystack and sells support and services on top of it. Ænix Public Cloud Platform is a complete public-cloud product for hosting providers and regional clouds outgrowing Proxmox, with customer portal, billing and service catalog; support tiers start at $1,250 per 10 nodes per month (Basic, billed annually)."
+    a: "Ænix created Cozystack and sells support and services on top of it. Ænix Public Cloud Platform is a complete public-cloud product for hosting providers and regional clouds outgrowing Proxmox, with customer portal, billing and service catalog; support tiers are quoted on request (see /pricing/)."
 ---
 
 **Different scales. Different design centers. Both open source.**
 
-> **Pairs with:** **[Ænix Public Cloud Platform](/products/public-cloud-platform/)** — a complete public-cloud product for hosting providers and regional clouds outgrowing Proxmox's design center: customer portal, billing and service catalog. Support tiers from $1,250 per 10 nodes per month.
+> **Pairs with:** **[Ænix Public Cloud Platform](/products/public-cloud-platform/)** — a complete public-cloud product for hosting providers and regional clouds outgrowing Proxmox's design center: customer portal, billing and service catalog. [Support tiers](/pricing/) quoted on request.
 
 <div class="compare-elevated compare-elevated--col3">
 

@@ -41,7 +41,7 @@ faq:
 - **Stack covered:** Talos, Kubernetes, LINSTOR, Cilium, KubeVirt, Cluster API, Flux
 - **Outcome:** Engineers ready to operate Cozystack-class platforms in production
 - **Taught by:** Cozystack maintainers and Ænix delivery engineers
-- **Pricing:** per seat or per team, quoted on request. One full course per year is included in the Plus and Enterprise [support tiers](/pricing/#support), with further courses at 30% off
+- **Pricing:** per seat or per team, quoted on request. One full course per year is included in the Plus and Enterprise [support tiers](/pricing/); further courses are quoted on request
 - **Certification:** pairs with the [Ænix Certification for Cozystack — Fundamentals](/certification/) exam
 
 ---

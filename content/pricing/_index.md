@@ -44,4 +44,3 @@ faq:
     a: "We confirm coverage, response times and escalation terms in the support agreement."
 ---
 
-{{< pricing-table >}}

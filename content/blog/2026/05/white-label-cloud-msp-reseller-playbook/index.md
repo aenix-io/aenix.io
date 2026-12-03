@@ -12,7 +12,7 @@ language: "en"
 companion_landing: "/services/white-label-cloud/"
 faq:
   - q: "Is white-labeling a paid Ænix feature?"
-    a: "No. White-labeling is an open-source Cozystack feature: logo, page title, footer, favicon and the name on the login pages are set in the platform configuration. What the Ænix subscription adds is support for configuring it, included from the Standard tier ($3,000 per 10 nodes per month on annual billing)."
+    a: "No. White-labeling is an open-source Cozystack feature: logo, page title, footer, favicon and the name on the login pages are set in the platform configuration. What the Ænix subscription adds is support for configuring it, included from the Standard tier (see /pricing/)."
   - q: "Can every sub-reseller get its own branded portal?"
     a: "Not out of the box. Cozystack branding is configured platform-wide, so all tenants of one installation see the same Dashboard branding. Sub-resellers get their own tenants, quotas and customers; if each one needs a distinct look, settle how in the readiness assessment."
   - q: "Do I have to use WHMCS?"
@@ -45,11 +45,11 @@ quiz:
       explanation: "The billing section describes the two modes: customers order in the WHMCS storefront you already run, or they use the branded Dashboard while WHMCS handles invoicing behind it."
     - q: "From which support tier is white-label configuration included?"
       options:
-        - { text: "Basic, $1,250 per 10 nodes per month", correct: false }
-        - { text: "Standard, $3,000 per 10 nodes per month", correct: true }
-        - { text: "Plus, $5,500 per 10 nodes per month", correct: false }
-        - { text: "Enterprise only, priced individually", correct: false }
-      explanation: "The feature itself is open source, but Ænix support for configuring it starts at Standard ($3,000 per 10 nodes per month on annual billing), which also includes platform installation."
+        - { text: "Basic", correct: false }
+        - { text: "Standard", correct: true }
+        - { text: "Plus", correct: false }
+        - { text: "Enterprise only", correct: false }
+      explanation: "The feature itself is open source, but Ænix support for configuring it starts at the Standard tier, which also includes platform installation."
     - q: "If the Ænix subscription ends, what does the article say happens?"
       options:
         - { text: "The cloud stops and tenants must be migrated off within 30 days", correct: false }
@@ -121,7 +121,7 @@ Write the split down in your own customer contracts. Your SLA to customers shoul
 
 ## The economics, briefly
 
-Your costs are the subscription (published per 10 nodes per month), hardware or leased bare metal, colocation, bandwidth and the people who run the service and talk to customers. Your revenue is what you charge per service, and the margin lives in managed services rather than in raw vCPU, where you would be competing with hyperscaler list prices.
+Your costs are the subscription (quoted on request, see [/pricing/](/pricing/)), hardware or leased bare metal, colocation, bandwidth and the people who run the service and talk to customers. Your revenue is what you charge per service, and the margin lives in managed services rather than in raw vCPU, where you would be competing with hyperscaler list prices.
 
 Rather than quote a rule-of-thumb markup that would not fit your cost base, model it with your own numbers. The [Public Cloud Platform economics article](/blog/2026/05/isp-edition-economics-hosting-providers/) works through per-tenant cost, break-even and the failure modes in detail.
 

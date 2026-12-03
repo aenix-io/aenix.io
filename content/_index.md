@@ -29,7 +29,7 @@ One question settles it: who consumes the capacity? The same Cozystack engine ru
       <div class="card-tag">Capacity goes to your customers</div>
       <h3 class="card-title">Ænix Public Cloud Platform</h3>
       <p class="card-description"><strong>You're a:</strong> hosting provider, MSP, regional cloud or data centre — or a telco, national operator or bank running a commercial cloud. Billing, payments, white-label portal, tenant isolation, multi-region when you need it.</p>
-      <p class="card-meta">From $1,250 / month per 10 nodes (Basic support tier); operator scale per RFP</p>
+      <p class="card-meta">Support tiers on request; operator scale per RFP</p>
       <span class="card-link">Explore →</span>
     </div>
   </a>
@@ -66,7 +66,7 @@ One question settles it: who consumes the capacity? The same Cozystack engine ru
       <div class="card-tag">Open source, with us on call</div>
       <h3 class="card-title">Cozystack + Ænix support</h3>
       <p class="card-description"><strong>You're a:</strong> product team running on Hetzner, OVH or leased bare metal that wants the upstream project and the maintainers reachable. Same subscription as Public Cloud Platform; leave the commercial modules unused if you don't need them.</p>
-      <p class="card-meta">Apache 2.0 + support from $1,250 / month per 10 nodes</p>
+      <p class="card-meta">Apache 2.0 + Ænix support tiers, quoted on request</p>
       <span class="card-link">Enterprise support →</span>
     </div>
   </a>

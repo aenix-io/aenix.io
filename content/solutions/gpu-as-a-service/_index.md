@@ -51,7 +51,7 @@ faq:
   - q: "How long does it take to launch a GPU cloud?"
     a: "At provider scale the productized installer brings the platform live in weeks once the hardware is racked and ready. Multi-region national or operator programmes run a 3–6 month pilot and then 9–18 months to full multi-region. Most projects start with a 30-minute discovery call and a fixed-price Platform Readiness Assessment of 14 or 28 days."
   - q: "How is it priced?"
-    a: "Ænix sells a subscription, not a licence. Public Cloud Platform uses the published support tiers, priced per 10 physical nodes per month, with GPU sharing support included from the Standard tier up. AI services such as model serving, and multi-region programmes, are quoted per RFP. The open-source Cozystack underneath stays free to run."
+    a: "Ænix sells a subscription, not a licence. Public Cloud Platform uses the support tiers on /pricing/, quoted on request, with GPU sharing support included from the Standard tier up. AI services such as model serving, and multi-region programmes, are quoted per RFP. The open-source Cozystack underneath stays free to run."
 ---
 
 **Turn your NVIDIA servers into a GPU cloud you can sell. Tenants order GPU virtual machines, Kubernetes clusters with GPU nodes, managed databases and S3 storage from your own branded portal. Each tenant stays isolated, and its usage goes to WHMCS or your own billing system. It runs on hardware you own, with an open-source CNCF project underneath.**
@@ -206,7 +206,7 @@ The largest GPU deployment written up here is a single 8×H100 node. For a large
 
 ## Pricing
 
-Ænix sells a subscription (support, commercial modules and services), not a licence. Public Cloud Platform uses the published support tiers, priced per 10 physical nodes per month; support for GPU sharing is included from the Standard tier up, and Plus and Enterprise add 24×7 support and a full proof-of-concept package. AI services such as model serving, and multi-region operator programmes, are quoted per RFP. Out-of-scope work is billed at $150 per hour. Full tier details are on the **[pricing page](/pricing/)**.
+Ænix sells a subscription (support, commercial modules and services), not a licence. Public Cloud Platform uses the support tiers, quoted on request; support for GPU sharing is included from the Standard tier up, and Plus and Enterprise add 24×7 support and a full proof-of-concept package. AI services such as model serving, and multi-region operator programmes, are quoted per RFP. Out-of-scope work is billed hourly. Full tier details are on the **[pricing page](/pricing/)**.
 
 ---
 

@@ -2,7 +2,7 @@
 layout: "v2-product"
 v2_data: "public-cloud"   # copy for the 2026 design: data/v2/products/public-cloud.yaml
 title: "Ænix Public Cloud Platform — for everyone who sells cloud"
-description: "Ænix Public Cloud Platform: a complete public-cloud product for hosting providers, MSPs and operators: billing, WHMCS, customer portal. From $1,250 / 10 nodes."
+description: "Ænix Public Cloud Platform: a complete public-cloud product for hosting providers, MSPs and operators: billing, WHMCS, customer portal. Quote on request."
 type: "page"
 language: "en"
 quick_facts_style: "rows"
@@ -14,7 +14,7 @@ direct_answer_image_alt: "Ænix Public Cloud Platform customer portal: the servi
 images: ["img/og/public-cloud-platform.jpg"]
 related_pages: ["/products/private-cloud-platform/", "/products/ai-platform/", "/products/whmcs-integration/", "/migration/vmware/", "/alternatives/openstack-alternative/"]
 direct_answer: |
-  **Ænix Public Cloud Platform is a complete, Kubernetes-native public-cloud product for organizations that sell cloud capacity to someone else — hosting providers, MSPs and regional clouds at one end, telcos, national operators and banks running a commercial cloud at the other. It is the productized, supported distribution of Cozystack (Apache 2.0, a CNCF project that Ænix created and maintains with maintainers from other companies), adding the commercial surfaces a cloud business needs: full billing back-end and front-end, WHMCS integration, a brandable customer portal, payment processing, automatic tenant lock and suspension, and service-creation wizards for VMs, Kubernetes clusters, managed databases, S3 storage and GPU workloads. It runs multi-region and alongside an existing VMware or OpenStack estate during migration, rather than forcing a rip-and-replace. A subscription starts at $1,250 per 10 physical nodes per month (Basic support tier plus the proprietary Ænix commercial modules); national multi-region programmes are quoted per RFP.**
+  **Ænix Public Cloud Platform is a complete, Kubernetes-native public-cloud product for organizations that sell cloud capacity to someone else — hosting providers, MSPs and regional clouds at one end, telcos, national operators and banks running a commercial cloud at the other. It is the productized, supported distribution of Cozystack (Apache 2.0, a CNCF project that Ænix created and maintains with maintainers from other companies), adding the commercial surfaces a cloud business needs: full billing back-end and front-end, WHMCS integration, a brandable customer portal, payment processing, automatic tenant lock and suspension, and service-creation wizards for VMs, Kubernetes clusters, managed databases, S3 storage and GPU workloads. It runs multi-region and alongside an existing VMware or OpenStack estate during migration, rather than forcing a rip-and-replace. A subscription is a support tier plus the proprietary Ænix commercial modules, quoted on request; national multi-region programmes are quoted per RFP.**
 quick_facts:
   - label: "What it is"
     value: "A complete, supported public-cloud product for anyone selling cloud — built on Cozystack, with the Ænix billing system, WHMCS integration and a brandable customer portal."
@@ -29,7 +29,7 @@ quick_facts:
   - label: "Architecture"
     value: "Kubernetes-native: KubeVirt (VMs and containers on one API), Cilium (eBPF) networking, LINSTOR/DRBD replicated block storage, SeaweedFS object storage, Tenant CRD multi-tenancy, Cozystack Dashboard, VictoriaMetrics and VictoriaLogs."
   - label: "Engagement"
-    value: "From $1,250 per 10 nodes per month at provider scale; live in weeks once the hardware is ready, via the productized installer. Multi-region operator programmes are quoted per RFP: 3-6 month pilot, then 9-18 months."
+    value: "Support tiers quoted on request at provider scale (see /pricing/); live in weeks once the hardware is ready, via the productized installer. Multi-region operator programmes are quoted per RFP: 3-6 month pilot, then 9-18 months."
 faq:
   - q: "How is this different from running open-source Cozystack ourselves?"
     a: "Cozystack is the engine, and it stops where the cloud business begins. Public Cloud Platform adds the operator surface: billing back-end and front-end, payment integrations, WHMCS modules, a brandable customer portal, service-creation wizards, tenant lock and suspension, a productized installer, multi-region control plane, enterprise SLA and dedicated support. The billing system and WHMCS integration are proprietary Ænix modules; the rest of the platform stays open-source Cozystack. Building those surfaces yourself is years of engineering, and none of it differentiates you from another provider."
@@ -71,7 +71,7 @@ A regional hoster with forty nodes and a national operator with several data cen
 | Billing | WHMCS-integrated, Stripe and regional processors | Full billing back-end plus your own front-end, custom payment integrations |
 | Existing estate | Migrate off it | Run alongside it — a single portal and API over existing estates while you migrate |
 | Onboarding | Productized installer, live in weeks once hardware is ready | 3-6 month pilot, then 9-18 months to full multi-region |
-| Bought as | Published price list, from $1,250 / month per 10 nodes | Multi-year programme, quoted per RFP |
+| Bought as | Subscription on the [support tiers](/pricing/), quoted on request | Multi-year programme, quoted per RFP |
 
 The technology underneath is identical, which is the point: a provider that grows into the right-hand column does not replatform. It turns on multi-region and keeps its portal, its billing and its tenants.
 
@@ -115,7 +115,7 @@ Built-in VM migration tooling and runbooks for moving off VMware, OpenStack, Vir
 
 ### What the subscription includes
 
-A subscription is a support tier plus the proprietary Ænix commercial modules (billing system and WHMCS integration), priced per 10 physical nodes per month: Basic $1,250, Standard $3,000, Plus $5,500 on annual billing, Enterprise custom. A team running Cozystack itself buys the same subscription as [enterprise support for self-run Cozystack](/products/cozystack-enterprise-support/) and can simply leave the commercial modules unused. Platform installation is included from Standard, 24×7 support from Plus. If the subscription ends, the open-source Cozystack platform keeps running on your hardware; the commercial modules and Ænix support stop. [Full tier comparison →](/pricing/#support)
+A subscription is a support tier — Basic, Standard, Plus or Enterprise — plus the proprietary Ænix commercial modules (billing system and WHMCS integration), quoted on request. A team running Cozystack itself buys the same subscription as [enterprise support for self-run Cozystack](/products/cozystack-enterprise-support/) and can simply leave the commercial modules unused. Platform installation is included from Standard, 24×7 support from Plus. If the subscription ends, the open-source Cozystack platform keeps running on your hardware; the commercial modules and Ænix support stop. [Full tier comparison →](/pricing/#support)
 
 ## Why providers choose this over OpenStack
 
@@ -128,7 +128,7 @@ A subscription is a support tier plus the proprietary Ænix commercial modules (
 | Billing | DIY integration | WHMCS-native, Stripe and regional providers |
 | Multi-tenancy | Project model — limited | Tenants with quotas, RBAC and observability per tenant |
 | Migration from VMware | Heavy lift | Built-in migration tooling plus Ænix delivery |
-| Vendor support | Community plus add-ons | Ænix support tiers from $1,250 per 10 nodes per month |
+| Vendor support | Community plus add-ons | Ænix support tiers, quoted on request ([pricing](/pricing/)) |
 | Upgrade cadence | Manual | GitOps-managed platform releases |
 
 ### And versus the VPS control panels
@@ -159,7 +159,7 @@ A telco selling a sovereign cloud product while running its own regulated intern
 
 | Buyer | Typical engagement |
 |---|---|
-| Hosting provider, MSP, regional cloud | Productized installer, live in weeks once hardware is ready, from the price list |
+| Hosting provider, MSP, regional cloud | Productized installer, live in weeks once hardware is ready, on the support tiers |
 | Data centre adding cloud services | Migration from VMware or Virtuozzo, then service catalogue expansion |
 | Large public-cloud operator | New cloud product launch or multi-region scale-up |
 | Large telco or national operator | Customer-facing sovereign cloud product, often regional plus edge |

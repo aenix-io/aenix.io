@@ -27,5 +27,5 @@ details:
     - { label: Source, title: View on GitHub, text: "Inspect the code, releases and issues.", link: { label: View the source on GitHub, url: "https://github.com/cozystack/cozystack", external: true } }
 contact:
   title: Need support for production?
-  text: Get guaranteed response times and engineering help from the team behind Cozystack.
+  text: Get guaranteed response times and engineering help from the team that created Cozystack.
   button: { label: Get Enterprise Support, url: /pricing/ }

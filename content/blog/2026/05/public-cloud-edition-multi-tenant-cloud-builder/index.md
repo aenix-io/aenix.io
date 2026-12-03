@@ -22,7 +22,7 @@ quiz:
     - q: "What is the typical timeline for an operator-scale, multi-region Public Cloud Platform programme?"
       options:
         - { text: "Live in a few days with no pilot", correct: false }
-        - { text: "Fixed €500k annual subscription with no phasing", correct: false }
+        - { text: "A fixed annual subscription with no phasing", correct: false }
         - { text: "A 3-6 month pilot, then 9-18 months to full multi-region", correct: true }
       explanation: "The engagement structure section describes a multi-year programme quoted per RFP: a 3-6 month pilot (Phases 0-1), then 9-18 months to full multi-region operation (Phases 2-4). A single provider at provider scale goes live much faster — in weeks once hardware is ready."
     - q: "Why does the article say regulator dialog should happen in Phase 0-1 rather than Phase 4?"
@@ -36,7 +36,7 @@ quiz:
         - { text: "Tier-1 telcos launching a sovereign cloud", correct: false }
         - { text: "Smaller hosting providers (served at provider scale)", correct: true }
         - { text: "Large banks running their own private cloud", correct: false }
-      explanation: "The article lists smaller hosting providers as a poor fit for an operator-scale programme, not for the product: Public Cloud Platform at provider scale, from the published price list, fits their economics and operating model better."
+      explanation: "The article lists smaller hosting providers as a poor fit for an operator-scale programme, not for the product: Public Cloud Platform at provider scale, on the published support tiers, fits their economics and operating model better."
     - q: "What happens in Phase 1 (Foundation) of an operator-scale engagement?"
       options:
         - { text: "Hardware, first DC, storage and identity", correct: true }
@@ -54,7 +54,7 @@ lastmod: "2026-10-09T07:27:00+05:00"
 
 Most hosting providers run Ænix Public Cloud Platform at provider
 scale: the productized installer puts the platform live in weeks once
-hardware is ready, priced from the published support tiers. This post
+hardware is ready, on the published support tiers. This post
 is about the other end — the operator-scale programme. The question
 there is not "should we use Cozystack?" — that's already decided. It's
 "we are launching a cloud product at national or tier-1-customer scale;
@@ -255,7 +255,7 @@ Marginal fit:
 Poor fit:
 
 - Smaller hosting providers — Public Cloud Platform at provider scale
-  (from the [published price list](/pricing/)) fits substantially better
+  (on the [published support tiers](/pricing/)) fits substantially better
   on economics and operational model
 - Regulated enterprises consuming cloud rather than producing it —
   Enterprise Cloud Platform is the right answer

@@ -49,7 +49,7 @@ quick_facts:
   - label: "Engagement"
     value: "Platform Readiness Assessment (14 or 28 days, fixed price) → pilot → cohort migration; migration services quoted after the assessment"
   - label: "Commercial model"
-    value: "Ænix Private Cloud Platform is quoted per RFP; support tiers for self-run Cozystack start at $1,250 per 10 nodes per month"
+    value: "Ænix Private Cloud Platform is quoted per RFP; support tiers for self-run Cozystack are quoted on request (see /pricing/)"
 quick_facts_source: "[Cozystack docs](https://cozystack.io), [Oracle Partitioning Policy](https://www.oracle.com/assets/partitioning-070609.pdf)"
 faq:
   - q: "Can we lift-and-shift AIX binaries to x86?"
@@ -63,7 +63,7 @@ faq:
   - q: "Can our existing team operate it, given we lack AIX specialists?"
     a: "That is the point of the destination. The platform is operated with Kubernetes/DevOps skills — the talent pool you can actually hire — instead of scarce AIX/PowerVM specialists. Ænix provides training (Kubernetes Deep Dive); managed migration and 24×7 managed operations are available as separately quoted services."
   - q: "What does the migration cost, and how is it engaged?"
-    a: "It starts with a fixed-price Platform Readiness Assessment (14 or 28 days). Ænix Private Cloud Platform programmes for banks are quoted per RFP after the assessment; migration services, a pilot and managed operations are scoped and quoted separately. Support tiers for self-run Cozystack start at $1,250 per 10 nodes per month. See the [pricing page](/pricing/)."
+    a: "It starts with a fixed-price Platform Readiness Assessment (14 or 28 days). Ænix Private Cloud Platform programmes for banks are quoted per RFP after the assessment; migration services, a pilot and managed operations are scoped and quoted separately. Support tiers for self-run Cozystack are quoted on request. See the [pricing page](/pricing/)."
   - q: "Will this run air-gapped for a regulated banking estate?"
     a: "Yes. Air-gapped installation, white-labelling, backup and GPU sharing are open-source Cozystack capabilities; the Ænix support tiers set how much help you get with them, and the billing/chargeback components are Ænix modules. The platform is on-prem-first and built for sovereign, customer-controlled infrastructure — see [Data sovereignty](/solutions/data-sovereignty/) and [Financial services](/industries/financial-services/)."
 ---
@@ -152,14 +152,14 @@ The model below is an illustrative list-price scenario for a mid-size bank (~500
 |---|---|---|
 | Hardware (CapEx) | $200,000 — refresh 2 POWER servers | $90,000 — 6 commodity x86 nodes |
 | OS / platform licensing | $40,000 — AIX + PowerVM | $0 — Apache 2.0 |
-| Support (3 yr) | $180,000 — IBM SWMA/HWMA | $198,000 — Plus support tier list price for 10 nodes (24×7, guided migration, 3 h/month training) |
+| Support (3 yr) | $180,000 — IBM SWMA/HWMA | Plus support tier (24×7, guided migration, 3 h/month training), quoted on request (not in the total) |
 | Oracle (licence + support) | $300,000 — on shared POWER (core-factor 1.0) | $120,000 — isolated to a minimal dedicated footprint |
 | Migration services | — | Quoted after the assessment (not included above) |
-| **Total (3 years)** | **$720,000** | **$408,000 + migration services** |
+| **Total (3 years)** | **$720,000** | **$210,000 + Ænix support + migration services** |
 
 {{< factoid number="~40%" label="illustrative three-year TCO reduction — driven by commodity x86 over POWER, zero platform licensing, and shrinking the Oracle-on-Power footprint" source="Ænix TCO model, mid-size-bank scenario, list-price order-of-magnitude" >}}
 
-The support line uses the published Plus tier as an illustration; an Ænix Private Cloud Platform programme for a bank is quoted per RFP, and migration services are quoted separately after the assessment. Model your own numbers on a **[discovery call](/contact/)**.
+The support line names the Plus tier as an illustration; Ænix support is quoted on request ([support tiers](/pricing/)), an Ænix Private Cloud Platform programme for a bank is quoted per RFP, and migration services are quoted separately after the assessment. Model your own numbers on a **[discovery call](/contact/)**.
 
 <!-- /BLOCK 4 -->
 
@@ -195,7 +195,7 @@ It compresses the licensable footprint as non-Oracle workloads leave POWER. (Ora
 |---|---|---|---|
 | What it is | Open PaaS framework on Kubernetes for building a cloud | IaaS — modular infrastructure services | Proprietary data/AI software bundle on Red Hat OpenShift |
 | VM + containers | One API (KubeVirt + containers, one scheduler) | Separate: VMs via Nova, containers via Zun/Magnum | Container-centric; no native unified VM+container provisioning |
-| Licence & cost | Apache 2.0; software free. Ænix support tiers from $1,250/mo per 10 nodes | Apache 2.0; pay for distro/support | Proprietary per-cluster subscription, vCPU-per-pod metric; restricted OpenShift entitlement |
+| Licence & cost | Apache 2.0; software free. Ænix support tiers quoted on request | Apache 2.0; pay for distro/support | Proprietary per-cluster subscription, vCPU-per-pod metric; restricted OpenShift entitlement |
 | Vendor lock-in | Low — API-first, CNCF-governed | Medium — at the distro level | High — proprietary stack + bundled-restricted OpenShift |
 | Multi-tenancy | Native (Tenant model, eBPF isolation, billing integration) | Native (Keystone, projects, quotas) | Supported (OpenShift namespaces + Zen) |
 | On-prem / air-gap | Yes | Yes | Yes (operator-catalog mirroring) |

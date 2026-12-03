@@ -46,12 +46,12 @@ faq:
   - q: "Can OpenNebula and Cozystack run side by side?"
     a: "Yes. Ænix Public Cloud Platform can run alongside an existing OpenNebula estate during migration, and one anonymised case study describes a financial group that put a single self-service portal over OpenNebula, VMware and Kubernetes rather than replacing them in one step."
   - q: "What does Ænix offer on top of Cozystack?"
-    a: "Ænix created Cozystack and co-maintains it with maintainers from other companies. It sells subscriptions — support plus the proprietary Ænix commercial modules (billing system and WHMCS integration) — for Ænix Public Cloud Platform, from $1,250 per 10 nodes per month on the Basic tier billed annually. Private Cloud Platform and AI Platform are quoted per RFP."
+    a: "Ænix created Cozystack and co-maintains it with maintainers from other companies. It sells subscriptions — support plus the proprietary Ænix commercial modules (billing system and WHMCS integration) — for Ænix Public Cloud Platform, on support tiers quoted on request. Private Cloud Platform and AI Platform are quoted per RFP."
 ---
 
 **Same licence, different design centre. OpenNebula manages a VM cloud; Cozystack turns Kubernetes into one.**
 
-> **Pairs with:** **[Ænix Public Cloud Platform](/products/public-cloud-platform/)** — Cozystack plus billing, WHMCS integration, a branded customer portal and tenant lock and suspension, for hosting providers and regional clouds. Support tiers from $1,250 per 10 nodes per month.
+> **Pairs with:** **[Ænix Public Cloud Platform](/products/public-cloud-platform/)** — Cozystack plus billing, WHMCS integration, a branded customer portal and tenant lock and suspension, for hosting providers and regional clouds. [Support tiers](/pricing/) quoted on request.
 
 OpenNebula has been building clouds since long before Kubernetes existed, and it shows in the good sense: a stable VM model, a web UI that covers the whole lifecycle, federation across zones and a commercial company behind it. Cozystack comes from the other direction. It assumes Kubernetes as the control plane and treats virtual machines, databases and tenant clusters as workloads on it. Both are Apache 2.0. The question is which shape matches what you sell or run.
 
@@ -104,7 +104,7 @@ Cozystack runs NVIDIA data-centre GPUs through the NVIDIA GPU Operator. Virtual 
 
 Both projects are Apache 2.0. OpenNebula Systems distributes Enterprise Edition packages — with maintenance releases, LTS versions and extra fixes — under commercial terms to subscribers, while the Community Edition gets patch releases with critical fixes. <!-- source: https://docs.opennebula.io/6.8/intro_release_notes/release_notes_enterprise/what_is.html --> Subscriptions come as Standard (9×5) and Premium (24×7) plans, priced on request. <!-- source: https://opennebula.io/subscriptions/ -->
 
-Cozystack has one edition; nothing is held back for subscribers. Ænix sells a subscription — support plus the proprietary Ænix commercial modules (billing system and WHMCS integration) — priced per 10 physical nodes per month and published on the [pricing page](/pricing/): Basic $1,250, Standard $3,000, Plus $5,500 on annual billing, Enterprise custom. Private Cloud Platform and AI Platform are quoted per RFP. If the subscription ends, Cozystack keeps running on your hardware.
+Cozystack has one edition; nothing is held back for subscribers. Ænix sells a subscription — support plus the proprietary Ænix commercial modules (billing system and WHMCS integration) — in four tiers, Basic, Standard, Plus and Enterprise, described on the [pricing page](/pricing/) and quoted on request. Private Cloud Platform and AI Platform are quoted per RFP. If the subscription ends, Cozystack keeps running on your hardware.
 
 ## Migration path
 
