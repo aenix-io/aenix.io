@@ -16,8 +16,8 @@ quiz:
     - q: "How does the article say Ænix charges for Public Cloud Platform?"
       options:
         - { text: "A subscription on support tiers; nothing per VM, per CPU or per GB", correct: true }
-        - { text: "Per-VM pricing, billed monthly", correct: false }
-        - { text: "Per-GB storage and egress fees", correct: false }
+        - { text: "€500 per month for unlimited nodes and tenants", correct: false }
+        - { text: "Per-VM pricing starting around €5 per VM monthly", correct: false }
       explanation: "The pricing section says subscriptions use the support tiers on /pricing/ and that Ænix does not charge per VM, per CPU, or per GB; the Cozystack platform itself is free under Apache 2.0."
     - q: "At a mid-size provider running 500 tenants, what is the all-in cost per typical tenant the article cites?"
       options:

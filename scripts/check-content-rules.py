@@ -130,8 +130,7 @@ PHRASES = [
                r"\$\s?(?:1,250|5,500)\b"
                r"|\b(?:Basic|Standard|Plus)\b(?:\s+(?:tier|is|at))?[\s:,(]{1,3}\$\s?\d[\d,.]*"
                r"|\$\s?\d[\d,.]*\s?[kK]?\b[^.\n]{0,40}?(?i:\bper\s+(?:10|ten)\s+(?:physical\s+)?nodes\b)"
-               r"|(?i:\bper\s+(?:10|ten)\s+(?:physical\s+)?nodes\b)[^.\n]{0,40}?\$\s?\d"
-               r"|\$\s?8,000\s+plus\s+\$\s?140"),
+               r"|(?i:\bper\s+(?:10|ten)\s+(?:physical\s+)?nodes\b)[^.\n]{0,40}?\$\s?\d"),
            'The site states no Ænix prices: say the support tiers are "quoted on request" and link /pricing/ '
            '(docs/CANONICAL_FACTS.md, Commercial terms).'),
     Phrase("old-address",

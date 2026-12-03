@@ -22,7 +22,7 @@ quiz:
     - q: "What is the typical timeline for an operator-scale, multi-region Public Cloud Platform programme?"
       options:
         - { text: "Live in a few days with no pilot", correct: false }
-        - { text: "A fixed annual subscription with no phasing", correct: false }
+        - { text: "Fixed €500k annual subscription with no phasing", correct: false }
         - { text: "A 3-6 month pilot, then 9-18 months to full multi-region", correct: true }
       explanation: "The engagement structure section describes a multi-year programme quoted per RFP: a 3-6 month pilot (Phases 0-1), then 9-18 months to full multi-region operation (Phases 2-4). A single provider at provider scale goes live much faster — in weeks once hardware is ready."
     - q: "Why does the article say regulator dialog should happen in Phase 0-1 rather than Phase 4?"
