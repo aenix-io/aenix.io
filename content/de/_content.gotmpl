@@ -23,13 +23,23 @@
     {{- errorf "data/redirects/de.yaml entry %d: to %q must be an English site path" $i $r.to -}}
   {{- end -}}
   {{- $path := $r.from | strings.TrimPrefix "/de/" | strings.TrimSuffix "/" -}}
+  {{- $params := dict "target" $r.to "page_type" "flag-page" "language" "en" -}}
+  {{- $outputs := slice "HTML" -}}
+  {{- /* The German blog feed /de/blog/index.xml had subscribers. A feed
+         reader cannot follow a meta refresh, so that URL keeps serving a
+         feed: the English blog's (layouts/_default/rss.xml, feed_of). */ -}}
+  {{- if eq $r.from "/de/blog/" -}}
+    {{- $params = merge $params (dict "feed_of" "/blog") -}}
+    {{- $outputs = slice "HTML" "RSS" -}}
+  {{- end -}}
   {{- with $path -}}
     {{- $.AddPage (dict
         "path" .
         "kind" "page"
         "title" "Redirecting…"
         "layout" "redirect"
-        "params" (dict "target" $r.to "page_type" "flag-page" "language" "en")
+        "params" $params
+        "outputs" $outputs
         "build" (dict "list" "never" "render" "always" "publishResources" true)
     ) -}}
   {{- end -}}

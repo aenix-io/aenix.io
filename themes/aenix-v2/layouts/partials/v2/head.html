@@ -1,6 +1,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>{{ if .IsHome }}{{ .Site.Title }}{{ else }}{{ .Params.seo_title | default .Title }} – Ænix{{ end }}</title>
+{{- $pageNo := "" }}{{ with .Store.Get "v2_pager" }}{{ if gt .PageNumber 1 }}{{ $pageNo = printf " — page %d" .PageNumber }}{{ end }}{{ end }}
+<title>{{ if .IsHome }}{{ .Site.Title }}{{ else }}{{ .Params.seo_title | default .Title }}{{ $pageNo }} – Ænix{{ end }}</title>
 <meta name="description" content="{{ partial "seo/description.html" . }}">
 
 {{- /* Theme before first paint: dark is the default, a stored choice wins.

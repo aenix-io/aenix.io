@@ -23,6 +23,8 @@
   {{- with $lead }}{{ $list = (where site.Pages "RelPermalink" "in" .) | append $list }}{{ end -}}
 {{- end -}}
 {{- $pag := .Paginate $list 12 -}}
+{{- /* Page 2+ gets its own <title> and a self canonical (v2/head.html, seo/head.html). */ -}}
+{{- .Store.Set "v2_pager" $pag -}}
 {{- $first := eq $pag.PageNumber 1 -}}
 <html lang="{{ site.LanguageCode | default "en" }}" data-theme="dark">
 <head>
