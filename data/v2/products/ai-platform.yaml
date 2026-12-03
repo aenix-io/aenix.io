@@ -2,9 +2,9 @@
 kicker: AI Cloud Platform
 title: Turn GPUs into
 accent: AI services.
-lead: Offer models through an API, give teams ready-to-use AI applications, and run GPU workspaces, agent environments or jobs on infrastructure you control.
+lead: Offer models through an API, give teams ready-to-use AI applications, and run GPU workspaces, agent environments or jobs on infrastructure you control. In the live demo, select AI Gateway.
 primary: { label: Discuss AI workloads, url: /contact/ }
-secondary: { label: Explore AI Gateway, url: /demo/ }
+secondary: { label: Open the live demo, url: /demo/ }   # Figma 189:6444
 visual:
   type: window
   caption: AI Gateway

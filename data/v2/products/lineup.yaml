@@ -28,5 +28,5 @@ ai:
   text: Run AI services and workloads on infrastructure you control.
   url: /products/ai-platform/
   components: { title: Platform components, includes: [Ænix Platform, Enterprise support from Ænix, Cozystack] }
-  workloads: { title: Workload types, items: [Inference as a Service, AI workloads, Agent sandboxes, Serverless jobs] }
+  workloads: { title: Workload types, items: [Inference-as-a-Service, AI workloads, Agent sandboxes, GPU Serverless] }
 support_url: /pricing/

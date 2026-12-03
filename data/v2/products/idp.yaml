@@ -3,8 +3,8 @@ kicker: Internal Developer Platform
 title: Give developers
 accent: self-service.
 lead: Let development teams provision environments and launch applications from a single portal, with Cozystack underneath and engineering support from Ænix.
-primary: { label: Request a quote, url: /contact/ }
-secondary: { label: Open IDP demo, url: /idp/ }
+primary: { label: Request a Quote, url: /contact/ }
+secondary: { label: Open the IDP demo, url: /idp/ }
 visual:
   type: window
   caption: Ænix Developer Platform
@@ -27,4 +27,4 @@ details:
 contact:
   title: Plan your developer platform.
   text: "Tell us how your teams work and which environments they need. We’ll scope the solution with you."
-  button: { label: Request a quote, url: /contact/ }
+  button: { label: Request a Quote, url: /contact/ }

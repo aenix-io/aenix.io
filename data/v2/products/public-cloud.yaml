@@ -22,7 +22,7 @@ overview:
     - { label: "02", title: Usage and billing, text: "Customers track spending and top up their balance. Operators manage usage, payments and invoices." }
     - { label: "03", title: Operations and access, text: "Manage users, roles, quotas and support tickets in the portal, or integrate through the API." }
 details:
-  title: What powers Public Cloud Platform.
+  title: What Powers Public Cloud Platform
   intro: Cozystack runs the infrastructure services. Ænix Platform provides the customer panel and billing.
   cards:
     - { label: Foundation, title: Cozystack, text: "Run VMs, managed Kubernetes, databases and storage on your own hardware." }
