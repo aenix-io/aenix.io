@@ -42,8 +42,8 @@ import og_card  # noqa: E402  the brand card template
 CHROME = None  # resolved once in main()
 
 # The front page and site-wide fallback card: the hero line of the front page.
-DEFAULT = ("Turnkey cloud platform on Cozystack (CNCF)",
-           "Sell cloud, run your own, or run AI on your own GPUs")
+DEFAULT = ("Open cloud infrastructure",          # data/v2/home.yaml hero kicker
+           "Your infrastructure. Your cloud.")    # and its H1
 
 # (filename, eyebrow, title)
 CARDS = [
@@ -60,7 +60,6 @@ CARDS = [
     # Customer case studies (shared EN + DE)
     ("og-case-bare-metal-gpu-inference", "CUSTOMER CASE · AI INFERENCE", "GPU inference on your own bare metal"),
     ("og-case-bare-metal-kubernetes-messaging-saas", "CUSTOMER CASE · SAAS PLATFORM", "Bare-metal Kubernetes for a SaaS"),
-    ("og-case-unified-cloud-portal-financial-group", "CUSTOMER CASE · SELF-SERVICE PORTAL", "One portal over three infrastructures"),
     ("og-case-private-cloud-in-a-bank", "CUSTOMER CASE · BANKING", "A private cloud inside a bank"),
     ("og-case-internal-data-and-ai-platform", "CUSTOMER CASE · DATA & AI", "An internal data and AI platform"),
     ("og-case-metallb-evpn-address-mobility", "CUSTOMER CASE · NETWORKING", "When the return packet takes the wrong door"),
@@ -73,25 +72,21 @@ CARDS = [
     # most important pages on the site advertised a 404 to every social scraper.
     # Copy is taken from each page's own published title — do not invent new
     # positioning here; if a page is retitled, retitle its card to match.
-    ("products", "PRODUCTS", "Three platforms on one engine"),
-    ("public-cloud-platform", "ÆNIX PUBLIC CLOUD PLATFORM", "For everyone who sells cloud"),
-    ("private-cloud-platform", "ÆNIX PRIVATE CLOUD PLATFORM", "Run your own cloud, on your own terms"),
-    ("ai-platform", "ÆNIX AI PLATFORM", "Sovereign AI and GPU infrastructure"),
     ("cozystack-enterprise-support", "ENTERPRISE SUPPORT", "Enterprise support for Cozystack"),
-    ("pricing", "PRICING", "Ænix Platform pricing"),
     # Case studies whose pages reference a card that was never generated
     ("og-case-ai-universal-installer", "CUSTOMER CASE · AI PLATFORM",
      "An AI platform shipped into the customer's environment"),
-    ("og-case-multicloud-academic-gpu", "CUSTOMER CASE · ACADEMIC GPU",
-     "From public cloud to bare metal, bursting on demand"),
     ("og-case-sovereign-public-cloud", "CUSTOMER CASE · SOVEREIGN CLOUD",
-     "A sovereign public cloud on bare metal"),    # Product and pricing pages
-    ("ai-platform", "PRODUCT", "Ænix AI Platform — sovereign AI and GPU infrastructure"),
-    ("cozystack-enterprise-support", "PRODUCT", "Enterprise support for Cozystack"),
-    ("pricing", "PRICING", "Ænix Platform pricing"),
-    ("private-cloud-platform", "PRODUCT", "Ænix Private Cloud Platform"),
-    ("products", "PRODUCTS", "Ænix products"),
-    ("public-cloud-platform", "PRODUCT", "Ænix Public Cloud Platform — for everyone who sells cloud"),
+     "Swiss Sovereign Cloud with Three-Site Replication"),
+    # Pages in the 2026 design: the card title is the page's <title>, which is
+    # the Figma H1 (owner, 2026-12-04). Later entries for the same file win.
+    ("products", "PRODUCTS", "Ænix product lineup"),
+    ("public-cloud-platform", "PUBLIC CLOUD PLATFORM", "Launch your own public cloud"),
+    ("private-cloud-platform", "ENTERPRISE CLOUD PLATFORM", "Run your own enterprise cloud"),
+    ("ai-platform", "AI CLOUD PLATFORM", "Turn GPUs into AI services"),
+    ("pricing", "PRICING", "Enterprise Support"),
+    ("og-case-multicloud-academic-gpu", "CUSTOMER CASE · ACADEMIC GPU", "Hybrid AI Cloud for Large-Scale Research"),
+    ("og-case-unified-cloud-portal-financial-group", "CUSTOMER CASE · SELF-SERVICE PORTAL", "Resilient Cloud Portal for 10,000+ Users"),
 ]
 
 
@@ -132,6 +127,7 @@ SECTIONS = {  # first path segment -> (EN label, DE label, motif of the old isom
     "about": ("About", "Über uns", None), "ueber-uns": ("About", "Über uns", None),
     "contact": ("Contact", "Kontakt", None), "kontakt": ("Contact", "Kontakt", None),
     "partners": ("Partners", "Partner", None), "partner": ("Partners", "Partner", None),
+    "events": ("Events", "Events", None),
     "conferences": ("Events", "Konferenzen", None), "konferenzen": ("Events", "Konferenzen", None),
     "kubernetes-deep-dive": ("Deep dive", "Deep Dive", "devx"),
     "idp": ("Platform Engineering", "Platform Engineering", "devx"),
@@ -214,8 +210,17 @@ def page_jobs(public):
 
 def render_page(job):
     key, eyebrow, title, footer, lang = job
-    og_card.render(os.path.join(PAGES_OUT, key + ".jpg"), title, eyebrow, footer, lang=lang, chrome=CHROME)
-    return key
+    out = os.path.join(PAGES_OUT, key + ".jpg")
+    # Several headless Chromes at once occasionally exit with status 2; one
+    # retry is enough, and a card that still fails must not stop the rest.
+    for attempt in (1, 2, 3):
+        try:
+            og_card.render(out, title, eyebrow, footer, lang=lang, chrome=CHROME)
+            return key
+        except subprocess.CalledProcessError:
+            if attempt == 3:
+                print(f"  FAILED {key}", file=sys.stderr)
+                return None
 
 
 def generate_pages():
@@ -229,11 +234,19 @@ def generate_pages():
     for f in os.listdir(PAGES_OUT):  # pages that now have their own image or no longer exist
         if f not in keep:
             os.remove(os.path.join(PAGES_OUT, f))
-    with ThreadPoolExecutor(max_workers=6) as pool:
-        for i, key in enumerate(pool.map(render_page, jobs), 1):
+    failed = []
+    with ThreadPoolExecutor(max_workers=4) as pool:
+        for i, (job, key) in enumerate(zip(jobs, pool.map(render_page, jobs)), 1):
+            if key is None:
+                failed.append(job[0])
             if i % 25 == 0:
                 print(f"  {i}/{len(jobs)}")
+    for f in os.listdir(PAGES_OUT):  # a failed render can leave its temp file
+        if f.endswith(".tmp.png"):
+            os.remove(os.path.join(PAGES_OUT, f))
     print(f"pages: {len(jobs)} cards -> {os.path.relpath(PAGES_OUT, ROOT)}")
+    if failed:
+        raise SystemExit(f"{len(failed)} cards failed: {', '.join(failed)}")
 
 
 # Hand-written HTML pages under static/ that people share as links. Their card
