@@ -7,11 +7,10 @@
     1. front matter  robots: "noindex, ..."
     2. layouts that hard-code a noindex meta (keep in sync with
        grep -rn "noindex" layouts --include='*.html' | grep -v partials/seo)
-    3. calculator-app host pages unless `indexable: true`
-    4. utility URLs with no content of their own (below), and everything
+    3. utility URLs with no content of their own (below), and everything
        under /workshop/ (hands-on lab material for workshop attendees)
-    5. the "types" taxonomy (post-type filter pages, not topics)
-    6. Russian pages other than the Russian edition of the certification
+    4. the "types" taxonomy (post-type filter pages, not topics)
+    5. Russian pages other than the Russian edition of the certification
        programme (/ru/certification/) and the Russian workshop event pages
        (/ru/workshops/), which are real landings meant to be found
 
@@ -33,7 +32,6 @@
 {{- $emit := false -}}
 {{- if in $robots "noindex" }}{{ $no = true }}{{ end -}}
 {{- if in $noindexLayouts $layout }}{{ $no = true }}{{ end -}}
-{{- if and (eq $layout "calculator-app") (not $p.Params.indexable) }}{{ $no = true }}{{ end -}}
 {{- if and (not $no) (or (in $utility $p.RelPermalink) (hasPrefix $p.RelPermalink "/workshop/")) }}{{ $no = true }}{{ $emit = true }}{{ end -}}
 {{- if and (not $no) (eq $p.Data.Plural "types") }}{{ $no = true }}{{ $emit = true }}{{ end -}}
 {{- if and (not $no) (hasPrefix $p.RelPermalink "/types/") }}{{ $no = true }}{{ $emit = true }}{{ end -}}

@@ -19,7 +19,6 @@ hide_closing_cta: true
 
 ## Wenn Sie schon hier sind
 
-- Rechnen Sie Ihre Zahlen mit den **[ROI- und TCO-Rechnern](/de/roi-rechner/)** durch.
 - Sehen Sie, wie das zu einem Projekt passt — **[vereinbaren Sie ein 30-minütiges Discovery-Gespräch](/de/kontakt/)**.
 - Stöbern Sie in den übrigen **[kostenlosen Ressourcen](/de/ressourcen/)**.
 

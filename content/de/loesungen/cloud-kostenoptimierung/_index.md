@@ -27,7 +27,7 @@ quick_facts:
   - label: "Herstellerneutralität"
     value: "Ænix hat keine Hyperscaler-Partnerschaft; Empfehlungen werden nicht von Partnerschaftsökonomie geprägt"
   - label: "Typische Einsparungen"
-    value: "15–25 % adressierbar aus Kostenlecks vor jeder architektonischen Änderung; deutlich bessere Stückkosten, wenn dauerhafte Workloads auf Hardware unter Kundenkontrolle umziehen — rechnen Sie Ihre eigenen Zahlen im TCO-Rechner durch"
+    value: "15–25 % adressierbar aus Kostenlecks vor jeder architektonischen Änderung; deutlich bessere Stückkosten, wenn dauerhafte Workloads auf Hardware unter Kundenkontrolle umziehen"
   - label: "Lizenz"
     value: "Apache 2.0 (keine Lizenzkosten pro CPU/Core)"
   - label: "Status"

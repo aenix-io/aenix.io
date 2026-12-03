@@ -19,7 +19,7 @@ faq:
   - q: "Can we keep WHMCS?"
     a: "Yes. The proprietary Ænix WHMCS integration, included in every subscription tier, works in two modes: WHMCS as the customer-facing storefront, or the Cozystack Dashboard as the storefront with WHMCS as the billing back-end. Providers without WHMCS can use the platform's own billing front-end or feed the UsageReport API into their existing billing system."
   - q: "How large does the platform operations team need to be?"
-    a: "The hosting-provider calculator's default model comes to about 1.3 full-time engineers at 10 nodes and about 2.6 at 40. Round-the-clock on-call needs more people, or the 24×7 coverage of the Plus tier. Customer support is a separate headcount."
+    a: "Ænix assumes about 1.3 full-time engineers at 10 nodes and about 2.6 at 40. Round-the-clock on-call needs more people, or the 24×7 coverage of the Plus tier. Customer support is a separate headcount."
   - q: "When is this the wrong move?"
     a: "When VPS resale is the whole business and its margin satisfies you, a VPS panel with a billing bolt-on is cheaper and simpler. The platform pays off when you want to sell managed databases, Kubernetes, object storage and GPU on the same hardware without building each one yourself."
 quiz:
@@ -37,12 +37,12 @@ quiz:
         - { text: "A 3–6 month pilot before anything is live", correct: false }
         - { text: "At least two years of in-house platform engineering", correct: false }
       explanation: "At provider scale the platform goes live in weeks once hardware is ready, via the productized installer. The 3–6 month pilot followed by 9–18 months to full multi-region applies to national or operator programmes, not to a single provider."
-    - q: "How does the ISP calculator's default model size platform operations?"
+    - q: "How does the article size platform operations?"
       options:
         - { text: "No engineers — the platform runs itself", correct: false }
         - { text: "About 1.3 full-time engineers at 10 nodes, about 2.6 at 40", correct: true }
         - { text: "More than 10 engineers before the first customer", correct: false }
-      explanation: "The operations section cites the hosting-provider calculator: about 1.3 full-time engineers at 10 nodes and about 2.6 at 40. Round-the-clock on-call needs more people, or the 24×7 coverage of the Plus tier; customer support is a separate headcount."
+      explanation: "The operations section assumes about 1.3 full-time engineers at 10 nodes and about 2.6 at 40. Round-the-clock on-call needs more people, or the 24×7 coverage of the Plus tier; customer support is a separate headcount."
     - q: "Which two modes does the Ænix WHMCS integration support?"
       options:
         - { text: "WHMCS as the storefront, or Cozystack Dashboard as the storefront with WHMCS as the billing back-end", correct: true }
@@ -107,7 +107,7 @@ The last piece is tenant lock and suspension. Overdue accounts are suspended aut
 
 Operations change more than most providers expect. A VPS team patches hypervisors and answers tickets. A platform team runs one GitOps-managed platform version, rehearses upgrades on staging before production, and watches per-tenant metrics and logs instead of individual hosts. Audit logs have configurable retention and can be shipped to the customer's own immutable store when a regulated tenant asks for it.
 
-The [hosting-provider calculator](/isp-calculator/) models platform operations in engineer-days per node. Its default comes to about 1.3 full-time engineers at 10 nodes and about 2.6 at 40. Round-the-clock on-call needs more people than that arithmetic, or the 24×7 coverage of the Plus support tier. Customer support for cloud customers is a separate headcount and grows with the customer count, not the node count.
+Ænix sizes platform operations in engineer-days per node, which comes to about 1.3 full-time engineers at 10 nodes and about 2.6 at 40. Round-the-clock on-call needs more people than that arithmetic, or the 24×7 coverage of the Plus support tier. Customer support for cloud customers is a separate headcount and grows with the customer count, not the node count.
 
 The written-up [sovereign public cloud case study](/case-studies/sovereign-public-cloud/) shows what that maturity looks like in practice: a provider running a commercial public cloud across three data centres, which built its process around notifying customers before changes, rehearsing upgrades on staging and keeping ready runbooks for storage recovery and platform upgrades.
 
@@ -133,6 +133,6 @@ If VPS resale is your whole business and its margin satisfies you, a VPS panel w
 
 ## Where to go next
 
-Start with the [hosting providers page](/industries/hosting-providers/) and the [live demo](/demo/), which shows the customer portal and the operator back-office on demo data. Model your numbers in the [hosting-provider calculator](/isp-calculator/), check the subscription tiers on [pricing](/pricing/), and if you want help with the build itself, see the [public cloud builder](/services/public-cloud-builder/) service.
+Start with the [hosting providers page](/industries/hosting-providers/) and the [live demo](/demo/), which shows the customer portal and the operator back-office on demo data. Check the subscription tiers on [pricing](/pricing/), and if you want help with the build itself, see the [public cloud builder](/services/public-cloud-builder/) service.
 
 *Ænix created Cozystack (a CNCF Sandbox project; its Incubation application is in due diligence) and co-maintains it with maintainers from other companies.*

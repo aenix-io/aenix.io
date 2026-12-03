@@ -8,7 +8,7 @@ secondary_keywords:
   - "harvester hci vs kubevirt"
   - "harvester vs cozystack"
 description: "Cozystack vs Harvester (SUSE Virtualization): both run VMs on KubeVirt. Compare scope, tenancy, managed services, GPU, storage and where Harvester is better."
-related_pages: ["/products/public-cloud-platform/", "/products/private-cloud-platform/", "/products/cozystack/", "/tco-calculator/vs-harvester/", "/migration/vmware/"]
+related_pages: ["/products/public-cloud-platform/", "/products/private-cloud-platform/", "/products/cozystack/", "/migration/vmware/"]
 language: "en"
 quick_facts_style: "rows"
 faq_style: "rows"
@@ -42,6 +42,8 @@ faq:
   - q: "What does Ænix offer on top of Cozystack?"
     a: "Ænix created Cozystack and co-maintains it. It sells support and services, and Ænix Public Cloud Platform for hosting providers and regional clouds, with billing, a WHMCS integration and a branded customer portal. Subscriptions start at $1,250 per 10 nodes per month (Basic, billed annually); Private Cloud Platform and AI Platform are quoted per RFP."
 hreflang_de: /de/vergleichen/cozystack-vs-harvester/
+# Former calculator URLs (calculators removed in the 2026 redesign) redirect here.
+aliases: ["/tco-calculator/vs-harvester/"]
 ---
 
 **Same hypervisor layer. Different products built on top of it.**
@@ -129,11 +131,10 @@ Cozystack starts paying off when the requirements include any of the following:
 
 ## Cost
 
-Both platforms are free to use as open source; what you pay for is support and the people who run it. The [Harvester vs Cozystack TCO calculator](/tco-calculator/vs-harvester/) holds a five-year cost model with sourced assumptions, and shows openly the scale at which Harvester comes out cheaper. Ænix subscriptions start at $1,250 per 10 nodes per month on annual billing; see [pricing](/pricing/). For moving workloads off VMware or another platform, see the [migration hubs](/migration/).
+Both platforms are free to use as open source; what you pay for is support and the people who run it. Ænix subscriptions start at $1,250 per 10 nodes per month on annual billing; see [pricing](/pricing/). For moving workloads off VMware or another platform, see the [migration hubs](/migration/).
 
 <div class="cta-row">
   <a class="cta-primary" href="/contact/">Book a call</a>
-  <a class="cta-secondary" href="/tco-calculator/vs-harvester/">Harvester vs Cozystack TCO →</a>
 </div>
 
 ## Sources

@@ -20,5 +20,4 @@ Want to skip the back-and-forth? Pick a time for the 30-minute discovery call yo
 ## Before the call
 
 - See what each tier includes on the **[pricing page](/pricing/)**.
-- Model your numbers in the **[calculators](/roi-calculator/)**.
 - Browse the **[free resources](/resources/)**.

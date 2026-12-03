@@ -8,7 +8,7 @@ secondary_keywords:
   - "Forklift VMware Migration"
   - "VCF Ausstieg"
 description: "VMware-Migration durchgängig: Forklift für kalte und warme Transfers, VDDK- und virt-v2v-Realitäten, Kohorten-Cutover mit Parallelbetrieb, VCF-Rückbau."
-related_pages: ["/de/alternativen/vmware-alternative/", "/de/vergleichen/cozystack-vs-vmware/", "/de/alternativen/vmware-alternativen/", "/de/loesungen/cloud-repatriation/", "/de/dienstleistungen/platform-readiness-assessment/", "/de/produkte/", "/de/produkte/cozystack/", "/de/ressourcen/vmware-kostenrechner/", "/de/partner/vmware-exit/", "/de/fuer/leiter-infrastruktur/"]
+related_pages: ["/de/alternativen/vmware-alternative/", "/de/vergleichen/cozystack-vs-vmware/", "/de/alternativen/vmware-alternativen/", "/de/loesungen/cloud-repatriation/", "/de/dienstleistungen/platform-readiness-assessment/", "/de/produkte/", "/de/produkte/cozystack/", "/de/partner/vmware-exit/", "/de/fuer/leiter-infrastruktur/"]
 language: "de"
 quick_facts_style: "rows"
 faq_style: "rows"
@@ -50,9 +50,11 @@ faq:
   - q: "Auf welche Plattform migrieren Sie?"
     a: "Standardmäßig auf Cozystack — ein CNCF-Sandbox-Projekt unter Apache 2.0, das VMs und Container über KubeVirt auf einer Kubernetes-API betreibt, mit Cilium-Networking, LINSTOR-Storage und Mandantenfähigkeit über das Tenant-CRD. Andere Ziele setzen wir ein, wo sie technisch passen."
   - q: "Wie viel kann eine VMware-Migration einsparen?"
-    a: "In den von Ænix modellierten Projekten führt eine strukturierte Migration zu einer Kostenreduktion von 30–60 % bei den migrierten Workloads, vor allem durch den Wegfall der VMware-Lizenzierung pro Core. Das sind unsere eigenen Projektdaten, kein veröffentlichter Branchen-Benchmark. Da VCF-Preise individuell angeboten und nicht veröffentlicht werden, rechnen wir die Zahl mit dem VMware-Kostenrechner auf Ihrem Bestand neu, bevor irgendetwas zugesagt wird."
+    a: "In den von Ænix modellierten Projekten führt eine strukturierte Migration zu einer Kostenreduktion von 30–60 % bei den migrierten Workloads, vor allem durch den Wegfall der VMware-Lizenzierung pro Core. Das sind unsere eigenen Projektdaten, kein veröffentlichter Branchen-Benchmark. Da VCF-Preise individuell angeboten und nicht veröffentlicht werden, rechnen wir die Zahl auf Ihrem Bestand neu, bevor irgendetwas zugesagt wird."
   - q: "Wie arbeitet Ænix bei einer VMware-Migration?"
     a: "Am Anfang steht ein Platform Readiness Assessment zum Festpreis über 14 oder 28 Tage (Bestandsinventar, Zielarchitektur, Workload-Klassifizierung, Cutover-Reihenfolge). Danach folgt die Umsetzungsphase, in der Ænix-Engineers in Ihr Team eingebunden sind — ein Bestand mit 100 VMs ist typischerweise in 8–12 Monaten migriert, einer mit 1.000 VMs in 18–24 Monaten —, und optional anschließend der verwaltete Betrieb von Cozystack. Die Umsetzung wird nach dem Assessment angeboten."
+# Former calculator URLs (calculators removed in the 2026 redesign) redirect here.
+aliases: ["/de/ressourcen/vmware-kostenrechner/"]
 ---
 
 <!-- BLOCK 1: HERO -->
@@ -200,18 +202,6 @@ Networking und Storage auf Cozystack (oder einer Alternative) funktionieren ande
 </div>
 
 <!-- /BLOCK 4 -->
-
----
-
-<!-- BLOCK 4b: COST CALCULATOR -->
-
-## Die Kostendifferenz abschätzen
-
-Modellieren Sie das Delta, bevor Sie sich festlegen. Geben Sie Ihre Bestandsgröße und den aktuellen VMware-Preis ein; der Rechner zeigt die jährliche Ersparnis, das Drei-Jahres-Netto nach der Migration und wie schnell sich die Migration amortisiert. Das eigenständige Werkzeug und die Methodik finden Sie im **[VMware-Kostenrechner](/de/ressourcen/vmware-kostenrechner/)**.
-
-{{< vmware-calculator lang="de" >}}
-
-<!-- /BLOCK 4b -->
 
 ---
 

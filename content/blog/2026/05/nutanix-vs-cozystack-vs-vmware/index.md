@@ -133,7 +133,7 @@ Moving between these platforms is a project, not a weekend. The durations below 
 
 **VMware to Cozystack** typically takes about 8-12 months for an estate of roughly 100 VMs and 18-24 months for roughly 1,000 VMs, including planning and migration waves. Cohorts are aligned with VCF subscription expiry dates so you do not pay twice for capacity you have already moved. In the engagements we have modelled, the cumulative position is typically positive by the end of the second year; your renewal quote, hardware age and staffing decide it, which is why the number is computed for your estate rather than claimed here. The plan is on the **[VMware migration hub](/migration/vmware/)**.
 
-**Nutanix to Cozystack** typically takes 9-18 months for a full estate, depending on scope. KubeVirt uses the same KVM technology as AHV, so guest operating systems and disks carry over; the redesign is in storage, networking and tenancy. Details are on the **[Nutanix migration hub](/migration/nutanix/)**, and you can model the cost with the **[Nutanix vs Cozystack TCO calculator](/tco-calculator/vs-nutanix/)**.
+**Nutanix to Cozystack** typically takes 9-18 months for a full estate, depending on scope. KubeVirt uses the same KVM technology as AHV, so guest operating systems and disks carry over; the redesign is in storage, networking and tenancy. Details are on the **[Nutanix migration hub](/migration/nutanix/)**.
 
 **VMware to Nutanix** is a well-trodden path with Nutanix's own migration tooling, Nutanix Move. It is outside the scope of this article, and we do not quote a duration for it.
 

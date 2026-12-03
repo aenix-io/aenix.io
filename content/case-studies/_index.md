@@ -55,7 +55,6 @@ A telecom operator and integrator built a corporate AI platform — GPU scheduli
 
 <div class="cta-row">
   <a class="cta-primary" href="/contact/">Discuss your case</a>
-  <a class="cta-secondary" href="/tco-calculator/">Model your TCO →</a>
 </div>
 
 ---

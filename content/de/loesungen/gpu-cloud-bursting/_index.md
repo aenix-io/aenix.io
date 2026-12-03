@@ -20,7 +20,6 @@ related_pages:
   - /de/dienstleistungen/ai-platform-build/
   - /de/branchen/universitaeten/
   - /de/case-studies/bare-metal-gpu-inference/
-  - /de/roi-rechner/
   - /de/case-studies/multicloud-academic-gpu/
 service:
   type: "GPU Cloud Bursting"
@@ -52,7 +51,7 @@ faq:
   - q: "Kann ich in eine souveräne Cloud bursten?"
     a: "Ja. Eine souveräne oder regionale Cloud kann wie jedes andere Ziel als Burst-Target dienen. Das ist wichtig, wenn eine Aufsichtsbehörde die GPU-Verarbeitung an eine Rechtsordnung bindet oder wenn souveräne GPU-Kapazität schlicht günstiger ist. In unserem akademischen Multi-Cloud-Projekt haben wir eine souveräne OpenStack-Cloud als Burst-Target ergänzt und dort Tenant-Cluster aus einem einzigen Manifest betrieben."
   - q: "Warum ist das günstiger als ein Hyperscaler?"
-    a: "Sie besitzen die Grundlast, statt sie rund um die Uhr zu mieten, teilen physische GPUs per anteiligem Scheduling zwischen Jobs und bursten in die jeweils günstigste Kapazität — auch in souveräne Clouds. Im akademischen Projekt war GPU-Kapazität in der souveränen Cloud rund 5x günstiger als im vorherigen Hyperscaler-Setup. Rechnen Sie Ihre eigenen Zahlen mit den ROI- und TCO-Rechnern durch."
+    a: "Sie besitzen die Grundlast, statt sie rund um die Uhr zu mieten, teilen physische GPUs per anteiligem Scheduling zwischen Jobs und bursten in die jeweils günstigste Kapazität — auch in souveräne Clouds. Im akademischen Projekt war GPU-Kapazität in der souveränen Cloud rund 5x günstiger als im vorherigen Hyperscaler-Setup."
   - q: "Was bedeutet GPU-as-a-Service in diesem Zusammenhang?"
     a: "GPU-as-a-Service heißt hier: Ihre eigene Plattform stellt Teams GPUs als elastische Self-Service-Ressource bereit — einen Bruchteil einer Karte oder einen ganzen Node anfordern, eingeplant bekommen, nach Gebrauch freigeben —, statt einen Managed-GPU-Service bei einem Hyperscaler einzukaufen. Control Plane, Wirtschaftlichkeit und Datenresidenz bleiben bei Ihnen."
   - q: "Muss ich meine bestehende Hardware oder Cloud aufgeben?"
@@ -63,7 +62,7 @@ faq:
 
 Bursting liefern wir als Projekt auf Cozystack und Cluster API, zugeschnitten auf Ihre Burst-Targets; es ist keine Funktion, die Sie in einem Proof of Concept einfach einschalten.
 
-> **Passt zu:** **[Ænix AI Platform](/de/produkte/ai-platform/)** — mandantenfähiges GPU-Scheduling und anteiliges Sharing (HAMi) für Inferenz und Fine-Tuning; Angebot per RFP. Für die elastische Self-Service-Cloud darunter kombinieren Sie sie mit der **[Public Cloud Platform](/de/produkte/public-cloud-platform/)**. Rechnen Sie die Zahlen mit den **[ROI- und TCO-Rechnern](/de/roi-rechner/)** durch oder sehen Sie sich das [Webinar zum Aufbau einer eigenen GPU-Cloud](/webinars/build-your-gpu-cloud/) an (Englisch). Für Verantwortliche von ML-Plattformen: der [Leitfaden für Leiter AI/ML](/de/fuer/leiter-ai-ml/).
+> **Passt zu:** **[Ænix AI Platform](/de/produkte/ai-platform/)** — mandantenfähiges GPU-Scheduling und anteiliges Sharing (HAMi) für Inferenz und Fine-Tuning; Angebot per RFP. Für die elastische Self-Service-Cloud darunter kombinieren Sie sie mit der **[Public Cloud Platform](/de/produkte/public-cloud-platform/)**. Sehen Sie sich das [Webinar zum Aufbau einer eigenen GPU-Cloud](/webinars/build-your-gpu-cloud/) an (Englisch). Für Verantwortliche von ML-Plattformen: der [Leitfaden für Leiter AI/ML](/de/fuer/leiter-ai-ml/).
 
 <div class="cta-row">
   <a class="cta-primary" href="/de/kontakt/">Gespräch vereinbaren</a>
@@ -125,7 +124,7 @@ GPUs sind die knappe, teure Ressource, und ihre Preise stehen unter Druck: Sie s
 
 In der **[Fallstudie zur akademischen Multi-Cloud](/de/case-studies/multicloud-academic-gpu/)** hat ein europäischer SaaS-Anbieter für akademisches Computing sein Backend und die Nutzer-Workloads von einem Public-Hyperscaler auf eigenes Bare Metal mit Cozystack verlagert, eine einzige Cluster API über Bare Metal, einen Hyperscaler und eine souveräne OpenStack-Cloud beibehalten und GPU-Kapazität bei Bedarf per Bursting hinzugenommen. GPUs in der souveränen Cloud waren rund **5x günstiger** als im vorherigen Hyperscaler-Setup — bei intaktem anteiligem Sharing und intakter Isolation pro Tenant und ohne Ausfallzeit für Tausende aktive Nutzer.
 
-Wie viel Sie sparen, hängt von Ihrem Mix aus Grundlast, Spitzen und Burst-Target ab. Modellieren Sie ihn mit den **[ROI- und TCO-Rechnern](/de/roi-rechner/)**, bevor Sie sich auf Hardware oder einen Vertrag für ein Burst-Target festlegen.
+Wie viel Sie sparen, hängt von Ihrem Mix aus Grundlast, Spitzen und Burst-Target ab.
 
 
 ---

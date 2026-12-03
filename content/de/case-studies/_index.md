@@ -52,7 +52,6 @@ Ein Telekommunikationsbetreiber und Systemintegrator baute eine unternehmensweit
 
 <div class="cta-row">
   <a class="cta-primary" href="/de/kontakt/">Ihren Fall besprechen</a>
-  <a class="cta-secondary" href="/tco-calculator/">TCO modellieren →</a>
 </div>
 
 ---

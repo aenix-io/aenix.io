@@ -20,5 +20,4 @@ Sie möchten direkt einen Termin? Wählen Sie selbst einen Slot für das 30-min�
 ## Vor dem Gespräch
 
 - Was jede Stufe umfasst, steht auf der **[Preisseite](/de/preise/)**.
-- Rechnen Sie Ihre Zahlen mit den **[Rechnern](/de/roi-rechner/)** durch.
 - Stöbern Sie in den **[kostenlosen Ressourcen](/de/ressourcen/)**.

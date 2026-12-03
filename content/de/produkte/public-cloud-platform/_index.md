@@ -34,7 +34,7 @@ faq:
   - q: "Kann sie neben unserem bestehenden VMware- oder OpenStack-Bestand laufen?"
     a: "Ja, und das ist der übliche Weg. Die Plattform unterstützt mehrere Hypervisoren: Sie orchestriert native KubeVirt-VMs und läuft zugleich neben bestehenden VMware-, OpenStack-, OpenNebula- und OpenShift-Umgebungen, sodass Sie eine Kohorte nach der anderen konsolidieren, statt alles in einem Schritt zu migrieren. VMs wechseln mit eingebauten Migrationswerkzeugen von VMware oder OpenStack, und Ænix hat kohortenweise VMware-Ausstiege produktiv umgesetzt."
   - q: "Brauchen wir ein eigenes 24/7-Betriebsteam?"
-    a: "Nicht unbedingt. Unterstützt werden sowohl der Betrieb durch den Kunden als auch der Betrieb durch Ænix; im hybriden Modell verantworten Sie die Data Plane, während Ænix die Control Plane unter SLA betreibt. Unsere Rechner modellieren den Cozystack-Betrieb in Engineer-Tagen pro Node: Das Standardmodell des Rechners für Hosting-Anbieter kommt bei 10 Nodes auf etwa 1,3 Vollzeit-Engineers und bei 40 Nodes auf etwa 2,6; das TCO-Modell setzt den Betriebsaufwand pro Node für ein selbst betriebenes OpenStack bei etwa dem Doppelten von Cozystack an. Eine Rufbereitschaft rund um die Uhr braucht mehr Personal als diese Rechnung — oder die 24×7-Abdeckung der Stufe Plus."
+    a: "Nicht unbedingt. Unterstützt werden sowohl der Betrieb durch den Kunden als auch der Betrieb durch Ænix; im hybriden Modell verantworten Sie die Data Plane, während Ænix die Control Plane unter SLA betreibt. Ænix modelliert den Cozystack-Betrieb in Engineer-Tagen pro Node: Das Standardmodell kommt bei 10 Nodes auf etwa 1,3 Vollzeit-Engineers und bei 40 Nodes auf etwa 2,6 und setzt den Betriebsaufwand pro Node für ein selbst betriebenes OpenStack bei etwa dem Doppelten von Cozystack an. Eine Rufbereitschaft rund um die Uhr braucht mehr Personal als diese Rechnung — oder die 24×7-Abdeckung der Stufe Plus."
   - q: "Wie sieht das Multi-Region-Muster aus?"
     a: "Zwei bis N+1 Regionen mit Richtlinien auf Tenant-Ebene, vom Kunden wählbarer Region sowie Identity-, Netzwerk- und Storage-Richtlinien, die auf Plattformebene über die Regionen hinweg gelten. Ein Anbieter, der in mehrere Regionen wächst, wechselt nicht die Plattform — er schaltet Multi-Region ein und behält sein Portal, sein Billing und seine Tenants."
   - q: "Können wir GPU oder Developer Self-Service später ergänzen?"
@@ -42,6 +42,7 @@ faq:
 aliases:
   - /de/produkte/aenix-platform/provider-edition/
   - /de/produkte/aenix-platform/public-cloud-edition/
+  - "/de/hosting-anbieter-rechner/"
 ---
 
 **Eine moderne Alternative zu OpenStack für alle, die Cloud verkaufen — vom regionalen Hoster mit vierzig Nodes bis zum nationalen Betreiber mit mehreren Rechenzentren. Ein komplettes Public-Cloud-Produkt für Hosting-Anbieter: Hosting-Panel, Billing, Kundenportal, Zahlungen, Support. Installieren, Nutzer anbinden, Betrieb aufnehmen.**
@@ -116,7 +117,7 @@ Ein Abonnement besteht aus einer Support-Stufe plus den proprietären kommerziel
 | Kriterium | OpenStack | Ænix Public Cloud Platform |
 |---|---|---|
 | Zeit bis zum Produktivbetrieb | Typischerweise 6 Monate und mehr | Wochen |
-| Betriebsaufwand pro Node | Im Selbstbetrieb etwa doppelt so hoch wie bei Cozystack ([TCO-Modell](/tco-calculator/methodology/)) | Die Basis im selben Modell |
+| Betriebsaufwand pro Node | Im Selbstbetrieb etwa doppelt so hoch wie bei Cozystack | Die Vergleichsbasis |
 | Dienstkatalog | Jenseits von Compute, Storage und Netzwerk Eigenbau | Eingebaut: Kubernetes, Datenbanken, S3, GPU, Cache, VPN |
 | Kundenportal | Eigenbau | Cozystack Dashboard in Ihrem Branding |
 | Billing | Eigene Integration | WHMCS-nativ, Stripe und regionale Anbieter |
@@ -180,7 +181,7 @@ Nennen Sie uns Ihre Größe, Ihren aktuellen Stack und was Sie heute verkaufen �
 
 {{< pipedrive-form type="demo" >}}
 
-Lieber ein kürzerer erster Schritt? [Vereinbaren Sie ein Discovery-Gespräch](/de/kontakt/) oder modellieren Sie Ihre Margen im [Rechner für die Unit Economics von Hosting-Anbietern](/de/hosting-anbieter-rechner/).
+Lieber ein kürzerer erster Schritt? [Vereinbaren Sie ein Discovery-Gespräch](/de/kontakt/).
 
 <div class="cta-row">
   <a class="cta-primary" href="/de/kontakt/">Gespräch vereinbaren</a>

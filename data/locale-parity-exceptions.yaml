@@ -18,7 +18,7 @@
 # --- Kinds of pages that are single-language by design ---------------------
 
 - page_type: flag-page
-  reason: "Redirect, flag, thank-you and synced calculator pages; not standalone content."
+  reason: "Redirect, flag and thank-you pages; not standalone content."
 - page_type: error-page
   reason: "Error page."
 - robots: noindex

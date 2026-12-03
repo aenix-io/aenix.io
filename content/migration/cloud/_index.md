@@ -16,7 +16,6 @@ related_pages:
   - /solutions/data-sovereignty/
   - /products/private-cloud-platform/
   - /services/platform-readiness-assessment/
-  - /roi-calculator/
   - /migration/vmware/
 hreflang_de: /de/migration/cloud/
 direct_answer: |
@@ -64,7 +63,6 @@ The team that ships your migration created and co-maintains [Cozystack](/product
 
 <div class="cta-row">
   <a class="cta-primary" href="/contact/">Book a call</a>
-  <a class="cta-secondary" href="/roi-calculator/">Model the TCO →</a>
 </div>
 
 
@@ -174,7 +172,7 @@ Treating the target's networking and storage as a copy of the source guarantees 
 
 ## Model the numbers before you commit
 
-Migration economics look attractive in the abstract and turn on details in practice — hardware refresh, platform-team capacity, and the operational learning curve all move the result. Before committing, model the delta with the **[ROI & TCO calculators](/roi-calculator/)**: VMware-exit savings, DIY-versus-Ænix platform TCO, hosting unit economics, and GPU/AI-inference ROI, each with editable inputs and live results.
+Migration economics look attractive in the abstract and turn on details in practice — hardware refresh, platform-team capacity, and the operational learning curve all move the result.
 
 For a worked example of a mixed-placement outcome, see the **[multi-cloud academic GPU case study](/case-studies/multicloud-academic-gpu/)** — where the right answer was a blend of owned GPU capacity and retained cloud, not a wholesale move in either direction. Making the case to the board? See the **[guide for CTOs](/for/cto/)**.
 

@@ -12,10 +12,9 @@
     - name: DORA Compliance
       url: /solutions/dora-compliance/
 
-  Pages whose body already embeds a BreadcrumbList — the TCO calculator
-  pages are synced from aenix-org/calculators with their own JSON-LD —
-  set `skip_breadcrumb_jsonld: true` so the page does not ship two
-  conflicting breadcrumb trails. See the cascade in hugo.yaml.
+  Pages whose body already embeds a BreadcrumbList set
+  `skip_breadcrumb_jsonld: true` so the page does not ship two
+  conflicting breadcrumb trails.
 */}}
 {{- if not .Params.skip_breadcrumb_jsonld -}}
 {{- $crumbs := slice -}}

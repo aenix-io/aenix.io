@@ -5,7 +5,6 @@ description: "Launch a customer-facing cloud product on Cozystack: multi-tenancy
 related_pages:
   - /products/public-cloud-platform/
   - /products/whmcs-integration/
-  - /isp-calculator/
   - /products/cozystack/
   - /services/private-cloud-consulting/
 language: "en"

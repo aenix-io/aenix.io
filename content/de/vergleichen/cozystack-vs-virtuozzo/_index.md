@@ -9,7 +9,6 @@ secondary_keywords:
 description: "Cozystack vs Virtuozzo Infrastructure für Hosting-Anbieter: Architektur, Mandanten, Managed Services, GPU, Billing, Lizenz und wo Virtuozzo stärker ist."
 related_pages:
   - /de/migration/virtuozzo/
-  - /tco-calculator/vs-virtuozzo/
   - /de/produkte/public-cloud-platform/
   - /de/produkte/whmcs-integration/
   - /de/branchen/hosting-anbieter/
@@ -122,7 +121,7 @@ Auf der Cozystack-Seite kommt die kommerzielle Schicht von Ænix und ist proprie
 
 Virtuozzo Infrastructure wird über Lizenzschlüssel lizenziert, die eine Anzahl physischer CPU-Cores auf Compute-Nodes und ein Limit für logischen Speicher freigeben — als Lease (monatlich erneuert), Jahreslizenz oder unbefristete Lizenz; ein Testschlüssel ist auf 96 Cores und 1 TB begrenzt. <!-- source: https://docs.virtuozzo.com/virtuozzo_infrastructure_7_4_admins_guide/managing-licenses.html --> Die Kosten wachsen also mit Cores und gespeicherten Daten.
 
-Cozystack hat keine Lizenzgebühr. Ænix verkauft eine Subscription — Support plus die proprietären kommerziellen Module —, bepreist pro 10 physische Nodes und Monat: Basic 1.250 USD, Standard 3.000 USD, Plus 5.500 USD bei jährlicher Abrechnung, Enterprise individuell ([Preise](/de/preise/)). Für ein Fünfjahresmodell mit belegten Virtuozzo-Preisen bei 50, 200 und 1.000 VMs nutzen Sie den **[TCO-Rechner Virtuozzo vs Cozystack](/tco-calculator/vs-virtuozzo/)** (auf Englisch); er kennzeichnet jede Annahme, auch dort, wo der Virtuozzo-Wert eine Schätzung ist.
+Cozystack hat keine Lizenzgebühr. Ænix verkauft eine Subscription — Support plus die proprietären kommerziellen Module —, bepreist pro 10 physische Nodes und Monat: Basic 1.250 USD, Standard 3.000 USD, Plus 5.500 USD bei jährlicher Abrechnung, Enterprise individuell ([Preise](/de/preise/)).
 
 ## Wo Virtuozzo tatsächlich besser ist
 

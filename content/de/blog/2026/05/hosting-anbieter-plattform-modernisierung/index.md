@@ -18,7 +18,7 @@ faq:
   - q: "Können wir WHMCS behalten?"
     a: "Ja. Die proprietäre Ænix-WHMCS-Integration ist in jeder Subskriptionsstufe enthalten und arbeitet in zwei Modi: WHMCS als Storefront für die Kunden oder das Cozystack Dashboard als Storefront mit WHMCS als Billing-Backend. Anbieter ohne WHMCS nutzen das plattformeigene Billing-Frontend oder speisen die UsageReport-API in ihr bestehendes Abrechnungssystem ein."
   - q: "Wie groß muss das Betriebsteam für die Plattform sein?"
-    a: "Das Standardmodell des Hosting-Anbieter-Rechners kommt auf etwa 1,3 Vollzeit-Engineers bei 10 Nodes und etwa 2,6 bei 40. Eine Rufbereitschaft rund um die Uhr braucht mehr Personal oder die 24×7-Abdeckung der Stufe Plus. Der Kundensupport ist eigenes Personal."
+    a: "Das Standardmodell von Ænix kommt auf etwa 1,3 Vollzeit-Engineers bei 10 Nodes und etwa 2,6 bei 40. Eine Rufbereitschaft rund um die Uhr braucht mehr Personal oder die 24×7-Abdeckung der Stufe Plus. Der Kundensupport ist eigenes Personal."
   - q: "Wann ist dieser Schritt der falsche?"
     a: "Wenn der VPS-Wiederverkauf Ihr gesamtes Geschäft ist und Sie mit seiner Marge zufrieden sind, ist ein VPS-Panel mit angebauter Abrechnung günstiger und einfacher. Die Plattform rechnet sich, wenn Sie Managed-Datenbanken, Kubernetes, Object Storage und GPU auf derselben Hardware verkaufen wollen, ohne jeden Service selbst zu bauen."
 quiz:
@@ -36,12 +36,12 @@ quiz:
         - { text: "Erst nach einem Pilot von 3–6 Monaten", correct: false }
         - { text: "Nach mindestens zwei Jahren eigener Plattformentwicklung", correct: false }
       explanation: "Im Maßstab eines Anbieters ist die Plattform über den produktisierten Installer wenige Wochen nach Bereitstellung der Hardware live. Ein Pilot von 3–6 Monaten und danach 9–18 Monate bis zum vollen Multi-Region-Betrieb gelten für nationale oder Betreiberprogramme, nicht für einen einzelnen Anbieter."
-    - q: "Wie setzt das Standardmodell des Hosting-Anbieter-Rechners den Personalbedarf für den Plattformbetrieb an?"
+    - q: "Wie setzt das Standardmodell von Ænix den Personalbedarf für den Plattformbetrieb an?"
       options:
         - { text: "Gar keine Engineers — die Plattform betreibt sich selbst", correct: false }
         - { text: "Etwa 1,3 Vollzeit-Engineers bei 10 Nodes, etwa 2,6 bei 40", correct: true }
         - { text: "Mehr als 10 Engineers schon vor dem ersten Kunden", correct: false }
-      explanation: "Der Abschnitt zum Betrieb zitiert den Hosting-Anbieter-Rechner: etwa 1,3 Vollzeit-Engineers bei 10 Nodes und etwa 2,6 bei 40. Eine Rufbereitschaft rund um die Uhr braucht mehr Personal oder die 24×7-Abdeckung der Stufe Plus; der Kundensupport ist eigenes Personal."
+      explanation: "Der Abschnitt zum Betrieb nennt das Standardmodell von Ænix: etwa 1,3 Vollzeit-Engineers bei 10 Nodes und etwa 2,6 bei 40. Eine Rufbereitschaft rund um die Uhr braucht mehr Personal oder die 24×7-Abdeckung der Stufe Plus; der Kundensupport ist eigenes Personal."
     - q: "Welche zwei Modi unterstützt die Ænix-WHMCS-Integration?"
       options:
         - { text: "WHMCS als Storefront oder Cozystack Dashboard als Storefront mit WHMCS als Billing-Backend", correct: true }
@@ -106,7 +106,7 @@ Das letzte Stück sind Sperrung und Suspendierung von Tenants. Überfällige Kon
 
 Der Betrieb verändert sich stärker, als die meisten Anbieter erwarten. Ein VPS-Team patcht Hypervisoren und beantwortet Tickets. Ein Plattformteam betreibt eine einzige, per GitOps verwaltete Plattformversion, probt Upgrades auf Staging, bevor sie in Produktion gehen, und beobachtet Metriken und Logs pro Tenant statt einzelner Hosts. Audit-Logs haben eine konfigurierbare Aufbewahrungsdauer und lassen sich in den eigenen unveränderlichen Speicher des Kunden ausleiten, wenn ein regulierter Tenant das verlangt.
 
-Der [Hosting-Anbieter-Rechner](/de/hosting-anbieter-rechner/) modelliert den Plattformbetrieb in Engineer-Tagen pro Node. Sein Standardmodell kommt auf etwa 1,3 Vollzeit-Engineers bei 10 Nodes und etwa 2,6 bei 40. Eine Rufbereitschaft rund um die Uhr braucht mehr Personal, als diese Rechnung ergibt — oder die 24×7-Abdeckung der Supportstufe Plus. Der Kundensupport für Cloud-Kunden ist eigenes Personal und wächst mit der Zahl der Kunden, nicht mit der Zahl der Nodes.
+Ænix modelliert den Plattformbetrieb in Engineer-Tagen pro Node. Das Standardmodell kommt auf etwa 1,3 Vollzeit-Engineers bei 10 Nodes und etwa 2,6 bei 40. Eine Rufbereitschaft rund um die Uhr braucht mehr Personal, als diese Rechnung ergibt — oder die 24×7-Abdeckung der Supportstufe Plus. Der Kundensupport für Cloud-Kunden ist eigenes Personal und wächst mit der Zahl der Kunden, nicht mit der Zahl der Nodes.
 
 Die ausführlich beschriebene [Fallstudie zur souveränen Public Cloud](/de/case-studies/sovereign-public-cloud/) zeigt, wie diese Reife in der Praxis aussieht: Ein Anbieter betreibt eine kommerzielle Public Cloud über drei Rechenzentren und hat seinen Prozess darauf aufgebaut, Kunden vor Änderungen zu informieren, Upgrades auf Staging zu proben und fertige Runbooks für die Storage-Wiederherstellung und Plattform-Upgrades bereitzuhalten.
 
@@ -132,6 +132,6 @@ Wenn der VPS-Wiederverkauf Ihr gesamtes Geschäft ist und Sie mit seiner Marge z
 
 ## Wie es weitergeht
 
-Beginnen Sie mit der Seite für [Hosting-Anbieter](/de/branchen/hosting-anbieter/) und der [Live-Demo](/demo/), die das Kundenportal und das Back-Office des Betreibers mit Demodaten zeigt. Rechnen Sie Ihre Zahlen im [Hosting-Anbieter-Rechner](/de/hosting-anbieter-rechner/) durch, prüfen Sie die Subskriptionsstufen unter [Preise](/de/preise/), und wenn Sie Unterstützung beim Aufbau selbst wünschen, sehen Sie sich den Service [Public Cloud Builder](/de/dienstleistungen/public-cloud-builder/) an.
+Beginnen Sie mit der Seite für [Hosting-Anbieter](/de/branchen/hosting-anbieter/) und der [Live-Demo](/demo/), die das Kundenportal und das Back-Office des Betreibers mit Demodaten zeigt. Prüfen Sie die Subskriptionsstufen unter [Preise](/de/preise/), und wenn Sie Unterstützung beim Aufbau selbst wünschen, sehen Sie sich den Service [Public Cloud Builder](/de/dienstleistungen/public-cloud-builder/) an.
 
 *Ænix hat Cozystack geschaffen (ein CNCF-Sandbox-Projekt; der Antrag auf Incubation befindet sich in der Due Diligence) und betreut es gemeinsam mit Maintainern anderer Unternehmen.*

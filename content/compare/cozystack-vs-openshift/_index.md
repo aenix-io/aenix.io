@@ -45,6 +45,8 @@ faq:
   - q: "When should we choose OpenShift Virtualization over Cozystack?"
     a: "If you already run Red Hat OpenShift and value the existing Red Hat support relationship and broad platform footprint, OpenShift Virtualization fits naturally. Cozystack is the stronger fit when you want open-source licensing, a focused operational footprint, or a service-provider model."
 hreflang_de: /de/vergleichen/cozystack-vs-openshift/
+# Former calculator URLs (calculators removed in the 2026 redesign) redirect here.
+aliases: ["/tco-calculator/vs-openshift/"]
 ---
 
 **Both KubeVirt-based. Different commercial models, different operational footprints.**

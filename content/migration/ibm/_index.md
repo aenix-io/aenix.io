@@ -160,7 +160,7 @@ The model below is an illustrative list-price scenario for a mid-size bank (~500
 
 {{< factoid number="~40%" label="illustrative three-year TCO reduction — driven by commodity x86 over POWER, zero platform licensing, and shrinking the Oracle-on-Power footprint" source="Ænix TCO model, mid-size-bank scenario, list-price order-of-magnitude" >}}
 
-The support line uses the published Plus tier as an illustration; an Ænix Private Cloud Platform programme for a bank is quoted per RFP, and migration services are quoted separately after the assessment. Model your own numbers with the **[TCO calculator](/tco-calculator/)** or on a **[discovery call](/contact/)**.
+The support line uses the published Plus tier as an illustration; an Ænix Private Cloud Platform programme for a bank is quoted per RFP, and migration services are quoted separately after the assessment. Model your own numbers on a **[discovery call](/contact/)**.
 
 <!-- /BLOCK 4 -->
 

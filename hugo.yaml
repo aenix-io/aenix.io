@@ -41,10 +41,6 @@ cascade:
     page_type: blog-article
   - _target: { path: '/{,ru/}workshops/**' }
     page_type: event-landing
-  # TCO calculator pages are synced from aenix-org/calculators and embed their
-  # own BreadcrumbList JSON-LD; without this they ship two conflicting trails.
-  - _target: { path: '/tco-calculator{,/**}' }
-    skip_breadcrumb_jsonld: true
   # /styleguide/ is a developer page with sample data (placeholder badges and a
   # sample testimonial). It renders under `hugo server` (development) only and
   # is not built at all in production.
@@ -410,15 +406,6 @@ menus:
       url: /oss-contribution/
       parent: resources
       weight: 4
-    - name: VMware Cost Calculator
-      url: /resources/vmware-cost-calculator/
-      parent: resources
-      weight: 5
-
-    - name: ROI & TCO Calculators
-      url: /roi-calculator/
-      parent: resources
-      weight: 6
 
     - name: Compliance evidence
       url: /compliance/
@@ -793,10 +780,6 @@ menus:
       url: /de/kubernetes-deep-dive/
       parent: resources-de
       weight: 3
-    - name: VMware-Kostenrechner
-      url: /de/ressourcen/vmware-kostenrechner/
-      parent: resources-de
-      weight: 4
     - name: Compliance-Nachweise
       url: /de/compliance/
       parent: resources-de

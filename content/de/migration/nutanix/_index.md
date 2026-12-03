@@ -14,11 +14,9 @@ hreflang_de: "/de/migration/nutanix/"
 hreflang_en: "/migration/nutanix/"
 related_pages:
   - /de/alternativen/nutanix-alternative/
-  - /tco-calculator/vs-nutanix/
   - /de/migration/vmware/
   - /de/produkte/
   - /de/dienstleistungen/platform-readiness-assessment/
-  - /de/roi-rechner/
 service:
   type: "Nutanix Migration"
   areaServed: ["EU", "DACH"]
@@ -40,7 +38,7 @@ quick_facts:
     value: "Dieser Hub beschreibt, wie der Umzug abläuft; die Seite Nutanix-Alternative, warum und wohin."
   - label: "Projektdauer"
     value: "Assessment in 14 oder 28 Tagen; Migration des gesamten Bestands typischerweise 9–18 Monate je nach Umfang."
-quick_facts_source: "[Cozystack-Dokumentation](https://cozystack.io), [Vergleich Nutanix-Alternative](/de/alternativen/nutanix-alternative/), [ROI- und TCO-Rechner](/de/roi-rechner/)"
+quick_facts_source: "[Cozystack-Dokumentation](https://cozystack.io), [Vergleich Nutanix-Alternative](/de/alternativen/nutanix-alternative/)"
 faq:
   - q: "Warum verlassen Organisationen Nutanix?"
     a: "Typische Auslöser sind Druck bei Verlängerung und Lizenzen nach Änderungen an Portfolio und Preisen, der hyperkonvergente Lock-in, der Storage und Compute an den Stack eines einzigen Herstellers bindet, und der strategische Wunsch, VMs und Container auf einer einzigen, eigenen Plattform zu betreiben. Treffen zwei oder mehr dieser Punkte zu, rechnet sich eine strukturierte Migration meist; sind die Verlängerungskonditionen tragbar und drängt sonst nichts, kann Bleiben die ehrliche Antwort sein."
@@ -53,12 +51,12 @@ faq:
   - q: "Wie lange dauert eine Nutanix-Migration?"
     a: "Am Anfang steht ein Platform Readiness Assessment von 14 oder 28 Tagen, das einen schriftlichen Plan und eine Zielarchitektur liefert. Die Umsetzung läuft dann Kohorte für Kohorte, abgestimmt auf Ihre Nutanix-Verlängerungstermine — typischerweise 9–18 Monate für den gesamten Bestand, je nach Zahl der VMs, Komplexität der Anwendungen und dem Anteil an Workloads, die Sie dabei gleich auf Container umstellen."
   - q: "Können wir die Kosten vor der Entscheidung modellieren?"
-    a: "Ja. Mit dem ROI- und TCO-Rechner modellieren Sie die Differenz zwischen dem bisherigen Nutanix-Verlängerungspfad und einer eigenen Cozystack-Plattform — einschließlich Hardware, Kapazität des Plattform-Teams und Lernkurve im Betrieb —, bevor Sie sich auf Hardware oder einen Migrationszeitplan festlegen."
+    a: "Ja. Modellieren Sie die Differenz zwischen dem bisherigen Nutanix-Verlängerungspfad und einer eigenen Cozystack-Plattform — einschließlich Hardware, Kapazität des Plattform-Teams und Lernkurve im Betrieb —, bevor Sie sich auf Hardware oder einen Migrationszeitplan festlegen."
 ---
 
 **Der Abschied von Nutanix ist ein geplantes Projekt, kein Notfall — und gut umgesetzt steht am Ende eine Virtualisierungsplattform, die Ihnen gehört, statt einer, die Sie zu immer weiter steigenden Verlängerungskonditionen mieten. Ænix migriert Nutanix-AOS/AHV-Bestände auf eine Kubernetes-native Plattform, auf der VMs und Container einen Cluster teilen, Storage mit LINSTOR repliziert wird und keine Hypervisor-Lizenz pro Node anfällt. Das Ziel ist [Cozystack](/de/produkte/cozystack/), entwickelt und mitgepflegt von den Engineers, die Ihre Migration durchführen.**
 
-> **Passt zu:** der Ænix-Plattform, die zu Ihrem Bestand passt — **[Private Cloud Platform](/de/produkte/private-cloud-platform/)** für regulierte Organisationen, die Cloud für sich selbst betreiben, **[Public Cloud Platform](/de/produkte/public-cloud-platform/)**, wenn Sie Cloud an Kunden verkaufen. Legen Sie das Ziel anhand des Vergleichs **[Nutanix-Alternative](/de/alternativen/nutanix-alternative/)** fest und modellieren Sie dann die Zahlen mit dem **[ROI- und TCO-Rechner](/de/roi-rechner/)**.
+> **Passt zu:** der Ænix-Plattform, die zu Ihrem Bestand passt — **[Private Cloud Platform](/de/produkte/private-cloud-platform/)** für regulierte Organisationen, die Cloud für sich selbst betreiben, **[Public Cloud Platform](/de/produkte/public-cloud-platform/)**, wenn Sie Cloud an Kunden verkaufen. Legen Sie das Ziel anhand des Vergleichs **[Nutanix-Alternative](/de/alternativen/nutanix-alternative/)** fest.
 
 <div class="cta-row">
   <a class="cta-primary" href="/de/kontakt/">Gespräch vereinbaren</a>
@@ -138,7 +136,7 @@ Das Assessment benennt jeden dieser Punkte ausdrücklich für Ihren Bestand, dam
 
 ## Kosten modellieren, bevor Sie sich festlegen
 
-Die Wirtschaftlichkeit einer Migration sieht in der Theorie attraktiv aus und entscheidet sich in der Praxis an Details: Hardware-Erneuerung, Kapazität des Plattform-Teams und die Lernkurve im Betrieb gehören ins Modell. Bevor Sie sich auf Hardware oder einen Zeitplan festlegen, rechnen Sie Ihre Bestandsgröße und Ihre aktuelle Nutanix-Verlängerung mit dem **[TCO-Rechner Nutanix vs. Cozystack](/tco-calculator/vs-nutanix/)** (Englisch) oder den **[ROI- und TCO-Rechnern](/de/roi-rechner/)** durch — so sehen Sie die jährliche Differenz, das Mehrjahresergebnis nach der Migration und die Amortisationszeit. Eine ehrliche TCO-Rechnung vorab unterscheidet eine Migration, die sich rechnet, von einer, die ins Stocken gerät.
+Die Wirtschaftlichkeit einer Migration sieht in der Theorie attraktiv aus und entscheidet sich in der Praxis an Details: Hardware-Erneuerung, Kapazität des Plattform-Teams und die Lernkurve im Betrieb gehören ins Modell. Eine ehrliche TCO-Rechnung vorab unterscheidet eine Migration, die sich rechnet, von einer, die ins Stocken gerät.
 
 ---
 

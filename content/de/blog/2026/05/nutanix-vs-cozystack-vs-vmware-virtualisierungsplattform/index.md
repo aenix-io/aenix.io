@@ -134,7 +134,7 @@ Ein Wechsel zwischen diesen Plattformen ist ein Projekt, keine Wochenendaktion. 
 
 **Von VMware zu Cozystack** dauert es typischerweise rund 8–12 Monate für einen Bestand von etwa 100 VMs und 18–24 Monate für etwa 1.000 VMs, einschließlich Planung und Migrationswellen. Die Kohorten werden an den Ablaufdaten der VCF-Subscriptions ausgerichtet, damit Sie nicht doppelt für bereits umgezogene Kapazität zahlen. In den von uns modellierten Projekten ist die kumulierte Bilanz typischerweise bis Ende des zweiten Jahres positiv; entscheidend sind Ihr Verlängerungsangebot, das Alter der Hardware und die Personalausstattung, weshalb die Zahl für Ihren Bestand berechnet und nicht hier behauptet wird. Den Plan finden Sie im **[VMware-Migrations-Hub](/de/migration/vmware/)**.
 
-**Von Nutanix zu Cozystack** dauert ein vollständiger Bestand je nach Umfang typischerweise 9–18 Monate. KubeVirt nutzt dieselbe KVM-Technologie wie AHV, Gastbetriebssysteme und Disks lassen sich also übernehmen; neu entworfen werden Storage, Netzwerk und Mandantenmodell. Details stehen im **[Nutanix-Migrations-Hub](/de/migration/nutanix/)**, die Kosten können Sie mit dem **[TCO-Rechner Nutanix vs Cozystack](/tco-calculator/vs-nutanix/)** modellieren.
+**Von Nutanix zu Cozystack** dauert ein vollständiger Bestand je nach Umfang typischerweise 9–18 Monate. KubeVirt nutzt dieselbe KVM-Technologie wie AHV, Gastbetriebssysteme und Disks lassen sich also übernehmen; neu entworfen werden Storage, Netzwerk und Mandantenmodell. Details stehen im **[Nutanix-Migrations-Hub](/de/migration/nutanix/)**.
 
 **Von VMware zu Nutanix** ist ein vielfach beschrittener Weg mit Nutanix' eigenem Migrationswerkzeug Nutanix Move. Er liegt außerhalb dieses Artikels, und wir nennen dafür keine Dauer.
 

@@ -112,7 +112,7 @@ Ja — registrierte Opportunities sind für den Partner reserviert; kein Kanalko
 Nein — genau dafür gibt es das gemeinsame Umsetzungsmodell; Ænix baut die Plattform und befähigt Ihr Team.
 
 **Wie liefern wir Kunden einen Business Case für den VMware-Ausstieg?**
-Nutzen Sie im Gespräch den [VMware-Kostenrechner](/de/ressourcen/vmware-kostenrechner/); wir helfen Ihnen, die TCO-Rechnung für den Kunden aufzubauen.
+Wir helfen Ihnen, die TCO-Rechnung für den Kunden aufzubauen.
 
 ---
 
@@ -131,6 +131,6 @@ Kostenlos, ohne Vorbereitung. Wir ordnen Ihren Kundenstamm den Plattformen zu, g
 
 <!--
 SEO/GEO: canonical https://aenix.io/de/partner/vmware-exit/ ; hreflang en → /partners/vmware-exit/, x-default EN.
-primary "vmware ausstieg integratoren msp"; routes to /de/partner/, /de/alternativen/vmware-alternative/, /de/dienstleistungen/white-label-cloud/, role pages, VMware cost calculator.
+primary "vmware ausstieg integratoren msp"; routes to /de/partner/, /de/alternativen/vmware-alternative/, /de/dienstleistungen/white-label-cloud/, role pages.
 JSON-LD: BreadcrumbList (Home → Partner → VMware exit); Service (Partner Program / VMware exit); FAQPage.
 -->

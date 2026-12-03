@@ -39,6 +39,8 @@ faq:
   - q: "What does Ænix offer on top of Cozystack?"
     a: "Ænix created Cozystack and sells support and services on top of it. Ænix Public Cloud Platform is a complete public-cloud product for hosting providers and regional clouds outgrowing Proxmox, with customer portal, billing and service catalog; support tiers start at $1,250 per 10 nodes per month (Basic, billed annually)."
 hreflang_de: /de/vergleichen/cozystack-vs-proxmox/
+# Former calculator URLs (calculators removed in the 2026 redesign) redirect here.
+aliases: ["/tco-calculator/vs-proxmox/"]
 ---
 
 **Different scales. Different design centers. Both open source.**

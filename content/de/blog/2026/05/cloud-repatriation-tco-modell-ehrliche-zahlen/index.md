@@ -15,14 +15,12 @@ companion_landing: "/de/loesungen/cloud-repatriation/"
 faq:
   - q: "Warum ist der Vergleich der Cloud-Rechnung mit einem Hardware-Angebot keine gültige TCO?"
     a: "Weil beide Zahlen Unterschiedliches abdecken. Die Cloud-Rechnung bündelt Hardware, Rechenzentrum, Managed Services und einen Teil der Betriebsarbeit, ein Hardware-Angebot deckt nur die Server ab. Ein ehrliches Modell bepreist denselben Workload zweimal und führt auf beiden Seiten jeden Kostenposten: Egress, Commitments, ungenutzte Kapazität und Managed-Service-Aufschläge auf der Cloud-Seite; Hardware-Erneuerung, Rechenzentrum, Netzwerk, Storage-Replikation, Backup und DR, Personal, Plattform-Subscription und Migration auf der Zielseite."
-  - q: "Kann ich den TCO-Rechner von Ænix für einen Ausstieg aus der Public Cloud verwenden?"
-    a: "Nein. Der TCO-Rechner vergleicht On-Prem-Plattformen und behandelt Hardware und Rechenzentrum auf beiden Seiten als identisch, deshalb lässt er sie weg; die Public Cloud liegt außerhalb seines Umfangs. Für einen Cloud-Ausstieg bepreist der Cloud-Repatriation-Rechner einen Workload zweimal — Hyperscaler-Preise mit Ihren Rabatten gegenüber Cozystack auf eigener oder gemieteter Hardware, inklusive Strom, Colocation, Netzwerk und Betriebspersonal."
   - q: "Welche Annahmen sollte ein TCO-Modell zur Repatriierung einem Stresstest unterziehen?"
     a: "Die Dauerauslastung der Ziel-Hardware, das Wachstum der Workloads (es bestimmt, wann Sie Hardware kaufen und erneuern), das Egress-Volumen, den Rabatt, den Sie beim Hyperscaler tatsächlich erhalten, und den Betriebsaufwand für die neue Plattform. Weisen Sie für jedes Szenario den Break-even-Punkt und die Amortisation aus statt einer einzigen Prozentzahl."
   - q: "Sollte die Entscheidung für den gesamten Bestand auf einmal fallen?"
     a: "Nein. Eine TCO auf Portfolio-Ebene fällt oft nahezu neutral aus, während sich einzelne Workloads stark unterscheiden. Die größten Workloads mit konstanter Last tragen meist den Großteil der Kostenbilanz; elastische, kleine oder Hyperscaler-spezifische Workloads gehören oft in die Cloud. Ordnen Sie jeden Workload ein: jetzt zurückholen, später zurückholen oder bleiben lassen."
   - q: "Was kostet die Zielplattform mit Ænix?"
-    a: "Cozystack ist Open Source unter Apache 2.0. Die Subscription für die Ænix Public Cloud Platform, die auch den Support für selbst betriebenes Cozystack abdeckt, beginnt bei 1.250 US-Dollar pro 10 Nodes und Monat bei jährlicher Abrechnung (Basic). Ænix Private Cloud Platform und Ænix AI Platform werden per RFP angeboten. Die Migration ist in den Rechnern mit indikativen 8.000 US-Dollar plus 140 US-Dollar pro VM angesetzt; das endgültige Angebot folgt nach dem Scoping."
+    a: "Cozystack ist Open Source unter Apache 2.0. Die Subscription für die Ænix Public Cloud Platform, die auch den Support für selbst betriebenes Cozystack abdeckt, beginnt bei 1.250 US-Dollar pro 10 Nodes und Monat bei jährlicher Abrechnung (Basic). Ænix Private Cloud Platform und Ænix AI Platform werden per RFP angeboten. Für die Migration setzt Ænix indikativ 8.000 US-Dollar plus 140 US-Dollar pro VM an; das endgültige Angebot folgt nach dem Scoping."
 quiz:
   title: "Wissens-Check: ehrliche TCO für Cloud Repatriation"
   questions:
@@ -33,19 +31,12 @@ quiz:
         - { text: "Der Listenpreis pro vCPU-Stunde gegenüber dem Preis pro physischem Core", correct: false }
         - { text: "Die Cloud-Ausgaben des Vorjahres gegenüber dem Hardware-Budget des nächsten Jahres", correct: false }
       explanation: "Der Artikel zeigt, dass Rechnung und Hardware-Angebot Unterschiedliches abdecken. Ein ehrliches Modell bepreist denselben Workload zweimal — als Hyperscaler-Workload zu Ihren tatsächlichen Konditionen und als Workload auf Hardware unter Ihrer Kontrolle — mit denselben Kostenposten auf beiden Seiten."
-    - q: "Warum ist der TCO-Rechner von Ænix das falsche Werkzeug für einen Ausstieg aus der Public Cloud?"
-      options:
-        - { text: "Er deckt nur VMware-Umgebungen ab", correct: false }
-        - { text: "Er ignoriert die Personalkosten", correct: false }
-        - { text: "Er behandelt Hardware und Rechenzentrum auf beiden Seiten als identisch und klammert die Public Cloud aus", correct: true }
-        - { text: "Er setzt die Migration mit null an", correct: false }
-      explanation: "Der TCO-Rechner vergleicht On-Prem-Plattformen. Seine Methodik lässt Hardware und Rechenzentrum weg, weil sie auf beiden Seiten gleich sind, und führt die Public Cloud ausdrücklich als außerhalb des Umfangs. Ein Cloud-Ausstieg verändert genau diese Posten — dafür gibt es den Cloud-Repatriation-Rechner."
-    - q: "Wie modelliert die Methodik des TCO-Rechners den Storage bei der Hardware-Dimensionierung?"
+    - q: "Wie setzt die im Artikel empfohlene Dimensionierungskette den Storage an?"
       options:
         - { text: "Brutto-Storage entspricht dem nutzbaren Storage", correct: false }
         - { text: "Brutto-Storage entspricht dem nutzbaren Storage mal Replikationsfaktor", correct: true }
         - { text: "Der Storage wird aus der Cloud-Rechnung abgeleitet", correct: false }
-      explanation: "Die Dimensionierungskette der Methodik setzt den Brutto-Storage als nutzbare Kapazität mal plattformspezifischem Replikationsfaktor an, neben einer CPU-Überbuchung von 3:1, einer RAM-Zielauslastung von 85 % und N+1-Reserve. Wer die Replikation weglässt, unterschätzt die Zielkosten besonders leicht."
+      explanation: "Die Dimensionierungskette setzt den Brutto-Storage als nutzbare Kapazität mal plattformspezifischem Replikationsfaktor an, neben einer CPU-Überbuchung von 3:1, einer RAM-Zielauslastung von 85 % und N+1-Reserve. Wer die Replikation weglässt, unterschätzt die Zielkosten besonders leicht."
     - q: "Was sagt der Artikel über ein TCO-Ergebnis auf Portfolio-Ebene?"
       options:
         - { text: "Es ist die einzige Zahl, die der Vorstand braucht", correct: false }
@@ -71,8 +62,6 @@ Dieser Artikel behandelt die Struktur eines ehrlichen Modells — welche Kostenp
 
 Die Vergleichseinheit ist der Workload, nicht der gesamte Bestand. Nehmen Sie einen Service — seine vCPU und seinen RAM, Block- und Object Storage, die Managed-Datenbanken und Kubernetes-Cluster, die er nutzt, seine GPUs, seinen Egress und den Traffic zwischen Zonen — und bepreisen Sie ihn zweimal: einmal so, wie er heute läuft, zu den Konditionen, die Sie tatsächlich zahlen, und einmal so, wie er auf Hardware unter Ihrer Kontrolle laufen würde.
 
-Genau so ist der [Cloud-Repatriation-Rechner](/de/cloud-rechner/) auf dieser Website aufgebaut. Er bepreist den Footprint zu Hyperscaler-Listenpreisen abzüglich Ihrer Commitment- und Enterprise-Rabatte und anschließend als Cozystack auf eigener oder gemieteter Hardware, inklusive Strom, PUE, Colocation, Netzwerk und des Betriebspersonals, das die Plattform braucht. Jeder Preis trägt Quelle und Datum, und das Ergebnis ist eine mehrjährige Einsparung mit dem Amortisationszeitpunkt der Migration statt einer Schlagzeilen-Prozentzahl. Sie können jeder Eingabe widersprechen — aber Sie sehen alle.
-
 Wer denselben Workload zweimal bepreist, muss auf beiden Seiten dieselben Kostenkategorien ansetzen. Die meisten schlechten Modelle scheitern daran, dass eine Seite vollständig ist und die andere nicht.
 
 ## Die Cloud-Seite: was die Rechnung verbirgt
@@ -91,25 +80,17 @@ Die Rechnung ist die Zahl, die am leichtesten zu beschaffen und am leichtesten f
 
 Eine Schätzung für die Zielseite, die zu gut aussieht, lässt meist einen dieser Posten aus.
 
-**Hardware und ihre Erneuerung.** Der Kaufpreis ist nur der Anfang. Bei einem Horizont von fünf Jahren sollten Sie prüfen, ob eine Erneuerung hineinfällt, und sie gegebenenfalls einpreisen. Dimensionieren Sie den Cluster sauber: Die [Methodik des TCO-Rechners](/tco-calculator/methodology/) zeigt eine Dimensionierungskette, die sich zu übernehmen lohnt — CPU-Überbuchung von 3:1, eine RAM-Zielauslastung von 85 %, Brutto-Storage gleich nutzbarer Kapazität mal Replikationsfaktor und N+1-Reserve für Hochverfügbarkeit von mindestens 15 %. Ohne Replikation oder Reserve fällt die Zahl der Nodes zu niedrig aus.
+**Hardware und ihre Erneuerung.** Der Kaufpreis ist nur der Anfang. Bei einem Horizont von fünf Jahren sollten Sie prüfen, ob eine Erneuerung hineinfällt, und sie gegebenenfalls einpreisen. Dimensionieren Sie den Cluster sauber. Eine Dimensionierungskette, die sich zu übernehmen lohnt: CPU-Überbuchung von 3:1, eine RAM-Zielauslastung von 85 %, Brutto-Storage gleich nutzbarer Kapazität mal Replikationsfaktor und N+1-Reserve für Hochverfügbarkeit von mindestens 15 %. Ohne Replikation oder Reserve fällt die Zahl der Nodes zu niedrig aus.
 
 **Rechenzentrum und Netzwerk.** Strom multipliziert mit dem PUE, Colocation oder eigene Rechenzentrumsfläche, Uplinks und Bandbreite sowie der Traffic zwischen Standorten, wenn Sie mehr als einen betreiben.
 
 **Backup und DR.** Eine zweite Kopie der Daten braucht irgendwo Kapazität, und ein zweiter Standort kostet ein zweites Rechenzentrum. Bepreisen Sie das Design, das Sie tatsächlich betreiben werden. Cozystack unterstützt gestreckte und standortübergreifende Layouts sowie Backup und Restore mit Runbooks; ein automatisches Failover zwischen Standorten bietet es nicht. Budgetieren Sie also den Betriebsablauf, nicht einen Knopf.
 
-**Personal.** Dieser Posten wird meist geschätzt. Die Methodik hinter dem TCO-Rechner modelliert ihn als Engineering-Tage pro Monat — eine Basis von 0,25 Tagen pro Node und Monat für den Node-Betrieb, skaliert mit einem Orchestrierungsfaktor, plus Tage für jeden Service, den das Team selbst betreibt, etwa 0,75 Tage pro selbst betriebenem Kubernetes-Cluster und 0,5 Tage pro selbst betriebener Produktionsdatenbank. Das sind anpassbare Feldschätzungen von Ænix, aber entscheidend ist die Form: Der Betriebsaufwand skaliert mit den Nodes und mit dem, was Sie von Hand betreiben, nicht mit der Zahl der VMs. Ein Katalog von Managed Services verlagert Arbeit von Ihrem Team auf die Plattform.
+**Personal.** Dieser Posten wird meist geschätzt. Das Ænix-Modell setzt ihn als Engineering-Tage pro Monat an — eine Basis von 0,25 Tagen pro Node und Monat für den Node-Betrieb, skaliert mit einem Orchestrierungsfaktor, plus Tage für jeden Service, den das Team selbst betreibt, etwa 0,75 Tage pro selbst betriebenem Kubernetes-Cluster und 0,5 Tage pro selbst betriebener Produktionsdatenbank. Das sind Feldschätzungen, aber entscheidend ist die Form: Der Betriebsaufwand skaliert mit den Nodes und mit dem, was Sie von Hand betreiben, nicht mit der Zahl der VMs. Ein Katalog von Managed Services verlagert Arbeit von Ihrem Team auf die Plattform.
 
 **Plattform-Subscription.** Cozystack ist Open Source unter Apache 2.0, es gibt also keine Lizenz pro Core oder pro VM. Bezahlt werden Support und kommerzielle Module. Die Subscription für die Ænix Public Cloud Platform — dieselben Stufen decken den Support für selbst betriebenes Cozystack ab — beginnt bei 1.250 US-Dollar pro 10 Nodes und Monat bei jährlicher Abrechnung (Basic); die vollständige Übersicht finden Sie auf der [Preisseite](/de/preise/). [Ænix Private Cloud Platform](/de/produkte/private-cloud-platform/) und [Ænix AI Platform](/de/produkte/ai-platform/) werden per RFP angeboten.
 
-**Migration und Parallelbetrieb.** Die Rechner setzen für die Migration indikativ einmalig 8.000 US-Dollar plus 140 US-Dollar pro VM an; das endgültige Angebot folgt nach dem Scoping. Während des Umzugs bezahlen Sie beide Umgebungen. Der TCO-Rechner bepreist diesen Parallelbetrieb standardmäßig nicht, Sie müssen ihn also selbst ergänzen.
-
-## Den richtigen Rechner für die Frage wählen
-
-Zwei Rechner auf dieser Website wirken passend, beantworten aber unterschiedliche Fragen. Der [TCO-Rechner](/tco-calculator/) vergleicht On-Prem-Plattformen — VMware, Nutanix, OpenShift, Proxmox, OpenStack und weitere gegenüber Cozystack — und lässt Hardware und Rechenzentrum weg, weil sie auf beiden Seiten identisch sind. Seine eigene Methodik führt die Public Cloud als außerhalb des Umfangs. Wer damit einen Cloud-Ausstieg begründet, lässt genau die Posten weg, die sich ändern.
-
-Für einen Cloud-Ausstieg nutzen Sie den [Cloud-Repatriation-Rechner](/de/cloud-rechner/) für einzelne Workloads und das [Cloud-Repatriation-TCO-Worksheet](/de/ressourcen/cloud-repatriation-tco-worksheet/) für den gesamten Bestand. Das Worksheet führt durch den aktuellen Cloud-Zustand, die Zielarchitektur, die Einordnung pro Workload, einen Fünfjahresverlauf mit Break-even-Punkt und eine Entscheidung zwischen Bleiben, teilweiser und vollständiger Repatriierung.
-
-Eine Gewohnheit des TCO-Rechners lohnt sich unabhängig vom Werkzeug: Seine Methodik veröffentlicht eine Plausibilitätstabelle, die auch die Szenarien enthält, in denen Cozystack verliert. Ein Modell, das Ihnen keinen verlorenen Fall zeigen kann, wurde nicht getestet.
+**Migration und Parallelbetrieb.** Ænix setzt für die Migration indikativ einmalig 8.000 US-Dollar plus 140 US-Dollar pro VM an; das endgültige Angebot folgt nach dem Scoping. Während des Umzugs bezahlen Sie beide Umgebungen; nehmen Sie diesen Parallelbetrieb ausdrücklich ins Modell auf.
 
 ## Die Annahmen prüfen, die das Ergebnis bewegen
 
@@ -141,4 +122,4 @@ Rechnen Sie damit, dass das Modell „bleiben“ sagt. Das ist die wahrscheinlic
 
 ## Das Modell durchrechnen
 
-Beginnen Sie mit dem [Worksheet](/de/ressourcen/cloud-repatriation-tco-worksheet/) und dem [Cloud-Repatriation-Rechner](/de/cloud-rechner/) und füllen Sie beide gemeinsam mit Finanzbereich und Platform Engineering aus — jede Seite erkennt die blinden Flecken der anderen. Wenn Sie eine zweite Meinung samt Zielarchitektur wünschen, bearbeitet das [Platform Readiness Assessment](/de/dienstleistungen/platform-readiness-assessment/) den Kosten-Workstream zum Festpreis in 14 oder 28 Tagen und endet mit einer Rangfolge pro Workload. Details zur Zusammenarbeit finden Sie auf der Seite [Cloud Repatriation](/de/loesungen/cloud-repatriation/); die Open-Source-Plattform selbst ist unter [cozystack.io](https://cozystack.io) dokumentiert — das CNCF-Sandbox-Projekt, das Ænix geschaffen hat und mitpflegt.
+Beginnen Sie mit dem [Cloud-Repatriation-TCO-Worksheet](/de/ressourcen/cloud-repatriation-tco-worksheet/) und füllen Sie es gemeinsam mit Finanzbereich und Platform Engineering aus — jede Seite erkennt die blinden Flecken der anderen. Das Worksheet führt durch den aktuellen Cloud-Zustand, die Zielarchitektur, die Einordnung pro Workload, einen Fünfjahresverlauf mit Break-even-Punkt und eine Entscheidung zwischen Bleiben, teilweiser und vollständiger Repatriierung. Wenn Sie eine zweite Meinung samt Zielarchitektur wünschen, bearbeitet das [Platform Readiness Assessment](/de/dienstleistungen/platform-readiness-assessment/) den Kosten-Workstream zum Festpreis in 14 oder 28 Tagen und endet mit einer Rangfolge pro Workload. Details zur Zusammenarbeit finden Sie auf der Seite [Cloud Repatriation](/de/loesungen/cloud-repatriation/); die Open-Source-Plattform selbst ist unter [cozystack.io](https://cozystack.io) dokumentiert — das CNCF-Sandbox-Projekt, das Ænix geschaffen hat und mitpflegt.

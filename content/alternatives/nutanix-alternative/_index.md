@@ -45,6 +45,8 @@ faq:
   - q: "What networking and storage does Cozystack use?"
     a: "Cozystack uses Cilium (eBPF) for networking and LINSTOR with DRBD for replicated block storage, both running on commodity hardware. This contrasts with Nutanix's integrated proprietary stack tied to its appliance model."
 hreflang_de: /de/alternativen/nutanix-alternative/
+# Former calculator URLs (calculators removed in the 2026 redesign) redirect here.
+aliases: ["/tco-calculator/vs-nutanix/"]
 ---
 
 **Nutanix HCI is operationally simple, mature, and integrated. The trade-offs: closed source, appliance-led lock-in, and a subscription model that follows similar pressure dynamics to VMware. For organizations seeking comparable VM-platform capabilities with open-source foundations and multi-tenant cloud-builder features — Cozystack is the realistic alternative.**

@@ -121,7 +121,7 @@ Write the split down in your own customer contracts. Your SLA to customers shoul
 
 Your costs are the subscription (published per 10 nodes per month), hardware or leased bare metal, colocation, bandwidth and the people who run the service and talk to customers. Your revenue is what you charge per service, and the margin lives in managed services rather than in raw vCPU, where you would be competing with hyperscaler list prices.
 
-Rather than quote a rule-of-thumb markup that would not fit your cost base, model it with your own numbers in the [hosting-provider unit economics calculator](/isp-calculator/). The [Public Cloud Platform economics article](/blog/2026/05/isp-edition-economics-hosting-providers/) works through per-tenant cost, break-even and the failure modes in detail.
+Rather than quote a rule-of-thumb markup that would not fit your cost base, model it with your own numbers. The [Public Cloud Platform economics article](/blog/2026/05/isp-edition-economics-hosting-providers/) works through per-tenant cost, break-even and the failure modes in detail.
 
 ## When this doesn't fit
 

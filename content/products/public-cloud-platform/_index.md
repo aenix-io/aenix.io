@@ -39,7 +39,7 @@ faq:
   - q: "Can it coexist with our existing VMware or OpenStack estate?"
     a: "Yes, and that is the normal path. The platform is multi-hypervisor: it orchestrates native KubeVirt VMs and runs alongside existing VMware, OpenStack, OpenNebula and OpenShift footprints during migration, so you consolidate one cohort at a time instead of running a big-bang migration. VMs move from VMware or OpenStack with built-in migration tooling, and Ænix has done cohort-based VMware exits in production."
   - q: "Do we need our own 24/7 operations team?"
-    a: "Not necessarily. Both customer-operated and Ænix-managed operating models are supported; in the hybrid one you own the data plane while Ænix operates the control plane under SLA. Our calculators model Cozystack operations in engineer-days per node: the hosting-provider calculator's default model comes to about 1.3 full-time engineers at 10 nodes and about 2.6 at 40 nodes, and the TCO model puts per-node operations effort for a self-managed OpenStack at about twice that of Cozystack. Round-the-clock on-call needs more people than that arithmetic, or the 24×7 coverage of the Plus tier."
+    a: "Not necessarily. Both customer-operated and Ænix-managed operating models are supported; in the hybrid one you own the data plane while Ænix operates the control plane under SLA. In our own modelling, Cozystack operations come to about 1.3 full-time engineers at 10 nodes and about 2.6 at 40 nodes, and per-node operations effort for a self-managed OpenStack is about twice that of Cozystack. Round-the-clock on-call needs more people than that arithmetic, or the 24×7 coverage of the Plus tier."
   - q: "What does the multi-region pattern look like?"
     a: "Two to N+1 regions with tenant-scoped policy enforcement, customer-selectable region placement, and identity, network and storage policy federated at the platform layer. A provider that grows into multi-region does not replatform — it switches multi-region on and keeps its portal, its billing and its tenants."
   - q: "Can we add GPU or developer self-service later?"
@@ -49,6 +49,7 @@ aliases:
   - /products/aenix-platform/isp-edition/
   - /products/aenix-platform/public-cloud-edition/
   - /managed-kubernetes/
+  - "/isp-calculator/"
 ---
 
 **A modern alternative to OpenStack for everyone who sells cloud — from a regional hoster with forty nodes to a national operator with several data centres. A complete public-cloud product for hosting providers: hosting panel, billing, customer portal, payments, support. Install, plug in users, start operating.**
@@ -123,7 +124,7 @@ A subscription is a support tier plus the proprietary Ænix commercial modules (
 | Dimension | OpenStack | Ænix Public Cloud Platform |
 |---|---|---|
 | Time to production | 6+ months typical | Weeks |
-| Per-node operations effort | About twice Cozystack's when self-managed ([TCO model](/tco-calculator/methodology/)) | The baseline in the same model |
+| Per-node operations effort | About twice Cozystack's when self-managed | The baseline |
 | Service catalogue | DIY beyond core compute / storage / network | Built-in: Kubernetes, databases, S3, GPU, cache, VPN |
 | Customer-facing portal | DIY | Cozystack Dashboard with your branding |
 | Billing | DIY integration | WHMCS-native, Stripe and regional providers |
@@ -187,7 +188,7 @@ Tell us your scale, your current stack and what you sell today — we reply by e
 
 {{< pipedrive-form type="demo" >}}
 
-Prefer to start with numbers? Model your margins in the [hosting-provider unit economics calculator](/isp-calculator/). The recorded webinar [Add Kubernetes, databases and GPU to your price list](/webinars/launch-public-cloud/) walks through the catalogue, billing and migration path.
+The recorded webinar [Add Kubernetes, databases and GPU to your price list](/webinars/launch-public-cloud/) walks through the catalogue, billing and migration path.
 
 <div class="cta-row">
   <a class="cta-primary" href="/contact/">Book a call</a>

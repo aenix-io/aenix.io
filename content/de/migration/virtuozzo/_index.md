@@ -11,7 +11,6 @@ faq_style: "rows"
 primary_keyword: "virtuozzo migration"
 secondary_keywords: ["jelastic migration", "virtuozzo application platform alternative", "virtuozzo hybrid server end of life", "openvz container migrieren", "ploop nach qcow2"]
 related_pages:
-  - /tco-calculator/vs-virtuozzo/
   - /de/produkte/public-cloud-platform/
   - /de/produkte/private-cloud-platform/
   - /de/produkte/cozystack/
@@ -34,7 +33,7 @@ quick_facts:
   - label: "Forklift-Abdeckung"
     value: "Es gibt keinen Virtuozzo-Quellprovider. Auf Virtuozzo Infrastructure ist der OpenStack-Provider der Kandidat und muss getestet werden; der garantierte Rückfallweg ist qcow2-Export nach KubeVirt CDI."
   - label: "Kostenreferenz"
-    value: "Virtuozzo-Infrastructure-Lizenzierung im Fünf-Jahres-TCO-Vergleich mit 100 USD pro Core und Jahr laut Liste und rund 75 USD als typischem Verhandlungsergebnis."
+    value: "Virtuozzo-Infrastructure-Lizenzierung modelliert mit 100 USD pro Core und Jahr laut Liste und rund 75 USD als typischem Verhandlungsergebnis."
 quick_facts_source: "[Virtuozzo Product Lifecycle Policy](https://www.virtuozzo.com/server-docs/product-lifecycle-policy/), [Virtuozzo Infrastructure Dokumentation](https://www.virtuozzo.com/infrastructure-docs/), [Virtuozzo Application Management Dokumentation](https://www.virtuozzo.com/application-management-docs/)"
 faq:
   - q: "Welches Virtuozzo-Produkt migrieren wir eigentlich?"
@@ -59,7 +58,7 @@ service:
 
 **„Weg von Virtuozzo“ sind drei verschiedene Projekte unter einem Namen. Klären Sie das Produkt, bevor irgendjemand schätzt — und beachten Sie, dass Virtuozzo 2026 alle drei umbenannt hat, Ihre eigene Dokumentation und jedes Suchergebnis also alte und neue Namen mischen.**
 
-> **Passt zu:** **[Ænix Public Cloud Platform](/de/produkte/public-cloud-platform/)**, wenn Sie Virtuozzo-Kapazität an Kunden weiterverkaufen — der Mehrheitsfall, denn das Produkt wird überwiegend über regionale Hosting-Anbieter vertrieben, die es unter eigener Marke anbieten; **[Ænix Private Cloud Platform](/de/produkte/private-cloud-platform/)**, wenn dort interne Workloads laufen. Rechnen Sie zuerst mit dem **[Fünf-Jahres-TCO-Vergleich Virtuozzo vs. Cozystack](/tco-calculator/vs-virtuozzo/)**.
+> **Passt zu:** **[Ænix Public Cloud Platform](/de/produkte/public-cloud-platform/)**, wenn Sie Virtuozzo-Kapazität an Kunden weiterverkaufen — der Mehrheitsfall, denn das Produkt wird überwiegend über regionale Hosting-Anbieter vertrieben, die es unter eigener Marke anbieten; **[Ænix Private Cloud Platform](/de/produkte/private-cloud-platform/)**, wenn dort interne Workloads laufen.
 
 <div class="cta-row">
   <a class="cta-primary" href="/de/kontakt/">Gespräch vereinbaren</a>
@@ -194,8 +193,6 @@ Die Zuordnung nach Kubernetes:
 2. **Pilot-Kohorte** — der einfachste echte Workload zuerst. Bei Application-Management-Beständen sind das die Docker- und Kubernetes-Umgebungen, wo bereits Images existieren.
 3. **Rollende Migration** — Kohorte für Kohorte mit Parallel-Run-Validierung, Virtuozzo-Hosts wandern in den Zielcluster, sobald sie frei werden.
 4. **Betrieb** — Ihr Team mit **[Cozystack Enterprise Support](/de/produkte/cozystack-enterprise-support/)** im Rücken, oder Betrieb durch Ænix.
-
-Rechnen Sie die Kostenseite vorher durch: Der **[Fünf-Jahres-TCO-Vergleich Virtuozzo vs. Cozystack](/tco-calculator/vs-virtuozzo/)** vergleicht bei 50, 200 und 1.000 VMs, mit Virtuozzo-Lizenzierung zu 100 USD pro Core und Jahr laut Liste und rund 75 USD als typischem Verhandlungsergebnis.
 
 <div class="cta-row">
   <a class="cta-primary" href="/de/kontakt/">Gespräch vereinbaren</a>

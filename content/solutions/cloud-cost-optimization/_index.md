@@ -26,7 +26,7 @@ quick_facts:
   - label: "Vendor neutrality"
     value: "Ænix holds no hyperscaler partnership; recommendations are not shaped by partnership economics"
   - label: "Typical savings range"
-    value: "15-25% addressable from cost leaks before any architectural change; materially better unit economics when sustained workloads move to customer-controlled hardware — model your own numbers in the TCO calculator"
+    value: "15-25% addressable from cost leaks before any architectural change; materially better unit economics when sustained workloads move to customer-controlled hardware"
   - label: "Licence"
     value: "Apache 2.0 (no per-CPU / per-core licensing)"
   - label: "Status"

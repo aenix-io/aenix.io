@@ -9,7 +9,6 @@ secondary_keywords:
   - "opennebula vs cozystack"
 description: "Cozystack vs OpenNebula: both Apache 2.0 cloud platforms. Compare architecture, multi-tenancy, managed services, GPU, subscriptions and where OpenNebula wins."
 related_pages:
-  - /tco-calculator/vs-opennebula/
   - /products/public-cloud-platform/
   - /products/cozystack/
   - /migration/
@@ -49,6 +48,8 @@ faq:
   - q: "What does Ænix offer on top of Cozystack?"
     a: "Ænix created Cozystack and co-maintains it with maintainers from other companies. It sells subscriptions — support plus the proprietary Ænix commercial modules (billing system and WHMCS integration) — for Ænix Public Cloud Platform, from $1,250 per 10 nodes per month on the Basic tier billed annually. Private Cloud Platform and AI Platform are quoted per RFP."
 hreflang_de: /de/vergleichen/cozystack-vs-opennebula/
+# Former calculator URLs (calculators removed in the 2026 redesign) redirect here.
+aliases: ["/tco-calculator/vs-opennebula/"]
 ---
 
 **Same licence, different design centre. OpenNebula manages a VM cloud; Cozystack turns Kubernetes into one.**
@@ -108,8 +109,6 @@ Both projects are Apache 2.0. OpenNebula Systems distributes Enterprise Edition 
 
 Cozystack has one edition; nothing is held back for subscribers. Ænix sells a subscription — support plus the proprietary Ænix commercial modules (billing system and WHMCS integration) — priced per 10 physical nodes per month and published on the [pricing page](/pricing/): Basic $1,250, Standard $3,000, Plus $5,500 on annual billing, Enterprise custom. Private Cloud Platform and AI Platform are quoted per RFP. If the subscription ends, Cozystack keeps running on your hardware.
 
-For the five-year money question, the **[OpenNebula vs Cozystack TCO calculator](/tco-calculator/vs-opennebula/)** models both sides with sourced prices and states openly where OpenNebula comes out cheaper at default assumptions.
-
 ## Migration path
 
 OpenNebula VMs are KVM guests with qcow2 or raw disks, which is the format KubeVirt imports through its Containerized Data Importer, so moving a VM is a disk copy and a re-declaration rather than a conversion. The work sits in networking, templates and the services around the VMs. Nothing forces a big-bang move: Ænix Public Cloud Platform can run alongside OpenNebula while workloads move in waves, and one anonymised write-up shows a financial group that put [one self-service portal over OpenNebula, VMware and Kubernetes](/case-studies/unified-cloud-portal-financial-group/) and kept all three running. See the **[migration hubs](/migration/)** for runbooks from other platforms.
@@ -129,7 +128,6 @@ Cozystack pays off when the cloud you run is a catalogue rather than a VM pool: 
 
 <div class="cta-row">
   <a class="cta-primary" href="/contact/">Book a call</a>
-  <a class="cta-secondary" href="/tco-calculator/vs-opennebula/">Compare five-year cost →</a>
 </div>
 
 ---

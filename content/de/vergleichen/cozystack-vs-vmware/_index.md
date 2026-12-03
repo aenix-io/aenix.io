@@ -131,8 +131,6 @@ VCF-Preise werden individuell angeboten und nicht veröffentlicht; eine ehrliche
 - **Ab Jahr 2** — Hardware-Erneuerung und Abschreibung plus Ænix-Support, ohne Zähler pro CPU.
 - **Kumulierte Nettoposition** — in den von uns modellierten Projekten typischerweise bis Ende des zweiten Jahres positiv und bis zum dritten Jahr deutlich positiv. Ihr Verlängerungsangebot, das Alter Ihrer Hardware und Ihre Personalsituation entscheiden darüber; deshalb wird die Zahl im Assessment berechnet und nicht hier behauptet.
 
-Modellieren Sie Ihre eigenen Werte mit dem **[VMware-TCO-Vergleich](/tco-calculator/vs-vmware/)**, in dem jeder Preis Quelle und Datum trägt.
-
 ---
 
 <div class="cta-row">

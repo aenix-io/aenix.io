@@ -206,7 +206,6 @@ Oder schreiben Sie an [sales@aenix.io](mailto:sales@aenix.io).
 
 - **[VMware-Ausstieg für Integratoren und MSPs](/de/partner/vmware-exit/)** — das Angebot nach der Broadcom-Übernahme, das Sie weiterverkaufen oder gemeinsam umsetzen.
 - **[Für Leiter Allianzen](/de/fuer/leiter-allianzen/)** und **[Für Leiter Cloud](/de/fuer/leiter-cloud/)** — Rollenseiten für Ihre Fürsprecher.
-- **[VMware-Kostenrechner](/de/ressourcen/vmware-kostenrechner/)** — ein Einsparmodell für das Verlängerungsgespräch mit Ihren Kunden.
 
 ---
 

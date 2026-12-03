@@ -6,6 +6,8 @@ description: "Free Ænix resources — checklists, decision guides, TCO workshee
 hero_subtitle: "Free checklists, TCO worksheets, and decision guides to self-assess"
 language: "en"
 hreflang_de: /de/ressourcen/
+# Former calculator URLs (calculators removed in the 2026 redesign) redirect here.
+aliases: ["/roi-calculator/"]
 ---
 
 **Free downloadable assets — checklists, decision guides, TCO worksheets, maturity assessments. The same frameworks Ænix uses during paid engagements, available free for your team's self-assessment.**
@@ -38,7 +40,6 @@ hreflang_de: /de/ressourcen/
 
 - **[VMware Migration Assessment Checklist](/resources/vmware-migration-checklist/)** — 25-point PDF checklist for organizations evaluating VMware exit. Covers inventory, dependencies, network/storage redesign, multi-tenancy, AI/GPU, sovereignty, operational readiness, cost trajectory. Pairs with: [VMware migration hub](/migration/vmware/) / [VMware alternative](/alternatives/vmware-alternative/).
 - **[Cloud Repatriation TCO Worksheet](/resources/cloud-repatriation-tco-worksheet/)** — nine-page PDF worksheet plus an editable CSV that opens in Excel or Google Sheets. Models hidden costs (egress, RI underutilisation, observability vendor egress, hyperscaler-managed-service premium) plus realistic destination costs over a five-year horizon. Outputs a board-grade recommendation. Pairs with: [Cloud repatriation solution](/solutions/cloud-repatriation/) / [Cloud cost optimization solution](/solutions/cloud-cost-optimization/).
-- **[VMware cost calculator](/resources/vmware-cost-calculator/)** — interactive on-page calculator (no download, no email). Enter cores, cost per core and migration cost; get annual saving, three-year net and payback. For a five-year model see the [VMware vs Cozystack TCO calculator](/tco-calculator/vs-vmware/). Pairs with: [VMware alternative](/alternatives/vmware-alternative/) / [VMware migration hub](/migration/vmware/).
 
 ### Decision guides + maturity models
 

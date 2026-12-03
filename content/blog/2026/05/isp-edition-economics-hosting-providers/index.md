@@ -148,7 +148,7 @@ The fixed cost stack for a mid-size hosting provider on Public Cloud Platform:
 | Item | Monthly | Annual |
 |---|---|---|
 | Ænix support (Standard tier, 50 nodes = 5 × $3,000) | $15k | $180k |
-| Platform operations (ISP calculator default model: about 1.3 FTE at 10 nodes, about 2.6 at 40; more at 50 nodes and for 24×7 on-call) | €20-35k | €240-420k |
+| Platform operations (Ænix estimate: about 1.3 FTE at 10 nodes, about 2.6 at 40; more at 50 nodes and for 24×7 on-call) | €20-35k | €240-420k |
 | Hardware amortisation (50 nodes) | €5-8k | €60-100k |
 | Colocation / power / bandwidth | €4-7k | €50-85k |
 | Customer support team, separate from platform operations (2-4 FTE for cloud customers) | €10-20k | €120-240k |
@@ -160,8 +160,7 @@ With €25-50/month margin per tenant (€40-80 ARPU after €15-30 direct
 infrastructure cost), break-even sits at **roughly 1,200-4,000 paying tenants** depending on ARPU
 mix and where you are in the salary band. This is the full-programme
 case with a dedicated team; a 10-node start on the Basic tier with
-existing staff breaks even far earlier — model your own numbers in the
-[ISP calculator](/isp-calculator/).
+existing staff breaks even far earlier.
 
 For providers currently running ~500 customers on legacy infrastructure
 who are evaluating the move, this matters: you need a credible path to

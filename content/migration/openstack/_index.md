@@ -150,7 +150,7 @@ Two entries deserve emphasis because they are where migrations overrun.
 
 **May not move at all.** Ironic-managed bare metal. Windows guests need the same VirtIO driver handling as any other virtualisation migration. Appliances shipped as vendor VMs need their vendor's blessing on the new hypervisor before you plan around them.
 
-For the platform choice behind this, see **[OpenStack alternative](/alternatives/openstack-alternative/)** and **[Cozystack vs OpenStack](/compare/cozystack-vs-openstack/)**, or the long read **[OpenStack vs Cozystack modernization](/blog/2026/05/openstack-vs-cozystack-modernization/)**. To model the cost side, use the **[TCO calculator](/tco-calculator/)**.
+For the platform choice behind this, see **[OpenStack alternative](/alternatives/openstack-alternative/)** and **[Cozystack vs OpenStack](/compare/cozystack-vs-openstack/)**, or the long read **[OpenStack vs Cozystack modernization](/blog/2026/05/openstack-vs-cozystack-modernization/)**.
 
 ---
 

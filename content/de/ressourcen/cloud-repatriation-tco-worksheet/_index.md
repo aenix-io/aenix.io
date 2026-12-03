@@ -3,7 +3,7 @@ title: "Cloud-Repatriation-TCO-Worksheet — Ihren Ausstieg durchrechnen (kosten
 seo_title: "Cloud-Repatriation-TCO-Worksheet (kostenlos, PDF + CSV)"
 description: "Kostenloses Worksheet, das Ihre tatsächlichen Public-Cloud-Kosten in einen ehrlichen Fünf-Jahres-TCO-Vergleich mit Private Cloud überführt. PDF plus CSV."
 type: "page"
-related_pages: ["/de/loesungen/cloud-repatriation/", "/de/loesungen/cloud-kostenoptimierung/", "/de/cloud-rechner/", "/de/produkte/"]
+related_pages: ["/de/loesungen/cloud-repatriation/", "/de/loesungen/cloud-kostenoptimierung/", "/de/produkte/"]
 hreflang_en: /resources/cloud-repatriation-tco-worksheet/
 language: "de"
 quick_facts_style: "rows"
@@ -38,6 +38,8 @@ faq:
     a: "Eine Plattform auf Basis von Cozystack, einem CNCF-Sandbox-Projekt unter der Apache-2.0-Lizenz. Sie betreibt virtuelle Maschinen über KubeVirt und Container auf einer einzigen Kubernetes-API, mit Cilium-Networking (eBPF), LINSTOR/DRBD-Storage und Mandantenfähigkeit über die Tenant-CRD. Welche Plattform passt, hängt vom Käuferprofil ab: die Ænix Public Cloud Platform, wenn Sie Cloud an Kunden verkaufen, die Ænix Private Cloud Platform, wenn Sie sie für die eigene Organisation betreiben, und für GPU-lastige Umgebungen zusätzlich die Ænix AI Platform."
   - q: "Was passiert, nachdem ich das Worksheet heruntergeladen und ausgefüllt habe?"
     a: "Das Worksheet liefert die analytische Grundlage. Für vollständige TCO-Modellierung und Architekturdesign bietet Ænix Leistungen zur Cloud Repatriation und ein Platform Readiness Assessment an, in dessen Kosten-Arbeitspaket das Worksheet einfließt."
+# Former calculator URLs (calculators removed in the 2026 redesign) redirect here.
+aliases: ["/de/cloud-rechner/"]
 ---
 
 **Ein zehnseitiges Arbeitsblatt — PDF plus editierbare CSV für Excel oder Google Sheets —, das Ihre tatsächlichen Public-Cloud-Kosten in einen ehrlichen Fünf-Jahres-TCO-Vergleich mit einer Private Cloud überführt. Es modelliert versteckte Kosten (Egress, ungenutzte Ressourcen, nicht ausgelastete Commitments, Aufpreise für Managed Services der Hyperscaler) und realistische Kosten der Zielumgebung (Hardware, Rechenzentrum, Kapazität des Plattform-Teams, Betrieb). Ænix setzt es im Kosten-Arbeitspaket des Platform Readiness Assessment ein.**

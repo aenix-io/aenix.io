@@ -50,7 +50,7 @@ hreflang_de: /de/branchen/hosting-anbieter/
 
 **See the customer portal for yourself.** The live demo shows the Ænix Public Cloud Platform customer portal and operator back-office (switch to Admin to see clients, invoices and pricing), running entirely in your browser with demo data — no signup, no cluster, no setup.
 
-**Model the business first.** The [hosting-provider unit economics calculator](/isp-calculator/) estimates revenue and payback, and the [Launch your public cloud webinar](/webinars/launch-public-cloud/) walks through a provider launch. Cloud product leads can start with the [head of cloud guide](/for/head-of-cloud/).
+The [Launch your public cloud webinar](/webinars/launch-public-cloud/) walks through a provider launch. Cloud product leads can start with the [head of cloud guide](/for/head-of-cloud/).
 
 <div class="cta-row">
   <a class="cta-primary" href="/demo/" target="_blank" rel="noopener">Open the live demo →</a>
@@ -119,7 +119,6 @@ Production references: regional hosting providers running Ænix Public Cloud Pla
 - **[Hosting provider platform modernization article](/blog/2026/05/hosting-provider-platform-modernization/)**
 - **[Virtuozzo migration](/migration/virtuozzo/)** — moving a Virtuozzo estate
 - **[Selling and billing managed services](/solutions/managed-services-billing/)** — catalogue, Ænix Billing, WHMCS, tenant suspension; compare with [Virtuozzo](/compare/cozystack-vs-virtuozzo/), [OpenNebula](/compare/cozystack-vs-opennebula/), [Harvester](/compare/cozystack-vs-harvester/) and [Platform9](/compare/cozystack-vs-platform9/)
-- **[Hosting-provider calculator](/isp-calculator/)** — unit economics
 - **[Launch your public cloud webinar](/webinars/launch-public-cloud/)**
 
 ---

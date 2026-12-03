@@ -150,7 +150,7 @@ Zwei Zeilen verdienen Nachdruck, weil dort Migrationen aus dem Ruder laufen.
 
 **Zieht womöglich gar nicht um.** Ironic-verwaltetes Bare Metal. Windows-Gäste brauchen dieselbe VirtIO-Treiberbehandlung wie bei jeder Virtualisierungsmigration. Als Hersteller-VM ausgelieferte Appliances brauchen die Freigabe ihres Herstellers für den neuen Hypervisor, bevor Sie mit ihnen planen.
 
-Zur Plattformentscheidung dahinter siehe **[OpenStack-Alternative](/de/alternativen/openstack-alternative/)** und **[Cozystack vs. OpenStack](/de/vergleichen/cozystack-vs-openstack/)** oder den ausführlichen Beitrag **[OpenStack vs. Cozystack: Modernisierungswege](/de/blog/2026/05/openstack-vs-cozystack-modernisierung/)**. Die Kostenseite modellieren Sie mit dem **[TCO-Rechner](/tco-calculator/)** (englisch).
+Zur Plattformentscheidung dahinter siehe **[OpenStack-Alternative](/de/alternativen/openstack-alternative/)** und **[Cozystack vs. OpenStack](/de/vergleichen/cozystack-vs-openstack/)** oder den ausführlichen Beitrag **[OpenStack vs. Cozystack: Modernisierungswege](/de/blog/2026/05/openstack-vs-cozystack-modernisierung/)**.
 
 ---
 

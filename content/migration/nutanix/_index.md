@@ -13,11 +13,9 @@ hreflang_de: "/de/migration/nutanix/"
 hreflang_en: "/migration/nutanix/"
 related_pages:
   - /alternatives/nutanix-alternative/
-  - /tco-calculator/vs-nutanix/
   - /migration/vmware/
   - /products/
   - /services/platform-readiness-assessment/
-  - /roi-calculator/
 service:
   type: "Nutanix Migration"
   areaServed: ["EU", "DACH"]
@@ -39,7 +37,7 @@ quick_facts:
     value: "This hub is how to move; the Nutanix alternative page is why and what you move to."
   - label: "Engagement timeline"
     value: "Assessment in 14 or 28 days; full-estate migration typically 9-18 months, by scope."
-quick_facts_source: "[Cozystack docs](https://cozystack.io), [Nutanix alternative comparison](/alternatives/nutanix-alternative/), [ROI & TCO calculator](/roi-calculator/)"
+quick_facts_source: "[Cozystack docs](https://cozystack.io), [Nutanix alternative comparison](/alternatives/nutanix-alternative/)"
 faq:
   - q: "Why are organizations leaving Nutanix?"
     a: "The common triggers are renewal and licensing pressure after portfolio and pricing changes, hyperconverged lock-in that ties storage and compute to one vendor's stack, and a strategic wish to run VMs and containers on a single platform the organization owns. When two or more of these apply, a structured migration usually pays back; if a renewal is comfortable and nothing else pushes, staying can be the honest answer."
@@ -52,12 +50,12 @@ faq:
   - q: "How long does a Nutanix migration take?"
     a: "It starts with a Platform Readiness Assessment of 14 or 28 days that produces a written plan and a destination architecture. Execution then runs cohort by cohort, sequenced against your Nutanix renewal dates, typically 9-18 months for a full estate depending on VM count, application complexity, and how much re-platforming to containers you fold in."
   - q: "Can we model the cost before committing?"
-    a: "Yes. Use the ROI and TCO calculator to model the delta between the current Nutanix renewal path and an owned Cozystack platform, including hardware, platform-team capacity, and the operational learning curve, before you commit to hardware or a migration timeline."
+    a: "Yes. Model the delta between the current Nutanix renewal path and an owned Cozystack platform, including hardware, platform-team capacity, and the operational learning curve, before you commit to hardware or a migration timeline."
 ---
 
 **Leaving Nutanix is a planned project, not an emergency — and done well it produces a virtualization platform you own instead of one you rent under a renewal that keeps climbing. Ænix migrates Nutanix AOS/AHV estates to a Kubernetes-native platform where VMs and containers share one cluster, storage is replicated with LINSTOR, and there is no per-node hypervisor licence. The destination is [Cozystack](/products/cozystack/), created and co-maintained by the engineers who run your migration.**
 
-> **Pairs with:** the Ænix platform that matches your estate — **[Private Cloud Platform](/products/private-cloud-platform/)** for regulated organisations running cloud for themselves, **[Public Cloud Platform](/products/public-cloud-platform/)** if you sell cloud to customers. Decide the destination on the **[Nutanix alternative](/alternatives/nutanix-alternative/)** comparison, then model the numbers with the **[ROI & TCO calculator](/roi-calculator/)**.
+> **Pairs with:** the Ænix platform that matches your estate — **[Private Cloud Platform](/products/private-cloud-platform/)** for regulated organisations running cloud for themselves, **[Public Cloud Platform](/products/public-cloud-platform/)** if you sell cloud to customers. Decide the destination on the **[Nutanix alternative](/alternatives/nutanix-alternative/)** comparison.
 
 <div class="cta-row">
   <a class="cta-primary" href="/contact/">Book a call</a>
@@ -137,7 +135,7 @@ The assessment names each of these explicitly for your estate, so the plan refle
 
 ## Model the cost before you commit
 
-Migration economics look attractive in theory and turn on the details in practice: hardware refresh, platform-team capacity, and the operational learning curve all belong in the model. Before committing to hardware or a timeline, run your estate size and current Nutanix renewal through the **[Nutanix vs Cozystack TCO calculator](/tco-calculator/vs-nutanix/)** or the **[ROI & TCO calculators](/roi-calculator/)** to see the annual delta, the multi-year net after migration, and the payback period. An honest TCO up front is what separates a migration that pays back from one that stalls.
+Migration economics look attractive in theory and turn on the details in practice: hardware refresh, platform-team capacity, and the operational learning curve all belong in the model. An honest TCO up front is what separates a migration that pays back from one that stalls.
 
 ---
 

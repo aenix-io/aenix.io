@@ -5,7 +5,6 @@ description: "Starten Sie ein Cloud-Produkt für Ihre Kunden auf Cozystack: Mult
 related_pages:
   - /de/produkte/public-cloud-platform/
   - /de/produkte/whmcs-integration/
-  - /isp-calculator/
   - /de/produkte/cozystack/
   - /de/dienstleistungen/private-cloud-consulting/
 language: "de"

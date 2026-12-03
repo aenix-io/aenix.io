@@ -51,7 +51,7 @@ faq:
   - q: "Can a small company get the benefits of Cozystack without running it?"
     a: "Yes. Regional hosting providers and MSPs run Ænix Public Cloud Platform and sell VMs, managed Kubernetes, databases and object storage as a product. The small company buys the service; the provider operates the platform and holds the subscription."
   - q: "What does running Cozystack yourself really cost?"
-    a: "The software is open source under Apache 2.0, but a platform needs people and hardware. Ænix's own hosting-provider calculator assumes about 1.3 full-time engineers for a 10-node platform in its default model. Optional Ænix support starts at $1,250 per 10 physical nodes per month on annual billing (Basic tier)."
+    a: "The software is open source under Apache 2.0, but a platform needs people and hardware. Ænix assumes about 1.3 full-time engineers for a 10-node platform. Optional Ænix support starts at $1,250 per 10 physical nodes per month on annual billing (Basic tier)."
   - q: "When does Cozystack make sense for a mid-market company?"
     a: "When it handles regulated data with residency requirements, serves many customers that need hard isolation, runs sustained workloads where owned hardware beats hyperscaler pricing, has or is building a platform team, or faces a concrete trigger such as a VMware renewal or a repatriation decision."
   - q: "How does Ænix decide whether Cozystack fits?"
@@ -73,7 +73,7 @@ Every one of those features answers a problem that appears at a certain scale. N
 
 The software is free under Apache 2.0, so the cost question is easy to get wrong. The real cost of a self-run platform is people and hardware.
 
-On the people side, Ænix's own hosting-provider calculator assumes in its default model about 1.3 full-time engineers for a 10-node platform. That is an estimate, not a law, but it gives the order of magnitude: a production cloud is somebody's job, not something an office IT generalist does on Friday afternoons. Round-the-clock on-call needs more people than that arithmetic suggests.
+On the people side, Ænix assumes about 1.3 full-time engineers for a 10-node platform. That is an estimate, not a law, but it gives the order of magnitude: a production cloud is somebody's job, not something an office IT generalist does on Friday afternoons. Round-the-clock on-call needs more people than that arithmetic suggests.
 
 On the support side, if you want Ænix behind you, the published subscription is priced per block of 10 physical nodes: Basic is $1,250 a month on annual billing, Standard $3,000, Plus $5,500 (the full matrix is on [/pricing/](/pricing/)). That is reasonable money for a platform carrying a business. It is a lot of money for a company that could run the same workloads on four Proxmox hosts.
 

@@ -62,7 +62,6 @@ CloudStack is actively maintained, so the case for moving is catalogue breadth, 
 Three products renamed in 2026, exiting three different ways. Virtuozzo Infrastructure (ex-Hybrid Infrastructure) is a real OpenStack deployment and the one place standard tooling applies. Virtuozzo Application Management (ex-Application Platform, ex-Jelastic) is a PaaS whose export only imports into another Virtuozzo installation — a re-platform, not a lift-and-shift. Virtuozzo Server (ex-Hybrid Server) is past end of maintenance and its system-container line has no announced successor.
 
 - **[Virtuozzo migration](/migration/virtuozzo/)** — the three paths stated separately, with the ploop and export limits named
-- **[Virtuozzo vs Cozystack TCO](/tco-calculator/vs-virtuozzo/)** — five-year model at 50 / 200 / 1,000 VMs
 
 ### Proxmox
 
@@ -122,7 +121,7 @@ Forklift covers the disk and guest layer only. Tenancy, addressing, billing inte
 
 ## Migration economics
 
-Use the **[TCO calculator](/tco-calculator/)** to model five-year cost against your current platform, or the **[Cloud Repatriation TCO Worksheet](/resources/cloud-repatriation-tco-worksheet/)** (free Excel and Google Sheets) for migration cost against ongoing savings and cumulative net cash flow. Most repatriation cases break even within 18-36 months on sustained workloads.
+Use the **[Cloud Repatriation TCO Worksheet](/resources/cloud-repatriation-tco-worksheet/)** (free Excel and Google Sheets) for migration cost against ongoing savings and cumulative net cash flow. Most repatriation cases break even within 18-36 months on sustained workloads.
 
 ---
 

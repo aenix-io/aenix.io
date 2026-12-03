@@ -12,7 +12,6 @@ related_pages:
   - /products/public-cloud-platform/
   - /products/whmcs-integration/
   - /industries/hosting-providers/
-  - /isp-calculator/
   - /webinars/launch-public-cloud/
   - /pricing/
 service:
@@ -164,7 +163,7 @@ Hosting providers and regional clouds run Ænix Public Cloud Platform in the EU,
 
 If VPS resale is your whole business and its margin satisfies you, a VPS panel with a billing bolt-on is cheaper and simpler. Keep it. This platform pays off when you want to sell managed services, Kubernetes and GPU on the same hardware without building each service, and its billing, yourself.
 
-Model the numbers first in the [hosting-provider unit economics calculator](/isp-calculator/). The recorded webinar [Add Kubernetes, databases and GPU to your price list](/webinars/launch-public-cloud/) walks through the catalogue, billing and migration path. Moving off another stack first? See the [Virtuozzo migration](/migration/virtuozzo/) guide and the [comparisons](/compare/).
+The recorded webinar [Add Kubernetes, databases and GPU to your price list](/webinars/launch-public-cloud/) walks through the catalogue, billing and migration path. Moving off another stack first? See the [Virtuozzo migration](/migration/virtuozzo/) guide and the [comparisons](/compare/).
 
 <div class="cta-row">
   <a class="cta-primary" href="/contact/">Book a call</a>

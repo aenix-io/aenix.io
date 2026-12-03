@@ -43,6 +43,8 @@ faq:
   - q: "Does Ænix need access to our environment to support Cozystack?"
     a: "Support works through your GitOps repository and, with your approval, remote access to your clusters. Many requests are handled by reviewing manifests and runbooks in your repository; when hands-on troubleshooting is needed, access happens only when you grant it. Cozystack runs on your own hardware."
 hreflang_de: /de/vergleichen/cozystack-vs-vmware/
+# Former calculator URLs (calculators removed in the 2026 redesign) redirect here.
+aliases: ["/tco-calculator/vs-vmware/"]
 ---
 
 **You're considering a VMware exit. The destination shortlist includes Cozystack. This page compares the two head-to-head — what's the same, what's different, what migration costs, what runs better on each.**
@@ -126,8 +128,6 @@ VCF pricing is quote-driven and non-public, so there is no honest single number 
 - **Year 1** — the remaining VCF subscription runs in parallel with assessment, platform build, migration labour and Ænix support. Cost goes up before it goes down.
 - **Year 2 onward** — hardware refresh and depreciation plus Ænix support, with no per-CPU meter.
 - **Net cumulative position** — in the engagements we have modelled, typically positive by the end of Year 2 and clearly positive by Year 3. Your renewal quote, hardware age and staffing decide it, which is why the number is computed in assessment rather than claimed here.
-
-Model your own inputs with the **[VMware TCO comparison](/tco-calculator/vs-vmware/)**, where every price carries a source and a date.
 
 ---
 

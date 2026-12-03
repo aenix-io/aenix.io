@@ -112,7 +112,7 @@ Yes — registered opportunities are reserved to the partner; no channel conflic
 No — that's the co-deliver model; Ænix engineers the platform and enables your team.
 
 **How do we give clients a VMware-exit business case?**
-Use the [VMware cost calculator](/resources/vmware-cost-calculator/) on the call; we help you build the client TCO.
+We help you build the client TCO.
 
 ---
 
@@ -131,7 +131,7 @@ Free, no prep. We map your client base to the platforms, walk through margin and
 
 <!--
 SEO/GEO: canonical https://aenix.io/partners/vmware-exit/ ; hreflang de → /de/partner/vmware-exit/, x-default EN.
-primary role/partner-framed "vmware exit for integrators and msps" (low organic by design); routes to /partners/, alternatives/vmware-alternative (KD3), white-label-cloud, role pages, vmware cost calculator.
+primary role/partner-framed "vmware exit for integrators and msps" (low organic by design); routes to /partners/, alternatives/vmware-alternative (KD3), white-label-cloud, role pages.
 JSON-LD: BreadcrumbList (Home → Partners → VMware exit); Service (Partner Program / VMware exit); FAQPage.
 LinkedIn targeting overlaps role ads: Head of Cloud, Cloud Practice Lead, Head of Alliances/Channel (SI/MSP).
 -->

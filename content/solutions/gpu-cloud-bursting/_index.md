@@ -20,7 +20,6 @@ related_pages:
   - /services/ai-platform-build/
   - /industries/universities/
   - /case-studies/bare-metal-gpu-inference/
-  - /roi-calculator/
   - /case-studies/multicloud-academic-gpu/
 service:
   type: "GPU Cloud Bursting"
@@ -52,7 +51,7 @@ faq:
   - q: "Can I burst to a sovereign cloud?"
     a: "Yes. A sovereign or regional cloud can be a burst target like any other, which matters when a regulator binds GPU processing to a jurisdiction or when sovereign GPU capacity is simply cheaper. In our academic multi-cloud case we added a sovereign OpenStack cloud as a burst target and ran tenant clusters on it from a single manifest."
   - q: "How is this cheaper than a hyperscaler?"
-    a: "You own the baseline instead of renting it 24/7, share physical GPUs across jobs with fractional scheduling, and burst to the cheapest capacity — including sovereign clouds. In the academic case, sovereign-cloud GPU came out roughly 5x cheaper than the prior hyperscaler setup. Model your own numbers with the ROI and TCO calculators."
+    a: "You own the baseline instead of renting it 24/7, share physical GPUs across jobs with fractional scheduling, and burst to the cheapest capacity — including sovereign clouds. In the academic case, sovereign-cloud GPU came out roughly 5x cheaper than the prior hyperscaler setup."
   - q: "What is GPU-as-a-service in this context?"
     a: "GPU-as-a-service here means your own platform presents GPUs to teams as an elastic, self-service resource — request a fraction of a card or a whole node, get it scheduled, release it when done — rather than buying a managed GPU service from a hyperscaler. You keep the control plane, the economics and the data residency."
   - q: "Do I need to give up my existing hardware or cloud?"
@@ -63,7 +62,7 @@ faq:
 
 Bursting is delivered as an engagement on Cozystack and Cluster API, designed around your burst targets; it is not a one-click feature you switch on in a proof of concept.
 
-> **Pairs with:** **[Ænix AI Platform](/products/ai-platform/)** — multi-tenant GPU scheduling and fractional sharing (HAMi) for inference and fine-tuning; quoted per RFP. For the elastic self-service cloud underneath it, combine with **[Public Cloud Platform](/products/public-cloud-platform/)**. Model the numbers with the **[ROI & TCO calculators](/roi-calculator/)**, or watch the [build-your-GPU-cloud webinar](/webinars/build-your-gpu-cloud/). ML platform leads: see the [Head of AI/ML guide](/for/head-of-ai-ml/).
+> **Pairs with:** **[Ænix AI Platform](/products/ai-platform/)** — multi-tenant GPU scheduling and fractional sharing (HAMi) for inference and fine-tuning; quoted per RFP. For the elastic self-service cloud underneath it, combine with **[Public Cloud Platform](/products/public-cloud-platform/)**. Watch the [build-your-GPU-cloud webinar](/webinars/build-your-gpu-cloud/). ML platform leads: see the [Head of AI/ML guide](/for/head-of-ai-ml/).
 
 <div class="cta-row">
   <a class="cta-primary" href="/contact/">Book a call</a>
@@ -125,7 +124,7 @@ GPU is the scarce, expensive resource, and its price is under pressure: GPU pric
 
 In the **[academic multi-cloud case study](/case-studies/multicloud-academic-gpu/)**, a European academic-computing SaaS moved its backend and user workloads off a public hyperscaler onto owned bare metal on Cozystack, kept a single Cluster API across bare metal, a hyperscaler and a sovereign OpenStack cloud, and burst GPU on demand. GPU on the sovereign cloud came out roughly **5x cheaper** than the prior hyperscaler setup — with fractional sharing and per-tenant isolation intact, and no downtime for thousands of active users.
 
-Your mix of baseline, peak and burst target decides the saving. Model it with the **[ROI & TCO calculators](/roi-calculator/)** before you commit to hardware or a burst-target contract.
+Your mix of baseline, peak and burst target decides the saving.
 
 
 ---

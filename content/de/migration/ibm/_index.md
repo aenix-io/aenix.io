@@ -159,7 +159,7 @@ Das folgende Modell ist ein illustratives Szenario auf Basis von Listenpreisen f
 
 {{< factoid number="~40 %" label="illustrative TCO-Reduktion über drei Jahre — durch Standard-x86 statt POWER, keine Lizenzkosten für die Plattform und einen kleineren Oracle-Footprint auf Power" source="TCO-Modell von Ænix, Szenario mittelgroße Bank, Größenordnung auf Basis von Listenpreisen" >}}
 
-Die Support-Zeile nutzt die veröffentlichte Stufe Plus zur Veranschaulichung; ein Programm mit der Ænix Private Cloud Platform wird für eine Bank per RFP angeboten, und Migrationsleistungen werden nach dem Assessment separat angeboten. Rechnen Sie Ihre eigenen Zahlen mit dem **[TCO-Rechner](/tco-calculator/)** (Englisch) durch oder in einem **[Discovery-Gespräch](/de/kontakt/)**.
+Die Support-Zeile nutzt die veröffentlichte Stufe Plus zur Veranschaulichung; ein Programm mit der Ænix Private Cloud Platform wird für eine Bank per RFP angeboten, und Migrationsleistungen werden nach dem Assessment separat angeboten. Rechnen Sie Ihre eigenen Zahlen in einem **[Discovery-Gespräch](/de/kontakt/)** durch.
 
 <!-- /BLOCK 4 -->
 

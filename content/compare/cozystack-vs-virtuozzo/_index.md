@@ -7,7 +7,7 @@ secondary_keywords:
   - "virtuozzo infrastructure alternative"
   - "virtuozzo hybrid infrastructure vs kubernetes"
 description: "Cozystack vs Virtuozzo Infrastructure for hosting providers: architecture, tenancy, managed services, GPU, billing, licensing and where Virtuozzo is stronger."
-related_pages: ["/migration/virtuozzo/", "/tco-calculator/vs-virtuozzo/", "/products/public-cloud-platform/", "/products/whmcs-integration/", "/industries/hosting-providers/"]
+related_pages: ["/migration/virtuozzo/", "/products/public-cloud-platform/", "/products/whmcs-integration/", "/industries/hosting-providers/"]
 language: "en"
 quick_facts_style: "rows"
 faq_style: "rows"
@@ -42,6 +42,8 @@ faq:
   - q: "Can we sell Cozystack services through WHMCS like we sell Virtuozzo today?"
     a: "Yes. The Ænix WHMCS integration is a proprietary Ænix module included in every Ænix Public Cloud Platform tier; it exposes Kubernetes, managed databases, VMs, message brokers, S3 and GPU as WHMCS products, with usage metered per tenant. WHMCS modules for Virtuozzo exist from third parties; Virtuozzo itself documents a CloudBlue integration."
 hreflang_de: /de/vergleichen/cozystack-vs-virtuozzo/
+# Former calculator URLs (calculators removed in the 2026 redesign) redirect here.
+aliases: ["/tco-calculator/vs-virtuozzo/"]
 ---
 
 **Two ways to sell cloud from your own racks. One is a licensed hyperconverged stack with OpenStack underneath; the other is open source on Kubernetes with a managed-services catalogue on top.**
@@ -117,7 +119,7 @@ On the Cozystack side, the commercial layer comes from Ænix and is proprietary,
 
 Virtuozzo Infrastructure is licensed with keys that grant a number of physical CPU cores on compute nodes and a logical storage limit, as lease (renewed monthly), annual or perpetual licences; a trial key is limited to 96 cores and 1 TB. <!-- source: https://docs.virtuozzo.com/virtuozzo_infrastructure_7_4_admins_guide/managing-licenses.html --> Cost therefore grows with cores and stored data.
 
-Cozystack has no licence fee. Ænix sells a subscription — support plus the proprietary commercial modules — priced per 10 physical nodes per month: Basic $1,250, Standard $3,000, Plus $5,500 on annual billing, Enterprise custom ([pricing](/pricing/)). For a five-year model with sourced Virtuozzo prices at 50, 200 and 1,000 VMs, use the **[Virtuozzo vs Cozystack TCO calculator](/tco-calculator/vs-virtuozzo/)**; it labels every assumption, including where its Virtuozzo figure is an estimate.
+Cozystack has no licence fee. Ænix sells a subscription — support plus the proprietary commercial modules — priced per 10 physical nodes per month: Basic $1,250, Standard $3,000, Plus $5,500 on annual billing, Enterprise custom ([pricing](/pricing/)).
 
 ## Where Virtuozzo is genuinely better
 

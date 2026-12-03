@@ -112,7 +112,7 @@ At provider scale, the platform then goes live in weeks once the hardware is rea
 
 ## Economics in one paragraph
 
-There is no per-CPU or per-core licence: Cozystack is Apache 2.0, and Ænix sells a subscription priced per 10 nodes per month — Basic $1,250, Standard $3,000, Plus $5,500 on annual billing, Enterprise quoted individually. For a branded customer-facing product, plan on Standard or higher. MSPs that also resell Ænix subscriptions and support can join the [Partner Program](/partners/) for up to 40% margin. The [hosting-provider unit economics calculator](/isp-calculator/) models the rest, and the [white-label playbook](/blog/2026/05/white-label-cloud-msp-reseller-playbook/) goes into reseller pricing.
+There is no per-CPU or per-core licence: Cozystack is Apache 2.0, and Ænix sells a subscription priced per 10 nodes per month — Basic $1,250, Standard $3,000, Plus $5,500 on annual billing, Enterprise quoted individually. For a branded customer-facing product, plan on Standard or higher. MSPs that also resell Ænix subscriptions and support can join the [Partner Program](/partners/) for up to 40% margin. The [white-label playbook](/blog/2026/05/white-label-cloud-msp-reseller-playbook/) goes into reseller pricing.
 
 ## When this doesn't fit
 

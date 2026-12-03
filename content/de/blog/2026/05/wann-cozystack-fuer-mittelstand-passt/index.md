@@ -51,7 +51,7 @@ faq:
   - q: "Kann ein kleines Unternehmen die Vorteile von Cozystack nutzen, ohne es selbst zu betreiben?"
     a: "Ja. Regionale Hosting-Anbieter und MSPs betreiben die Ænix Public Cloud Platform und verkaufen VMs, Managed Kubernetes, Datenbanken und Object Storage als Produkt. Das kleine Unternehmen bezieht den Service; der Anbieter betreibt die Plattform und hält das Abonnement."
   - q: "Was kostet der Eigenbetrieb von Cozystack tatsächlich?"
-    a: "Die Software ist Open Source unter Apache 2.0, aber eine Plattform braucht Personal und Hardware. Der Hosting-Anbieter-Rechner von Ænix geht in seinem Standardmodell von etwa 1,3 Vollzeit-Engineers für eine Plattform mit 10 Nodes aus. Optionaler Support von Ænix beginnt bei 1.250 USD pro 10 physische Nodes und Monat bei jährlicher Abrechnung (Basic-Stufe)."
+    a: "Die Software ist Open Source unter Apache 2.0, aber eine Plattform braucht Personal und Hardware. Das Standardmodell von Ænix geht von etwa 1,3 Vollzeit-Engineers für eine Plattform mit 10 Nodes aus. Optionaler Support von Ænix beginnt bei 1.250 USD pro 10 physische Nodes und Monat bei jährlicher Abrechnung (Basic-Stufe)."
   - q: "Wann lohnt sich Cozystack für ein mittelständisches Unternehmen?"
     a: "Wenn es regulierte Daten mit Residenzanforderungen verarbeitet, viele Kunden bedient, die harte Isolation brauchen, dauerhaft ausgelastete Workloads betreibt, bei denen eigene Hardware günstiger ist als Hyperscaler-Preise, ein Plattform-Team hat oder aufbaut, oder vor einem konkreten Auslöser steht, etwa einer VMware-Verlängerung oder einer Repatriierungsentscheidung."
   - q: "Wie klärt Ænix, ob Cozystack passt?"
@@ -73,7 +73,7 @@ Jede dieser Funktionen beantwortet ein Problem, das erst ab einer gewissen Grö�
 
 Die Software ist unter Apache 2.0 kostenlos, deshalb liegt man bei der Kostenfrage leicht daneben. Die tatsächlichen Kosten einer selbst betriebenen Plattform sind Personal und Hardware.
 
-Beim Personal geht der Hosting-Anbieter-Rechner von Ænix in seinem Standardmodell von etwa 1,3 Vollzeit-Engineers für eine Plattform mit 10 Nodes aus. Das ist eine Schätzung, kein Naturgesetz, aber sie zeigt die Größenordnung: Eine produktive Cloud ist jemandes Job und nichts, was ein IT-Allrounder freitagnachmittags nebenbei erledigt. Eine Rufbereitschaft rund um die Uhr braucht mehr Leute, als diese Rechnung nahelegt.
+Beim Personal geht das Standardmodell von Ænix von etwa 1,3 Vollzeit-Engineers für eine Plattform mit 10 Nodes aus. Das ist eine Schätzung, kein Naturgesetz, aber sie zeigt die Größenordnung: Eine produktive Cloud ist jemandes Job und nichts, was ein IT-Allrounder freitagnachmittags nebenbei erledigt. Eine Rufbereitschaft rund um die Uhr braucht mehr Leute, als diese Rechnung nahelegt.
 
 Beim Support gilt: Wenn Sie Ænix im Rücken haben wollen, wird das veröffentlichte Abonnement pro Block von 10 physischen Nodes berechnet. Basic kostet 1.250 USD im Monat bei jährlicher Abrechnung, Standard 3.000 USD, Plus 5.500 USD (die vollständige Übersicht finden Sie unter [Preise](/de/preise/)). Für eine Plattform, die ein Geschäft trägt, ist das ein angemessener Betrag. Für ein Unternehmen, das dieselben Workloads auf vier Proxmox-Hosts betreiben könnte, ist es viel Geld.
 

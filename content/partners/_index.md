@@ -208,7 +208,6 @@ Or email [sales@aenix.io](mailto:sales@aenix.io).
 
 - **[VMware exit for integrators & MSPs](/partners/vmware-exit/)** — the post-Broadcom offer you resell or co-deliver.
 - **[For Heads of Alliances](/for/head-of-alliances/)** and **[For Heads of Cloud](/for/head-of-cloud/)** — role pages for your champions.
-- **[VMware cost calculator](/resources/vmware-cost-calculator/)** — a client-facing savings model for the renewal conversation.
 
 ---
 

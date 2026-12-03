@@ -8,7 +8,6 @@ secondary_keywords:
   - "opennebula vs kubernetes"
 description: "Cozystack vs OpenNebula: zwei Cloud-Plattformen unter Apache 2.0. Architektur, Mandanten, Managed Services, GPU, Subscriptions und wo OpenNebula vorn liegt."
 related_pages:
-  - /tco-calculator/vs-opennebula/
   - /de/produkte/public-cloud-platform/
   - /de/produkte/cozystack/
   - /de/migration/
@@ -107,8 +106,6 @@ Beide Projekte stehen unter Apache 2.0. OpenNebula Systems liefert die Pakete de
 
 Cozystack hat eine einzige Edition; nichts ist Subscription-Kunden vorbehalten. Ænix verkauft eine Subscription — Support plus die proprietären kommerziellen Ænix-Module (Billing-System und WHMCS-Integration) — pro 10 physische Nodes und Monat, veröffentlicht auf der [Preisseite](/de/preise/): Basic 1.250 USD, Standard 3.000 USD, Plus 5.500 USD bei jährlicher Abrechnung, Enterprise individuell. Private Cloud Platform und AI Platform werden per Ausschreibung angeboten. Endet die Subscription, läuft Cozystack auf Ihrer Hardware weiter.
 
-Für die Kostenfrage über fünf Jahre modelliert der **[TCO-Rechner OpenNebula vs Cozystack](/tco-calculator/vs-opennebula/)** (englisch) beide Seiten mit belegten Preisen und zeigt offen, wo OpenNebula bei den Standardannahmen günstiger ist.
-
 ## Migrationsweg
 
 OpenNebula-VMs sind KVM-Gäste mit qcow2- oder Raw-Disks — das Format, das KubeVirt über seinen Containerized Data Importer einliest. Eine VM umzuziehen heißt also: Disk kopieren und neu deklarieren, nicht konvertieren. Die eigentliche Arbeit steckt in Netzwerken, Templates und den Services rund um die VMs. Ein Big-Bang-Umzug ist nicht nötig: Die Ænix Public Cloud Platform kann neben OpenNebula laufen, während die Workloads in Wellen umziehen. Eine anonymisierte Fallstudie zeigt eine Finanzgruppe, die [ein Self-Service-Portal über OpenNebula, VMware und Kubernetes](/de/case-studies/unified-cloud-portal-financial-group/) gelegt und alle drei weiterbetrieben hat. Runbooks für andere Plattformen finden Sie in den **[Migrations-Hubs](/de/migration/)**.
@@ -128,7 +125,6 @@ Cozystack zahlt sich aus, wenn Ihre Cloud ein Katalog ist und kein VM-Pool: Mana
 
 <div class="cta-row">
   <a class="cta-primary" href="/de/kontakt/">Gespräch vereinbaren</a>
-  <a class="cta-secondary" href="/tco-calculator/vs-opennebula/">Fünfjahreskosten vergleichen →</a>
 </div>
 
 ---

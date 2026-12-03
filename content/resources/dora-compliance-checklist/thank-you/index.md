@@ -18,7 +18,6 @@ hreflang_de: /de/ressourcen/dora-compliance-checkliste/thank-you/
 
 ## While you're here
 
-- Model your numbers with the **[ROI & TCO calculators](/roi-calculator/)**.
 - See how this maps to an engagement — **[book a 30-minute discovery call](/contact/)**.
 - Browse the rest of the **[free resources](/resources/)**.
 

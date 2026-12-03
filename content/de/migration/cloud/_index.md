@@ -15,7 +15,6 @@ related_pages:
   - /de/loesungen/data-sovereignty/
   - /de/produkte/private-cloud-platform/
   - /de/dienstleistungen/platform-readiness-assessment/
-  - /de/roi-rechner/
   - /de/migration/vmware/
 hreflang_en: /migration/cloud/
 direct_answer: |
@@ -63,7 +62,6 @@ Das Team, das Ihre Migration umsetzt, hat [Cozystack](/de/produkte/cozystack/) e
 
 <div class="cta-row">
   <a class="cta-primary" href="/de/kontakt/">Gespräch vereinbaren</a>
-  <a class="cta-secondary" href="/de/roi-rechner/">TCO modellieren →</a>
 </div>
 
 
@@ -173,7 +171,7 @@ Wer Netzwerk und Storage des Ziels als Kopie der Quelle behandelt, handelt sich 
 
 ## Erst rechnen, dann entscheiden
 
-Die Wirtschaftlichkeit einer Migration sieht im Abstrakten attraktiv aus und entscheidet sich in der Praxis an Details — Hardware-Erneuerung, Kapazität des Plattform-Teams und die Lernkurve im Betrieb verschieben das Ergebnis. Bevor Sie sich festlegen, modellieren Sie die Differenz mit den **[ROI- und TCO-Rechnern](/de/roi-rechner/)**: Einsparungen beim VMware-Exit, TCO von Eigenbau gegenüber einer Ænix-Plattform, Unit Economics im Hosting und ROI von GPU-/KI-Inferenz, jeweils mit anpassbaren Eingaben und sofortigen Ergebnissen.
+Die Wirtschaftlichkeit einer Migration sieht im Abstrakten attraktiv aus und entscheidet sich in der Praxis an Details — Hardware-Erneuerung, Kapazität des Plattform-Teams und die Lernkurve im Betrieb verschieben das Ergebnis.
 
 Ein durchgerechnetes Beispiel für eine gemischte Platzierung zeigt die **[Fallstudie Multi-Cloud-GPU für die Wissenschaft](/de/case-studies/multicloud-academic-gpu/)** — dort war die richtige Antwort eine Mischung aus eigener GPU-Kapazität und beibehaltener Cloud, kein vollständiger Umzug in die eine oder andere Richtung. Sie müssen die Geschäftsführung überzeugen? Siehe den **[Leitfaden für CTOs](/de/fuer/cto/)**.
 

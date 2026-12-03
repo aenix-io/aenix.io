@@ -5,6 +5,8 @@ description: "Architectural comparisons of Cozystack vs the platforms it replace
 hero_subtitle: "Cozystack against the platforms it replaces, head-to-head"
 language: "en"
 hreflang_de: /de/vergleichen/
+# Former calculator URLs (calculators removed in the 2026 redesign) redirect here.
+aliases: ["/tco-calculator/", "/tco-calculator/methodology/", "/tco-calculator/vs-rancher/", "/tco-calculator/vs-cloudstack/"]
 ---
 
 Direct, side-by-side comparisons of Cozystack against the platforms
@@ -17,25 +19,5 @@ call.
 For market-wide comparisons (e.g. "best VMware alternatives") and our recommendation per platform, see
 **[Alternatives →](/alternatives/)**.
 For migration playbooks see **[Migration hubs →](/migration/)**.
-
-## Cost comparisons with sourced prices
-
-The comparisons listed below are architectural. For the money, the TCO calculator
-compares five-year cost against ten platforms, with each price carrying a
-source, a date and a source-nature label, and each page stating the case where
-the other platform wins:
-
-[Nutanix](/tco-calculator/vs-nutanix/) ·
-[VMware](/tco-calculator/vs-vmware/) ·
-[OpenShift](/tco-calculator/vs-openshift/) ·
-[Proxmox VE](/tco-calculator/vs-proxmox/) ·
-[OpenStack](/tco-calculator/vs-openstack/) ·
-[CloudStack](/tco-calculator/vs-cloudstack/) ·
-[OpenNebula](/tco-calculator/vs-opennebula/) ·
-[Harvester](/tco-calculator/vs-harvester/) ·
-[Rancher](/tco-calculator/vs-rancher/) ·
-[Virtuozzo](/tco-calculator/vs-virtuozzo/)
-
-Already on a hyperscaler instead? The [cloud repatriation calculator](/cloud-calculator/)
-prices an AWS, Azure or GCP footprint against the same workload on your own or
-rented hardware.
+Already on a hyperscaler? The **[Cloud Repatriation TCO Worksheet](/resources/cloud-repatriation-tco-worksheet/)**
+turns your public-cloud spend into a five-year TCO comparison against private cloud.
