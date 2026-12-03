@@ -16,7 +16,7 @@ feature:
   title: Your AI. Your GPUs.
   accent: Your Cloud.
   text: Bring a SaaS stack onto infrastructure you control and run an AI feature on your own GPU.
-  button: { label: View workshop programme, url: /workshops/cozystack-tour-2026-usa/ }
+  button: { label: View workshop programme, url: /workshops/cozystack-tour-2026-usa/#program, new_tab: true }
   source: /workshops/cozystack-tour-2026-usa
 
 upcoming:

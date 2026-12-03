@@ -79,6 +79,7 @@ resources:
       links:
         - { label: Kubernetes Deep Dive, url: /kubernetes-deep-dive/ }
         - { label: Certification, url: /certification/ }
+        - { label: Security & compliance, url: /certification/#security-compliance }   # Figma 362:3617; the anchor arrives with the Certification redesign
 
 company:
   links:

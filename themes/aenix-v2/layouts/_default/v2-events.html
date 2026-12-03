@@ -81,7 +81,7 @@
             <span class="events-line events-accent">{{ $f.accent }}</span>
           </h2>
           <p class="events-series__text">{{ partial "v2/nobr.html" $f.text }}</p>
-          <a class="btn btn--secondary" href="{{ $f.button.url }}">{{ $f.button.label }}</a>
+          <a class="btn btn--secondary" href="{{ $f.button.url }}"{{ if $f.button.new_tab }} target="_blank" rel="noopener"{{ end }}>{{ $f.button.label }}</a>
         </aside>
         {{- end }}
       </div>
@@ -112,7 +112,7 @@
             </div>
             <div class="event-row__when">
               <p class="event-row__time">{{ .time }}</p>
-              <a class="btn btn--secondary event-row__register" href="{{ .url }}">{{ $d.upcoming.register }}<span class="sr-only"> for {{ .city }}, {{ .start.Format "2 January" }}</span></a>
+              <a class="btn btn--secondary event-row__register" href="{{ .url }}" target="_blank" rel="noopener">{{ $d.upcoming.register }}<span class="sr-only"> for {{ .city }}, {{ .start.Format "2 January" }}</span></a>
             </div>
           </li>
           {{- end }}
