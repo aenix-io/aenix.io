@@ -365,6 +365,11 @@ function initEnrol() {
   const fromHash = () => { if (location.hash === `#${root.id}`) setOpen(true); };
   fromHash();
   window.addEventListener("hashchange", fromHash);
+  // A second click on an in-page link to the section (e.g. "Become a
+  // partner" → #apply) does not change the hash, so open on click too.
+  document.querySelectorAll(`a[href="#${root.id}"]`).forEach((a) => {
+    a.addEventListener("click", () => setOpen(true));
+  });
 }
 
 /* ---------------------------------------------------------------------

@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+{{- /* /partners/, 2026 theme (Figma "09 · About, Partners, Company, Demo &
+       Certification", 271:6029). Copy: data/v2/partners.yaml. The
+       application form is the Pipedrive "partner" form, kept closed until
+       asked for (initEnrol in site.js): the Pipedrive loader only runs once
+       the form is visible, and #apply links open it. */ -}}
+{{- $d := site.Data.v2.partners -}}
+<html lang="{{ site.LanguageCode | default "en" }}" data-theme="dark">
+<head>
+  {{ partial "v2/head.html" . }}
+</head>
+<body class="v2 v2-partners">
+  <a class="skip-link" href="#content">Skip to content</a>
+  {{ partial "v2/header.html" . }}
+  <main id="content" class="pt-main" data-pagefind-body data-pagefind-meta="title:{{ $d.title }} {{ $d.accent }}">
+    <section class="pt-hero" aria-labelledby="page-title">
+      <div class="container pt-hero__grid">
+        <div class="pt-hero__intro">
+          <p class="pt-eyebrow">{{ $d.eyebrow }}</p>
+          <h1 class="pt-hero__title" id="page-title">
+            <span class="rs-line">{{ partial "v2/nobr.html" $d.title }}</span>
+            <span class="rs-line rs-accent">{{ partial "v2/nobr.html" $d.accent }}</span>
+          </h1>
+          <p class="pt-hero__lead">{{ partial "v2/nobr.html" $d.lead }}</p>
+          <div class="pt-actions">
+            <a class="btn btn--primary btn--signal" href="{{ $d.primary.url }}">{{ $d.primary.label }}</a>
+            <a class="btn btn--secondary" href="{{ $d.secondary.url }}">{{ $d.secondary.label }}</a>
+          </div>
+        </div>
+        {{- with $d.offer }}
+        <div class="pt-offer" role="group" aria-label="{{ .label }}">
+          <div class="pt-offer__head">
+            <p class="pt-offer__value">{{ .value }}</p>
+            <p class="pt-offer__note">{{ partial "v2/nobr.html" .note }}</p>
+          </div>
+          <ul class="pt-benefits" role="list">
+            {{- range .benefits }}
+            <li class="pt-benefit">
+              <span class="icon-tile icon-tile--lg" aria-hidden="true">{{ partial "v2/icon.html" (dict "name" .icon "size" 23 "stroke" 1.58) }}</span>
+              <div class="pt-benefit__copy">
+                <p class="pt-benefit__title">{{ partial "v2/nobr.html" .title }}</p>
+                <p class="pt-benefit__text">{{ partial "v2/nobr.html" .text }}</p>
+              </div>
+            </li>
+            {{- end }}
+          </ul>
+        </div>
+        {{- end }}
+      </div>
+    </section>
+
+    {{- with $d.directory }}
+    {{- $newTab := .new_tab }}
+    <section class="pt-section pt-section--subtle" id="{{ .id }}" aria-labelledby="{{ .id }}-title">
+      <div class="container">
+        <div class="pt-head pt-head--directory">
+          <h2 class="pt-head__title" id="{{ .id }}-title">{{ partial "v2/nobr.html" .title }}</h2>
+          <p class="pt-head__text">{{ partial "v2/nobr.html" .text }}</p>
+        </div>
+        <ul class="pt-grid pt-grid--two" role="list" data-reveal>
+          {{- range .partners }}
+          <li class="card pt-partner" data-spotlight>
+            <div class="pt-partner__top">
+              <div class="pt-partner__logo">
+                {{- range $variant, $l := .logos }}
+                {{- with resources.Get $l.src }}
+                {{- $cls := printf "pt-logo pt-logo--%s%s" $variant (cond (default false $l.mark) " pt-logo--mark" "") }}
+                {{- if eq .MediaType.SubType "svg" }}
+                {{- $svg := . | minify | fingerprint }}
+                <img class="{{ $cls }}" src="{{ $svg.RelPermalink }}" width="{{ $l.width }}" height="{{ $l.height }}" alt="" loading="lazy" decoding="async">
+                {{- else if le .Width $l.width }}
+                {{- /* Source no larger than the drawn size (the 32px TECH EVOLVERS
+                       mark): serve it as is, a webp re-encode only softens it. */}}
+                {{- $raw := . | fingerprint }}
+                <img class="{{ $cls }}" src="{{ $raw.RelPermalink }}" width="{{ $l.width }}" height="{{ $l.height }}" alt="" loading="lazy" decoding="async">
+                {{- else }}
+                {{- /* Raster: 1x/2x/3x webp, never upscaled past the source. */}}
+                {{- $src := . }}
+                {{- $set := slice }}
+                {{- range $m := slice 1 2 3 }}
+                {{- $w := mul $l.width $m }}
+                {{- if le $w $src.Width }}
+                {{- $img := $src.Process (printf "resize %dx webp q90" $w) }}
+                {{- $set = $set | append (printf "%s %dx" $img.RelPermalink $m) }}
+                {{- end }}
+                {{- end }}
+                {{- $one := $src.Process (printf "resize %dx webp q90" (math.Min $l.width $src.Width | int)) }}
+                <img class="{{ $cls }}" src="{{ $one.RelPermalink }}"{{ if gt (len $set) 1 }} srcset="{{ delimit $set ", " }}"{{ end }} width="{{ $l.width }}" height="{{ $l.height }}" alt="" loading="lazy" decoding="async">
+                {{- end }}
+                {{- else }}{{ errorf "partners: logo %q not found in assets" $l.src }}{{ end }}
+                {{- end }}
+              </div>
+              <p class="pt-partner__location">{{ .location }}</p>
+              <h3 class="pt-partner__name">{{ partial "v2/nobr.html" .name }}</h3>
+              <p class="pt-partner__text">{{ partial "v2/nobr.html" .text }}</p>
+            </div>
+            <a class="card__stretch pt-partner__link" href="{{ .url }}" target="_blank" rel="noopener">{{ .link }}<span class="sr-only"> ({{ $newTab }})</span>{{ partial "v2/icon.html" (dict "name" "arrow-right" "size" 16 "stroke" 2.25) }}</a>
+          </li>
+          {{- end }}
+        </ul>
+      </div>
+    </section>
+    {{- end }}
+
+    {{- range $key := slice "tracks" "levels" }}
+    {{- with index $d $key }}
+    <section class="pt-section{{ if eq $key "tracks" }} pt-section--subtle{{ end }}" id="{{ .id }}" aria-labelledby="{{ .id }}-title">
+      <div class="container">
+        <div class="pt-head">
+          <h2 class="pt-head__title" id="{{ .id }}-title">{{ partial "v2/nobr.html" .title }}</h2>
+          <p class="pt-head__text">{{ partial "v2/nobr.html" .text }}</p>
+        </div>
+        <ul class="pt-grid pt-grid--{{ if eq $key "tracks" }}two{{ else }}three{{ end }}" role="list" data-reveal>
+          {{- range .items }}
+          <li class="card pt-card pt-card--{{ $key }}" data-spotlight>
+            <span class="icon-tile icon-tile--lg" aria-hidden="true">{{ partial "v2/icon.html" (dict "name" .icon "size" 23 "stroke" 1.58) }}</span>
+            <h3 class="pt-card__title">{{ partial "v2/nobr.html" .title }}</h3>
+            <p class="pt-card__text">{{ partial "v2/nobr.html" .text }}</p>
+          </li>
+          {{- end }}
+        </ul>
+      </div>
+    </section>
+    {{- end }}
+    {{- end }}
+
+    {{- with $d.apply }}
+    {{- /* Same contract as the course enrolment (initEnrol): data-enrol on the
+           section, data-enrol-open on the button, aria-controls to the hidden
+           region; a #apply link opens the form. */}}
+    <section class="pt-section pt-apply" id="{{ .id }}" aria-labelledby="{{ .id }}-title" data-enrol>
+      <div class="container pt-apply__inner">
+        <div class="pt-head">
+          <h2 class="pt-head__title" id="{{ .id }}-title">{{ partial "v2/nobr.html" .title }}</h2>
+          <p class="pt-head__text">{{ partial "v2/nobr.html" .text }}</p>
+        </div>
+        <div class="pt-panel">
+          <h3 class="pt-panel__title">{{ partial "v2/nobr.html" .panel_title }}</h3>
+          <p class="pt-panel__text">{{ partial "v2/nobr.html" .panel_text }}</p>
+          <div class="pt-actions">
+            <button class="btn btn--primary" type="button" aria-expanded="false" aria-controls="{{ .id }}-form" data-enrol-open>{{ .button }}</button>
+            <a class="btn btn--secondary" href="{{ .secondary.url }}">{{ .secondary.label }}</a>
+          </div>
+        </div>
+        {{- /* The Pipedrive form carries its own title. */}}
+        <div class="card rs-enrol__form pt-apply__form" id="{{ .id }}-form" role="region" aria-label="{{ .form_label }}" tabindex="-1" hidden>
+          <div class="contact-form__embed">{{ "{{< pipedrive-form type=\"partner\" >}}" | $.RenderString }}</div>
+        </div>
+      </div>
+    </section>
+    {{- end }}
+  </main>
+  {{ partial "v2/footer.html" . }}
+  {{ partial "v2/scripts.html" . }}
+</body>
+</html>

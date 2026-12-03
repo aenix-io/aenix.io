@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+{{- /* /demo/ "Ænix Platform live demo", 2026 theme (Figma "09 · About,
+       Partners, Company, Demo & Certification", 271:4679). Copy:
+       data/v2/demo.yaml. A landing page: the launch buttons and the
+       screenshot card open the demo apps (/demo-app/, /idp/) in a new tab;
+       nothing is embedded. The old full-screen iframe layout is
+       layouts/_default/demo-app.html. */ -}}
+{{- $d := site.Data.v2.demo -}}
+{{- $title := delimit $d.title_lines " " -}}
+{{- $newTab := $d.new_tab -}}
+<html lang="{{ site.LanguageCode | default "en" }}" data-theme="dark">
+<head>
+  {{ partial "v2/head.html" . }}
+</head>
+<body class="v2 v2-demo">
+  <a class="skip-link" href="#content">Skip to content</a>
+  {{ partial "v2/header.html" . }}
+  <main id="content" class="demo-main" data-pagefind-body data-pagefind-meta="title:{{ $title }}">
+    <section class="demo-hero" aria-labelledby="page-title">
+      <div class="container demo-hero__inner">
+        <div class="demo-hero__intro">
+          <h1 class="demo-hero__title" id="page-title">
+            {{- range $i, $line := $d.title_lines }}{{ if $i }} {{ end }}<span class="demo-hero__line">{{ partial "v2/nobr.html" $line }}</span>{{ end -}}
+          </h1>
+          <p class="demo-hero__lead">{{ partial "v2/nobr.html" $d.lead }}</p>
+        </div>
+        <div class="demo-hero__actions">
+          {{- range $d.actions }}
+          <a class="btn btn--{{ .style }}" href="{{ .url }}" target="_blank" rel="noopener" data-cta="{{ .cta }}">{{ .label }}<span class="sr-only"> {{ $newTab }}</span></a>
+          {{- end }}
+        </div>
+        <p class="demo-hero__hint">{{ partial "v2/nobr.html" $d.hint }}</p>
+        {{- with $d.preview }}
+        <a class="demo-shot" href="{{ .url }}" target="_blank" rel="noopener" data-cta="{{ .cta }}">
+          <span class="window__bar" aria-hidden="true"><span class="window__dots"><i></i><i></i><i></i></span><span>{{ .window }}</span></span>
+          <span class="demo-shot__view">
+            {{- $alt := .alt }}
+            {{- with resources.Get .image }}
+            {{- $sm := .Process "resize 720x webp q82" }}{{ $md := .Process "resize 1248x webp q82" }}{{ $lg := .Process "resize 1720x webp q82" }}
+            <img class="demo-shot__img" src="{{ $md.RelPermalink }}" srcset="{{ $sm.RelPermalink }} 720w, {{ $md.RelPermalink }} 1248w, {{ $lg.RelPermalink }} 1720w" sizes="(max-width: 679px) 720px, (max-width: 1023px) max(860px, 104vw), min(1248px, 90vw)" width="{{ $lg.Width }}" height="{{ $lg.Height }}" alt="{{ $alt }}" fetchpriority="high" decoding="async">
+            {{- else }}{{ errorf "v2-demo: image %q not found in assets" .image }}{{ end }}
+          </span>
+          <span class="sr-only"> {{ $newTab }}</span>
+        </a>
+        {{- end }}
+      </div>
+    </section>
+
+    {{- with $d.try }}
+    <section class="demo-section demo-try" aria-labelledby="try-title">
+      <div class="container demo-try__inner">
+        <h2 class="demo-try__title" id="try-title">{{ partial "v2/nobr.html" .title }}</h2>
+        <div class="demo-try__body">
+          <ul class="demo-try__grid" role="list" data-reveal>
+            {{- range .cards }}
+            <li class="card demo-task" data-spotlight>
+              <h3 class="demo-task__title">{{ partial "v2/nobr.html" .title }}</h3>
+              <p>{{ partial "v2/nobr.html" .text }}</p>
+            </li>
+            {{- end }}
+          </ul>
+          {{- with .feature }}
+          <div data-reveal>
+            <article class="card demo-task demo-task--feature" data-spotlight aria-labelledby="idp-title">
+              <h3 class="demo-task__title" id="idp-title">{{ partial "v2/nobr.html" .title }}</h3>
+              <p>{{ partial "v2/nobr.html" .text }}</p>
+              <a class="link-arrow link-arrow--forward demo-task__link" href="{{ .link.url }}" target="_blank" rel="noopener" data-cta="{{ .link.cta }}">{{ .link.label }}{{ partial "v2/icon.html" (dict "name" "arrow-right" "size" 16 "stroke" 2) }}<span class="sr-only"> {{ $newTab }}</span></a>
+            </article>
+          </div>
+          {{- end }}
+        </div>
+      </div>
+    </section>
+    {{- end }}
+
+    {{- with $d.next }}
+    <section class="demo-section demo-next" aria-labelledby="next-title">
+      <div class="container">
+        <div class="demo-cta">
+          <div class="demo-cta__copy">
+            <h2 class="demo-cta__title" id="next-title">{{ partial "v2/nobr.html" .title }}</h2>
+            <p>{{ partial "v2/nobr.html" .text }}</p>
+          </div>
+          <a class="btn btn--primary btn--signal demo-cta__button" href="{{ .button.url }}" data-cta="{{ .button.cta }}">{{ .button.label }}</a>
+        </div>
+      </div>
+    </section>
+    {{- end }}
+  </main>
+  {{ partial "v2/footer.html" . }}
+  {{ partial "v2/scripts.html" . }}
+</body>
+</html>

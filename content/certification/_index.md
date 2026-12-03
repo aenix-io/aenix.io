@@ -1,8 +1,11 @@
 ---
 title: "Ænix Certification for Cozystack"
-description: "A program for engineers who work with the platform: a course, labs, a first-level exam and a certificate you can show an employer."
+seo_title: "Validate your Cozystack skills"
+description: "Prepare for the Cozystack Fundamentals exam and find published security and compliance evidence for the platforms built on Cozystack."
 eyebrow: "Certification program · first level"
-layout: "cert-page"
+# 2026 design: data/v2/certification.yaml (Figma 09 · Certification); the body
+# below is not rendered. Sub-pages set their own (legacy) layouts; no cascade.
+layout: "v2-certification"
 language: "en"
 url: "/certification/"
 hreflang_ru: "/ru/certification/"

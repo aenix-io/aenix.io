@@ -1,5 +1,7 @@
 ---
+layout: "v2-partners"   # 2026 design: data/v2/partners.yaml (Figma 09 · Partners); the body below is not rendered
 title: "Ænix Partner Program for resellers and integrators"
+seo_title: "Build cloud businesses with Ænix"
 description: "Ænix Partner Program: up to 40% margin on Ænix subscriptions and support for resellers, integrators and distributors. Deal protection, training, L3 support."
 hero_subtitle: "Resell an open cloud platform, up to 40% margin"
 language: "en"

@@ -1,6 +1,7 @@
 ---
+layout: "v2-about"   # 2026 design: data/v2/about.yaml (Figma 09 · About Ænix); team, champions and faq stay here
 title: "About Ænix"
-seo_title: "About Ænix — the company that created Cozystack"
+seo_title: "The team that created Cozystack"   # the page H1 (owner-approved variant of the Figma H1)
 description: "Ænix created Cozystack (CNCF) and builds three cloud platforms on it. AENIX s.r.o. (Czech Republic), AENIX INC (Delaware, USA); about 20 people."
 hero_subtitle: "The open-core company that created Cozystack"
 language: "en"
@@ -41,6 +42,7 @@ team:
   - name: "Andrei Kvapil"
     role: "CEO"
     photo: "/images/uploads/2026/04/andrei-kvapil.jpg"
+    portrait: "v2/img/about/portrait-andrei-kvapil.png"   # 2026 design (256×256 crop)
     links:
       github: "kvaps"
       linkedin: "kvapss"
@@ -48,12 +50,14 @@ team:
   - name: "Timur Tukaev"
     role: "COO"
     photo: "/images/uploads/2026/04/timur-tukaev.png"
+    portrait: "v2/img/about/portrait-timur-tukaev.png"   # 2026 design (256×256 crop)
     links:
       linkedin: "timur-tukaev"
       telegram: "tym83"
   - name: "Viktoriia Kvapil"
     role: "Art Director"
     photo: "/images/uploads/2026/04/viktoriia-kvapil.jpg"
+    portrait: "v2/img/about/portrait-viktoriia-kvapil.png"   # 2026 design (256×256 crop)
     links:
       linkedin: "kvapsova"
       telegram: "bluebery_pie"
@@ -61,12 +65,14 @@ team:
   - name: "Timofei Larkin"
     role: "Head of Development"
     photo: "/images/uploads/2026/04/timofei-larkin.png"
+    portrait: "v2/img/about/portrait-timofei-larkin.png"   # 2026 design (256×256 crop)
     links:
       github: "lllamnyp"
       telegram: "lllamnyp"
   - name: "Julia Pavlova"
     role: "Back Office Manager"
     photo: "/images/uploads/2026/04/julia-pavlova.png"
+    portrait: "v2/img/about/portrait-julia-pavlova.png"   # 2026 design (256×256 crop)
     links:
       telegram: "tvoya_sowest"
 
@@ -74,12 +80,14 @@ community_champions:
   - name: "George Gaál"
     role: "Community Champion"
     photo: "/images/uploads/2023/12/2023-12-19-20.03.23.jpg"
+    portrait: "v2/img/about/portrait-george-gaal.png"   # 2026 design (256×256 crop)
     links:
       telegram: "@gecube"
       github: "gecube"
   - name: "Kingdon Barrett"
     role: "Community Champion"
     photo: "/images/uploads/2025/07/3286998.jpeg"
+    portrait: "v2/img/about/portrait-kingdon-barrett.png"   # 2026 design (256×256 crop)
     links:
       telegram: "@kingdonb"
       github: "kingdonb"
@@ -87,18 +95,21 @@ community_champions:
   - name: "Nikita Bykov"
     role: "Community Champion"
     photo: "/images/uploads/2025/07/photo_2025-07-14-09.26.18.jpeg"
+    portrait: "v2/img/about/portrait-nikita-bykov.png"   # 2026 design (256×256 crop)
     links:
       telegram: "@nbykov"
       github: "nbykov0"
   - name: "Matthieu Robin"
     role: "Community Champion"
     photo: "/images/uploads/2026/04/matthieu-robin.jpg"
+    portrait: "v2/img/about/portrait-matthieu-robin.png"   # 2026 design (256×256 crop)
     links:
       github: "matthieu-robin"
       linkedin: "robinmatthieu"
   - name: "Mattia Eleuteri"
     role: "Community Champion"
     photo: "/images/uploads/2026/04/mattia-eleuteri.jpg"
+    portrait: "v2/img/about/portrait-mattia-eleuteri.png"   # 2026 design (256×256 crop)
     links:
       github: "mattia-eleuteri"
       linkedin: "mattia-eleuteri"

@@ -1,0 +1,59 @@
+# /demo/ "Ænix Platform live demo" — Figma page "09 · About, Partners,
+# Company, Demo & Certification": dark 271:4679, light 271:4547,
+# mobile 271:4927 / 271:4812.
+# A landing page, not an embed: the buttons and the screenshot open the demo
+# apps in a new tab. /demo-app/ is the Marketplace (customer portal + Admin
+# workspace), /idp/ the separate developer self-service demo.
+
+# H1 "Ænix Platform live demo"; phones break the line after "Platform".
+title_lines:
+  - "Ænix Platform"
+  - "live demo"
+lead: "Explore cloud services and developer self-service. Both demos use sample data."
+# cta: GA4 cta_click position (static/js/aenix-events.js tracks [data-cta]);
+# /demo-app/ and /idp/ have no analytics of their own.
+actions:
+  - label: "Open Marketplace"
+    url: "/demo-app/"
+    style: "primary"
+    cta: "demo-hero-marketplace"
+  - label: "Open the IDP demo"
+    url: "/idp/"
+    style: "secondary"
+    cta: "demo-hero-idp"
+hint: "To explore the operator workspace, select Admin in the demo."
+new_tab: "(opens in a new tab)"
+
+# Whole card opens the Marketplace demo. Window label is decorative; the
+# alt is the link's name, so it leads with the action.
+preview:
+  window: "Ænix Platform · Marketplace"
+  url: "/demo-app/"
+  cta: "demo-preview"
+  image: "v2/img/demo/demo-marketplace-screenshot.png"
+  alt: "Open the Marketplace demo: VM Instance, Kubernetes, Bucket (S3), AI Gateway and VMware Cloud Director tenant"
+
+try:
+  title: "What to try first"
+  cards:
+    - title: "Try the customer portal"
+      text: "In Marketplace, choose VM Instance to step through a sample order."
+    - title: "Explore the operator workspace"
+      text: "Select Admin in the top bar to switch to the operator workspace."
+  feature:
+    title: "Developer self-service"
+    text: "Try the separate Internal Developer Platform demo to explore the developer experience."
+    link:
+      label: "Open the IDP demo"
+      url: "/idp/"
+      cta: "demo-idp-card"
+
+next:
+  title: "See it in your context."
+  text: "Walk through the workflows your customers or teams would use and discuss how they fit your deployment."
+  button:
+    # Figma: "Book a guided walkthrough" (Contact page). Shortened to the
+    # three-word button rule.
+    label: "Book a walkthrough"
+    url: "/contact/"
+    cta: "demo"

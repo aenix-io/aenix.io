@@ -1,0 +1,163 @@
+/* certification page (Figma page "09 · About, Partners, Company, Demo & Certification"). */
+/* ==========================================================================
+   /certification/ (Figma 271:6787 dark 1440, 271:7190 dark 390). Desktop
+   sizes from the 1440 frames, phone sizes from the 390 frames; clamp() runs
+   between the two. The two-line accent H1 reuses .rs-line / .rs-accent
+   (resources.css); cards, buttons and icon tiles come from base.css.
+   ========================================================================== */
+
+.cert-hero,
+.cert-section { background: var(--surface-page); }
+.cert-section--subtle { background: var(--surface-subtle); }
+.cert-section { padding-block: clamp(52px, 42.34px + 2.476vw, 78px); }   /* 52 → 78 */
+/* In-page jumps (#engineer-certification, #security-compliance) land flush
+   under the sticky header (84px bar + 1px border) instead of the global 96px,
+   which left an 11px band of the previous section showing. */
+html:has(body.v2-certification) { scroll-padding-top: 85px; }
+
+/* ---- Hero --------------------------------------------------------------- */
+.cert-hero {
+  padding-block: clamp(48px, 36.86px + 2.857vw, 78px) clamp(54px, 42.86px + 2.857vw, 84px);
+  overflow: clip;
+}
+.cert-hero__grid { display: grid; gap: 24px 78px; align-items: center; }
+@media (min-width: 1100px) {
+  .cert-hero__grid { grid-template-columns: minmax(0, 570px) minmax(0, 600px); justify-content: space-between; }
+}
+.cert-hero__intro { display: grid; gap: clamp(18px, 16.51px + 0.381vw, 22px); justify-items: start; }
+.cert-eyebrow {
+  color: var(--text-link);
+  font-size: var(--fs-label);
+  line-height: 17px;
+  letter-spacing: 0.8px;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+.cert-hero__title {
+  font-size: clamp(2.625rem, 2.068rem + 2.286vw, 4.125rem);          /* 42 → 66 */
+  line-height: clamp(2.9375rem, 2.357rem + 2.381vw, 4.5rem);          /* 47 → 72 */
+  letter-spacing: -0.0294em;
+  font-weight: 800;
+}
+.cert-hero__lead {
+  max-width: 570px;
+  font-size: clamp(1.0625rem, 0.993rem + 0.286vw, 1.25rem);           /* 17 → 20 */
+  line-height: 1.5;
+}
+.cert-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+@media (max-width: 559px) {
+  .cert-actions { flex-direction: column; align-items: flex-start; gap: 9px; }
+}
+
+/* Path panel: two cards that jump to the sections below. */
+.cert-paths {
+  padding: 20px;
+  border: 1px solid var(--border-default);
+  border-radius: 20px;
+  background: var(--surface-accent);
+}
+.cert-paths__list { display: grid; gap: 12px; margin: 0; padding: 0; list-style: none; }
+
+/* ---- Section heading ---------------------------------------------------- */
+.cert-head { display: grid; gap: 10px; margin-bottom: clamp(24px, 20.29px + 0.952vw, 34px); }
+.cert-head__title {
+  font-size: clamp(1.875rem, 1.55rem + 1.333vw, 2.75rem);            /* 30 → 44 */
+  line-height: 1.14;
+  letter-spacing: -0.0294em;
+  font-weight: 800;
+}
+.cert-head__text {
+  max-width: 720px;
+  font-size: clamp(1rem, 0.953rem + 0.19vw, 1.125rem);               /* 16 → 18 */
+  line-height: 1.5;
+}
+
+/* ---- Cards -------------------------------------------------------------- */
+.cert-grid { display: grid; gap: 12px; margin: 0; padding: 0; list-style: none; }
+@media (min-width: 760px) {
+  .cert-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(12px, 9.23px + 0.476vw, 18px); }
+}
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    /* Two columns: each row enters left to right (base.css staggers by
+       index, which would lag the second row behind the first). */
+    .cert-grid > *:nth-child(odd) { animation-range: entry 0% entry 55%; }
+    .cert-grid > *:nth-child(even) { animation-range: entry 6% entry 61%; }
+  }
+}
+
+.cert-card {
+  display: grid;
+  align-content: start;
+  justify-items: start;
+  gap: 12px;
+  padding: 22px;
+  border-radius: 16px;
+}
+.cert-card--path,
+.cert-card--evidence { gap: 9px; padding: 15px; }
+.cert-card__title {
+  color: var(--text-heading);
+  font-size: clamp(1.3125rem, 1.243rem + 0.286vw, 1.5rem);           /* 21 → 24 */
+  line-height: 1.25;
+  font-weight: 800;
+}
+/* Figma glyphs are --text-link (#8fc8ff / #075dbf), not base --text-accent. */
+.cert-card .icon-tile { color: var(--text-link); }
+.cert-card__text { line-height: 1.5; }
+.cert-card__more {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  color: var(--text-link);
+  font-size: var(--fs-button);
+  line-height: 20px;
+  font-weight: 800;
+}
+.cert-card__more svg { flex: none; transition: transform var(--dur-fast) var(--ease-out); }
+
+/* The stretched title link carries focus; ring the whole card. */
+.cert-card .card__stretch:focus-visible { outline: none; }
+.cert-card:has(.card__stretch:focus-visible) { outline: 2px solid var(--focus-ring); outline-offset: 3px; }
+@media (hover: hover) and (pointer: fine) {
+  .cert-card:hover { border-color: var(--border-strong); }
+  .cert-card:hover .cert-card__more { color: var(--text-link-hover); }
+  .cert-card:hover .cert-card__more svg { transform: translateX(3px); }
+}
+
+/* ---- Next step ---------------------------------------------------------- */
+.cert-cta {
+  display: grid;
+  gap: 20px 32px;
+  align-items: center;
+  justify-items: start;
+  padding: clamp(20px, 14.43px + 1.429vw, 35px);
+  border: 1px solid var(--border-default);
+  border-radius: 20px;
+  background: var(--surface-accent);
+}
+@media (min-width: 900px) {
+  .cert-cta { grid-template-columns: minmax(0, 760px) auto; justify-content: space-between; }
+}
+.cert-cta__copy { display: grid; gap: 8px; }
+.cert-cta__title {
+  font-size: clamp(1.75rem, 1.471rem + 1.143vw, 2.5rem);             /* 28 → 40 */
+  line-height: 1.18;
+  letter-spacing: -0.0294em;
+  font-weight: 800;
+}
+.cert-cta__copy p { line-height: 25px; }
+
+/* ---- Motion ------------------------------------------------------------- */
+/* The proposition rises in, then the two paths settle into the panel. */
+@media (prefers-reduced-motion: no-preference) {
+  .cert-hero__intro > *,
+  .cert-paths,
+  .cert-paths__list > li { animation: hero-rise var(--dur-enter) var(--ease-out-expo) both; }
+  .cert-hero__title { animation-delay: 60ms; }
+  .cert-hero__lead { animation-delay: 140ms; }
+  .cert-actions { animation-delay: 220ms; }
+  .cert-paths { animation-delay: 180ms; }
+  .cert-paths__list > li:nth-child(1) { animation-delay: 280ms; }
+  .cert-paths__list > li:nth-child(2) { animation-delay: 360ms; }
+}

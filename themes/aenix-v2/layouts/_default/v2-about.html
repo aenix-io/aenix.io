@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+{{- /* /about/ "About Ænix", 2026 theme (Figma "09 · About, Partners,
+       Company, Demo & Certification", 271:5247 dark 1440 / 271:5643 dark
+       390). Copy: data/v2/about.yaml. Team and Community Champions (names,
+       roles, handles, portraits) and the FAQ come from the page front matter.
+       The hero illustration is the "Built in the open" vector, composed from
+       its 12 Figma layers into assets/v2/img/about/built-in-the-open.svg and
+       inlined so the layers can settle into place once (about.css). The
+       page's markdown body is not rendered. Standalone document. */ -}}
+{{- $d := site.Data.v2.about -}}
+{{- $newTab := $d.new_tab -}}
+{{- /* Brand marks for the social profile buttons (24×24, filled). */ -}}
+{{- $glyphs := dict
+  "github" `<path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>`
+  "linkedin" `<path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>`
+  "telegram" `<path d="M11.944 0A12 12 0 000 12a12 12 0 0012 12 12 12 0 0012-12A12 12 0 0012 0a12 12 0 00-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 01.171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.479.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>`
+  "dribbble" `<path d="M12,22C6.486,22,2,17.514,2,12S6.486,2,12,2c5.514,0,10,4.486,10,10S17.514,22,12,22z M20.434,13.369c-0.292-0.092-2.644-0.794-5.32-0.365c1.117,3.07,1.572,5.57,1.659,6.09C18.689,17.798,20.053,15.745,20.434,13.369z M15.336,19.876c-0.127-0.749-0.623-3.361-1.822-6.477c-0.019,0.006-0.038,0.013-0.056,0.019c-4.818,1.679-6.547,5.02-6.701,5.334c1.448,1.129,3.268,1.803,5.243,1.803C13.183,20.555,14.311,20.313,15.336,19.876z M5.654,17.724c0.193-0.331,2.538-4.213,6.943-5.637c0.111-0.036,0.224-0.07,0.337-0.102c-0.214-0.485-0.448-0.971-0.692-1.45c-4.266,1.277-8.405,1.223-8.778,1.216c-0.003,0.087-0.004,0.174-0.004,0.261C3.458,14.207,4.29,16.21,5.654,17.724z M3.639,10.264c0.382,0.005,3.901,0.02,7.897-1.041c-1.415-2.516-2.942-4.631-3.167-4.94C5.979,5.41,4.193,7.613,3.639,10.264z M9.998,3.709c0.236,0.316,1.787,2.429,3.187,5c3.037-1.138,4.323-2.867,4.477-3.085C16.154,4.286,14.17,3.471,12,3.471C11.311,3.471,10.641,3.554,9.998,3.709z M18.612,6.612C18.432,6.855,17,8.69,13.842,9.979c0.199,0.407,0.389,0.821,0.567,1.237c0.063,0.148,0.124,0.295,0.184,0.441c2.842-0.357,5.666,0.215,5.948,0.275C20.522,9.916,19.801,8.065,18.612,6.612z"/>`
+  "youtube" `<path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>`
+-}}
+<html lang="{{ site.LanguageCode | default "en" }}" data-theme="dark">
+<head>
+  {{ partial "v2/head.html" . }}
+</head>
+<body class="v2 v2-about">
+  <a class="skip-link" href="#content">Skip to content</a>
+  {{ partial "v2/header.html" . }}
+  <main id="content" class="ab-main" data-pagefind-body data-pagefind-meta="title:{{ .Title }}">
+    {{- with $d.hero }}
+    <section class="ab-hero" aria-labelledby="page-title">
+      <div class="container ab-hero__grid">
+        <div class="ab-hero__intro">
+          <p class="ab-eyebrow">{{ .eyebrow }}</p>
+          <h1 class="ab-hero__title" id="page-title">
+            <span class="rs-line ab-hero__line">{{ partial "v2/nobr.html" .title }}</span>
+            <span class="rs-line rs-accent ab-hero__line">{{ partial "v2/nobr.html" .accent }}</span>
+          </h1>
+          <p class="ab-hero__lead">{{ partial "v2/nobr.html" .lead }}</p>
+          <div class="ab-actions">
+            {{- with .primary }}
+            <a class="btn btn--primary" href="{{ .url }}"{{ if .new_tab }} target="_blank" rel="noopener"{{ end }}>{{ .label }}{{ if .new_tab }}<span class="sr-only"> {{ $newTab }}</span>{{ end }}</a>
+            {{- end }}
+            {{- with .secondary }}
+            <a class="btn btn--secondary" href="{{ .url }}" data-cta="about-hero">{{ .label }}</a>
+            {{- end }}
+          </div>
+        </div>
+        {{- with .visual }}
+        <div class="ab-visual">
+          <div class="ab-visual__stage">
+            <p class="ab-visual__caption">{{ .caption }}</p>
+            {{- with resources.Get "v2/img/about/built-in-the-open.svg" }}
+            {{ .Content | safeHTML }}
+            {{- else }}{{ errorf "v2-about: built-in-the-open.svg not found in assets" }}{{ end }}
+            {{- with .link }}
+            <a class="ab-visual__link" href="{{ .url }}"{{ if .new_tab }} target="_blank" rel="noopener"{{ end }}>{{ .label }}{{ partial "v2/icon.html" (dict "name" "arrow-right" "size" 16 "stroke" 2.25) }}{{ if .new_tab }}<span class="sr-only"> {{ $newTab }}</span>{{ end }}</a>
+            {{- end }}
+          </div>
+        </div>
+        {{- end }}
+      </div>
+    </section>
+    {{- end }}
+
+    {{- with $d.work }}
+    <section class="ab-section ab-section--subtle" aria-labelledby="work-title">
+      <div class="container">
+        <div class="ab-head">
+          <h2 class="ab-head__title" id="work-title">{{ partial "v2/nobr.html" .title }}</h2>
+          <p class="ab-head__intro">{{ partial "v2/nobr.html" .intro }}</p>
+        </div>
+        <ul class="ab-pillars" role="list" data-reveal>
+          {{- range .cards }}
+          <li class="card ab-pillar" data-spotlight>
+            <span class="icon-tile icon-tile--lg" aria-hidden="true">{{ partial "v2/icon.html" (dict "name" .icon "size" 23 "stroke" 1.58) }}</span>
+            <h3 class="ab-pillar__title">{{ partial "v2/nobr.html" .title }}</h3>
+            <p class="ab-pillar__text">{{ partial "v2/nobr.html" .text }}</p>
+            <a class="card__stretch ab-pillar__link" href="{{ .url }}"{{ if .new_tab }} target="_blank" rel="noopener"{{ end }}>{{ .link }}{{ partial "v2/icon.html" (dict "name" "arrow-right" "size" 16 "stroke" 2.25) }}{{ if .new_tab }}<span class="sr-only"> {{ $newTab }}</span>{{ end }}</a>
+          </li>
+          {{- end }}
+        </ul>
+      </div>
+    </section>
+    {{- end }}
+
+    {{- $groups := slice
+      (dict "head" $d.team "people" .Params.team "tone" "subtle")
+      (dict "head" $d.champions "people" .Params.community_champions "tone" "page") }}
+    {{- range $groups }}
+    {{- $head := .head }}
+    <section class="ab-section ab-section--{{ .tone }} ab-people" id="{{ $head.id }}" aria-labelledby="{{ $head.id }}-title">
+      <div class="container">
+        <h2 class="ab-head__title ab-people__title" id="{{ $head.id }}-title">{{ $head.title }}</h2>
+        <ul class="ab-people__grid" role="list" data-reveal>
+          {{- range .people }}
+          {{- $p := . }}
+          <li class="card ab-person">
+            {{- with resources.Get $p.portrait }}
+            {{- $s1 := .Process "resize 66x66 webp q85" }}{{ $s2 := .Process "resize 132x132 webp q85" }}{{ $s3 := .Process "resize 198x198 webp q85" }}
+            <img class="ab-person__photo" src="{{ $s2.RelPermalink }}" srcset="{{ $s1.RelPermalink }} 66w, {{ $s2.RelPermalink }} 132w, {{ $s3.RelPermalink }} 198w" sizes="(max-width: 639px) 54px, 66px" width="66" height="66" alt="" loading="lazy" decoding="async">
+            {{- else }}{{ errorf "v2-about: portrait %q for %q not found in assets" $p.portrait $p.name }}{{ end }}
+            <h3 class="ab-person__name">{{ $p.name }}</h3>
+            <p class="ab-person__role">{{ $p.role }}</p>
+            {{- with $p.links }}
+            {{- $links := . }}
+            <ul class="ab-social" role="list">
+              {{- range $s := $d.social }}
+              {{- with index $links $s.key }}
+              <li><a class="ab-social__link" href="{{ printf $s.url (strings.TrimPrefix "@" .) }}" target="_blank" rel="noopener" aria-label="{{ $p.name }} on {{ $s.label }} {{ $newTab }}"><svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">{{ index $glyphs $s.key | safeHTML }}</svg></a></li>
+              {{- end }}
+              {{- end }}
+            </ul>
+            {{- end }}
+          </li>
+          {{- end }}
+        </ul>
+      </div>
+    </section>
+    {{- end }}
+
+    {{- /* Not in the Figma frame: site policy keeps the FAQ visible wherever
+           the FAQPage JSON-LD is emitted from the front matter. */}}
+    {{ partial "v2/product/faq.html" . }}
+
+    {{- with $d.cta }}
+    <section class="ab-section ab-section--page ab-next" aria-labelledby="next-title">
+      <div class="container">
+        <div class="ab-cta">
+          <div class="ab-cta__copy">
+            <h2 class="ab-cta__title" id="next-title">{{ partial "v2/nobr.html" .title }}</h2>
+            <p>{{ partial "v2/nobr.html" .text }}</p>
+          </div>
+          <a class="btn btn--primary btn--signal" href="{{ .button.url }}" data-cta="about">{{ .button.label }}</a>
+        </div>
+      </div>
+    </section>
+    {{- end }}
+  </main>
+  {{ partial "v2/footer.html" . }}
+  {{ partial "v2/scripts.html" . }}
+</body>
+</html>

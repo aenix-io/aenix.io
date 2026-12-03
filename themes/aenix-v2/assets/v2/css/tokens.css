@@ -134,7 +134,7 @@
   --action-primary-hover: #2387f3;   /* UI Kit Action/Hover */
   --action-primary-press: #0862cc;
   --on-primary: #ffffff;
-  --action-secondary-bg: transparent;
+  --action-secondary-bg: var(--surface-card);   /* UI Kit Action/Secondary: card fill + 1px border */
   --action-secondary-border: #34445f;
   --action-secondary-hover: rgb(241 245 255 / 0.06);
 
