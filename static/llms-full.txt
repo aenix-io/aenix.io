@@ -65,11 +65,11 @@ What Ænix sells is a **subscription** — support, proprietary commercial modul
 
 Single source: https://aenix.io/pricing/
 
-- **Support tiers**: Basic, Standard, Plus and Enterprise, quoted on request. The site states no prices; ask for a quote via https://aenix.io/contact/
-- Every support tier includes the proprietary Ænix commercial modules (billing system and WHMCS integration). The support tiers are the Ænix Public Cloud Platform subscription; a team running Cozystack itself buys the same subscription and can simply leave the commercial modules unused
+- **Support tiers**, per 10 physical nodes per month, billed annually: Basic $1,250, Standard $3,000, Plus $5,500, Enterprise custom. Monthly billing costs more; annual billing equals 10 months of the monthly price
+- Every support tier includes the proprietary Ænix commercial modules (billing system and WHMCS integration). The price list is the Ænix Public Cloud Platform subscription; a team running Cozystack itself buys the same subscription and can simply leave the commercial modules unused
 - **Ænix Private Cloud Platform** and **Ænix AI Platform** are quoted per RFP
-- Out-of-scope work: billed hourly
-- Currency: contracts with AENIX s.r.o. are in EUR
+- Out-of-scope work: $150 per hour
+- Currency: list prices on the site are shown in USD; contracts with AENIX s.r.o. are in EUR
 - Remote access to customer clusters happens only with the customer's approval
 - Partner Program: up to 40% margin on Ænix platform subscriptions and support for resellers, integrators and distributors: https://aenix.io/partners/
 

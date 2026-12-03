@@ -34,7 +34,7 @@ faq:
   - q: "When should I stay on Virtuozzo Infrastructure?"
     a: "When automatic VM high availability is a hard requirement and your team has no Kubernetes experience, when your offer is VMs, S3 and Acronis-based backup and customers are not asking for managed databases, or when your billing runs through CloudBlue, for which Virtuozzo documents a connector. In those cases the move costs more than it returns."
   - q: "How is each licensed?"
-    a: "Virtuozzo Infrastructure uses licence keys (lease, annual or perpetual) that grant a number of physical CPU cores on compute nodes and a logical storage limit. Cozystack is open source under Apache 2.0 with no licence fee; what Ænix sells is a subscription (Basic, Standard, Plus and Enterprise tiers, quoted on request), which includes support and the proprietary Ænix commercial modules."
+    a: "Virtuozzo Infrastructure uses licence keys (lease, annual or perpetual) that grant a number of physical CPU cores on compute nodes and a logical storage limit. Cozystack is open source under Apache 2.0 with no licence fee; what Ænix sells is a subscription, priced per 10 physical nodes per month (Basic $1,250, Standard $3,000, Plus $5,500 on annual billing, Enterprise custom), which includes support and the proprietary Ænix commercial modules."
   - q: "How does multi-tenancy compare?"
     a: "Virtuozzo Infrastructure follows the OpenStack model of domains, projects and users, with a self-service panel for domain administrators and project members. Cozystack uses a Tenant object: nested tenants, each with its own quotas, Cilium network isolation created with the tenant, its own Kubernetes clusters and services, and per-tenant observability."
   - q: "What about GPUs?"
@@ -116,7 +116,7 @@ On the Cozystack side, the commercial layer comes from Ænix and is proprietary,
 
 Virtuozzo Infrastructure is licensed with keys that grant a number of physical CPU cores on compute nodes and a logical storage limit, as lease (renewed monthly), annual or perpetual licences; a trial key is limited to 96 cores and 1 TB. <!-- source: https://docs.virtuozzo.com/virtuozzo_infrastructure_7_4_admins_guide/managing-licenses.html --> Cost therefore grows with cores and stored data.
 
-Cozystack has no licence fee. Ænix sells a subscription — support plus the proprietary commercial modules — in Basic, Standard, Plus and Enterprise tiers, quoted on request ([pricing](/pricing/)).
+Cozystack has no licence fee. Ænix sells a subscription — support plus the proprietary commercial modules — priced per 10 physical nodes per month: Basic $1,250, Standard $3,000, Plus $5,500 on annual billing, Enterprise custom ([pricing](/pricing/)).
 
 ## Where Virtuozzo is genuinely better
 

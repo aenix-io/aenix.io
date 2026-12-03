@@ -34,7 +34,7 @@ quick_facts:
   - label: "Migration"
     value: "Six-step path: discover, deploy in parallel, transfer VMs with Konveyor Forklift, cut over networking and storage, validate DR, decommission VMware."
   - label: "Commercial model"
-    value: "Cozystack is free. Ænix Private Cloud Platform for regulated enterprises is quoted per RFP; support tiers for providers and self-run Cozystack are quoted on request (see /pricing/)."
+    value: "Cozystack is free. Ænix Private Cloud Platform for regulated enterprises is quoted per RFP; support tiers for providers and self-run Cozystack start at $1,250 per 10 nodes per month."
 faq:
   - q: "Is Cozystack a true one-to-one replacement for VMware Cloud Foundation?"
     a: "It maps the core VCF stack: KubeVirt for vSphere/ESXi, Kubernetes API plus Cozystack Dashboard for vCenter and vCloud Director, LINSTOR/DRBD for vSAN, Cilium for NSX, and Velero backups, DRBD replication or stretched clusters plus a documented runbook in place of Site Recovery Manager. There is no automated, orchestrated failover like SRM. Networking and multi-tenancy need redesign rather than literal 1:1 mapping, which the Platform Readiness Assessment covers."
@@ -45,7 +45,7 @@ faq:
   - q: "Can Cozystack run in an air-gapped or sovereign environment?"
     a: "Yes. Air-gapped installation is supported and documented with no extra licensing, there is no phone-home telemetry (opt-in, disabled by default), and it runs on your own bare metal. Ænix engineering teams are in the EU and Central Asia, and EU contracts run through AENIX s.r.o. (Czech Republic). This supports your DORA and NIS2 operational-resilience and supplier-risk work."
   - q: "What does it cost compared to VMware?"
-    a: "Cozystack is free and open source. Regulated enterprises exiting VCF go through Ænix Private Cloud Platform, which is quoted per RFP after a Platform Readiness Assessment. Service providers on Ænix Public Cloud Platform and teams running Cozystack themselves buy support tiers (Basic, Standard, Plus, Enterprise), quoted on request. Migration services are quoted separately. VMware VCF pricing is quote-driven and non-public."
+    a: "Cozystack is free and open source. Regulated enterprises exiting VCF go through Ænix Private Cloud Platform, which is quoted per RFP after a Platform Readiness Assessment. Service providers on Ænix Public Cloud Platform and teams running Cozystack themselves buy support tiers from $1,250 per 10 nodes per month (Basic), then Standard $3,000, Plus $5,500 and Enterprise custom. Migration services are quoted separately. VMware VCF pricing is quote-driven and non-public."
   - q: "Does Cozystack support GPUs for AI and VDI workloads?"
     a: "Yes. Whole GPUs can be passed through to VMs, NVIDIA vGPU is available for VMs (requires your NVIDIA vGPU licence), and container workloads schedule through the NVIDIA GPU Operator with HAMi to time-share a card. On MIG-capable cards the operator also exposes MIG partitions, so tenants that share a card can be separated in hardware."
 ---
@@ -311,7 +311,7 @@ Written-up deployments, including a bank and a financial group, are in the [case
 Cozystack is open source and free to run.
 
 - **Regulated enterprises exiting VCF** go through **[Ænix Private Cloud Platform](/products/private-cloud-platform/)**, quoted per RFP after a Platform Readiness Assessment.
-- **Service providers** on **[Ænix Public Cloud Platform](/products/public-cloud-platform/)** and **teams running Cozystack themselves** buy support tiers — **Basic**, **Standard**, **Plus** and **Enterprise** — quoted on request ([pricing](/pricing/)).
+- **Service providers** on **[Ænix Public Cloud Platform](/products/public-cloud-platform/)** and **teams running Cozystack themselves** buy support tiers per 10 physical nodes per month: **Basic $1,250**, **Standard $3,000**, **Plus $5,500**, **Enterprise** per RFP.
 
 Migration services are scoped separately. Full breakdown on the **[pricing page](/pricing/)**. No per-CPU, per-VM, or per-core meter.
 

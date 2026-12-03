@@ -41,7 +41,7 @@ faq:
   - q: "Should I migrate off Nutanix?"
     a: "Not always. If your Nutanix deployment runs well and the economics support it, staying is reasonable. The alternative analysis is for organizations triggered by closed-source sovereignty concerns, appliance lock-in, subscription pricing trajectory, or a need for a multi-tenant service-provider model."
   - q: "Does Ænix offer commercial support for Cozystack?"
-    a: "Yes. Ænix created Cozystack and sells enterprise support for it: Basic, Standard, Plus and Enterprise tiers, quoted on request (see /pricing/). Ænix Private Cloud Platform for regulated enterprises is quoted per RFP after a Platform Readiness Assessment."
+    a: "Yes. Ænix created Cozystack and sells enterprise support for it: tiers start at Basic $1,250 per 10 nodes per month (billed annually), then Standard $3,000 and Plus $5,500, with a custom Enterprise tier. Ænix Private Cloud Platform for regulated enterprises is quoted per RFP after a Platform Readiness Assessment."
   - q: "What networking and storage does Cozystack use?"
     a: "Cozystack uses Cilium (eBPF) for networking and LINSTOR with DRBD for replicated block storage, both running on commodity hardware. This contrasts with Nutanix's integrated proprietary stack tied to its appliance model."
 ---

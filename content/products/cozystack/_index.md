@@ -3,7 +3,7 @@ layout: "v2-product"
 v2_data: "cozystack"   # copy for the 2026 design: data/v2/products/cozystack.yaml
 faq_skip: [5]   # hidden in the 2026 design: answer quotes prices
 title: "Cozystack — open-source cloud platform on Kubernetes"
-description: "Cozystack is an open-source CNCF cloud platform on Kubernetes for VMs, containers, managed databases, S3 and GPUs. Created by Ænix, with enterprise support."
+description: "Cozystack is an open-source CNCF cloud platform on Kubernetes for VMs, containers, managed databases, S3 and GPUs. Created by Ænix; support from $1,250."
 related_pages: ["/products/cozystack-enterprise-support/", "/pricing/", "/products/", "/products/public-cloud-platform/", "/alternatives/vmware-alternative/"]
 language: "en"
 quick_facts_style: "rows"
@@ -11,7 +11,7 @@ faq_style: "rows"
 direct_answer_image: "/images/cozystack-screenshot.png"
 direct_answer_image_alt: "Cozystack console — self-service marketplace"
 direct_answer: |
-  **Cozystack is an open-source cloud platform built on Kubernetes that runs virtual machines, containers, managed databases, S3 object storage, and GPU workloads on bare metal you own, under one Kubernetes-native control plane with multi-tenant isolation. It is licensed Apache 2.0 with no per-CPU or per-core fees, and is a CNCF project (Sandbox since February 2025, CNCF Incubating application in due diligence). Ænix created Cozystack and maintains it together with maintainers from other companies. Cozystack fits service providers, regulated enterprises, telecom operators, and platform teams that want a self-hosted alternative to proprietary virtualization and public cloud. Ænix sells enterprise support for self-run Cozystack (support tiers quoted on request), three commercial platforms built on it, and engagement services.**
+  **Cozystack is an open-source cloud platform built on Kubernetes that runs virtual machines, containers, managed databases, S3 object storage, and GPU workloads on bare metal you own, under one Kubernetes-native control plane with multi-tenant isolation. It is licensed Apache 2.0 with no per-CPU or per-core fees, and is a CNCF project (Sandbox since February 2025, CNCF Incubating application in due diligence). Ænix created Cozystack and maintains it together with maintainers from other companies. Cozystack fits service providers, regulated enterprises, telecom operators, and platform teams that want a self-hosted alternative to proprietary virtualization and public cloud. Ænix sells enterprise support for self-run Cozystack (from $1,250 per 10 nodes per month), three commercial platforms built on it, and engagement services.**
 quick_facts:
   - label: "What it is"
     value: "An open-source, Kubernetes-native cloud platform running VMs, containers, managed databases, S3, and GPU workloads on bare metal under one multi-tenant control plane."
@@ -24,7 +24,7 @@ quick_facts:
   - label: "Who it is for"
     value: "Service providers, regulated enterprises (DORA/NIS2), telecom operators, AI/GPU operators, and enterprise platform teams running self-hosted private cloud."
   - label: "Commercial offering"
-    value: "One subscription for Ænix Public Cloud Platform and for enterprise support of self-run Cozystack — Basic, Standard, Plus and Enterprise tiers, quoted on request (see /pricing/). Every tier includes the Ænix commercial modules; self-run teams can leave them unused. Private Cloud and AI Platform are quoted per RFP."
+    value: "One subscription for Ænix Public Cloud Platform and for enterprise support of self-run Cozystack — Basic $1,250, Standard $3,000, Plus $5,500 per 10 nodes per month, Enterprise custom. Every tier includes the Ænix commercial modules; self-run teams can leave them unused. Private Cloud and AI Platform are quoted per RFP."
 faq:
   - q: "Is Cozystack free to use?"
     a: "Yes. Cozystack is open source under Apache 2.0 with no per-CPU or per-core licensing, so anyone can deploy it on their own or leased servers. Ænix's commercial platforms, support and services on top are optional."
@@ -37,7 +37,7 @@ faq:
   - q: "What hardware does Cozystack support?"
     a: "Cozystack runs on commodity x86 servers. Bare metal is preferred, though running on VMs is possible. Storage options include LINSTOR (DRBD), SeaweedFS, and vendor SAN."
   - q: "We already run Cozystack. Can we buy support?"
-    a: "Yes. Enterprise support for self-run Cozystack is sold on four support tiers — Basic, Standard, Plus and Enterprise — quoted on request (see /pricing/). Every support tier includes the proprietary Ænix commercial modules (billing system and WHMCS integration); the tiers are the Ænix Public Cloud Platform subscription, and a team running Cozystack itself buys the same subscription and can simply leave the commercial modules unused. Business-hours coverage on Basic and Standard, 24×7 on Plus and Enterprise."
+    a: "Yes. Enterprise support for self-run Cozystack is sold on the published tiers: Basic $1,250, Standard $3,000 and Plus $5,500 per 10 physical nodes per month on annual billing, and a custom Enterprise tier. Every support tier includes the proprietary Ænix commercial modules (billing system and WHMCS integration); the price list is the Ænix Public Cloud Platform subscription, and a team running Cozystack itself buys the same subscription and can simply leave the commercial modules unused. Business-hours coverage on Basic and Standard, 24×7 on Plus and Enterprise."
 aliases:
   - /cozystack/
 ---
@@ -169,7 +169,7 @@ Suitable when your team has the Kubernetes expertise to operate it and needs no 
 
 ### Path 2: Already running Cozystack? Get enterprise support
 
-If Cozystack already runs in production, Ænix enterprise support puts the maintainers on call for your clusters. It is sold on four tiers — Basic, Standard, Plus and Enterprise — quoted on request; see [pricing](/pricing/). Every support tier includes the proprietary Ænix commercial modules (billing system and WHMCS integration); the tiers are the Ænix Public Cloud Platform subscription, and a team running Cozystack itself buys the same subscription and can simply leave the commercial modules unused. Tiers cover incident response SLAs, CVE fixes, supervised upgrades from Standard and 24×7 coverage from Plus.
+If Cozystack already runs in production, Ænix enterprise support puts the maintainers on call for your clusters. It is priced from the published list — Basic $1,250, Standard $3,000, Plus $5,500 per 10 physical nodes per month on annual billing, Enterprise custom. Every support tier includes the proprietary Ænix commercial modules (billing system and WHMCS integration); the price list is the Ænix Public Cloud Platform subscription, and a team running Cozystack itself buys the same subscription and can simply leave the commercial modules unused. Tiers cover incident response SLAs, CVE fixes, supervised upgrades from Standard and 24×7 coverage from Plus.
 
 <div class="cta-row">
   <a class="cta-primary" href="/products/cozystack-enterprise-support/">Enterprise support for Cozystack →</a>
@@ -195,7 +195,7 @@ For specific use cases see:
 
 Cozystack is **free** (Apache 2.0). Anyone can run it.
 
-Enterprise support for self-run Cozystack and Ænix Public Cloud Platform are one subscription with four tiers — Basic, Standard, Plus and Enterprise — each including the Ænix commercial modules (a self-run team can leave them unused) and quoted on request ([pricing](/pricing/)). Ænix Private Cloud Platform and Ænix AI Platform are quoted per RFP.
+Enterprise support for self-run Cozystack and Ænix Public Cloud Platform are one subscription with four tiers, each including the Ænix commercial modules (a self-run team can leave them unused): Basic $1,250, Standard $3,000 and Plus $5,500 per 10 physical nodes per month on annual billing, and a custom Enterprise tier. Ænix Private Cloud Platform and Ænix AI Platform are quoted per RFP.
 
 <div class="cta-row">
   <a class="cta-secondary" href="/pricing/">Pricing details →</a>

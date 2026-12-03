@@ -174,7 +174,7 @@ For methodology see **[Platform Readiness Assessment](/services/platform-readine
 
 ## Pricing
 
-Cozystack platform is open source (Apache 2.0). Ænix Private Cloud Platform and AI Platform are quoted per RFP; support tiers for self-run Cozystack are quoted on request (see [pricing](/pricing/)). Engagement structure:
+Cozystack platform is open source (Apache 2.0). Ænix Private Cloud Platform and AI Platform are quoted per RFP; support tiers for self-run Cozystack start at $1,250 per 10 nodes per month (see [pricing](/pricing/)). Engagement structure:
 
 - **Phased engagement** aligned with grant cycles
 - **Capacity-transfer focus** — engagement explicitly invests in long-term institutional capability

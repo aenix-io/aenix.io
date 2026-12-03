@@ -166,7 +166,7 @@ Up to 40% on Ænix subscription and support tier sales. Margin tier depends on p
 
 ### Which products can I sell?
 
-All five: Ænix Public Cloud Platform, Ænix Private Cloud Platform, Ænix AI Platform, Enterprise Support for Cozystack, and the WHMCS Integration. They combine — an AI Platform engagement can sit on top of Private Cloud Platform. Most regional partners start with Public Cloud Platform (the productized one, sold on the [support tiers](/pricing/)) and add Private Cloud Platform as their team builds up.
+All five: Ænix Public Cloud Platform, Ænix Private Cloud Platform, Ænix AI Platform, Enterprise Support for Cozystack, and the WHMCS Integration. They combine — an AI Platform engagement can sit on top of Private Cloud Platform. Most regional partners start with Public Cloud Platform (the productized one; from $1,250 per 10 nodes per month) and add Private Cloud Platform as their team builds up.
 
 ### Is there exclusivity?
 

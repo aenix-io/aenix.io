@@ -52,7 +52,7 @@ faq:
   - q: "How long until the platform itself is running?"
     a: "After a free 30-minute discovery call and a fixed-price Platform Readiness Assessment of 14 or 28 days, the platform goes live in weeks once the hardware is ready, through the productized installer. How fast customers follow is set by the MSP's sales and migration pace."
   - q: "What does the MSP pay Ænix?"
-    a: "A subscription, not a per-CPU licence: Basic, Standard, Plus and Enterprise tiers, quoted on request (see /pricing/). For a branded product, plan on Standard or higher, which includes white-label configuration support and platform installation. Partners can earn up to 40% margin on resold subscriptions and support."
+    a: "A subscription per 10 nodes per month, not a per-CPU licence: Basic $1,250, Standard $3,000, Plus $5,500 on annual billing, Enterprise quoted individually. For a branded product, plan on Standard or higher, which includes white-label configuration support and platform installation. Partners can earn up to 40% margin on resold subscriptions and support."
   - q: "When is this the wrong move for an MSP?"
     a: "When the MSP's value is hands-on work inside each customer's own data centre, when it has only a handful of customers on small estates, or when its customers are committed to a hyperscaler. It is also the wrong move without people or a support tier to cover on-call for a shared platform."
 primary_topic: "cloud-providers"
@@ -114,7 +114,7 @@ At provider scale, the platform then goes live in weeks once the hardware is rea
 
 ## Economics in one paragraph
 
-There is no per-CPU or per-core licence: Cozystack is Apache 2.0, and Ænix sells a subscription in four tiers — Basic, Standard, Plus and Enterprise — quoted on request ([pricing](/pricing/)). For a branded customer-facing product, plan on Standard or higher. MSPs that also resell Ænix subscriptions and support can join the [Partner Program](/partners/) for up to 40% margin. The [white-label playbook](/blog/2026/05/white-label-cloud-msp-reseller-playbook/) goes into reseller pricing.
+There is no per-CPU or per-core licence: Cozystack is Apache 2.0, and Ænix sells a subscription priced per 10 nodes per month — Basic $1,250, Standard $3,000, Plus $5,500 on annual billing, Enterprise quoted individually. For a branded customer-facing product, plan on Standard or higher. MSPs that also resell Ænix subscriptions and support can join the [Partner Program](/partners/) for up to 40% margin. The [white-label playbook](/blog/2026/05/white-label-cloud-msp-reseller-playbook/) goes into reseller pricing.
 
 ## When this doesn't fit
 

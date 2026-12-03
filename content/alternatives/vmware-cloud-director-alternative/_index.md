@@ -32,7 +32,7 @@ quick_facts:
   - label: "Time to launch"
     value: "Productized installer: live in weeks once hardware is ready. Multi-region operator programmes: 3–6 month pilot, then 9–18 months."
   - label: "Commercial model"
-    value: "Subscription on the support tiers at /pricing/, quoted on request; open-source Cozystack underneath is free."
+    value: "Subscription on published support tiers, priced per 10 physical nodes per month; open-source Cozystack underneath is free."
 quick_facts_source: "[Cozystack (CNCF)](https://cozystack.io), [Konveyor Forklift](https://github.com/kubev2v/forklift), [Ænix pricing](/pricing/)"
 faq:
   - q: "What replaces VMware Cloud Director organisations and org VDCs?"
@@ -46,7 +46,7 @@ faq:
   - q: "How does billing work without vCloud Director usage metering?"
     a: "The platform measures usage per tenant and hands it to billing. With the Ænix WHMCS integration, WHMCS either acts as your storefront or sits behind the Ænix portal as the billing back-end. Providers with their own billing system take the usage data directly, and Public Cloud Platform also includes a billing back-end with payment processing."
   - q: "What does it cost?"
-    a: "Ænix sells a subscription, not a licence. Public Cloud Platform uses the support tiers on /pricing/, quoted on request. Migration help depends on the tier: documentation on Basic and Standard, guided by Ænix on Plus, managed by Ænix on Enterprise. Multi-region programmes are quoted per RFP, and the open-source Cozystack underneath is free to run."
+    a: "Ænix sells a subscription, not a licence. Public Cloud Platform uses the published support tiers, priced per 10 physical nodes per month. Migration help depends on the tier: documentation on Basic and Standard, guided by Ænix on Plus, managed by Ænix on Enterprise. Multi-region programmes are quoted per RFP, and the open-source Cozystack underneath is free to run."
 ---
 
 **Your customers buy from VMware Cloud Director: organisations, self-service, catalogues and an invoice at the end of the month. Replacing vSphere alone does not replace that. Ænix Public Cloud Platform does: multi-tenancy, a branded self-service portal, a service catalogue that goes beyond VMs, and billing through WHMCS or your own system. Your tenants' VMs move over in cohorts while VMware keeps running.**
@@ -177,7 +177,7 @@ If your VMware terms still work for you and customers are not asking for more th
 
 **Timeline.** A 30-minute discovery call is free. The Platform Readiness Assessment is fixed price and takes 14 or 28 days. At provider scale the productized installer brings the platform live in weeks once hardware is ready. Multi-region operator programmes run a 3–6 month pilot, then 9–18 months to full multi-region. How long it takes to move tenant VMs depends on the estate and is planned in the assessment.
 
-**Pricing.** Ænix sells a subscription (support, commercial modules and services), not a licence. Public Cloud Platform uses the support tiers, quoted on request. Migration help depends on the tier: documentation on Basic and Standard, guided by Ænix on Plus, managed by Ænix on Enterprise. Out-of-scope work is billed hourly, and multi-region programmes are quoted per RFP. Details are on the **[pricing page](/pricing/)**.
+**Pricing.** Ænix sells a subscription (support, commercial modules and services), not a licence. Public Cloud Platform uses the published support tiers, priced per 10 physical nodes per month. Migration help depends on the tier: documentation on Basic and Standard, guided by Ænix on Plus, managed by Ænix on Enterprise. Out-of-scope work is billed at $150 per hour, and multi-region programmes are quoted per RFP. Details are on the **[pricing page](/pricing/)**.
 
 ---
 

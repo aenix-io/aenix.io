@@ -51,7 +51,7 @@ faq:
   - q: "Can a small company get the benefits of Cozystack without running it?"
     a: "Yes. Regional hosting providers and MSPs run Ænix Public Cloud Platform and sell VMs, managed Kubernetes, databases and object storage as a product. The small company buys the service; the provider operates the platform and holds the subscription."
   - q: "What does running Cozystack yourself really cost?"
-    a: "The software is open source under Apache 2.0, but a platform needs people and hardware. Ænix assumes about 1.3 full-time engineers for a 10-node platform. Optional Ænix support is sold on four tiers, quoted on request (see /pricing/)."
+    a: "The software is open source under Apache 2.0, but a platform needs people and hardware. Ænix assumes about 1.3 full-time engineers for a 10-node platform. Optional Ænix support starts at $1,250 per 10 physical nodes per month on annual billing (Basic tier)."
   - q: "When does Cozystack make sense for a mid-market company?"
     a: "When it handles regulated data with residency requirements, serves many customers that need hard isolation, runs sustained workloads where owned hardware beats hyperscaler pricing, has or is building a platform team, or faces a concrete trigger such as a VMware renewal or a repatriation decision."
   - q: "How does Ænix decide whether Cozystack fits?"
@@ -77,7 +77,7 @@ The software is free under Apache 2.0, so the cost question is easy to get wrong
 
 On the people side, Ænix assumes about 1.3 full-time engineers for a 10-node platform. That is an estimate, not a law, but it gives the order of magnitude: a production cloud is somebody's job, not something an office IT generalist does on Friday afternoons. Round-the-clock on-call needs more people than that arithmetic suggests.
 
-On the support side, if you want Ænix behind you, the subscription comes in four tiers — Basic, Standard, Plus and Enterprise — quoted on request (the tiers are on [/pricing/](/pricing/)). That is reasonable money for a platform carrying a business. It is a lot of money for a company that could run the same workloads on four Proxmox hosts.
+On the support side, if you want Ænix behind you, the published subscription is priced per block of 10 physical nodes: Basic is $1,250 a month on annual billing, Standard $3,000, Plus $5,500 (the full matrix is on [/pricing/](/pricing/)). That is reasonable money for a platform carrying a business. It is a lot of money for a company that could run the same workloads on four Proxmox hosts.
 
 Neither cost is a reason to avoid Cozystack. Both are reasons to check that the problems it solves are actually yours.
 

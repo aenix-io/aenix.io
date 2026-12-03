@@ -32,7 +32,7 @@ quick_facts:
   - label: "Best fit"
     value: "Service providers and regulated enterprises with no existing Red Hat relationship, or running an exit from subscription licensing"
   - label: "Commercial offering"
-    value: "Ænix Private Cloud Platform quoted per RFP; support tiers for self-run Cozystack quoted on request (see /pricing/)"
+    value: "Ænix Private Cloud Platform quoted per RFP; support tiers for self-run Cozystack from $1,250 per 10 nodes per month"
 faq:
   - q: "Is there an open-source alternative to OpenShift?"
     a: "Yes. Cozystack is an Apache 2.0, CNCF Sandbox platform that provides KubeVirt-based virtualization, Cilium networking, LINSTOR storage, and Tenant CRD multi-tenancy on plain Kubernetes — without a Red Hat subscription. Ænix offers commercial support and Ænix Private Cloud Platform for organizations that want vendor backing."
@@ -43,7 +43,7 @@ faq:
   - q: "Does moving off OpenShift mean leaving Kubernetes?"
     a: "No. Cozystack runs on standard Kubernetes and uses the same Kubernetes API for both VMs and containers via KubeVirt. Workloads and skills transfer rather than being rebuilt on a different foundation."
   - q: "What does commercial support for Cozystack cost?"
-    a: "Support tiers for a self-run Cozystack are Basic, Standard, Plus and Enterprise, quoted on request (see /pricing/). Ænix Private Cloud Platform for regulated enterprises is quoted per RFP after a Platform Readiness Assessment. Cozystack itself remains free and open source under Apache 2.0."
+    a: "Support tiers for a self-run Cozystack start at $1,250 per 10 nodes per month (Basic, billed annually), then Standard $3,000, Plus $5,500 and a custom Enterprise tier. Ænix Private Cloud Platform for regulated enterprises is quoted per RFP after a Platform Readiness Assessment. Cozystack itself remains free and open source under Apache 2.0."
   - q: "Who is the OpenShift alternative aimed at?"
     a: "Organizations pursuing open-source-first procurement, service providers running multi-customer clouds where per-CPU subscription economics don't fit, and regulated enterprises that want enterprise capabilities without lock-in to the Red Hat / IBM ecosystem."
 ---

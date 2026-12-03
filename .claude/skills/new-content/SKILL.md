@@ -15,7 +15,7 @@ The rules are in the repo; this skill is the order of work. Read before writing:
 - **Kind and location.** Blog post: `content/blog/YYYY/MM/<slug>/index.md` (`type:` per CLAUDE.md "Content type taxonomy"; quizzes only on `article`/`tutorial`). Page: `content/<section>/<slug>/_index.md`; `page_type` comes from the `hugo.yaml` cascade.
 - **Author** (posts): Timur Tukaev for paleocomputing, "the inevitable future of Kubernetes", news, business, SEO materials and release announcements; Andrei Kvapil for deep technical articles. Never "Aenix Team". Ask if it is genuinely unclear.
 - **German path.** Section via the DE slug map in `docs/CONTENT_OPERATIONS.md`; German slug from the German title's keywords (`docs/GERMAN_TRANSLATION.md`). Only event pages, certification and the other kinds in `data/locale-parity-exceptions.yaml` may stay English-only — never add a new page there to skip German.
-- **Facts.** Every claim, number, price and timeline must match `docs/CANONICAL_FACTS.md`; the site states no prices, so link `/pricing/` instead of restating prices.
+- **Facts.** Every claim, number, price and timeline must match `docs/CANONICAL_FACTS.md` and `data/pricing.yaml`; link `/pricing/` instead of restating prices.
 
 ## 2. Write both files on a feature branch
 

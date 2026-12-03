@@ -38,7 +38,7 @@ faq:
   - q: "How long does a Proxmox to Cozystack migration take?"
     a: "A typical engagement starts with a fixed-price Platform Readiness Assessment of 14 or 28 days. The Ænix Public Cloud Platform installer gets the platform live in weeks once hardware is ready; moving workloads and customers over typically takes 3-9 months. The exact duration depends on workload count, multi-tenancy requirements, and storage and network re-architecture scope."
   - q: "Does Cozystack require per-CPU or per-core licensing like commercial hypervisors?"
-    a: "No. Cozystack is open source under Apache 2.0 with no per-CPU or per-core licensing. Ænix sells a subscription — support, commercial modules such as billing and WHMCS integration, and services — not a licence. Support tiers for Ænix Public Cloud Platform and self-run Cozystack are quoted on request (see /pricing/)."
+    a: "No. Cozystack is open source under Apache 2.0 with no per-CPU or per-core licensing. Ænix sells a subscription — support, commercial modules such as billing and WHMCS integration, and services — not a licence. Support tiers for Ænix Public Cloud Platform and self-run Cozystack start at $1,250 per 10 nodes per month (Basic, billed annually)."
   - q: "What does Cozystack offer that Proxmox does not?"
     a: "Cozystack unifies VMs and containers on a single Kubernetes API via KubeVirt, adds native multi-tenancy through the Tenant CRD, eBPF networking with Cilium, and LINSTOR/DRBD replicated storage, plus a service catalog with managed databases, S3, Kubernetes tenancy, and GPU support."
   - q: "Who runs the migration?"
@@ -47,7 +47,7 @@ faq:
 
 **Proxmox VE is excellent at SMB scale. When deployments grow into multi-tenant cloud builders or service-provider models, the operational model strains. Ænix runs Proxmox-to-Cozystack migrations end-to-end.**
 
-> **Pairs with:** **[Ænix Public Cloud Platform](/products/public-cloud-platform/)** — a complete public-cloud product for hosting providers and regional clouds outgrowing Proxmox: customer portal, billing and service catalog. WHMCS-integrated billing, multi-tenant Tenant CRD, productized installer. [Support tiers](/pricing/) quoted on request.
+> **Pairs with:** **[Ænix Public Cloud Platform](/products/public-cloud-platform/)** — a complete public-cloud product for hosting providers and regional clouds outgrowing Proxmox: customer portal, billing and service catalog. WHMCS-integrated billing, multi-tenant Tenant CRD, productized installer. Support tiers from $1,250 per 10 nodes per month.
 
 <div class="cta-row">
   <a class="cta-primary" href="/contact/">Book a call</a>

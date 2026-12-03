@@ -30,9 +30,9 @@ content/blog/2026/05/.
 
 | Post | Claim to check |
 |---|---|
-| cloud-repatriation-tco-modeling-honest-numbers | "$8,000 plus $140 per VM" migration price (came from the removed calculators; also in its FAQ). Not a price-list price, so it stays; confirm the figure |
+| cloud-repatriation-tco-modeling-honest-numbers | "$8,000 plus $140 per VM" migration price (came from the removed calculators; also in its FAQ) |
 | when-cozystack-fits-smb-and-mid-market | "about 1.3 full-time engineers for a 10-node platform" (no source) |
-| msp-cloud-platform-modernization, when-cozystack-fits-smb-and-mid-market, isp-edition-economics-hosting-providers, transport-logistics-cloud-architecture-nis2 | ~~restate list prices ($1,250 / $3,000 / $5,500 per 10 nodes)~~ **Resolved 2026-12-03:** the site states no prices (owner's decision); these posts, and the other May posts that quoted tier prices (cloud-repatriation-tco-modeling-honest-numbers, k12-school-district-cloud-infrastructure, manufacturing-cloud-industry-40-edge, nutanix-vs-cozystack-vs-vmware, white-label-cloud-msp-reseller-playbook), now say "quoted on request" and link /pricing/. The isp-edition break-even figure (1,200–4,000 tenants) was computed with Standard support at the old list price and is kept as the author's model; owner to confirm |
+| msp-cloud-platform-modernization, when-cozystack-fits-smb-and-mid-market, isp-edition-economics-hosting-providers, transport-logistics-cloud-architecture-nis2 | restate list prices ($1,250 / $3,000 / $5,500 per 10 nodes). They match data/pricing.yaml, but the fact sheet prefers a link to /pricing/ |
 | build-private-cloud-90-day-playbook | "pushed thousands of organizations" |
 | vmware-migration-tools-and-strategy | "most customer engagements show a net positive after Year 2" |
 | proxmox-vs-vmware-vs-cozystack-comparison | "2–5× price increases on renewal observed across our pipeline"; database table lists Redis and Valkey, the quiz only Valkey |

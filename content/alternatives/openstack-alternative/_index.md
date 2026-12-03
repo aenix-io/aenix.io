@@ -31,7 +31,7 @@ quick_facts:
   - label: "Migration timeline"
     value: "Typically 4-12 months for a mid-size deployment; 12-18 months with complex provider networks or tenant-facing OpenStack APIs (Keystone to Tenant CRD, Neutron to Cilium, Cinder to LINSTOR (DRBD))."
   - label: "Commercial offering"
-    value: "Support tiers for Ænix Public Cloud Platform and self-run Cozystack: Basic, Standard, Plus and Enterprise, quoted on request (see /pricing/)."
+    value: "Support tiers for Ænix Public Cloud Platform and self-run Cozystack: Basic $1,250, Standard $3,000, Plus $5,500 per 10 nodes per month (annual), Enterprise custom."
 faq:
   - q: "Is Cozystack a drop-in replacement for OpenStack?"
     a: "No. Cozystack is a Kubernetes-native platform with a different architecture. VM image migration (KVM to KubeVirt) is straightforward, but the tenant model is re-architected from Keystone projects to the Tenant CRD, networking moves from Neutron to Cilium, and storage from Cinder to LINSTOR/DRBD (Ceph often stays). Plan a migration rather than a swap."
@@ -44,7 +44,7 @@ faq:
   - q: "Both are Apache 2.0, so why migrate at all?"
     a: "Licence is not the driver. Organizations migrate because OpenStack engineering talent is shrinking while Kubernetes expertise is plentiful, because a 50-100+ service footprint can outweigh the value for a mostly modern workload portfolio, and because a Kubernetes-native foundation runs VMs and containers on one API."
   - q: "Does Ænix offer commercial support for the migration?"
-    a: "Yes. Ænix created Cozystack and offers Ænix Public Cloud Platform alongside private-cloud consulting and migration services; migration work is quoted after scoping. Support tiers are Basic, Standard, Plus and Enterprise, quoted on request."
+    a: "Yes. Ænix created Cozystack and offers Ænix Public Cloud Platform alongside private-cloud consulting and migration services; migration work is quoted after scoping. Support tiers start at Basic $1,250 per 10 nodes per month, with Standard, Plus and Enterprise options."
 ---
 
 **OpenStack is mature, broad, and proven at telco / government scale. It also requires significant operational expertise to run well, and finding OpenStack engineers in 2026 is harder than it was 5 years ago. Many organizations now ask whether the operational footprint matches the actual workload portfolio — and whether a Kubernetes-native alternative is the right next platform.**

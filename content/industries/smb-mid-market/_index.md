@@ -29,7 +29,7 @@ faq:
   - q: "How does an SMB buy an Ænix platform?"
     a: "Most SMB customers consume cloud as a product from an Ænix Partner (a regional MSP or hosting provider) running Ænix Public Cloud Platform underneath. Direct engagement with Ænix is rarely the right fit at SMB scale."
   - q: "What does Ænix charge?"
-    a: "Support tiers for self-run Cozystack and for Ænix Public Cloud Platform subscriptions are Basic, Standard, Plus and Enterprise, quoted on request — see the pricing page. Ænix Private Cloud Platform is quoted per RFP. Cozystack itself is open source under Apache 2.0 with no licence fees."
+    a: "Support tiers for self-run Cozystack and for Ænix Public Cloud Platform subscriptions are Basic $1,250, Standard $3,000 and Plus $5,500 per 10 nodes per month (billed annually), with Enterprise quoted individually — see the pricing page. Ænix Private Cloud Platform is quoted per RFP. Cozystack itself is open source under Apache 2.0 with no licence fees."
   - q: "Why does Ænix tell SMBs not to use Cozystack?"
     a: "Cozystack is open source and Ænix sells subscriptions and services rather than licences, so building something a customer does not need would damage trust. Being honest upfront and engaging only on right-fit projects protects both the customer and Ænix's reputation."
   - q: "What does the free discovery call cover?"

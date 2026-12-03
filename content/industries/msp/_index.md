@@ -20,7 +20,7 @@ quick_facts:
   - label: "Multi-tier model"
     value: "Nested Tenant CRD maps to provider tenant to MSP tenant to MSP-customer tenant, with a branded Cozystack Dashboard and WHMCS-integrated billing (Ænix Public Cloud Platform)."
   - label: "Productized offering"
-    value: "Pairs with Ænix Public Cloud Platform; support tiers quoted on request (see /pricing/), white-label configuration support from Standard; up to 40% partner margin on platform subscriptions and support."
+    value: "Pairs with Ænix Public Cloud Platform; support tiers from $1,250 per 10 nodes per month (Basic), white-label configuration support from Standard ($3,000); up to 40% partner margin on platform subscriptions and support."
 faq:
   - q: "What is an MSP cloud platform?"
     a: "It is a cloud platform an MSP runs under its own brand to deliver compute, storage, and managed services to its customers. Ænix delivers it on Cozystack, so the MSP owns the customer relationship, billing, and margin rather than reselling a hyperscaler."
@@ -33,12 +33,12 @@ faq:
   - q: "Can MSPs serve regulated verticals?"
     a: "Yes. Because the platform is self-hosted on infrastructure the MSP controls, it supports data-sovereignty and residency positioning for finance, healthcare, and government customers. The MSP decides where data lives and which services to expose."
   - q: "What does an engagement cost?"
-    a: "Support tiers for Ænix Public Cloud Platform subscriptions are Basic, Standard, Plus and Enterprise, quoted on request; support for white-label configuration starts at Standard. Ænix Public Cloud Platform adds the reseller model and billing (WHMCS integration); partners can earn up to 40% margin on platform subscriptions and support. See the pricing page."
+    a: "Support tiers for Ænix Public Cloud Platform subscriptions are Basic $1,250, Standard $3,000 and Plus $5,500 per 10 nodes per month (billed annually), Enterprise quoted individually; support for white-label configuration starts at Standard. Ænix Public Cloud Platform adds the reseller model and billing (WHMCS integration); partners can earn up to 40% margin on platform subscriptions and support. See the pricing page."
 ---
 
 **Managed Service Providers (MSPs) in 2026 are asked by enterprise customers for cloud capabilities that combine MSP managed-service relationship with hyperscaler-class capabilities. Cozystack-based platform with white-label branding is the realistic path — and what Ænix delivers.**
 
-> **Pairs with:** **[Ænix Public Cloud Platform](/products/public-cloud-platform/)** — white-labelable Cozystack Dashboard, multi-tier reseller model, WHMCS-integrated billing. [Support tiers](/pricing/) quoted on request; white-label configuration support from Standard. See **[Partner Program](/partners/)** for up to 40% margin on resold engagements.
+> **Pairs with:** **[Ænix Public Cloud Platform](/products/public-cloud-platform/)** — white-labelable Cozystack Dashboard, multi-tier reseller model, WHMCS-integrated billing. Support tiers from $1,250 per 10 nodes per month; white-label configuration support from Standard ($3,000). See **[Partner Program](/partners/)** for up to 40% margin on resold engagements.
 
 <div class="cta-row">
   <a class="cta-primary" href="/contact/">Book a call</a>

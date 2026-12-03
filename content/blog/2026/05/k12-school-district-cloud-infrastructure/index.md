@@ -53,7 +53,7 @@ faq:
   - q: "Does the platform take care of GDPR or FERPA for the district?"
     a: "No. The obligations stay with the district or authority. The architecture is built to support them: student data on hardware the authority controls, opt-in volume encryption with a passphrase the authority holds, audit logs with configurable retention that can be shipped to the authority's own archive, and backups pointed at storage it controls."
   - q: "What does it cost and how long does it take?"
-    a: "Cozystack is Apache 2.0 with no per-core licence. Ænix Enterprise Cloud Platform is quoted per RFP after a fixed-price Platform Readiness Assessment of 14 or 28 days, followed by a 3–12 month build depending on scope. Ænix Public Cloud Platform subscriptions, for providers selling an education cloud, are quoted on request (see /pricing/)."
+    a: "Cozystack is Apache 2.0 with no per-core licence. Ænix Enterprise Cloud Platform is quoted per RFP after a fixed-price Platform Readiness Assessment of 14 or 28 days, followed by a 3–12 month build depending on scope. Ænix Public Cloud Platform subscriptions, for providers selling an education cloud, start at $1,250 per 10 nodes per month on annual billing."
 primary_topic: "compliance-sovereignty"
 blog_topics: ["compliance-sovereignty", "platform-operations"]
 cover_title: "K-12 school district cloud infrastructure"
@@ -135,7 +135,7 @@ The awkward part of a consortium is splitting the cost. Per-tenant usage reports
 
 A three-to-five-year cycle punishes per-core licences that grow with every server and platforms that must be replaced halfway through. Cozystack is Apache 2.0 with no per-core licensing, and it keeps running without Ænix, which gives procurement a documented exit path.
 
-What Ænix sells on top is a subscription — support, commercial modules and services — not a licence. For providers, [Public Cloud Platform subscriptions](/pricing/) are quoted on request. For an authority running its own platform, Enterprise Cloud Platform is quoted per RFP. The usual sequence is a free 30-minute discovery call, a fixed-price [Platform Readiness Assessment](/services/platform-readiness-assessment/) of 14 or 28 days, then a 3–12 month build depending on scope, often starting with one district or one workload class. A provider building an education cloud on Public Cloud Platform goes live in weeks once the hardware is ready.
+What Ænix sells on top is a subscription — support, commercial modules and services — not a licence. For providers, [Public Cloud Platform subscriptions](/pricing/) start at $1,250 per 10 nodes per month on annual billing. For an authority running its own platform, Enterprise Cloud Platform is quoted per RFP. The usual sequence is a free 30-minute discovery call, a fixed-price [Platform Readiness Assessment](/services/platform-readiness-assessment/) of 14 or 28 days, then a 3–12 month build depending on scope, often starting with one district or one workload class. A provider building an education cloud on Public Cloud Platform goes live in weeks once the hardware is ready.
 
 ## Common pitfalls
 

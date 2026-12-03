@@ -24,7 +24,7 @@ quick_facts:
   - label: "Licence"
     value: "Cozystack: Apache 2.0, CNCF project (Sandbox since 2025-02-28; Incubating application in due diligence). Private Cloud Director: commercial, with a free Community Edition for labs and evaluation."
   - label: "Pricing basis"
-    value: "Platform9 service-provider programme: $10.40 per core per month after a 90-day $1,000/month promotion. Ænix Public Cloud Platform subscription: support tiers quoted on request (see /pricing/)."
+    value: "Platform9 service-provider programme: $10.40 per core per month after a 90-day $1,000/month promotion. Ænix Public Cloud Platform subscription: from $1,250 per 10 nodes per month, billed annually."
   - label: "Who it is for"
     value: "Hosting providers, former VMware Cloud Service Provider partners and enterprises choosing a post-VMware platform."
 quick_facts_source: "[Platform9 Private Cloud Director docs](https://docs.platform9.com/private-cloud-director/introduction/architecture-overview), [Platform9 service providers](https://platform9.com/service-providers/), [Ænix pricing](/pricing/)"
@@ -119,7 +119,7 @@ Cozystack migrations move VMs into KubeVirt with Forklift, in waves, with runboo
 
 Platform9 does not publish a price list for Private Cloud Director; its pricing link leads to a contact form. <!-- source: https://platform9.com/pricing/ --> Its service-provider programme is public: a $1,000 per month platform fee with unlimited cores for the first 90 days, then $10.40 per core per month, or a custom package. <!-- source: https://platform9.com/service-providers/ -->
 
-Ænix sells a subscription, not a licence: support plus the proprietary commercial modules, in Basic, Standard, Plus and Enterprise tiers on [the pricing page](/pricing/), quoted on request. Private Cloud Platform programmes are quoted per RFP. Per-core pricing scales with core density, so compare quotes on your own hardware. If the subscription ends, the open-source Cozystack platform keeps running.
+Ænix sells a subscription, not a licence: support plus the proprietary commercial modules, priced per 10 physical nodes per month — from $1,250 (Basic, billed annually), with Standard, Plus and Enterprise tiers on [the pricing page](/pricing/). Private Cloud Platform programmes are quoted per RFP. Per-core and per-node pricing scale differently with core density, so compare them on your own hardware. If the subscription ends, the open-source Cozystack platform keeps running.
 
 ## Where Platform9 is genuinely better
 

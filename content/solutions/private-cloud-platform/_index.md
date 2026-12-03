@@ -37,7 +37,7 @@ faq:
   - q: "Does Cozystack support air-gapped deployments?"
     a: "Yes. Cozystack has a documented air-gapped install workflow, making it suitable for healthcare, public-sector and other restricted environments where outbound connectivity is not permitted."
   - q: "What does it cost to run a private cloud platform on Cozystack?"
-    a: "Cozystack itself is open source under Apache 2.0 and free to run on your own hardware, with no per-CPU, per-VM or per-core meter — the cost is hardware plus the platform team. Ænix Private Cloud Platform is quoted per RFP after a Platform Readiness Assessment. Support tiers for self-run Cozystack are quoted on request; see /pricing/."
+    a: "Cozystack itself is open source under Apache 2.0 and free to run on your own hardware, with no per-CPU, per-VM or per-core meter — the cost is hardware plus the platform team. Ænix Private Cloud Platform is quoted per RFP after a Platform Readiness Assessment. Support tiers for self-run Cozystack start at $1,250 per 10 nodes per month (Basic, billed annually) on the published price list."
   - q: "Can Cozystack run both virtual machines and containers?"
     a: "Yes. Cozystack uses KubeVirt to run KVM-based VMs (with live migration, snapshots, and templates) alongside Kubernetes containers on a single Kubernetes API, so you do not need separate VM and container platforms."
 ---
@@ -178,7 +178,7 @@ Hosting providers running Ænix Public Cloud Platform in production. Regulated, 
 
 Cozystack itself is **open source under Apache 2.0** and free to run: no per-CPU, per-VM or per-core meter. The real cost of a private cloud platform is hardware plus the platform team that operates it — which is what an assessment sizes.
 
-Ænix sells two things on top: subscription support for organisations running Cozystack themselves, on support tiers quoted on request, and **[Ænix Private Cloud Platform](/products/private-cloud-platform/)** as a programme for regulated estates, quoted per RFP. Both are on the **[pricing page](/pricing/)**.
+Ænix sells two things on top: subscription support for organisations running Cozystack themselves, from $1,250 per 10 nodes per month on the published price list, and **[Ænix Private Cloud Platform](/products/private-cloud-platform/)** as a programme for regulated estates, quoted per RFP. Both are on the **[pricing page](/pricing/)**.
 
 <!-- /BLOCK 7 -->
 

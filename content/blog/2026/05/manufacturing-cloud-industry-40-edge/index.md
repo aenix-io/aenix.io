@@ -165,4 +165,4 @@ No manufacturing customer is named on this site. The closest published deploymen
 
 For group IT, the path is a free 30-minute discovery call, then the fixed-price [Platform Readiness Assessment](/services/platform-readiness-assessment/) of 14 or 28 days, then a build of 3–12 months depending on scope — often starting with one site or one workload class. Enterprise Cloud Platform is quoted per RFP.
 
-For providers and integrators, Public Cloud Platform is a productized installer that goes live in weeks once the hardware is ready. Subscriptions are quoted on request; the tiers are on the [pricing page](/pricing/). The open-source project documentation lives at [cozystack.io](https://cozystack.io).
+For providers and integrators, Public Cloud Platform is a productized installer that goes live in weeks once the hardware is ready. Subscriptions start at $1,250 per 10 nodes per month on the Basic tier with annual billing; the full matrix is on the [pricing page](/pricing/). The open-source project documentation lives at [cozystack.io](https://cozystack.io).

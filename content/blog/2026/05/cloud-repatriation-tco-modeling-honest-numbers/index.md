@@ -18,7 +18,7 @@ faq:
   - q: "Should the decision be made for the whole estate at once?"
     a: "No. A portfolio-level TCO often comes out close to neutral, while individual workloads differ a lot. The largest steady-state workloads usually carry the bulk of the cost case; elastic, small or hyperscaler-specific workloads often belong in the cloud. Classify each workload as repatriate now, later or stay."
   - q: "What does the destination platform cost with Ænix?"
-    a: "Cozystack is open source under Apache 2.0. The Ænix Public Cloud Platform subscription, which also covers support for self-run Cozystack, is sold on support tiers quoted on request (see /pricing/). Ænix Enterprise Cloud Platform and Ænix AI Cloud Platform are quoted per RFP. Ænix's indicative migration figure is $8,000 plus $140 per VM; the final quote follows scoping."
+    a: "Cozystack is open source under Apache 2.0. The Ænix Public Cloud Platform subscription, which also covers support for self-run Cozystack, starts at $1,250 per 10 nodes per month on annual billing (Basic). Ænix Enterprise Cloud Platform and Ænix AI Cloud Platform are quoted per RFP. Ænix's indicative migration figure is $8,000 plus $140 per VM; the final quote follows scoping."
 quiz:
   title: "Test yourself: honest cloud repatriation TCO"
   questions:
@@ -89,7 +89,7 @@ A destination estimate that looks too good is usually missing one of these.
 
 **People.** This line is usually guessed. Model it as engineering days per month — a base of 0.25 days per node per month for node operations, scaled by an orchestration factor, plus days for each service the team runs itself, such as 0.75 days per self-run Kubernetes cluster and 0.5 days per self-run production database. These are Ænix field estimates and adjustable, but the shape is the point: operations effort scales with nodes and with what you run by hand, not with VM count. A managed-services catalogue moves work from your team to the platform.
 
-**Platform subscription.** Cozystack is open source under Apache 2.0, so there is no per-core or per-VM licence. What you pay for is support and commercial modules. The Ænix Public Cloud Platform subscription — the same tiers cover support for self-run Cozystack — is quoted on request; the tiers are on the [pricing page](/pricing/). [Ænix Enterprise Cloud Platform](/products/private-cloud-platform/) and [Ænix AI Cloud Platform](/products/ai-platform/) are quoted per RFP.
+**Platform subscription.** Cozystack is open source under Apache 2.0, so there is no per-core or per-VM licence. What you pay for is support and commercial modules. The Ænix Public Cloud Platform subscription — the same tiers cover support for self-run Cozystack — starts at $1,250 per 10 nodes per month on annual billing (Basic); the full matrix is on the [pricing page](/pricing/). [Ænix Enterprise Cloud Platform](/products/private-cloud-platform/) and [Ænix AI Cloud Platform](/products/ai-platform/) are quoted per RFP.
 
 **Migration and dual-run.** Ænix's indicative one-time migration figure is $8,000 plus $140 per VM; the final quote follows scoping. During the move you pay for both environments, so add the dual-run to the model yourself.
 

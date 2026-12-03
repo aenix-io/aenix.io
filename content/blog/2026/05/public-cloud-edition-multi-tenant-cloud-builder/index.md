@@ -36,7 +36,7 @@ quiz:
         - { text: "Tier-1 telcos launching a sovereign cloud", correct: false }
         - { text: "Smaller hosting providers (served at provider scale)", correct: true }
         - { text: "Large banks running their own private cloud", correct: false }
-      explanation: "The article lists smaller hosting providers as a poor fit for an operator-scale programme, not for the product: Public Cloud Platform at provider scale, on the published support tiers, fits their economics and operating model better."
+      explanation: "The article lists smaller hosting providers as a poor fit for an operator-scale programme, not for the product: Public Cloud Platform at provider scale, from the published price list, fits their economics and operating model better."
     - q: "What happens in Phase 1 (Foundation) of an operator-scale engagement?"
       options:
         - { text: "Hardware, first DC, storage and identity", correct: true }
@@ -54,7 +54,7 @@ lastmod: "2026-10-09T07:27:00+05:00"
 
 Most hosting providers run Ænix Public Cloud Platform at provider
 scale: the productized installer puts the platform live in weeks once
-hardware is ready, on the published support tiers. This post
+hardware is ready, priced from the published support tiers. This post
 is about the other end — the operator-scale programme. The question
 there is not "should we use Cozystack?" — that's already decided. It's
 "we are launching a cloud product at national or tier-1-customer scale;
@@ -255,7 +255,7 @@ Marginal fit:
 Poor fit:
 
 - Smaller hosting providers — Public Cloud Platform at provider scale
-  (on the [published support tiers](/pricing/)) fits substantially better
+  (from the [published price list](/pricing/)) fits substantially better
   on economics and operational model
 - Regulated enterprises consuming cloud rather than producing it —
   Enterprise Cloud Platform is the right answer

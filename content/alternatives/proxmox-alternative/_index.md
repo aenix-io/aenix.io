@@ -26,7 +26,7 @@ quick_facts:
   - label: "Migration"
     value: "Proxmox qcow2 VM images import directly into KubeVirt storage; typical engagement is a 14- or 28-day Platform Readiness Assessment plus 3-9 months implementation."
   - label: "Commercial offering"
-    value: "Support tiers for Ænix Public Cloud Platform and self-run Cozystack: Basic, Standard, Plus and Enterprise, quoted on request (see /pricing/)."
+    value: "Support tiers for Ænix Public Cloud Platform and self-run Cozystack from $1,250 per 10 nodes per month (Basic) through Standard $3,000, Plus $5,500 and Enterprise custom."
 faq:
   - q: "When should I move from Proxmox to Cozystack?"
     a: "When production grows past Proxmox VE's design center — hard multi-tenancy under audit, a service catalog beyond VMs (managed databases, S3, GPU), service-provider scale with per-tenant billing, or heavier-than-Kubernetes multi-cluster federation. For single-tenant, VM-mostly deployments under roughly 50 hosts, Proxmox usually remains a strong choice."
@@ -46,7 +46,7 @@ faq:
 
 Cozystack is the open-source platform built for that next stage. Kubernetes-native virtualization (KubeVirt), multi-tenant control plane, managed database services, S3 object storage, GPU as a service — on the same hardware Proxmox runs on, with a different operational model.
 
-> **Pairs with:** **[Ænix Public Cloud Platform](/products/public-cloud-platform/)** — a complete public-cloud product for hosting providers and regional clouds outgrowing Proxmox: customer portal, billing and service catalog. WHMCS billing integration (a proprietary Ænix module), multi-tenant by design, productized installer. [Support tiers](/pricing/) quoted on request.
+> **Pairs with:** **[Ænix Public Cloud Platform](/products/public-cloud-platform/)** — a complete public-cloud product for hosting providers and regional clouds outgrowing Proxmox: customer portal, billing and service catalog. WHMCS billing integration (a proprietary Ænix module), multi-tenant by design, productized installer. Support tiers from $1,250 per 10 nodes per month.
 
 <div class="cta-row">
   <a class="cta-primary" href="/contact/?type=architecture-review">Book an architecture call</a>

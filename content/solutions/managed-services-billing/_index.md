@@ -18,7 +18,7 @@ service:
   areaServed: ["EU", "DACH", "MENA", "Central Asia"]
   audience: "Hosting Providers"
 direct_answer: |
-  **A hosting provider that wants to sell managed databases, Kubernetes, S3 storage, virtual machines and GPU needs two things a VPS panel does not give it: a catalogue of services customers can order themselves, and billing that measures what each tenant actually used. Ænix Public Cloud Platform supplies both on your own or leased hardware. The service catalogue is open-source Cozystack (Apache 2.0, a CNCF project Ænix created and co-maintains). On top sit two proprietary Ænix modules: Ænix Billing, which reports per-tenant, per-workload usage at per-minute granularity through a Kubernetes-native API, and the WHMCS integration, which turns that usage into WHMCS products and invoices. Tenant lock and suspension for overdue accounts and a customer portal under your brand complete the commercial surface. Both modules are included in every subscription tier; tiers are quoted on request.**
+  **A hosting provider that wants to sell managed databases, Kubernetes, S3 storage, virtual machines and GPU needs two things a VPS panel does not give it: a catalogue of services customers can order themselves, and billing that measures what each tenant actually used. Ænix Public Cloud Platform supplies both on your own or leased hardware. The service catalogue is open-source Cozystack (Apache 2.0, a CNCF project Ænix created and co-maintains). On top sit two proprietary Ænix modules: Ænix Billing, which reports per-tenant, per-workload usage at per-minute granularity through a Kubernetes-native API, and the WHMCS integration, which turns that usage into WHMCS products and invoices. Tenant lock and suspension for overdue accounts and a customer portal under your brand complete the commercial surface. Both modules are included in every subscription tier, from $1,250 per 10 nodes per month billed annually.**
 quick_facts:
   - label: "What you sell"
     value: "Managed PostgreSQL, MariaDB, Valkey, ClickHouse, Kafka, RabbitMQ, NATS, MongoDB, OpenSearch and Qdrant; managed Kubernetes; S3-compatible object storage; Linux and Windows VMs; GPU workloads."
@@ -29,7 +29,7 @@ quick_facts:
   - label: "Open source vs proprietary"
     value: "Service catalogue, multi-tenancy, white-labeling and GPU sharing are open-source Cozystack. Ænix Billing and the WHMCS integration are proprietary Ænix modules."
   - label: "Price"
-    value: "Ænix Public Cloud Platform subscription: Basic, Standard, Plus and Enterprise tiers, quoted on request (see /pricing/). Both modules in every tier."
+    value: "Ænix Public Cloud Platform subscription: Basic $1,250, Standard $3,000, Plus $5,500 per 10 physical nodes per month on annual billing; Enterprise custom. Both modules in every tier."
   - label: "Time to sell"
     value: "Live in weeks once the hardware is ready, through the productized installer."
 faq:
@@ -146,7 +146,7 @@ If you already run a billing system you trust, the `UsageReport` API is the inte
 | **Ænix Billing** | Proprietary Ænix module | Included in every tier |
 | **WHMCS integration** | Proprietary Ænix module | Included in every tier |
 
-**Pricing basis.** The Ænix Public Cloud Platform subscription comes in four tiers — Basic, Standard, Plus and Enterprise — quoted on request. Platform installation is included from Standard, and 24×7 support from Plus. Contracts with AENIX s.r.o. are in EUR. See the [full tier comparison](/pricing/).
+**Pricing basis.** The Ænix Public Cloud Platform subscription is priced per 10 physical nodes per month: Basic $1,250, Standard $3,000, Plus $5,500 on annual billing, and a custom Enterprise tier. Annual billing equals ten months of the monthly price. Platform installation is included from Standard, and 24×7 support from Plus. Contracts with AENIX s.r.o. are in EUR; list prices are shown in USD. See the [full tier comparison](/pricing/#support).
 
 **If you stop paying us.** Cozystack keeps running on your hardware, and your customers' databases and clusters keep running. Ænix Billing, the WHMCS integration and Ænix support stop.
 

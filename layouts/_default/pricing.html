@@ -1,0 +1,32 @@
+{{/* Pricing page (EN /pricing/, DE /de/preise/): a short hero and the tier
+     table, nothing else. The table comes from the {{< pricing-table >}}
+     shortcode in the page body, data from data/pricing.yaml. */}}
+{{ define "head" }}
+<link rel="stylesheet" href="/css/pricing-table.css">
+{{ end }}
+
+{{ define "main" }}
+<section class="page-hero page-hero--compact">
+  <div class="page-hero-bg">
+    <div class="page-hero-grid"></div>
+    <div class="page-hero-glow"></div>
+  </div>
+  <div class="container">
+    {{ partial "lang-switch.html" . }}
+    <h1 class="page-hero-title">{{ .Params.hero_title | default .Title }}</h1>
+  </div>
+</section>
+
+<div class="container">
+  <div class="page-content" style="max-width:100%">
+    {{ .Content }}
+
+    {{- $de := or (eq .Params.language "de") (hasPrefix .RelPermalink "/de/") }}
+    <div class="cta-row cta-row--center" style="margin:2rem 0">
+      <a href="{{ cond $de "/de/kontakt/" "/contact/" }}" class="cta-primary" data-cta="pricing">{{ cond $de "Discovery-Call buchen" "Book a call" }}</a>
+    </div>
+  </div>
+</div>
+
+<script defer src="/js/pricing-table.js"></script>
+{{ end }}

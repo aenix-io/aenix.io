@@ -69,7 +69,7 @@ language: "en"
 
 ## Pricing
 
-Public Cloud Platform subscriptions and support for self-run Cozystack are sold on four support tiers, quoted on request. Private Cloud Platform and AI Platform are programmes, not SKUs — quoted per RFP after scoping. Services (assessment, pilot, build, managed operations) are priced separately per scope; out-of-scope work is billed hourly. [Pricing details →](/pricing/).
+Public Cloud Platform subscriptions and support for self-run Cozystack start at $1,250 per 10 nodes per month (Basic tier). Private Cloud Platform and AI Platform are programmes, not SKUs — quoted per RFP after scoping. Services (assessment, pilot, build, managed operations) are priced separately per scope; out-of-scope work is $150 per hour. [Pricing details →](/pricing/).
 
 ---
 

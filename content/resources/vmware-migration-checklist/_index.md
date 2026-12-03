@@ -40,7 +40,7 @@ faq:
   - q: "How does the checklist map vCloud Director multi-tenancy?"
     a: "It translates vCloud Director organizations to the Cozystack Tenant CRD, the native multi-tenancy primitive, so hosting providers can model existing tenant boundaries on the new platform."
   - q: "Can I get a deeper assessment than the checklist provides?"
-    a: "Yes. The checklist supports internal discovery; for TCO modelling and architecture design, Ænix runs a fixed-price Platform Readiness Assessment of 14 or 28 days. The resulting build is quoted after the assessment; support tiers for self-run Cozystack are quoted on request (see /pricing/)."
+    a: "Yes. The checklist supports internal discovery; for TCO modelling and architecture design, Ænix runs a fixed-price Platform Readiness Assessment of 14 or 28 days. The resulting build is quoted after the assessment; support tiers for self-run Cozystack start at $1,250 per 10 nodes per month."
   - q: "Does the checklist address AI and GPU workloads?"
     a: "Yes. It compares VMware vGPU to KubeVirt vGPU so teams running GPU-backed AI/ML workloads can plan how those map onto a Kubernetes-based platform after a VMware exit."
 ---

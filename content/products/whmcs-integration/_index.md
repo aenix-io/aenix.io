@@ -18,7 +18,7 @@ related_pages:
   - /migration/proxmox/
   - /case-studies/sovereign-public-cloud/
 direct_answer: |
-  **The Ænix WHMCS integration plugs Cozystack straight into the billing panel you already run: your customers order modern cloud services from WHMCS, you bill them through WHMCS, and Cozystack provisions and meters them — no separate control plane, no rip-and-replace. It is a proprietary Ænix module, not part of open-source Cozystack, and it is included in every tier of the Ænix Public Cloud Platform subscription (see the tiers on /pricing/). It is built for hosting providers, ISPs, MSPs and regional clouds that want to add Kubernetes, databases, VMs and GPU to their offering without building a cloud platform from scratch.**
+  **The Ænix WHMCS integration plugs Cozystack straight into the billing panel you already run: your customers order modern cloud services from WHMCS, you bill them through WHMCS, and Cozystack provisions and meters them — no separate control plane, no rip-and-replace. It is a proprietary Ænix module, not part of open-source Cozystack, and it is included in every tier of the Ænix Public Cloud Platform subscription (from $1,250 per 10 nodes per month). It is built for hosting providers, ISPs, MSPs and regional clouds that want to add Kubernetes, databases, VMs and GPU to their offering without building a cloud platform from scratch.**
 quick_facts:
   - label: "What it is"
     value: "A proprietary Ænix module that connects Cozystack service provisioning and metering to WHMCS billing."
@@ -31,7 +31,7 @@ quick_facts:
   - label: "Foundation"
     value: "Open-source Cozystack (CNCF project, Apache 2.0) underneath; the WHMCS module itself is proprietary Ænix software."
   - label: "Price"
-    value: "Included in every Ænix Public Cloud Platform tier (Basic, Standard, Plus, Enterprise); no separate charge. Tiers are quoted on request, see /pricing/."
+    value: "Included in every Ænix Public Cloud Platform tier: Basic $1,250, Standard $3,000, Plus $5,500 per 10 nodes per month, Enterprise custom."
   - label: "Time to offer"
     value: "Live in weeks once the hardware is ready, through the productized installer — new services on the panel your team already knows."
 faq:
@@ -44,7 +44,7 @@ faq:
   - q: "Is the plugin open source?"
     a: "No. The underlying platform, Cozystack, is open source (CNCF, Apache 2.0). The WHMCS integration module is proprietary Ænix software, delivered and supported by Ænix."
   - q: "How is it priced?"
-    a: "It is included in every tier of the Ænix Public Cloud Platform subscription (Basic, Standard, Plus and Enterprise), which is quoted on request; see /pricing/ for what each tier includes. There is no separate charge for the module."
+    a: "It is included in every tier of the Ænix Public Cloud Platform subscription, which is priced per 10 physical nodes per month: Basic $1,250, Standard $3,000, Plus $5,500 on annual billing, and a custom Enterprise tier. There is no separate charge for the module."
   - q: "We use a different control panel — can you still help?"
     a: "Yes. We integrate Cozystack and billing with other hosting panels too, migrate workloads off other panels, OpenStack, VMware and legacy stacks, and package the specific apps and services your customers ask for."
 service:

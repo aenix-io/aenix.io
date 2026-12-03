@@ -23,7 +23,7 @@ quick_facts:
   - label: "Engagement timeline"
     value: "Discovery call and a 14- or 28-day readiness assessment; the platform is live in weeks once hardware is ready, with branding, billing and operations set up in parallel; optional managed services during ramp."
   - label: "Productized path"
-    value: "Pairs with Ænix Public Cloud Platform (Cozystack Dashboard with your branding, WHMCS-integrated billing). White-labeling is an open-source Cozystack feature; Ænix support for configuring it is included from the Standard tier (see /pricing/)."
+    value: "Pairs with Ænix Public Cloud Platform (Cozystack Dashboard with your branding, WHMCS-integrated billing). White-labeling is an open-source Cozystack feature; Ænix support for configuring it is included from the Standard tier ($3,000 per 10 nodes per month)."
 
 faq:
   - q: "What does a white-label cloud engagement with Ænix include?"
@@ -33,7 +33,7 @@ faq:
   - q: "Can I run a multi-tier reseller model?"
     a: "Yes. Cozystack's nested Tenant CRD supports a reseller / sub-reseller hierarchy (Ænix to MSP to MSP customers), so you can resell capacity to your own partners and customers with isolation and observability at each tenant level."
   - q: "Is there per-CPU or per-core licensing?"
-    a: "No. Cozystack is licensed under Apache 2.0 with no per-CPU or per-core fees. Ænix charges for the Ænix Public Cloud Platform subscription and services on top: support tiers quoted on request (see /pricing/), with support for white-label configuration from the Standard tier."
+    a: "No. Cozystack is licensed under Apache 2.0 with no per-CPU or per-core fees. Ænix charges for the Ænix Public Cloud Platform subscription and services on top: support tiers from $1,250 per 10 nodes per month, with support for white-label configuration from the Standard tier at $3,000."
   - q: "What underlying technology powers the platform?"
     a: "Cozystack runs virtual machines and containers on one Kubernetes API using KubeVirt for VMs, Cilium (eBPF) for networking, and LINSTOR/DRBD for storage. Multi-tenancy is handled through the Tenant CRD, which underpins the reseller hierarchy."
   - q: "How is billing handled for my customers?"
@@ -42,7 +42,7 @@ faq:
 
 **Managed Service Providers (MSPs) and resellers in 2026 face customer demand for cloud capabilities that are price-competitive with hyperscalers but with the customer-relationship advantages MSPs already have. White-label cloud — branded with the MSP's identity, run on shared or dedicated infrastructure — is the realistic answer. Ænix builds these end-to-end.**
 
-> **Pairs with:** **[Ænix Public Cloud Platform](/products/public-cloud-platform/)** — Cozystack Dashboard with your branding, multi-tier reseller model (Ænix → MSP → MSP customers), WHMCS-integrated billing. White-label configuration support from the Standard tier ([pricing](/pricing/)). See also: **[Partner Program](/partners/)** for up to 40% margin on resold engagements.
+> **Pairs with:** **[Ænix Public Cloud Platform](/products/public-cloud-platform/)** — Cozystack Dashboard with your branding, multi-tier reseller model (Ænix → MSP → MSP customers), WHMCS-integrated billing. White-label configuration support from the Standard tier ($3,000 per 10 nodes per month). See also: **[Partner Program](/partners/)** for up to 40% margin on resold engagements.
 
 <div class="cta-row">
   <a class="cta-primary" href="/contact/">Book a call</a>

@@ -39,7 +39,7 @@ faq:
   - q: "Will Ænix just recommend Cozystack at the end?"
     a: "Only where it fits. Where Cozystack suits the destination architecture better than the alternative, the report explains why with named architectural attributes. Where a different stack fits — hyperscaler with better controls, OpenShift, or vanilla Kubernetes on commodity hardware — Ænix says so. There is no hyperscaler commercial bias."
   - q: "What does the repatriation destination platform cost?"
-    a: "Cozystack itself is Apache 2.0 with no per-CPU or per-core licensing. Ænix Private Cloud Platform and AI Platform are quoted per RFP after a Platform Readiness Assessment. If you run Cozystack yourself, support tiers are quoted on request. See the [pricing page](/pricing/)."
+    a: "Cozystack itself is Apache 2.0 with no per-CPU or per-core licensing. Ænix Private Cloud Platform and AI Platform are quoted per RFP after a Platform Readiness Assessment. If you run Cozystack yourself, support tiers start at $1,250 per 10 nodes per month (Basic, billed annually). See the [pricing page](/pricing/)."
   - q: "What if our public cloud reserved commitments lock us in?"
     a: "The cutover sequencing plan respects commitment expiration ladders. Repatriation cadence is aligned with AWS Reserved Instances, Azure RI, and Savings Plan expirations rather than fighting them, so workloads move as commitments lapse."
   - q: "What if our team cannot operate a private cloud platform afterwards?"

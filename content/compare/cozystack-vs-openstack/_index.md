@@ -32,7 +32,7 @@ quick_facts:
   - label: "Best for"
     value: "OpenStack fits large telco, government, and OpenStack-fluent teams; Cozystack fits service providers, regulated multi-tenant environments, and modern greenfield deployments."
   - label: "Commercial offering"
-    value: "Support tiers for Ænix Public Cloud Platform and self-run Cozystack: Basic, Standard, Plus and Enterprise, quoted on request (see /pricing/); OpenStack migration services quoted after scoping."
+    value: "Support tiers for Ænix Public Cloud Platform and self-run Cozystack: Basic $1,250, Standard $3,000, Plus $5,500 per 10 nodes per month, Enterprise custom; OpenStack migration services quoted after scoping."
 faq:
   - q: "Is Cozystack a drop-in replacement for OpenStack?"
     a: "No, and in places it is narrower. Cozystack is built on Kubernetes, KubeVirt and Cilium rather than the Nova/Neutron/Cinder model, so it is suited to greenfield builds or modernization rather than a like-for-like component swap. It also has no Ironic equivalent for bare-metal provisioning, and Octavia, Manila, Barbican and Designate map onto different primitives or onto nothing. Teams with deep OpenStack expertise running stable clusters should keep OpenStack."

@@ -21,7 +21,7 @@ quick_facts:
   - label: "What Ænix sells"
     value: "Ænix Public Cloud Platform, Ænix Private Cloud Platform and Ænix AI Platform, plus enterprise support for self-run Cozystack"
   - label: "Contracts"
-    value: "Contracts with AENIX s.r.o. are in EUR; quotes on request (see /pricing/)"
+    value: "Contracts with AENIX s.r.o. are in EUR; list prices on the site are shown in USD"
 faq:
   - q: "What does Ænix do?"
     a: "Ænix builds and supports cloud platforms on Cozystack: a public cloud for hosting providers and other organisations selling cloud, a private cloud for enterprises replacing VMware, and an AI platform for GPU workloads. It also sells enterprise support for teams that run open-source Cozystack themselves."
@@ -130,7 +130,7 @@ We build cloud platforms for organisations that need real cloud infrastructure o
 
 Plus **enterprise support for Cozystack** for teams running the open-source project on Hetzner, OVH or leased bare metal who want the maintainers on call.
 
-Every support tier includes the proprietary Ænix commercial modules (billing system and WHMCS integration). The support tiers, quoted on request, are the Ænix Public Cloud Platform subscription; a team running Cozystack itself buys the same subscription and can simply leave the commercial modules unused. Private Cloud Platform and AI Platform programmes are quoted per RFP. See [pricing](/pricing/).
+Every support tier includes the proprietary Ænix commercial modules (billing system and WHMCS integration). The price list, from $1,250 per month per 10 nodes, is the Ænix Public Cloud Platform subscription; a team running Cozystack itself buys the same subscription and can simply leave the commercial modules unused. Private Cloud Platform and AI Platform programmes are quoted per RFP. See [pricing](/pricing/).
 
 ---
 
@@ -212,7 +212,7 @@ For governments and sovereign cloud builders, engagements run through public-sec
 
 ## Geography and jurisdictions
 
-- **AENIX s.r.o.** — U Trojice 2661/1e, České Budějovice 3, 370 04 České Budějovice, Czech Republic; IČO 21493871, DIČ CZ21493871. Contracting party for customers in the European Economic Area and for EU public-sector procurement. Contracts are in EUR.
+- **AENIX s.r.o.** — U Trojice 2661/1e, České Budějovice 3, 370 04 České Budějovice, Czech Republic; IČO 21493871, DIČ CZ21493871. Contracting party for customers in the European Economic Area and for EU public-sector procurement. Contracts are in EUR; list prices on the site are shown in USD.
 - **AENIX INC** — Delaware, USA. Handles US contracts and US procurement.
 - **Team** — about 20 people in the EU and Central Asia.
 - **Central Asia** — experience with Kazakhstan procurement frameworks (goszakup.gov.kz, mitwork.kz, zakup.sk.kz) and sovereign-cloud requirements.
