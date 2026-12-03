@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+{{- /* /404.html, 2026 theme (Figma "13 · 404 — Route not found", 392:3639).
+       Copy: data/v2/notfound.yaml. The scene is one picture with two states:
+       "down" (cable on fire) and "backup" (after "Find another route": the
+       fire goes out, a blue backup cable draws in, the spare connector plugs
+       into it, the rack LEDs turn blue and three route links appear).
+       Desktop and phone have separate compositions in Figma; the
+       .nf-only-d / .nf-only-m parts switch at 600px. initReroute in site.js
+       flips data-state. No footer: the design has none. */ -}}
+{{- $d := site.Data.v2.notfound -}}
+{{- $s := $d.scene -}}
+{{- $img := "v2/img/404/" -}}
+{{- define "partials/v2/nf-svg.html" -}}
+  {{- /* Inline one of the scene's SVGs: (dict "file" path "class" classes "led" bool) */ -}}
+  {{- $c := (resources.Get .file).Content -}}
+  {{- $c = replace $c ` style="display: block;"` "" -}}
+  {{- if .led }}{{ $c = replace $c `fill="#FFB05D"` `class="nf-led"` }}{{ end -}}
+  {{- $c = replace $c "<svg " (printf `<svg class="%s" aria-hidden="true" focusable="false" ` .class) 1 -}}
+  {{- $c | safeHTML -}}
+{{- end -}}
+<html lang="{{ site.LanguageCode | default "en" }}" data-theme="dark">
+<head>
+  {{ partial "v2/head.html" . }}
+</head>
+<body class="v2 v2-404">
+  <a class="skip-link" href="#content">Skip to content</a>
+  {{ partial "v2/header.html" . }}
+  <main id="content" class="nf">
+    <section class="nf__section" aria-labelledby="nf-title">
+      <div class="container nf__grid">
+        <div class="nf__intro">
+          <p class="nf__code">{{ $d.kicker }}</p>
+          <h1 class="nf__title" id="nf-title">{{ $d.title }}</h1>
+          <p class="nf__lead">{{ $d.lead }}</p>
+          <div class="nf__actions">
+            <a class="btn btn--primary" href="{{ $d.home.url }}">{{ $d.home.label }}</a>
+            <button class="btn btn--secondary" type="button" data-search-open aria-haspopup="dialog" aria-controls="site-search">{{ $d.search }}</button>
+          </div>
+        </div>
+
+        <div class="nf-scene" data-reroute data-state="down">
+          <div class="nf-room" role="img" aria-label="{{ $s.label }}" data-label-backup="{{ $s.label_backup }}">
+            <img class="nf-grid nf-only-d" src="{{ (resources.Get (print $img "grid-d.svg")).RelPermalink }}" alt="" width="684" height="65">
+            <img class="nf-grid nf-only-m" src="{{ (resources.Get (print $img "grid-m.svg")).RelPermalink }}" alt="" width="343" height="45">
+            {{- with resources.Get (print $img "fox.png") }}
+            {{- $s1 := .Process "resize 560x webp q82" }}{{ $s2 := .Process "resize 940x webp q80" }}{{ $s3 := .Process "resize 1254x webp q78" }}
+            <img class="nf-fox" src="{{ $s2.RelPermalink }}" srcset="{{ $s1.RelPermalink }} 560w, {{ $s2.RelPermalink }} 940w, {{ $s3.RelPermalink }} 1254w" sizes="(min-width: 1100px) 462px, (min-width: 600px) 68vw, 81vw" width="{{ $s2.Width }}" height="{{ $s2.Height }}" alt="" fetchpriority="high" decoding="async">
+            {{- end }}
+            <div class="nf-rack">
+              {{- partial "v2/nf-svg.html" (dict "file" (print $img "rack-d.svg") "class" "nf-only-d" "led" true) }}
+              {{- partial "v2/nf-svg.html" (dict "file" (print $img "rack-m.svg") "class" "nf-only-m" "led" true) }}
+            </div>
+            {{- /* Cables: the failed one dims, the backup one draws in. */}}
+            <svg class="nf-routes nf-only-d" viewBox="0 0 680 412" fill="none" aria-hidden="true" focusable="false">
+              <path class="nf-cable-failed" d="M495 326V339C495 351.667 501.667 358 515 358H619" stroke="#E48649" stroke-width="3" stroke-linecap="round"/>
+              <path class="nf-cable-backup" pathLength="1" d="M385 376H417V342C417 318.667 429 307 453 307H486" stroke="#66C8FF" stroke-width="3.3" stroke-linecap="round"/>
+            </svg>
+            <svg class="nf-routes nf-only-m" viewBox="0 0 342 310" fill="none" aria-hidden="true" focusable="false">
+              <path class="nf-cable-failed" d="M241 253V264C241 274 246.333 279 257 279H322" stroke="#E48649" stroke-width="3" stroke-linecap="round"/>
+              <path class="nf-cable-backup" pathLength="1" d="M186 291H195V270C195 254 203 246 219 246H231" stroke="#66C8FF" stroke-width="3.3" stroke-linecap="round"/>
+            </svg>
+            <img class="nf-connector" src="{{ (resources.Get (print $img "connector.svg")).RelPermalink }}" alt="" width="46" height="20">
+            <div class="nf-ember nf-only-d">
+              {{- range seq 5 }}
+              <span class="nf-ember__p nf-ember__p{{ . }}"><img src="{{ (resources.Get (printf "%sember-d-%d.svg" $img .)).RelPermalink }}" alt=""></span>
+              {{- end }}
+            </div>
+            <div class="nf-ember nf-only-m">
+              {{- range seq 5 }}
+              <span class="nf-ember__p nf-ember__p{{ . }}"><img src="{{ (resources.Get (printf "%sember-m-%d.svg" $img .)).RelPermalink }}" alt=""></span>
+              {{- end }}
+            </div>
+            <p class="nf-status"><span class="nf-status__light" aria-hidden="true"></span><span class="nf-swap"><span class="nf-swap__down">{{ $s.status }}</span><span class="nf-swap__up">{{ $s.status_backup }}</span></span></p>
+            <img class="nf-tail" src="{{ (resources.Get (print $img "bubble-tail.svg")).RelPermalink }}" alt="" width="18" height="16">
+            <p class="nf-bubble"><span class="nf-swap"><span class="nf-swap__down">{{ $s.bubble }}</span><span class="nf-swap__up">{{ $s.bubble_backup }}</span></span></p>
+          </div>
+          <div class="nf-bar">
+            <button class="nf-route nf-route--find" type="button" data-reroute-go>
+              {{- $s.reroute -}}
+              <img src="{{ (resources.Get (print $img "arrow.svg")).RelPermalink }}" alt="" width="17" height="17">
+            </button>
+            <nav class="nf-routes-list" aria-label="{{ $s.routes_label }}" data-reroute-list hidden>
+              {{- range $s.routes }}
+              <a class="nf-route" href="{{ .url }}"{{ if .external }} target="_blank" rel="noopener"{{ end }}>{{ .label }}{{ if .external }}<span class="sr-only"> (opens in a new tab)</span>{{ end }}</a>
+              {{- end }}
+            </nav>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  {{ partial "v2/scripts.html" . }}
+</body>
+</html>

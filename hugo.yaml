@@ -632,7 +632,7 @@ permalinks:
 
 # Disable auto taxonomy term lists outside /blog/ — we still want them
 # to exist as Hugo metadata for filter chips, but not as top-level pages.
-disableKinds: []
+disableKinds: ["404"]   # /404.html comes from content/404.md (layout v2-404)
 
 outputs:
   home:

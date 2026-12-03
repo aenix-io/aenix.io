@@ -986,6 +986,25 @@ function initOwnBooking() {
   return true;
 }
 
+/* 404: "Find another route" switches the scene to its backup state (CSS
+   does the animation) and hands focus to the first route link. */
+function initReroute() {
+  document.querySelectorAll("[data-reroute]").forEach((scene) => {
+    const go = scene.querySelector("[data-reroute-go]");
+    const list = scene.querySelector("[data-reroute-list]");
+    const room = scene.querySelector("[data-label-backup]");
+    if (!go || !list) return;
+    go.addEventListener("click", () => {
+      scene.dataset.state = "backup";
+      if (room) room.setAttribute("aria-label", room.dataset.labelBackup);
+      go.hidden = true;
+      list.hidden = false;
+      const first = list.querySelector("a");
+      if (first) first.focus({ preventScroll: true });
+    });
+  });
+}
+
 function init() {
   initTheme();
   initHeader();
@@ -998,6 +1017,7 @@ function init() {
   if (!initOwnBooking()) initBooking();
   initSearch();
   initLeadForm();
+  initReroute();
 }
 
 if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init);
