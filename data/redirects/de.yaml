@@ -422,7 +422,7 @@
   note: "Calculator; every calculator URL goes to /pricing/ (decision of 2026-12-03)."
 - from: "/de/impressum/"
   to: "/contact/"
-  note: "Open question: check with the lawyer whether the English site needs a legal notice (Impressum)."
+  note: "The Impressum is a German legal requirement; it is withdrawn with the German site (owner, 2026-12-03). No English counterpart."
 - from: "/de/konferenzen/"
   to: "/conferences/"
 - from: "/de/kontakt/"
