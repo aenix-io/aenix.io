@@ -1,7 +1,7 @@
 ---
 layout: "v2-guides"   # 2026 design: data/v2/resources.yaml (Figma 12 · Resources); the body below is not rendered
 title: "Resources"
-seo_title: "Guides and checklists: compliance, migration, architecture"
+seo_title: "Guides and checklists"
 description: "Free Ænix resources — checklists, decision guides, TCO worksheets, maturity assessments. The same frameworks used in paid engagements, free to self-assess."
 hero_subtitle: "Free checklists, TCO worksheets, and decision guides to self-assess"
 language: "en"

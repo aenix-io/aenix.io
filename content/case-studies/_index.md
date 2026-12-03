@@ -1,6 +1,6 @@
 ---
 title: "Case studies"
-seo_title: "Cloud deployments in practice: Cozystack case studies"
+seo_title: "Cloud deployments in practice"
 description: "Nine anonymised Ænix deployments with numbers: GPU inference, Proxmox consolidation, a sovereign public cloud, a bank private cloud and an AI platform."
 hero_subtitle: "Anonymised deployments across hosting, regulated finance, telecom, AI and academia"
 hide_child_cards: true

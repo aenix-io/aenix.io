@@ -1,6 +1,7 @@
 ---
 layout: "v2-course"   # 2026 design: data/v2/course.yaml (Figma 12 · Resources); FAQ below; the body is not rendered
 title: "Kubernetes Deep Dive Course on the Cozystack stack"
+seo_title: "Kubernetes Deep Dive"
 description: "Kubernetes Deep Dive Course from Ænix — advanced, hands-on training for engineers on the Cozystack stack: Talos, LINSTOR, Cilium, KubeVirt, Cluster API, Flux."
 hero_subtitle: "Hands-on advanced training on the Cozystack stack"
 language: "en"
