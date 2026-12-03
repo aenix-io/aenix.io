@@ -128,16 +128,93 @@
       </div>
     </section>
 
-    {{- with $d.recordings }}
-    <section class="events-recordings" aria-labelledby="recordings-title">
+    {{- with $d.websites }}
+    <section class="events-block events-block--page" aria-labelledby="websites-title">
       <div class="container">
-        <div class="card events-panel">
-          <div class="events-panel__copy">
-            <h2 class="events-panel__title" id="recordings-title">{{ .title }}</h2>
-            <p>{{ .text }}</p>
-          </div>
-          <a class="btn btn--secondary" href="{{ .button.url }}">{{ .button.label }}</a>
+        <div class="events-head events-head--block">
+          <h2 class="events-head__title" id="websites-title">{{ .title }}</h2>
         </div>
+        <div class="events-grid events-grid--sites" data-reveal>
+          {{- range .cards }}
+          <article class="card events-site" data-spotlight>
+            <div class="events-site__body">
+              <p class="events-meta events-meta--badge">
+                <span class="events-badge" aria-hidden="true">{{ partial "v2/icon.html" (dict "name" .icon) }}</span>
+                {{ .meta }}
+              </p>
+              <h3 class="events-site__title"><a class="card__stretch" href="{{ .link.url }}">{{ .title }}</a></h3>
+              <p class="events-card__text">{{ partial "v2/nobr.html" .text }}</p>
+            </div>
+            <span class="events-more" aria-hidden="true">{{ .link.label }}{{ partial "v2/icon.html" (dict "name" "external") }}</span>
+          </article>
+          {{- end }}
+        </div>
+      </div>
+    </section>
+    {{- end }}
+
+    {{- with $d.past }}
+    <section class="events-block events-block--subtle" aria-labelledby="past-title">
+      <div class="container">
+        <div class="events-head events-head--block">
+          <h2 class="events-head__title" id="past-title">{{ .title }}</h2>
+        </div>
+        <div class="events-grid events-grid--past" data-reveal>
+          {{- range .items }}
+          <article class="card events-past"{{ with .link }} data-spotlight{{ end }}>
+            <p class="events-meta">{{ .meta }}</p>
+            {{- $title := .title }}
+            <h3 class="events-past__title">
+              {{- with .link }}<a class="card__stretch" href="{{ .url }}">{{ $title }}</a>{{ else }}{{ $title }}{{ end -}}
+            </h3>
+            <p class="events-card__text">{{ partial "v2/nobr.html" .text }}</p>
+            {{- with .link }}
+            <span class="events-more" aria-hidden="true">{{ .label }}{{ partial "v2/icon.html" (dict "name" "external") }}</span>
+            {{- end }}
+          </article>
+          {{- end }}
+        </div>
+      </div>
+    </section>
+    {{- end }}
+
+    {{- with $d.talks }}
+    {{- $watch := .watch }}
+    <section class="events-block events-block--page" aria-labelledby="talks-title">
+      <div class="container">
+        <div class="events-head events-head--block">
+          <h2 class="events-head__title" id="talks-title">{{ .title }}</h2>
+          <p class="events-head__details">{{ partial "v2/nobr.html" .lead }}</p>
+        </div>
+        <div class="events-grid events-grid--talks" data-reveal>
+          {{- range .featured }}
+          {{- $img := resources.Get (printf "v2/img/events/%s.jpg" .id) }}
+          {{- if not $img }}{{ errorf "v2-events: thumbnail v2/img/events/%s.jpg is missing" .id }}{{ end }}
+          {{- $s := $img.Process "resize 420x webp q82" }}{{ $m := $img.Process "resize 840x webp q80" }}{{ $l := $img.Process "resize 1260x webp q78" }}
+          <article class="card events-talk" data-spotlight>
+            <div class="events-talk__thumb">
+              <img src="{{ $m.RelPermalink }}" srcset="{{ $s.RelPermalink }} 420w, {{ $m.RelPermalink }} 840w, {{ $l.RelPermalink }} 1260w" sizes="(min-width: 1100px) 400px, (min-width: 600px) 280px, calc(100vw - 48px)" width="{{ $m.Width }}" height="{{ $m.Height }}" alt="" loading="lazy" decoding="async">
+            </div>
+            <div class="events-talk__body">
+              <h3 class="events-talk__title"><a class="card__stretch" href="https://www.youtube.com/watch?v={{ .id }}" target="_blank" rel="noopener">{{ .title }}<span class="sr-only"> ({{ $watch }}, opens in a new tab)</span></a></h3>
+              <span class="events-more events-more--play" aria-hidden="true">{{ $watch }}{{ partial "v2/icon.html" (dict "name" "play") }}</span>
+            </div>
+          </article>
+          {{- end }}
+        </div>
+        {{- with .more }}
+        <ul class="events-talks" role="list" data-reveal>
+          {{- range . }}
+          <li>
+            <a class="card events-talk-row" href="https://www.youtube.com/watch?v={{ .id }}" target="_blank" rel="noopener">
+              {{ partial "v2/icon.html" (dict "name" "play" "class" "events-talk-row__play") }}
+              <span class="events-talk-row__title">{{ .title }}<span class="sr-only"> ({{ $watch }}, opens in a new tab)</span></span>
+              {{ partial "v2/icon.html" (dict "name" "external" "class" "events-talk-row__out") }}
+            </a>
+          </li>
+          {{- end }}
+        </ul>
+        {{- end }}
       </div>
     </section>
     {{- end }}
