@@ -12,6 +12,9 @@ source_url: "https://medium.com/@tym83/cozysummit-lineup-is-out-dd34315ff33f"
 primary_topic: "open-source-research"
 blog_topics: ["open-source-research"]
 cover_title: "The CozySummit 2025 Virtual Lineup Is Out"
+# dateModified as before the 2026 redesign (front-matter-only edits on
+# 2026-12-03 are not content changes).
+lastmod: "2026-10-09T11:45:30+05:00"
 ---
 
 

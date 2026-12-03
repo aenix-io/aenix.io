@@ -13,6 +13,9 @@ related_posts: ["/blog/2026/10/kubernetes-over-wirths-radio/", "/blog/2026/10/tw
 primary_topic: "open-source-research"
 blog_topics: ["open-source-research", "virtual-machines"]
 cover_title: "Paleocomputing 1 · Wirth's processor"
+# dateModified as before the 2026 redesign (front-matter-only edits on
+# 2026-12-03 are not content changes).
+lastmod: "2026-10-31T17:16:37+01:00"
 ---
 
 

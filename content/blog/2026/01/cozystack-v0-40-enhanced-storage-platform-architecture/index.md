@@ -14,6 +14,9 @@ companion_label: "Need SLA-backed support for Cozystack? See enterprise support 
 primary_topic: "platform-operations"
 blog_topics: ["platform-operations", "networking-storage"]
 cover_title: "Cozystack v0.40 — Storage & Platform Architecture"
+# dateModified as before the 2026 redesign (front-matter-only edits on
+# 2026-12-03 are not content changes).
+lastmod: "2026-10-09T11:45:14+05:00"
 ---
 
 

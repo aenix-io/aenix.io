@@ -14,6 +14,12 @@ companion_label: "Need SLA-backed support for Cozystack? See enterprise support 
 primary_topic: "platform-operations"
 blog_topics: ["platform-operations"]
 cover_title: "Cozystack v0.37: Brand New UI"
+# The cover_image is a screenshot/diagram/scan, kept in the body; until the
+# cover is redrawn the card shows the generated Figma-template cover.jpg.
+cover_placeholder: true
+# dateModified as before the 2026 redesign (front-matter-only edits on
+# 2026-12-03 are not content changes).
+lastmod: "2026-10-09T12:45:29+05:00"
 ---
 
 
@@ -22,8 +28,9 @@ In the new release, the Cozystack developer community unveiled a completely new 
 
 ![New Cozystack dashboard UI](/img/blog/medium/cozystack-v0-37-brand-new-ui/cover.png)
 
-> **What’s Cozystack
-**Cozystack is an open-source platform that lets you build a bare-metal cloud for fast rollout of managed Kubernetes, Database-as-a-Service, Applications-as-a-Service, and virtual machines powered by KubeVirt. With a click, you can deploy services like Kafka, FerretDB, PostgreSQL, Cilium, Grafana, VictoriaMetrics, and more. Cozystack is a CNCF Sandbox project.
+> **What’s Cozystack**
+
+Cozystack is an open-source platform that lets you build a bare-metal cloud for fast rollout of managed Kubernetes, Database-as-a-Service, Applications-as-a-Service, and virtual machines powered by KubeVirt. With a click, you can deploy services like Kafka, FerretDB, PostgreSQL, Cilium, Grafana, VictoriaMetrics, and more. Cozystack is a CNCF Sandbox project.
 
 ## Main Cozystack dashboard changes
 

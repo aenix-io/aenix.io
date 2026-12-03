@@ -46,6 +46,9 @@ quiz:
 primary_topic: "platform-operations"
 blog_topics: ["platform-operations", "open-source-research"]
 cover_title: "The Inevitable Future of Kubernetes"
+# dateModified as before the 2026 redesign (front-matter-only edits on
+# 2026-12-03 are not content changes).
+lastmod: "2026-10-08T10:49:50+05:00"
 ---
 
 

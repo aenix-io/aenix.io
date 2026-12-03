@@ -13,6 +13,9 @@ source_url: "https://blog.aenix.io/what-dozens-of-ai-agents-taught-me-how-i-wrot
 primary_topic: "open-source-research"
 blog_topics: ["open-source-research", "networking-storage"]
 cover_title: "Blockstor: what dozens of AI agents taught me"
+# dateModified as before the 2026 redesign (front-matter-only edits on
+# 2026-12-03 are not content changes).
+lastmod: "2026-10-08T11:52:09+05:00"
 ---
 
 

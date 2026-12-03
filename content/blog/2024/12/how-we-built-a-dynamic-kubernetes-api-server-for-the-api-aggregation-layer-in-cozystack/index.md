@@ -12,6 +12,12 @@ source_url: "https://medium.com/p/15709a183c86"
 primary_topic: "platform-operations"
 blog_topics: ["platform-operations", "open-source-research"]
 cover_title: "How we built a dynamic Kubernetes API Server"
+# The cover_image is a screenshot/diagram/scan, kept in the body; until the
+# cover is redrawn the card shows the generated Figma-template cover.jpg.
+cover_placeholder: true
+# dateModified as before the 2026 redesign (front-matter-only edits on
+# 2026-12-03 are not content changes).
+lastmod: "2026-10-08T10:49:50+05:00"
 ---
 
 Hi there! I’m Andrei Kvapil, but you might know me as [@kvaps](https://github.com/kvaps) in communities dedicated to Kubernetes and cloud-native tools. In this article, I want to share how we implemented our own extension api-server in the open-source PaaS platform, Cozystack.

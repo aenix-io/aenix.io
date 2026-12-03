@@ -71,6 +71,9 @@ quiz:
 primary_topic: "open-source-research"
 blog_topics: ["open-source-research"]
 cover_title: "Paleocomputing 4 · Blue and Yellow"
+# The cover_image is a screenshot/diagram/scan, kept in the body; until the
+# cover is redrawn the card shows the generated Figma-template cover.jpg.
+cover_placeholder: true
 ---
 
 In February 1978, four teams handed the US Department of Defense their preliminary designs for the language that, a year later, would be named Ada. The designs were anonymized, and instead of company names they carried colours. Green came from Jean Ichbiah's French-American team, Red from Intermetrics in Boston, Blue from SofTech, and Yellow from SRI International, a research institute in California. That spring, Green and Red went through to the second round, Blue and Yellow went into the archive, and a year after that Green won and became Ada.

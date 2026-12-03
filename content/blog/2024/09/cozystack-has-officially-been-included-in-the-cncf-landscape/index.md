@@ -12,6 +12,12 @@ source_url: "https://medium.com/p/07cc60c9e0eb"
 primary_topic: "open-source-research"
 blog_topics: ["open-source-research"]
 cover_title: "Cozystack is now in the CNCF Landscape"
+# The cover_image is a screenshot/diagram/scan, kept in the body; until the
+# cover is redrawn the card shows the generated Figma-template cover.jpg.
+cover_placeholder: true
+# dateModified as before the 2026 redesign (front-matter-only edits on
+# 2026-12-03 are not content changes).
+lastmod: "2026-10-09T11:46:05+05:00"
 ---
 
 You can now [find the Cozystack](https://landscape.cncf.io/?item=platform--certified-kubernetes-installer--cozystack) open source platform in the CNCF Landscape categories of *Platform* and *Certified Kubernetes — Installed*. Despite being a relatively young platform, Cozystack is experiencing rapid growth, and an active community of developers and users has already formed around it.

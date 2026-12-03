@@ -12,6 +12,12 @@ source_url: "https://medium.com/@tym83/whats-new-in-cozystack-v0-17-4f1373ddf831
 primary_topic: "virtual-machines"
 blog_topics: ["virtual-machines", "platform-operations"]
 cover_title: "Cozystack v0.17: Windows on VMs and VM Image Upload"
+# The cover_image is a screenshot/diagram/scan, kept in the body; until the
+# cover is redrawn the card shows the generated Figma-template cover.jpg.
+cover_placeholder: true
+# dateModified as before the 2026 redesign (front-matter-only edits on
+# 2026-12-03 are not content changes).
+lastmod: "2026-10-09T11:41:00+05:00"
 ---
 
 

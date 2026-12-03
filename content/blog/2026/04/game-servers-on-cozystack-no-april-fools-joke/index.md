@@ -44,6 +44,12 @@ quiz:
 primary_topic: "cloud-providers"
 blog_topics: ["cloud-providers", "open-source-research"]
 cover_title: "Game Servers on Cozystack: No April Fools’ Joke"
+# The cover_image is a screenshot/diagram/scan, kept in the body; until the
+# cover is redrawn the card shows the generated Figma-template cover.jpg.
+cover_placeholder: true
+# dateModified as before the 2026 redesign (front-matter-only edits on
+# 2026-12-03 are not content changes).
+lastmod: "2026-10-08T12:35:22+05:00"
 ---
 
 Hello, world! We are the team that created and co-maintains [Cozystack](https://cozystack.io), an open-source platform for building clouds on your own hardware. We want to explain why we decided to target the game server space and what came of it.

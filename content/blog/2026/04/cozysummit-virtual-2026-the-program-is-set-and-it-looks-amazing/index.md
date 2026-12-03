@@ -12,6 +12,9 @@ source_url: "https://blog.aenix.io/cozysummit-virtual-2026-the-program-is-set-an
 primary_topic: "open-source-research"
 blog_topics: ["open-source-research"]
 cover_title: "CozySummit Virtual 2026: The Program Is Set"
+# dateModified as before the 2026 redesign (front-matter-only edits on
+# 2026-12-03 are not content changes).
+lastmod: "2026-10-09T11:45:30+05:00"
 ---
 
 We are thrilled to announce the full lineup of talks for the new CozySummit Virtual 2026! The program is ready, and we can’t wait to share it with you. Five outstanding sessions from practitioners building real cloud-native infrastructure — all in one free online event on May 26, 2026.

@@ -14,6 +14,12 @@ companion_label: "Need SLA-backed support for Cozystack? See enterprise support 
 primary_topic: "platform-operations"
 blog_topics: ["platform-operations"]
 cover_title: "Cozystack v0.21: New User Dashboard"
+# The cover_image is a screenshot/diagram/scan, kept in the body; until the
+# cover is redrawn the card shows the generated Figma-template cover.jpg.
+cover_placeholder: true
+# dateModified as before the 2026 redesign (front-matter-only edits on
+# 2026-12-03 are not content changes).
+lastmod: "2026-10-09T11:45:55+05:00"
 ---
 
 
@@ -34,16 +40,18 @@ While we maintain an API-driven philosophy, the dashboard remains an essential f
 
 ![New Cozystack user dashboard](/img/blog/medium/introducing-the-pre-new-year-release-of-open-source-platform-cozystack-v0-21/02.jpg)
 
-**Key Dashboard Improvements
-**- Direct interaction with the Cozystack API instead of FluxCD resources.
+**Key Dashboard Improvements**
+
+- Direct interaction with the Cozystack API instead of FluxCD resources.
 - Application names in the catalog now reflect their corresponding Kind in the Cozystack API.
 - Application prefixes removed — each app now uses its own Kind.
 - Namespaces filtered by the tenant- prefix to display only user-specific namespaces while hiding system namespaces.
 - Fixed icon rendering issues when OIDC is enabled.
 - Cosmetic improvements, including corrected links to documentation.
 
-**Additional Updates
-**- Added authorization support for Redis.
+**Additional Updates**
+
+- Added authorization support for Redis.
 - Refactored tenant roles and role bindings, removing permissions for HelmRelease resources and the kubeapps-admin group.
 - Fixed Grafana startup issues and updated the plugin URL for VictoriaLogs.
 - Updated OpenAPI specifications for List resources in the Cozystack API.
@@ -54,8 +62,9 @@ While we maintain an API-driven philosophy, the dashboard remains an essential f
 
 *For more details, check out the project on ***[GitHub](https://github.com/aenix-io/cozystack/releases/tag/v0.21.0)*.*
 
-**Feel free to join our community spaces:
-**- [Telegram](https://t.me/cozystack)
+**Feel free to join our community spaces:**
+
+- [Telegram](https://t.me/cozystack)
 - [Slack](https://kubernetes.slack.com/archives/C06L3CPRVN1)
 - [Community Meeting Calendar](https://calendar.google.com/calendar?cid=ZTQzZDIxZTVjOWI0NWE5NWYyOGM1ZDY0OWMyY2IxZTFmNDMzZTJlNjUzYjU2ZGJiZGE3NGNhMzA2ZjBkMGY2OEBncm91cC5jYWxlbmRhci5nb29nbGUuY29t)
 

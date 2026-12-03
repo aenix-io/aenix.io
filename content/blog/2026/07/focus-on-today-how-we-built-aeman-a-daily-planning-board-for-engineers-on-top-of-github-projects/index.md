@@ -13,6 +13,9 @@ source_url: "https://blog.aenix.io/focus-on-today-how-we-built-aeman-a-daily-pla
 primary_topic: "open-source-research"
 blog_topics: ["open-source-research"]
 cover_title: "Focus on today: how we built aeman"
+# dateModified as before the 2026 redesign (front-matter-only edits on
+# 2026-12-03 are not content changes).
+lastmod: "2026-10-08T12:35:22+05:00"
 ---
 
 

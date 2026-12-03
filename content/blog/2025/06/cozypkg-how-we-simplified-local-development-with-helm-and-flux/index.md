@@ -12,6 +12,9 @@ source_url: "https://medium.com/p/003c8ed839ca"
 primary_topic: "platform-operations"
 blog_topics: ["platform-operations", "open-source-research"]
 cover_title: "Cozypkg: Local Development with Helm and Flux"
+# dateModified as before the 2026 redesign (front-matter-only edits on
+# 2026-12-03 are not content changes).
+lastmod: "2026-10-08T10:49:50+05:00"
 ---
 
 Hi! I’m Andrei Kvapil CEO of Ænix and developer of Cozystack, an open source platform and framework for building cloud infrastructure. In this article I’ll walk through the way we deliver applications to Kubernetes, explain why regular GitOps can be awkward in local development, and show how the new tool [cozyhr](https://github.com/cozystack/cozyhr) (released as cozypkg and renamed to cozyhr in December 2025) fixes those pain points. The article targets engineers who already know Helm and Flux.

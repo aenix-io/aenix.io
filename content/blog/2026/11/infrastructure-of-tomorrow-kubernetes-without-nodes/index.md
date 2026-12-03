@@ -75,6 +75,9 @@ quiz:
 primary_topic: "open-source-research"
 blog_topics: ["open-source-research"]
 cover_title: "Infrastructure of tomorrow: Kubernetes without nodes"
+# The cover_image is a screenshot/diagram/scan, kept in the body; until the
+# cover is redrawn the card shows the generated Figma-template cover.jpg.
+cover_placeholder: true
 ---
 
 

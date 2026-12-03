@@ -13,6 +13,9 @@ source_url: "https://medium.com/@tym83/cozystack-%C3%A6nix-at-kubecon-europe-430
 primary_topic: "open-source-research"
 blog_topics: ["open-source-research"]
 cover_title: "Cozystack & Ænix at KubeCon Europe"
+# dateModified as before the 2026 redesign (front-matter-only edits on
+# 2026-12-03 are not content changes).
+lastmod: "2026-10-09T11:44:29+05:00"
 ---
 
 

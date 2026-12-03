@@ -13,12 +13,15 @@ source_url: "https://medium.com/@tym83/%C3%A6nix-secures-300k-seed-investment-fr
 primary_topic: "open-source-research"
 blog_topics: ["open-source-research"]
 cover_title: "Ænix Secures $300K Seed Investment"
+# dateModified as before the 2026 redesign (front-matter-only edits on
+# 2026-12-03 are not content changes).
+lastmod: "2026-10-09T12:45:29+05:00"
 ---
 
 
 
 
-****[Ænix](https://aenix.io/), the company that created and co-maintains the open-source **Cozystack** platform, today announced a $300,000 seed investment round by ****[Prospective Technologies](https://pt-vc.com/), a venture capital firm known for backing cutting-edge developer tools and early-stage [tech companies](https://pt-vc.com/portfolio/), including** imgproxy, Qase, and DBeaver**.
+[Ænix](https://aenix.io/), the company that created and co-maintains the open-source **Cozystack **platform, today announced a $300,000 seed investment round by [Prospective Technologies](https://pt-vc.com/), a venture capital firm known for backing cutting-edge developer tools and early-stage [tech companies](https://pt-vc.com/portfolio/), including **imgproxy, Qase, and DBeaver**.
 
 ![Ænix seed investment from Prospective Technologies](/img/blog/medium/aenix-secures-300k-seed-investment-from-prospective-technologies-to-accelerate-open-source-cloud/01.jpg)
 

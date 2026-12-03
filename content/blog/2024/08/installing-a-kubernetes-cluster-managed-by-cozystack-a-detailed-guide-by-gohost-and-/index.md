@@ -51,6 +51,9 @@ quiz:
 primary_topic: "platform-operations"
 blog_topics: ["platform-operations", "cloud-providers"]
 cover_title: "Installing a Kubernetes Cluster Managed by Cozystack"
+# dateModified as before the 2026 redesign (front-matter-only edits on
+# 2026-12-03 are not content changes).
+lastmod: "2026-10-09T11:45:55+05:00"
 ---
 
 

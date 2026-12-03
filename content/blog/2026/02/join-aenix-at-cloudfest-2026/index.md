@@ -13,6 +13,9 @@ source_url: "https://medium.com/@tym83/join-%C3%A6nix-at-cloudfest-2026-26ca996d
 primary_topic: "cloud-providers"
 blog_topics: ["cloud-providers"]
 cover_title: "Join Ænix at CloudFest 2026"
+# dateModified as before the 2026 redesign (front-matter-only edits on
+# 2026-12-03 are not content changes).
+lastmod: "2026-10-09T12:45:29+05:00"
 ---
 
 

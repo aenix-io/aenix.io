@@ -13,6 +13,9 @@ source_url: "https://medium.com/p/c652b35b902e"
 primary_topic: "platform-operations"
 blog_topics: ["platform-operations"]
 cover_title: "Install Talos Linux on Any Machine, with Any Provider"
+# dateModified as before the 2026 redesign (front-matter-only edits on
+# 2026-12-03 are not content changes).
+lastmod: "2026-10-08T10:49:50+05:00"
 ---
 
 Talos Linux is a specialized operating system designed for running Kubernetes. In my opinion, it does that task better than others. First and foremost it handles full lifecycle management for Kubernetes control-plane components.

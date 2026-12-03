@@ -15,6 +15,9 @@ companion_label: "See enterprise support for Cozystack →"
 primary_topic: "platform-operations"
 blog_topics: ["platform-operations", "networking-storage"]
 cover_title: "Cozystack 1.5"
+# dateModified as before the 2026 redesign (front-matter-only edits on
+# 2026-12-03 are not content changes).
+lastmod: "2026-10-08T10:49:44+05:00"
 ---
 
 

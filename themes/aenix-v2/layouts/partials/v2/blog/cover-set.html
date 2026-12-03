@@ -9,7 +9,10 @@
        cover. Use partialCached "v2/blog/cover-set.html" $page $page.RelPermalink. */ -}}
 {{- $out := dict -}}
 {{- $img := false -}}
-{{- with .Params.cover_image -}}
+{{- /* cover_placeholder: the existing cover is a screenshot/diagram/scan, so the
+       generated Figma-template cover stands in until the owner redraws it. */ -}}
+{{- if .Params.cover_placeholder }}{{ with .Resources.Get "cover.jpg" }}{{ $img = . }}{{ end }}{{ end -}}
+{{- with and (not $img) .Params.cover_image -}}
   {{- $path := strings.TrimPrefix "/" (string .) -}}
   {{- if hasPrefix $path "img/blog/" }}{{ with resources.Get $path }}{{ $img = . }}{{ end }}{{ end -}}
 {{- end -}}

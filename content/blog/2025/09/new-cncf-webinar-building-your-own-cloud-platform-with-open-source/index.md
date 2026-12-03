@@ -12,6 +12,9 @@ source_url: "https://medium.com/@tym83/new-cncf-webinar-building-your-own-cloud-
 primary_topic: "open-source-research"
 blog_topics: ["open-source-research", "cloud-providers"]
 cover_title: "Building Your Own Cloud Platform with Open Source"
+# dateModified as before the 2026 redesign (front-matter-only edits on
+# 2026-12-03 are not content changes).
+lastmod: "2026-10-09T11:45:30+05:00"
 ---
 
 

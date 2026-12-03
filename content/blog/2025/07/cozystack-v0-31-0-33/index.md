@@ -14,6 +14,12 @@ companion_label: "Need SLA-backed support for Cozystack? See enterprise support 
 primary_topic: "platform-operations"
 blog_topics: ["platform-operations", "networking-storage", "ai-gpu"]
 cover_title: "Cozystack v0.31–0.33"
+# The cover_image is a screenshot/diagram/scan, kept in the body; until the
+# cover is redrawn the card shows the generated Figma-template cover.jpg.
+cover_placeholder: true
+# dateModified as before the 2026 redesign (front-matter-only edits on
+# 2026-12-03 are not content changes).
+lastmod: "2026-10-09T11:44:28+05:00"
 ---
 
 
@@ -55,7 +61,7 @@ resources:
 
 When updating from earlier Cozystack versions, resource configuration in managed applications will be automatically migrated to the new format.
 
-**Backing up and Restoring Data in Tenant Kubernetes. **One of the main features of the release is backup capability for PVCs in tenant Kubernetes clusters. It enables platform and tenant administrators to back up and restore data used by services in the tenant clusters. This new functionality in Cozystack is powered by [Velero](https://velero.io/) and needs an external S3-compatible storage.
+**Backing up and Restoring Data in Tenant Kubernetes.** One of the main features of the release is backup capability for PVCs in tenant Kubernetes clusters. It enables platform and tenant administrators to back up and restore data used by services in the tenant clusters. This new functionality in Cozystack is powered by [Velero](https://velero.io/) and needs an external S3-compatible storage.
 
 **Support for NFS Storage.** Cozystack now supports using NFS shared storage with a new optional system module. [See the documentation](https://cozystack.io/docs/operations/storage/nfs).
 
@@ -77,7 +83,7 @@ Many thanks to all contributors.
 
 Cozystack’s latest release revolutionizes platform management by replacing Helm with cozypkg as the default package manager, while introducing granular CPU allocation in vCPUs and tenant-level registry mirror support. The update brings a lot of fixes and modernizes core components including Flux and Cilium, alongside new OCI installation docs.
 
-## Major Features and Improvements
+## Major Features and Improvements in v0.32
 
 **cozypkg.** cozy wrapper around Helm and Flux CD for local development. [Article](/blog/2025/06/cozypkg-how-we-simplified-local-development-with-helm-and-flux/) about new tool.
 
@@ -145,7 +151,7 @@ Many thanks to all contributors and especially to new contributors:
 
 v031 supercharges AI/ML workloads with native NVIDIA GPU support in Kubernetes, letting users deploy GPU-accelerated applications like Stable Diffusion. The update also delivers ARM64 beta support, smarter auto-scaling via VerticalPodAutoscaler, and enhanced VM management with exportable KubeVirt machines — all backed by a more robust release cycle.
 
-## Major Features and Improvements
+## Major Features and Improvements in v0.31
 
 **Installing Talos in Air-Gapped Environments.** We cooked a new [guide](https://cozystack.io/docs/operations/talos/configuration/air-gapped/) for configuring and bootstrapping Talos Linux clusters in air-gapped environments).
 

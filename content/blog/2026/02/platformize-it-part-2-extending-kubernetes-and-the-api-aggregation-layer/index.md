@@ -13,6 +13,9 @@ external_only: True
 primary_topic: "platform-operations"
 blog_topics: ["platform-operations"]
 cover_title: "Platformize It! Part 2: Extending Kubernetes"
+# dateModified as before the 2026 redesign (front-matter-only edits on
+# 2026-12-03 are not content changes).
+lastmod: "2026-10-09T11:45:32+05:00"
 ---
 
 **This article is currently published on Medium.** The full text will be imported here once we have the source archive.

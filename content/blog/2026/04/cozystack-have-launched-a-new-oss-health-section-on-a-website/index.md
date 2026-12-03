@@ -11,6 +11,12 @@ source_url: "https://blog.aenix.io/cozystack-have-launched-a-new-oss-health-sect
 primary_topic: "open-source-research"
 blog_topics: ["open-source-research"]
 cover_title: "Cozystack Launches an OSS Health Section on Its Website"
+# The cover_image is a screenshot/diagram/scan, kept in the body; until the
+# cover is redrawn the card shows the generated Figma-template cover.jpg.
+cover_placeholder: true
+# dateModified as before the 2026 redesign (front-matter-only edits on
+# 2026-12-03 are not content changes).
+lastmod: "2026-10-09T11:45:26+05:00"
 ---
 
 We have launched a new OSS health section on the Cozystack website, with project stats refreshed automatically every month.

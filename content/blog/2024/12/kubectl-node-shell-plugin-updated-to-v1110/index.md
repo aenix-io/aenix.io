@@ -12,6 +12,9 @@ source_url: "https://medium.com/p/3c3bb0a77f25"
 primary_topic: "open-source-research"
 blog_topics: ["open-source-research", "platform-operations"]
 cover_title: "kubectl-node-shell plugin updated to v1.11.0"
+# dateModified as before the 2026 redesign (front-matter-only edits on
+# 2026-12-03 are not content changes).
+lastmod: "2026-10-09T11:46:05+05:00"
 ---
 
 We have updated the kubectl-node-shell plugin to [v1.11.0](https://github.com/kvaps/kubectl-node-shell/releases/tag/v1.11.0).

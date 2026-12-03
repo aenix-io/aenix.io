@@ -12,6 +12,9 @@ source_url: "https://medium.com/p/dd200311885f"
 primary_topic: "platform-operations"
 blog_topics: ["platform-operations"]
 cover_title: "Issue with Configuring Registry Mirroring in Harbor"
+# dateModified as before the 2026 redesign (front-matter-only edits on
+# 2026-12-03 are not content changes).
+lastmod: "2026-10-09T11:46:05+05:00"
 ---
 
 ![Registry mirroring in Harbor](/img/blog/medium/issue-with-configuring-registry-mirroring-in-harbor/cover.jpg)

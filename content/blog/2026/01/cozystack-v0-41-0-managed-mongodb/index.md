@@ -14,6 +14,9 @@ companion_label: "Need SLA-backed support for Cozystack? See enterprise support 
 primary_topic: "platform-operations"
 blog_topics: ["platform-operations"]
 cover_title: "Cozystack v0.41.0: Managed MongoDB"
+# dateModified as before the 2026 redesign (front-matter-only edits on
+# 2026-12-03 are not content changes).
+lastmod: "2026-10-09T11:44:28+05:00"
 ---
 
 
@@ -52,7 +55,7 @@ Cilium CNI was upgraded to v1.18.6 to incorporate the latest security and perfor
 
 The documentation has been updated and made clearer as well! We added a [comprehensive guide](https://cozystack.io/docs/v0/virtualization/cloneable-vms/) for cloning and managing virtual machines, simplified the NFS driver setup instructions, updated the installation steps for [Hetzner](https://cozystack.io/docs/v0/install/providers/hetzner/#11-install-boot-to-talos-in-rescue-mode) and [Servers.com](https://cozystack.io/docs/v0/install/providers/servers-com/), and [included details](https://cozystack.io/docs/v0/install/providers/hetzner/#32-create-a-load-balancer-with-robotlb) on setting up public IPs with Hetzner RobotLB.
 
-**All changes and improvements: **[0.41.0](https://github.com/cozystack/cozystack/releases/tag/v0.41.0), [0.41.1](https://github.com/cozystack/cozystack/releases/tag/v0.41.1), [0.41.2](https://github.com/cozystack/cozystack/releases/tag/v0.41.2)
+**All changes and improvements:** [0.41.0](https://github.com/cozystack/cozystack/releases/tag/v0.41.0), [0.41.1](https://github.com/cozystack/cozystack/releases/tag/v0.41.1), [0.41.2](https://github.com/cozystack/cozystack/releases/tag/v0.41.2)
 
 Huge thanks to everyone who contributed to the 0.41 line: [@IvanHunters](https://github.com/IvanHunters), [@kvaps](https://github.com/kvaps), [@sircthulhu](https://github.com/sircthulhu), [@matthieu-robin](https://github.com/matthieu-robin)
 

@@ -47,6 +47,9 @@ quiz:
 primary_topic: "networking-storage"
 blog_topics: ["networking-storage"]
 cover_title: "RWX (ReadWriteMany) volumes in Cozystack"
+# dateModified as before the 2026 redesign (front-matter-only edits on
+# 2026-12-03 are not content changes).
+lastmod: "2026-10-08T10:49:50+05:00"
 ---
 
 Starting with Cozystack v1.0, you can use ReadWriteMany (RWX) persistent volumes out of the box. This means multiple pods and VMs can mount the same volume simultaneously — a capability essential for shared filesystems, multi-replica applications, and cross-VM data sharing.

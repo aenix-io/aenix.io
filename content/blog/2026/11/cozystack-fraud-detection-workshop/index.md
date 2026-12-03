@@ -77,6 +77,12 @@ cover_title: "Build your own fraud detection on Cozystack"
 pinned: true
 title_accent: "fraud detection"
 featured_cta: "Read the workshop"   # button on the featured card (Figma)
+# The cover_image is a screenshot/diagram/scan, kept in the body; until the
+# cover is redrawn the card shows the generated Figma-template cover.jpg.
+cover_placeholder: true
+# dateModified as before the 2026 redesign (front-matter-only edits on
+# 2026-12-03 are not content changes).
+lastmod: "2026-11-26T04:53:38-06:00"
 ---
 
 This isn't a case study. It's a workshop packed into a blog post, and you can run it on your own Cozystack installation to see how the platform behaves and where it might fit into your projects. In about two hours, without leaving the terminal, we'll build a system that catches card fraud in real time, and then we'll give it a truly bad day: ten times the usual traffic, a crashed primary database server and a live migration of a virtual machine with payments flowing through it.

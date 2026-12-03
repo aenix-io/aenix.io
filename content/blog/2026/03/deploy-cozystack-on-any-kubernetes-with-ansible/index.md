@@ -45,6 +45,9 @@ quiz:
 primary_topic: "platform-operations"
 blog_topics: ["platform-operations"]
 cover_title: "Deploy Cozystack on any Kubernetes with Ansible"
+# dateModified as before the 2026 redesign (front-matter-only edits on
+# 2026-12-03 are not content changes).
+lastmod: "2026-10-09T11:44:09+05:00"
 ---
 
 For teams that can’t adopt the full Cozystack stack with Talos Linux — whether due to corporate policies, existing infrastructure, or OS-specific requirements — we now offer an official Ansible collection that brings the same Cozystack experience to your existing clusters.

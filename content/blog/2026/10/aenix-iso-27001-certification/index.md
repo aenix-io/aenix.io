@@ -31,6 +31,9 @@ faq:
 primary_topic: "compliance-sovereignty"
 blog_topics: ["compliance-sovereignty"]
 cover_title: "AENIX s.r.o. is ISO/IEC 27001:2022 certified"
+# dateModified as before the 2026 redesign (front-matter-only edits on
+# 2026-12-03 are not content changes).
+lastmod: "2026-10-09T06:10:03+05:00"
 ---
 
 Customers in banking, insurance and the public sector ask the same question early in every evaluation: how does the vendor itself handle information security? Until now our answer was a set of policies and a lot of explaining. Since February it is also a certificate. **AENIX s.r.o. holds ISO/IEC 27001:2022 certification for its information security management system.**

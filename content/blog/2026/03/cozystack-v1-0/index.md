@@ -15,6 +15,9 @@ companion_label: "Need SLA-backed support for Cozystack? See enterprise support 
 primary_topic: "platform-operations"
 blog_topics: ["platform-operations", "networking-storage"]
 cover_title: "Cozystack v1.0 and v1.1: Package-Based Architecture"
+# dateModified as before the 2026 redesign (front-matter-only edits on
+# 2026-12-03 are not content changes).
+lastmod: "2026-10-08T10:59:00+05:00"
 ---
 
 
@@ -181,7 +184,7 @@ Beyond the major architectural shifts, versions 1.0.0 & 1.1.0 bring a wide range
 
 ## Migration Guide
 
-A [detailed guide](https://cozystack.io/docs/v1.0/operations/upgrades/) for migrating from v0.41 to v1.0 is available.  Please note the ****[mandatory steps](https://cozystack.io/docs/v1.0/operations/upgrades/#step-1-protect-critical-resources). Huge thanks to everyone who contributed to the bottom line.
+A [detailed guide](https://cozystack.io/docs/v1.0/operations/upgrades/) for migrating from v0.41 to v1.0 is available.  Please note the [mandatory steps](https://cozystack.io/docs/v1.0/operations/upgrades/#step-1-protect-critical-resources). Huge thanks to everyone who contributed to the bottom line.
 
 ## Join our community
 

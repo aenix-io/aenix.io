@@ -13,6 +13,9 @@ source_url: "https://medium.com/@tym83/cncf-webinar-one-api-to-rule-them-all-bui
 primary_topic: "platform-operations"
 blog_topics: ["platform-operations", "open-source-research"]
 cover_title: "One API to Rule Them All"
+# dateModified as before the 2026 redesign (front-matter-only edits on
+# 2026-12-03 are not content changes).
+lastmod: "2026-10-09T11:46:05+05:00"
 ---
 
 

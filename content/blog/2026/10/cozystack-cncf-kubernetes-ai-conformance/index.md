@@ -33,6 +33,9 @@ faq:
 primary_topic: "ai-gpu"
 blog_topics: ["ai-gpu", "open-source-research"]
 cover_title: "Cozystack joins CNCF Kubernetes AI Conformance"
+# dateModified as before the 2026 redesign (front-matter-only edits on
+# 2026-12-03 are not content changes).
+lastmod: "2026-10-09T07:40:49+05:00"
 ---
 
 When a GPU cloud or an enterprise ML team shortlists platforms, one of the first filters is now a list kept by the CNCF: which Kubernetes platforms have shown that they provide what AI workloads actually depend on. Being missing from that list says "unverified", whatever the platform can do. **Since 14 September 2026, Cozystack is on it: version 1.6.1 was accepted into the CNCF Kubernetes AI Conformance program for Kubernetes v1.35, with all 12 requirements implemented.**

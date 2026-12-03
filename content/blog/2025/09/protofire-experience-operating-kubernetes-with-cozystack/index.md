@@ -45,6 +45,9 @@ quiz:
 primary_topic: "migration"
 blog_topics: ["migration", "platform-operations"]
 cover_title: "Protofire Experience Operating Kubernetes with Cozystack"
+# dateModified as before the 2026 redesign (front-matter-only edits on
+# 2026-12-03 are not content changes).
+lastmod: "2026-10-09T11:45:19+05:00"
 ---
 
 

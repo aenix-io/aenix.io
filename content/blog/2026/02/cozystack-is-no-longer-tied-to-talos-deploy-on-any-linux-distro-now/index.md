@@ -46,6 +46,9 @@ quiz:
 primary_topic: "platform-operations"
 blog_topics: ["platform-operations"]
 cover_title: "Cozystack Is No Longer Tied to Talos"
+# dateModified as before the 2026 redesign (front-matter-only edits on
+# 2026-12-03 are not content changes).
+lastmod: "2026-10-09T11:41:39+05:00"
 ---
 
 
