@@ -56,3 +56,12 @@ content/blog/2026/05/.
 ## Status to confirm
 
 - CNCF status: posts now say "CNCF Sandbox project" (docs/CANONICAL_FACTS.md, 2026-10-13: Sandbox, Incubation application in due diligence). If Cozystack is Incubating by launch, update the fact sheet and these posts together.
+
+## Dates: batches after launch (owner's decision, 2026-12-03)
+
+The May posts keep their publication date (`date`) and their pinned
+`lastmod` until they are reworked. After launch they are reworked in
+batches (new cover from the designer, this fact check, remove
+`cover_placeholder` where set): in each batch set `lastmod` to the real
+day of the edit, never a backdated one. Compare search traffic after the
+first batch before doing the rest.
