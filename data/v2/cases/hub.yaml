@@ -38,7 +38,7 @@ cta:
 # One card per case, reused by the hub and the "Related deployments" blocks.
 cards:
   swiss: { category: Swiss cloud provider, title: Swiss Sovereign Cloud with Three-Site Replication, text: A provider launched a commercial cloud across three Swiss data centres with synchronous storage replication., url: /case-studies/sovereign-public-cloud/ }
-  portal: { category: Financial services, title: Resilient Cloud Portal, text: "A self-service catalogue automated requests across OpenNebula, VMware and Kubernetes while the three systems stayed in service.", url: /case-studies/unified-cloud-portal-financial-group/ }
+  portal: { category: Financial services, title: "Resilient Cloud Portal for 10,000+ Users", text: "A self-service catalogue automated requests across OpenNebula, VMware and Kubernetes while the three systems stayed in service.", url: /case-studies/unified-cloud-portal-financial-group/ }
   metallb: { category: Hosting infrastructure, title: Public IPs that follow the workload, text: A hosting provider moved public IPs with its workloads across racks and replaced manual network configuration with declared state., url: /case-studies/metallb-evpn-address-mobility/ }
   bank: { category: Banking, title: A private cloud inside a bank, text: "Internal teams request environments and managed services on the bank’s infrastructure, with tenant roles and security controls.", url: /case-studies/private-cloud-in-a-bank/ }
   messaging: { category: Messaging SaaS, title: Bare-metal Kubernetes for messaging SaaS, text: "One GitOps-managed cluster replaced 13 Proxmox hosts and ran 25,000 workload instances, including managed databases.", url: /case-studies/bare-metal-kubernetes-messaging-saas/ }
