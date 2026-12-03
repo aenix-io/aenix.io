@@ -161,3 +161,20 @@ html:has(body.v2-certification) { scroll-padding-top: 85px; }
   .cert-paths__list > li:nth-child(1) { animation-delay: 280ms; }
   .cert-paths__list > li:nth-child(2) { animation-delay: 360ms; }
 }
+
+/* ---- Exam facts (collapsed; text from the previous page) ---------------- */
+.cert-facts { margin-top: 16px; }
+.cert-facts .faq-item__a { max-width: none; padding-right: 0; }
+.cert-facts__list { display: grid; gap: 12px; margin: 0; }
+.cert-facts__row { display: grid; gap: 2px 24px; }
+.cert-facts__row dt { color: var(--text-heading); font-weight: 700; }
+.cert-facts__row dd { margin: 0; max-width: 72ch; line-height: 1.5; }
+@media (min-width: 760px) {
+  .cert-facts__row { grid-template-columns: 150px minmax(0, 1fr); }
+}
+.cert-facts__note {
+  margin-top: 18px;
+  max-width: 80ch;
+  font-size: 0.9375rem;
+  line-height: 1.5;
+}

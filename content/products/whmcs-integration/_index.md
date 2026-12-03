@@ -3,6 +3,7 @@ layout: "v2-product"
 v2_data: "whmcs"   # copy for the 2026 design: data/v2/products/whmcs.yaml
 faq_skip: [4]   # hidden in the 2026 design: answer quotes prices
 title: "WHMCS Kubernetes and cloud: the Ænix module for hosters"
+seo_title: "Sell cloud services through WHMCS"   # = the Figma H1 (owner, 2026-12-04)
 description: "Sell Kubernetes, managed databases, VMs, message brokers, S3 and GPU from WHMCS. A proprietary Ænix module, included in every Public Cloud Platform tier."
 language: "en"
 quick_facts_style: "rows"

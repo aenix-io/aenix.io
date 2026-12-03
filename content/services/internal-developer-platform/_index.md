@@ -2,7 +2,7 @@
 layout: "v2-product"
 v2_data: "idp"   # copy for the 2026 design: data/v2/products/idp.yaml
 title: "Internal developer platform — built for adoption, not just architecture"
-seo_title: "Internal developer platform built for adoption"
+seo_title: "Give developers self-service"   # = the Figma H1 (owner, 2026-12-04)
 description: "IDP engagements measured in adoption, not architecture: 5-10 golden paths on a multi-tenant Kubernetes foundation, with handover. Backstage only where it fits."
 related_pages:
   - /services/platform-engineering/

@@ -2,6 +2,7 @@
 layout: "v2-product"
 v2_data: "ai-platform"   # copy for the 2026 design: data/v2/products/ai-platform.yaml
 title: "Ænix AI Platform — sovereign AI and GPU infrastructure"
+seo_title: "Turn GPUs into AI services"   # = the Figma H1 (owner, 2026-12-04)
 description: "Ænix AI Platform: self-hosted AI infrastructure on your own NVIDIA GPUs — multi-tenant GPU scheduling, HAMi sharing, model serving, vector databases."
 type: "page"
 language: "en"

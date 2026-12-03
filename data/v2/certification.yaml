@@ -51,6 +51,20 @@ exam:
       link: "Open the labs"
       url: "https://github.com/aenix-org/cozystack-migration-workshop"
       new_tab: true
+  # Exam facts from the previous Certification page. Not in the Figma; the
+  # owner asked to keep them, shortened and collapsed (2026-12-04).
+  details:
+    summary: "What to expect from the exam"
+    facts:
+      - { term: "Preparation", text: "Seven lessons and a cheat sheet, about an hour and a half of reading. New to Kubernetes: about ten hours on its basics first." }
+      - { term: "Exam", text: "60 multiple-choice questions, 90 minutes, in English. If English is not your native language, ask for an extra 30 minutes." }
+      - { term: "Price", text: "Free." }
+      - { term: "Proctoring", text: "None. This is an entry level, and it is built as one." }
+      - { term: "Result", text: "Pass or fail with an overall score, plus how ready you are for each topic." }
+      - { term: "Attempts", text: "Two, a week apart. If neither works out, a three-month pause, then two more. A retake after a failure on our side is free and does not use an attempt." }
+      - { term: "Certificate", text: "Valid for 24 months, renewed by passing the next level." }
+      - { term: "Labs", text: "Separate from the exam. They earn a badge, not the certificate." }
+    note: "The program is in beta: the question bank is still growing and the passing score will be refined. A certificate issued during the beta is valid for the same 24 months."
 
 # id is the target of the header's Resources menu (nav.yaml).
 evidence:

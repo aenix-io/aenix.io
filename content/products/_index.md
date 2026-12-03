@@ -1,6 +1,7 @@
 ---
 layout: "v2-lineup"
 title: "Ænix products: three cloud platforms on Cozystack"
+seo_title: "Ænix product lineup"   # = the Figma H1 (owner, 2026-12-04)
 description: "Ænix products: Public Cloud Platform, Private Cloud Platform and AI Platform on Cozystack, plus enterprise support for Cozystack and the WHMCS module."
 hero_subtitle: "One engine. Three platforms. Pick by who consumes the capacity."
 language: "en"

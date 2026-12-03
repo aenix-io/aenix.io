@@ -67,6 +67,23 @@
           </li>
           {{- end }}
         </ul>
+        {{- with .details }}
+        <div class="faq-list faq-list--cards cert-facts">
+          <details class="faq-item faq-item--card">
+            <summary class="faq-item__q"><span>{{ .summary }}</span><span class="faq-item__icon" aria-hidden="true"></span></summary>
+            <div class="faq-item__a">
+              <dl class="cert-facts__list">
+                {{- range .facts }}
+                <div class="cert-facts__row"><dt>{{ .term }}</dt><dd>{{ .text }}</dd></div>
+                {{- end }}
+              </dl>
+              {{- with .note }}
+              <p class="cert-facts__note">{{ . }}</p>
+              {{- end }}
+            </div>
+          </details>
+        </div>
+        {{- end }}
       </div>
     </section>
     {{- end }}

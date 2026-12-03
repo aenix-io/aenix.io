@@ -1,5 +1,6 @@
 ---
 title: "Ænix pricing: support tiers, subscriptions and quotes"
+seo_title: "Enterprise Support"   # = the Figma H1 (owner, 2026-12-04)
 description: "Compare Ænix support tiers for Cozystack deployments, from day-to-day guidance to incident response and migration support."
 language: "en"
 primary_keyword: "aenix pricing"

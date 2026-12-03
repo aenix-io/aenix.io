@@ -2,6 +2,7 @@
 layout: "v2-product"
 v2_data: "enterprise-cloud"   # copy for the 2026 design: data/v2/products/enterprise-cloud.yaml
 title: "Ænix Private Cloud Platform for regulated enterprises"
+seo_title: "Run your own enterprise cloud"   # = the Figma H1 (owner, 2026-12-04)
 description: "Ænix Private Cloud Platform: private and hybrid sovereign cloud for banks, insurers, public sector, telco and healthcare. DORA- and NIS2-aligned; per RFP."
 type: "page"
 language: "en"

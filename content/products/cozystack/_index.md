@@ -3,6 +3,7 @@ layout: "v2-product"
 v2_data: "cozystack"   # copy for the 2026 design: data/v2/products/cozystack.yaml
 faq_skip: [5]   # hidden in the 2026 design: answer quotes prices
 title: "Cozystack — open-source cloud platform on Kubernetes"
+seo_title: "Build your cloud with Cozystack"   # = the Figma H1 (owner, 2026-12-04)
 description: "Cozystack is an open-source CNCF cloud platform on Kubernetes for VMs, containers, managed databases, S3 and GPUs. Created by Ænix; support from $1,250."
 related_pages: ["/products/cozystack-enterprise-support/", "/pricing/", "/products/", "/products/public-cloud-platform/", "/alternatives/vmware-alternative/"]
 language: "en"

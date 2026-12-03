@@ -1,7 +1,6 @@
 ---
 layout: "v2-contact"   # 2026 design: data/v2/contact.yaml (Figma 03 · Contact); offices + faq stay here
 title: "Talk to us"
-seo_title: "Contact Ænix — book a discovery call"
 description: "Book a 30-minute discovery call with Ænix or write to us. AENIX s.r.o., České Budějovice, Czech Republic; AENIX INC, Delaware, USA."
 hero_subtitle: "Book a discovery call, ask a question, or explore a partnership"
 language: "en"

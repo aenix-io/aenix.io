@@ -131,7 +131,9 @@
   --icon-muted: #a7b5cd;
 
   --action-primary: #0971eb;
-  --action-primary-hover: #2387f3;   /* UI Kit Action/Hover */
+  /* UI Kit Action/Hover is #2387f3, but white text on it is 3.6:1 (below
+     WCAG AA 4.5:1). Hover goes a step darker (5.1:1); the glow carries the lift. */
+  --action-primary-hover: #0969df;
   --action-primary-press: #0862cc;
   --on-primary: #ffffff;
   --action-secondary-bg: var(--surface-card);   /* UI Kit Action/Secondary: card fill + 1px border */
