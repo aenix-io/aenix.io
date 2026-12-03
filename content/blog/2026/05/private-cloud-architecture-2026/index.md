@@ -44,6 +44,9 @@ quiz:
         - { text: "OpenStack-based traditional private cloud (mature legacy)", correct: false }
         - { text: "VMware Cloud Foundation (post-Broadcom, subscription-only)", correct: true }
       explanation: "Pattern 3 is VCF — the explicitly \"legacy\" option. Subscription-only post-Broadcom with 2-5× price increases and lock-in to a single vendor's roadmap. The article points VMware-exit readers to /alternatives/vmware-alternative/."
+primary_topic: "platform-operations"
+blog_topics: ["platform-operations", "networking-storage"]
+cover_title: "Private cloud architecture"
 ---
 
 

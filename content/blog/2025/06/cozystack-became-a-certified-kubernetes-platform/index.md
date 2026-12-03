@@ -9,6 +9,9 @@ topics: ["Kubernetes", "DevOps", "Open Source", "CNCF", "Platform Engineering", 
 language: "en"
 cover_image: "/img/blog/medium/cozystack-became-a-certified-kubernetes-platform/cover.png"
 source_url: "https://medium.com/p/5638876bc2e0"
+primary_topic: "open-source-research"
+blog_topics: ["open-source-research", "platform-operations"]
+cover_title: "Cozystack Became a Certified Kubernetes Distribution"
 ---
 
 ![Cozystack, a CNCF Certified Kubernetes distribution](/img/blog/medium/cozystack-became-a-certified-kubernetes-platform/cover.png)

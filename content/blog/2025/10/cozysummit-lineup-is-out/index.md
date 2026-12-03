@@ -8,7 +8,11 @@ type: "news"
 topics: ["Proxmox", "Cozystack", "CNCF", "Storage"]
 language: "en"
 cover_image: "/img/blog/medium/cozysummit-lineup-is-out/cover.png"
+hide_body_cover: true
 source_url: "https://medium.com/@tym83/cozysummit-lineup-is-out-dd34315ff33f"
+primary_topic: "open-source-research"
+blog_topics: ["open-source-research"]
+cover_title: "The CozySummit 2025 Virtual Lineup Is Out"
 ---
 
 

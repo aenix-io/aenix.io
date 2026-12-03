@@ -44,6 +44,9 @@ quiz:
         - { text: "Pattern A — domain-aligned platform fragmentation", correct: false }
         - { text: "Pattern C — hybrid shared substrate plus extensions", correct: false }
       explanation: "Pattern B fits organisations with strong BU autonomy — most established financial services and large industrial conglomerates. Pattern A fits clear engineering-domain boundaries (fintech, consumer-tech); Pattern C balances consistency with domain specialisation."
+primary_topic: "platform-operations"
+blog_topics: ["platform-operations"]
+cover_title: "Enterprise platform engineering"
 ---
 
 

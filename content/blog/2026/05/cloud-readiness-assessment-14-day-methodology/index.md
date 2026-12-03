@@ -50,6 +50,9 @@ quiz:
 aliases:
   - /blog/2026/05/vmware-migration-assessment-detailed/
 hreflang_de: /de/blog/2026/05/cloud-readiness-assessment-methodik/
+primary_topic: "migration"
+blog_topics: ["migration", "compliance-sovereignty", "platform-operations"]
+cover_title: "Cloud readiness assessment: the 14-day methodology"
 ---
 
 

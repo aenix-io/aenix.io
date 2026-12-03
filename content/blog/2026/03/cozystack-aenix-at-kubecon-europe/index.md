@@ -9,7 +9,11 @@ type: "news"
 topics: ["Kubernetes", "Cozystack", "CNCF"]
 language: "en"
 cover_image: "/img/blog/medium/cozystack-aenix-at-kubecon-europe/cover.jpg"
+hide_body_cover: true
 source_url: "https://medium.com/@tym83/cozystack-%C3%A6nix-at-kubecon-europe-430eea0e9a3c"
+primary_topic: "open-source-research"
+blog_topics: ["open-source-research"]
+cover_title: "Cozystack & Ænix at KubeCon Europe"
 ---
 
 

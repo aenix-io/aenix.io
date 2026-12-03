@@ -71,6 +71,13 @@ quiz:
         - { text: "There is only one replica, and Keeper is needed for several replicas to coordinate", correct: true }
         - { text: "It conflicts with the Kafka table engine", correct: false }
       explanation: "Keeper lets several ClickHouse replicas agree with each other. With a single replica it only wastes resources, as the Cozystack ClickHouse docs explain."
+primary_topic: "compliance-sovereignty"   # as drawn in Figma (featured card, AI & GPU topic page)
+blog_topics: ["compliance-sovereignty", "ai-gpu", "platform-operations"]
+cover_title: "Build your own fraud detection on Cozystack"
+# Pinned above the blog feed (Figma 02 · Blog); the accent phrase gets the brand gradient.
+pinned: true
+title_accent: "fraud detection"
+featured_cta: "Read the workshop"   # button on the featured card (Figma)
 ---
 
 This isn't a case study. It's a workshop packed into a blog post, and you can run it on your own Cozystack installation to see how the platform behaves and where it might fit into your projects. In about two hours, without leaving the terminal, we'll build a system that catches card fraud in real time, and then we'll give it a truly bad day: ten times the usual traffic, a crashed primary database server and a live migration of a virtual machine with payments flowing through it.

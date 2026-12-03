@@ -44,6 +44,9 @@ quiz:
         - { text: "Through standing root access agreed at contract signature", correct: false }
         - { text: "Through a shared administrator account owned by Ænix", correct: false }
       explanation: "Phase 4 states that access is the bank's choice: advisory and GitOps PR review need no access to production, and remote access to clusters happens only with the bank's approval. That is critical for bank governance."
+primary_topic: "compliance-sovereignty"
+blog_topics: ["compliance-sovereignty"]
+cover_title: "TLPT readiness for financial-services cloud platforms"
 ---
 
 

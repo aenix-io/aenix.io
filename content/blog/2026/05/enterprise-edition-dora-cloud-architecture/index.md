@@ -44,6 +44,9 @@ quiz:
         - { text: "3 to 12 months, depending on scope", correct: true }
         - { text: "Five years or more", correct: false }
       explanation: "The engagement structure section states a 3-12 month build depending on scope, after a free discovery call and a 14- or 28-day assessment. TLPT readiness and supervisor-evidence work at a tier-1 bank continue after the platform is in production."
+primary_topic: "compliance-sovereignty"
+blog_topics: ["compliance-sovereignty"]
+cover_title: "Private Cloud Platform for regulated cloud"
 ---
 
 

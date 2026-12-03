@@ -1,0 +1,54 @@
+{{- /* /blog/index.json: every English post, newest first (the order of the
+       server-rendered grid), plus the series cards. Read by
+       assets/v2/js/blog.js for the format filter, "Load more" and the numbered
+       pages. Keep the fields in step with the card markup (v2/blog/card.html). */ -}}
+{{- $posts := partialCached "v2/blog/posts.html" "posts" -}}
+{{- $items := slice -}}
+{{- range $posts -}}
+  {{- $f := partial "v2/blog/format.html" .Params.type -}}
+  {{- $item := dict
+      "title" .Title
+      "url" .RelPermalink
+      "date" (.Date.Format "2006-01-02")
+      "dateLabel" (.Date.Format "Jan 2, 2006")
+      "type" (string (.Params.type | default "article"))
+      "format" $f.key
+      "topic" (string .Params.primary_topic)
+      "topicLabel" (partialCached "v2/blog/topic-label.html" .Params.primary_topic (string .Params.primary_topic))
+      "topics" (.Params.blog_topics | default slice)
+      "description" .Description
+      "cover" (partialCached "v2/blog/cover-set.html" . .RelPermalink)
+  -}}
+  {{- with .Params.pinned }}{{ $item = merge $item (dict "pinned" true) }}{{ end -}}
+  {{- with .Params.series }}{{ $item = merge $item (dict "series" (lower (string .))) }}{{ end -}}
+  {{- $items = $items | append $item -}}
+{{- end -}}
+{{- $series := slice -}}
+{{- with site.GetPage "/blog_topics" -}}
+  {{- range .Pages -}}
+    {{- $topic := . -}}
+    {{- range .Params.blog_series -}}
+      {{- with site.GetPage . -}}
+        {{- $sp := . -}}
+        {{- $parts := partialCached "v2/blog/series-parts.html" $sp $sp.RelPermalink -}}
+        {{- $formats := slice -}}
+        {{- range $parts }}{{ $formats = $formats | append (partial "v2/blog/format.html" .Params.type).key }}{{ end -}}
+        {{- if $parts -}}
+          {{- $latest := index (last 1 $parts) 0 -}}
+          {{- $series = $series | append (dict
+              "key" (lower (string $sp.Params.series_name))
+              "title" $sp.Title
+              "url" $sp.RelPermalink
+              "date" ($latest.Date.Format "2006-01-02")
+              "dateLabel" ($latest.Date.Format "Jan 2, 2006")
+              "formats" ($formats | uniq)
+              "topics" (slice $topic.Params.slug)
+              "description" $sp.Description
+              "cover" (partialCached "v2/blog/cover-set.html" $sp $sp.RelPermalink)
+              "parts" (len $parts)) -}}
+        {{- end -}}
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- dict "posts" $items "series" $series | jsonify -}}

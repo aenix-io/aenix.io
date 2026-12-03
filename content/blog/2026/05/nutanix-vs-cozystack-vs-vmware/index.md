@@ -59,6 +59,9 @@ quiz:
         - { text: "Cozystack has no backup capability at all", correct: false }
         - { text: "Cozystack uses VADP, so existing VMware backup tools work unchanged", correct: false }
       explanation: "The limits section is explicit: backup and restore with runbooks, and multi-site designs with synchronous replication exist, but there is no orchestrated failover like Site Recovery Manager, and backup tooling built on the VMware ecosystem is rewritten."
+primary_topic: "virtual-machines"
+blog_topics: ["virtual-machines", "migration"]
+cover_title: "Nutanix vs Cozystack vs VMware"
 ---
 
 In 2026 the realistic shortlist for a production virtualization platform still includes Nutanix AHV and VMware Cloud Foundation, and increasingly Cozystack. They are not three versions of the same product. Each one answers a different question about who should own the complexity of running a data centre, and the right choice depends far more on which question your organisation is actually asking than on a feature checklist.

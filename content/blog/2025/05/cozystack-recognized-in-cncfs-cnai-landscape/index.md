@@ -10,6 +10,9 @@ topics: ["Kubernetes", "Cozystack", "AI and ML", "GPU", "CNCF", "Platform Engine
 language: "en"
 cover_image: "/img/blog/medium/cozystack-recognized-in-cncfs-cnai-landscape/cover.png"
 source_url: "https://medium.com/@tym83/cozystack-recognized-in-cncfs-cnai-landscape-331f892b9639"
+primary_topic: "open-source-research"
+blog_topics: ["open-source-research", "ai-gpu"]
+cover_title: "Cozystack in the CNCF Cloud Native AI Landscape"
 ---
 
 

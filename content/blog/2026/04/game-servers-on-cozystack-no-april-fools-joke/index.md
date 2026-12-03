@@ -42,6 +42,9 @@ quiz:
         - { text: "PlayPack, a curated bundle of free game-server charts", correct: false }
         - { text: "Game Server Edition, covering Counter-Strike, Rust, FiveM, etc.", correct: true }
       explanation: "The team plans to expand the approach into Game Server Edition, accept Minecraft as an official example of pluggable application, and add Counter-Strike, Rust, FiveM, Factorio, and others."
+primary_topic: "cloud-providers"
+blog_topics: ["cloud-providers", "open-source-research"]
+cover_title: "Game Servers on Cozystack: No April Fools’ Joke"
 ---
 
 Hello, world! We are the team that created and co-maintains [Cozystack](https://cozystack.io), an open-source platform for building clouds on your own hardware. We want to explain why we decided to target the game server space and what came of it.

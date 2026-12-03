@@ -12,6 +12,9 @@ cover_image: "/img/blog/medium/the-open-source-platform-cozystack-version-0-16-0
 source_url: "https://medium.com/@tym83/the-open-source-platform-cozystack-version-0-16-0-e2e86ca6ec47"
 companion_landing: "/products/cozystack-enterprise-support/"
 companion_label: "Need SLA-backed support for Cozystack? See enterprise support →"
+primary_topic: "platform-operations"
+blog_topics: ["platform-operations"]
+cover_title: "Cozystack v0.16: Alerting with Telegram Notifications"
 ---
 
 

@@ -44,6 +44,9 @@ quiz:
         - { text: "Proxmox VE with Linux-container support", correct: false }
         - { text: "Vanilla Kubernetes, since KubeVirt is overhead", correct: true }
       explanation: "Without VM workloads, Cozystack's KubeVirt layer is unnecessary; vanilla Kubernetes is the smaller, simpler platform. Cozystack is the runner-up only if multi-tenant Kubernetes isolation matters."
+primary_topic: "migration"
+blog_topics: ["migration", "virtual-machines"]
+cover_title: "Best VMware alternatives"
 ---
 
 

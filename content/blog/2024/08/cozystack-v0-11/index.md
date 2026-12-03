@@ -12,6 +12,9 @@ language: "en"
 source_url: "https://medium.com/@tym83/cozystack-v0-11-76ab57a84842"
 companion_landing: "/products/cozystack-enterprise-support/"
 companion_label: "Need SLA-backed support for Cozystack? See enterprise support →"
+primary_topic: "platform-operations"
+blog_topics: ["platform-operations", "networking-storage"]
+cover_title: "Cozystack v0.11: S3 Buckets and Better Tenant Isolation"
 ---
 
 

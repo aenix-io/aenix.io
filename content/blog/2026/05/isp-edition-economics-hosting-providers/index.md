@@ -44,6 +44,9 @@ quiz:
         - { text: "EU regulators forbid commercial clouds with under 300 tenants", correct: false }
         - { text: "A dedicated team's fixed cost overwhelms the margin contribution at that scale", correct: true }
       explanation: "Below ~300 customers, a full programme with a dedicated 3-5 person platform team usually costs more than the margin it earns. The article suggests a smaller start instead: 10 nodes on the Basic tier, a narrow catalogue and existing staff."
+primary_topic: "cloud-providers"
+blog_topics: ["cloud-providers"]
+cover_title: "When Public Cloud Platform pays back"
 ---
 
 

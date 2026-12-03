@@ -11,6 +11,9 @@ topics: ["Cozystack", "KubeVirt", "Kubernetes", "Open Source", "CHERI", "Retroco
 language: "en"
 series: "Paleocomputing"
 related_posts: ["/blog/2026/10/kubernetes-over-wirths-radio/", "/blog/2026/10/two-adas-red-and-green/"]
+primary_topic: "open-source-research"
+blog_topics: ["open-source-research", "virtual-machines"]
+cover_title: "Paleocomputing 1 · Wirth's processor"
 ---
 
 

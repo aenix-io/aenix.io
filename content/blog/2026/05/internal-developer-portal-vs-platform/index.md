@@ -43,6 +43,9 @@ quiz:
         - { text: "Portal is content, and platform is form", correct: false }
         - { text: "Both layers are equal and interchangeable", correct: false }
       explanation: "The article's memorable framing: \"A platform without a portal still works. A portal without a platform is wallpaper.\" Capability stack vs UI/catalog layer — confusing them is why so many Backstage-first projects stall."
+primary_topic: "platform-operations"
+blog_topics: ["platform-operations"]
+cover_title: "Internal developer portal vs internal developer platform"
 ---
 
 

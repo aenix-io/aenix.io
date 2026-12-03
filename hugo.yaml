@@ -874,9 +874,20 @@ menus:
 taxonomies:
   type: types
   topic: topics
+  # The eight editorial topics of the 2026 blog (Figma "02 · Blog"): posts
+  # list them in `blog_topics:` (slugs, primary first), and each term has a
+  # page at /blog/topics/<slug>/ (content/blog_topics/<slug>/_index.md holds
+  # its name and description). `topics` stays the free tag list.
+  blog_topic: blog_topics
 
 permalinks:
-  blog: /blog/:year/:month/:contentbasename/
+  page:
+    blog: /blog/:year/:month/:contentbasename/
+  # Blog topic pages sit under /blog/; /blog/topics/ itself redirects to /blog/.
+  taxonomy:
+    blog_topics: /blog/topics/
+  term:
+    blog_topics: /blog/topics/:slug/
 
 # Disable auto taxonomy term lists outside /blog/ — we still want them
 # to exist as Hugo metadata for filter chips, but not as top-level pages.
@@ -906,3 +917,17 @@ markup:
     startLevel: 2
     endLevel: 4
     ordered: false
+
+# Default mounts, plus the existing blog covers (static/img/blog) exposed to
+# the asset pipeline, so the 2026 blog can cut WebP renditions from them
+# (themes/aenix-v2/layouts/partials/v2/blog/cover-set.html). Declaring any
+# mount replaces the defaults, hence the full list.
+module:
+  mounts:
+    - { source: content, target: content }
+    - { source: data, target: data }
+    - { source: layouts, target: layouts }
+    - { source: archetypes, target: archetypes }
+    - { source: assets, target: assets }
+    - { source: static, target: static }
+    - { source: static/img/blog, target: assets/img/blog }

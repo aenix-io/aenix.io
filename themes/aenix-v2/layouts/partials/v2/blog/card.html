@@ -1,0 +1,22 @@
+{{- /* Post card (Figma "02 · Blog" §2.1): cover, topic + date, title (3 lines),
+       summary (2 lines). One link, the title, stretched over the card.
+       dict: page, label (topic shown on the card), level (heading level,
+       default 3). A series page (series_name set) becomes a series card:
+       one-line title, the date of its latest part. */ -}}
+{{- $p := .page -}}
+{{- $lvl := .level | default 3 -}}
+{{- $date := $p.Date -}}
+{{- $series := and (eq $p.Kind "section") $p.Params.series_name -}}
+{{- if $series -}}
+  {{- with partialCached "v2/blog/series-parts.html" $p $p.RelPermalink }}{{ $date = (index (last 1 .) 0).Date }}{{ end -}}
+{{- end -}}
+<article class="card blog-card{{ if $series }} blog-card--series{{ end }}" data-spotlight>
+  <div class="blog-card__media">
+    {{- partial "v2/blog/cover.html" (dict "page" $p "sizes" "(min-width: 1296px) 400px, (min-width: 1024px) 30vw, (min-width: 640px) 45vw, 100vw") -}}
+  </div>
+  <div class="blog-card__body">
+    <p class="blog-card__meta"><span class="blog-card__topic">{{ .label }}</span> <time datetime="{{ $date.Format "2006-01-02" }}">{{ $date.Format "Jan 2, 2006" }}</time></p>
+    <h{{ $lvl }} class="blog-card__title"><a class="card__stretch" href="{{ $p.RelPermalink }}">{{ partial "v2/nobr.html" $p.Title }}</a></h{{ $lvl }}>
+    <p class="blog-card__summary">{{ partial "v2/nobr.html" $p.Description }}</p>
+  </div>
+</article>

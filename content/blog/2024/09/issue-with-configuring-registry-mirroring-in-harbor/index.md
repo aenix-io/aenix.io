@@ -8,7 +8,11 @@ type: "article"
 topics: ["DevOps", "Kubernetes"]
 language: "en"
 cover_image: "/img/blog/medium/issue-with-configuring-registry-mirroring-in-harbor/cover.jpg"
+hide_body_cover: true
 source_url: "https://medium.com/p/dd200311885f"
+primary_topic: "platform-operations"
+blog_topics: ["platform-operations"]
+cover_title: "Issue with Configuring Registry Mirroring in Harbor"
 ---
 
 ![Registry mirroring in Harbor](/img/blog/medium/issue-with-configuring-registry-mirroring-in-harbor/cover.jpg)

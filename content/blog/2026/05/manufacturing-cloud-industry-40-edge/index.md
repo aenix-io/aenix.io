@@ -57,6 +57,9 @@ quiz:
         - { text: "NIS2 does not apply to manufacturing at all", correct: false }
         - { text: "Built to support the Article 21 measures; the obligations stay with the manufacturer", correct: true }
       explanation: "Manufacturing of critical products is listed in Annex II (important entities). The platform supplies architectural controls — isolation, segmentation, opt-in encryption, audit logs with configurable retention, air-gap — but the obligations and the evidence remain the manufacturer's."
+primary_topic: "platform-operations"
+blog_topics: ["platform-operations", "compliance-sovereignty", "ai-gpu"]
+cover_title: "Industry 4.0 platform"
 ---
 
 Most Industry 4.0 diagrams start with the cloud and end at a sensor. That order hides the two questions that decide whether a manufacturing platform works: who will run it for the next ten years, and what the plant does when the link to headquarters goes dark. This article starts there.

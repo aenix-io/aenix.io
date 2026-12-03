@@ -47,6 +47,9 @@ quiz:
         - { text: "3-4 years regardless of estate size", correct: false }
       explanation: "The article separates two numbers deliberately. The first production cohort runs 6-12 weeks after kickoff, which is when the platform stops being a proof of concept; the whole estate takes about 8-12 months for ~100 VMs and 18-24 months for ~1,000 VMs, including planning and migration waves. Quoting the cohort figure as the estate figure is how migration plans slip."
 hreflang_de: /de/blog/2026/05/vmware-ablosung-nach-broadcom/
+primary_topic: "migration"
+blog_topics: ["migration", "virtual-machines"]
+cover_title: "VMware replacement after Broadcom"
 ---
 
 

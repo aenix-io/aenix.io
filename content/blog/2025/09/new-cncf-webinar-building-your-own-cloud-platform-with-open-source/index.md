@@ -10,6 +10,9 @@ type: "news"
 topics: ["CNCF", "Migration"]
 language: "en"
 source_url: "https://medium.com/@tym83/new-cncf-webinar-building-your-own-cloud-platform-with-open-source-834dc4bf3928"
+primary_topic: "open-source-research"
+blog_topics: ["open-source-research", "cloud-providers"]
+cover_title: "Building Your Own Cloud Platform with Open Source"
 ---
 
 

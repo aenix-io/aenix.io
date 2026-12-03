@@ -44,6 +44,9 @@ quiz:
         - { text: "Drop those customers from the migration scope", correct: false }
         - { text: "Offer a compatibility shim or planned API migration", correct: true }
       explanation: "The article calls out customer self-service-API divergence as a stumble point and recommends either a CloudStack-API-compatible shim (for a subset of operations) or planned customer-facing API migration to Cozystack-native patterns."
+primary_topic: "migration"
+blog_topics: ["migration", "cloud-providers"]
+cover_title: "CloudStack migration to Cozystack"
 ---
 
 

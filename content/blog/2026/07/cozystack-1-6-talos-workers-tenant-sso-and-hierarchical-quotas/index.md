@@ -5,6 +5,7 @@ description: "Cozystack v1.6.0 moves tenant workers to Talos via Cluster API and
 slug: "cozystack-1-6-talos-workers-tenant-sso-and-hierarchical-quotas"
 date: "2026-07-22"
 cover_image: "/img/blog/covers/cozystack-1-6-talos-workers-tenant-sso-and-hierarchical-quotas.jpg"
+hide_body_cover: true
 author: "Timur Tukaev"
 type: "announcement"
 topics: ["Cozystack", "Kubernetes", "Talos", "Multi-tenancy", "KubeVirt", "Platform Engineering"]
@@ -12,6 +13,9 @@ language: "en"
 hreflang_de: "/de/blog/2026/07/cozystack-1-6-talos-worker-tenant-sso-hierarchische-quotas/"
 companion_landing: "/products/cozystack-enterprise-support/"
 companion_label: "See enterprise support for Cozystack →"
+primary_topic: "platform-operations"
+blog_topics: ["platform-operations", "cloud-providers"]
+cover_title: "Cozystack 1.6: Talos workers and tenant SSO"
 ---
 
 

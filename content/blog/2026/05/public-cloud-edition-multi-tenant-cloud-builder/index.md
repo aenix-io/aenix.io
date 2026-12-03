@@ -44,6 +44,9 @@ quiz:
         - { text: "Open-market launch and marketing activation", correct: false }
         - { text: "Service catalog for all 30-50+ services", correct: false }
       explanation: "Phase 1 covers hardware procurement and racking, Talos/Cozystack platform deployment in the first datacentre, storage layer, networking foundation, identity integration, and initial observability — ending with a working single-region internal platform."
+primary_topic: "cloud-providers"
+blog_topics: ["cloud-providers", "compliance-sovereignty"]
+cover_title: "Public Cloud Platform at operator scale"
 ---
 
 

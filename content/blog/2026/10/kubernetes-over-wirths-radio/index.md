@@ -73,6 +73,9 @@ quiz:
         - { text: "HalfSipHash-2-4 with a 16-bit counter against replays", correct: true }
         - { text: "None, only a cluster tag", correct: false }
       explanation: "HalfSipHash works on 32-bit words and fits in four bytes; the counter stops a recorded genuine message from being replayed."
+primary_topic: "open-source-research"
+blog_topics: ["open-source-research"]
+cover_title: "Paleocomputing 2 · Kubernetes over Wirth's radio"
 ---
 
 Picture a Kubernetes cluster without a single network card. Its nodes know nothing of TCP/IP, or even of Ethernet; they call to each other over the radio in short 32-byte packets, like foremen on walkie-talkies at a building site. The control plane is written in a language from the late eighties and, network protocol included, takes about 1,250 lines. Starting a pod involves no download: the node simply loads a module and calls a procedure in it. And best of all, the whole thing opens in a browser tab, where you can pull a node's plug, jam the air, slip the cluster a forged command and watch what happens.

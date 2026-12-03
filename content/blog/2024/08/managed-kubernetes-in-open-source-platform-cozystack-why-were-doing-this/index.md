@@ -43,6 +43,9 @@ quiz:
         - { text: "Users buying more virtual machines per workload than before", correct: false }
         - { text: "A return to physical servers and bare-metal-only deployments", correct: false }
       explanation: "The article opens with: have you noticed a decrease in traditional virtual-machine sales? Users want smarter services to deploy applications, manage infrastructure as code with tools like Terraform, and consume managed services as building blocks rather than handling manual VM and database configuration."
+primary_topic: "cloud-providers"
+blog_topics: ["cloud-providers", "platform-operations"]
+cover_title: "Managed Kubernetes in Cozystack: why we’re doing this"
 ---
 
 

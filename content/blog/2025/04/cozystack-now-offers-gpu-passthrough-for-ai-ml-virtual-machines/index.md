@@ -9,7 +9,11 @@ type: "news"
 topics: ["Kubernetes", "Cozystack", "KubeVirt", "AI and ML", "GPU", "Multi-tenancy"]
 language: "en"
 cover_image: "/img/blog/medium/cozystack-now-offers-gpu-passthrough-for-ai-ml-virtual-machines/cover.jpg"
+hide_body_cover: true
 source_url: "https://medium.com/@tym83/cozystack-now-offers-gpu-passthrough-for-ai-ml-virtual-machines-b8783c0ce358"
+primary_topic: "ai-gpu"
+blog_topics: ["ai-gpu", "virtual-machines"]
+cover_title: "GPU Passthrough for AI/ML Virtual Machines"
 ---
 
 

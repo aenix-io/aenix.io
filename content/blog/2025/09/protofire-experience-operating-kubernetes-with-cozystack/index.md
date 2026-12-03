@@ -8,6 +8,7 @@ type: "article"
 topics: ["Kubernetes", "Cozystack", "Talos", "Financial Services", "CNCF", "Migration"]
 language: "en"
 cover_image: "/img/blog/medium/protofire-experience-operating-kubernetes-with-cozystack/cover.png"
+hide_body_cover: true
 source_url: "https://medium.com/@tym83/protofire-experience-operating-kubernetes-with-cozystack-1daa682945f5"
 quiz:
   title: "Test yourself: Protofire moves to Cozystack"
@@ -42,6 +43,9 @@ quiz:
         - { text: "Loki for centralised log collection alongside Grafana", correct: true }
         - { text: "Datadog Logs with a hosted retention plan", correct: false }
       explanation: "They restructured observability tooling and adopted Loki for centralized log collection, complementing the existing metrics and Grafana dashboards already available through the platform."
+primary_topic: "migration"
+blog_topics: ["migration", "platform-operations"]
+cover_title: "Protofire Experience Operating Kubernetes with Cozystack"
 ---
 
 

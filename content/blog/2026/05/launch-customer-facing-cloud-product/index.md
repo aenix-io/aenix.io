@@ -11,6 +11,9 @@ language: "en"
 hreflang_de: "/de/blog/2026/05/cloud-produkt-starten-playbook-hosting-anbieter/"
 companion_landing: "/services/public-cloud-builder/"
 companion_label: "See the public cloud builder service →"
+primary_topic: "cloud-providers"
+blog_topics: ["cloud-providers"]
+cover_title: "Launch a customer-facing cloud product"
 ---
 
 

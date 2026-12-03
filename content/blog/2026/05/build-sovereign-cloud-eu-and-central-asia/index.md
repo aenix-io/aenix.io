@@ -44,6 +44,9 @@ quiz:
         - { text: "Operational simplification with substantive sovereignty", correct: true }
         - { text: "No real sovereignty guarantees, just marketing", correct: false }
       explanation: "Pattern 2: cloud-provider hardware + sovereign jurisdiction + customer-controlled keys + transparent supply chain. Operational simplification with substantive sovereignty. Right for most regulated enterprise workloads. Pattern 1 (full on-prem) is for the most sensitive workloads."
+primary_topic: "compliance-sovereignty"
+blog_topics: ["compliance-sovereignty", "cloud-providers"]
+cover_title: "How to build a sovereign cloud"
 ---
 
 

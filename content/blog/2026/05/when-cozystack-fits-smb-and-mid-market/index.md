@@ -57,6 +57,9 @@ faq:
   - q: "How does Ænix decide whether Cozystack fits?"
     a: "Through a free 30-minute discovery call. If the answer is no, Ænix says so and names a simpler option. If it might fit, the next step is an optional fixed-price Platform Readiness Assessment of 14 or 28 days before any implementation."
 hreflang_de: /de/blog/2026/05/wann-cozystack-fuer-mittelstand-passt/
+primary_topic: "platform-operations"
+blog_topics: ["platform-operations", "migration"]
+cover_title: "When Cozystack fits SMB and mid-market"
 ---
 
 A fair share of the people who contact us run small companies. Some have read about the VMware price changes, some want their data out of a US cloud, some simply like the idea of an open-source platform that does VMs, Kubernetes and databases in one place. Most of them do not need Cozystack, and we tell them so on the first call.

@@ -4,12 +4,16 @@ seo_title: "Ænix secures $300K seed investment"
 description: "Ænix, the company that created the open-source Cozystack platform, announces a $300,000 seed investment from Prospective Technologies (April 2025)."
 date: "2025-04-11"
 cover_image: "/img/blog/medium/aenix-secures-300k-seed-investment-from-prospective-technologies-to-accelerate-open-source-cloud/01.jpg"
+hide_body_cover: true
 author: "Timur Tukaev"
 hreflang_de: "/de/blog/2025/04/aenix-seed-investment-300k-prospective-technologies-open-source-cloud/"
 type: "announcement"
 topics: ["Cozystack", "Sovereignty", "AI and ML", "Financial Services", "CNCF", "Compliance"]
 language: "en"
 source_url: "https://medium.com/@tym83/%C3%A6nix-secures-300k-seed-investment-from-prospective-technologies-to-accelerate-open-source-cloud-4f4ea88b08c1"
+primary_topic: "open-source-research"
+blog_topics: ["open-source-research"]
+cover_title: "Ænix Secures $300K Seed Investment"
 ---
 
 

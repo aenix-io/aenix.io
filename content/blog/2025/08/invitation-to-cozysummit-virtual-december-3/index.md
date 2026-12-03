@@ -9,7 +9,11 @@ type: "news"
 topics: ["Kubernetes", "Cozystack", "AI and ML", "CNCF"]
 language: "en"
 cover_image: "/img/blog/medium/invitation-to-cozysummit-virtual-december-3/cover.jpg"
+hide_body_cover: true
 source_url: "https://medium.com/@tym83/invitation-to-cozysummit-virtual-december-3-050bc72f1b4b"
+primary_topic: "open-source-research"
+blog_topics: ["open-source-research"]
+cover_title: "Invitation to CozySummit Virtual"
 ---
 
 

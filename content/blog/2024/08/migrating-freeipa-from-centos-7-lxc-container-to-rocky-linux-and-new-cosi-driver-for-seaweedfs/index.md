@@ -43,6 +43,9 @@ quiz:
         - { text: "The Cozystack v1.0 release notes and feature highlights", correct: false }
         - { text: "FreeIPA migration from CentOS 7 LXC to Rocky Linux", correct: true }
       explanation: "The first part of the post points readers to a long-form FreeIPA migration article by Andrei Kvapil — covering an LXC container on CentOS 7 that had been non-functional for several months, debugging certificates, and migration to Rocky Linux."
+primary_topic: "networking-storage"
+blog_topics: ["networking-storage", "open-source-research"]
+cover_title: "FreeIPA on Rocky Linux and a COSI driver for SeaweedFS"
 ---
 
 

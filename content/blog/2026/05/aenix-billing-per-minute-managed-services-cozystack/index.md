@@ -5,6 +5,7 @@ description: "Ænix Billing brings AWS-style per-minute, usage-based billing to 
 slug: "aenix-billing-per-minute-managed-services-cozystack"
 date: "2026-05-13"
 cover_image: "/img/blog/covers/aenix-billing-per-minute-managed-services-cozystack.jpg"
+hide_body_cover: true
 author: "Timur Tukaev"
 type: "announcement"
 topics: ["Cozystack", "Kubernetes", "Multi-tenancy", "Platform Engineering", "Billing"]
@@ -12,6 +13,9 @@ language: "en"
 companion_landing: "/products/public-cloud-platform/"
 companion_label: "See Public Cloud Platform →"
 hreflang_de: /de/blog/2026/05/aenix-billing-pay-per-minute-managed-services-cozystack/
+primary_topic: "cloud-providers"
+blog_topics: ["cloud-providers", "platform-operations"]
+cover_title: "Ænix Billing: per-minute billing for managed services"
 ---
 
 

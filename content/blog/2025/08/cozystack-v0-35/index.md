@@ -12,6 +12,9 @@ cover_image: "/img/blog/medium/cozystack-v0-35/cover.png"
 source_url: "https://medium.com/@tym83/cozystack-v0-35-b65472b2cdf8"
 companion_landing: "/products/cozystack-enterprise-support/"
 companion_label: "Need SLA-backed support for Cozystack? See enterprise support →"
+primary_topic: "platform-operations"
+blog_topics: ["platform-operations", "networking-storage"]
+cover_title: "Cozystack v0.35"
 ---
 
 

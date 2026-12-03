@@ -9,7 +9,11 @@ type: "news"
 topics: ["Kubernetes", "Cozystack", "CNCF", "Platform Engineering", "Observability", "etcd"]
 language: "en"
 cover_image: "/img/blog/medium/cncf-webinar-one-api-to-rule-them-all-building-a-unified-platform-with-kubernetes-aggregation/cover.jpg"
+hide_body_cover: true
 source_url: "https://medium.com/@tym83/cncf-webinar-one-api-to-rule-them-all-building-a-unified-platform-with-kubernetes-aggregation-4b03ec5ee222"
+primary_topic: "platform-operations"
+blog_topics: ["platform-operations", "open-source-research"]
+cover_title: "One API to Rule Them All"
 ---
 
 

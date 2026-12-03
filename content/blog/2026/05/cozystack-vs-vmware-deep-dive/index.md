@@ -43,6 +43,9 @@ quiz:
         - { text: "Around three years of phased migration", correct: false }
         - { text: "About eight to twelve months elapsed end to end", correct: true }
       explanation: "VMware → Cozystack migration of ~100 VMs: about 8-12 months elapsed, including planning and migration waves (discovery, parallel deployment, image migration cohorts, network/storage cutover, DR cutover, decommission). Estates of ~1,000 VMs take 18-24 months. The driver is regression testing and parallel-run windows, not raw migration speed."
+primary_topic: "migration"
+blog_topics: ["migration", "virtual-machines", "networking-storage"]
+cover_title: "Cozystack vs VMware deep-dive comparison"
 ---
 
 

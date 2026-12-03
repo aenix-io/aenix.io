@@ -9,7 +9,11 @@ type: "news"
 topics: ["Cozystack", "Hosting"]
 language: "en"
 cover_image: "/img/blog/medium/join-aenix-at-cloudfest-2026/cover.jpg"
+hide_body_cover: true
 source_url: "https://medium.com/@tym83/join-%C3%A6nix-at-cloudfest-2026-26ca996d344c"
+primary_topic: "cloud-providers"
+blog_topics: ["cloud-providers"]
+cover_title: "Join Ænix at CloudFest 2026"
 ---
 
 

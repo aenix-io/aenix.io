@@ -44,6 +44,9 @@ quiz:
         - { text: "Certification is granted automatically once the platform is live", correct: false }
         - { text: "Public-sector workloads need no certification at all", correct: false }
       explanation: "The post describes a certification cycle of 6-12 months running in parallel with the platform build, followed by annual recertification. Certified production therefore comes later than the platform itself, but the certification then carries forward."
+primary_topic: "compliance-sovereignty"
+blog_topics: ["compliance-sovereignty"]
+cover_title: "Public-sector sovereign cloud"
 ---
 
 

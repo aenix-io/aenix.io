@@ -57,6 +57,9 @@ faq:
   - q: "How is it priced?"
     a: "Ænix Private Cloud Platform and Ænix AI Platform are quoted per RFP after a fixed-price 14- or 28-day Platform Readiness Assessment. Ænix Public Cloud Platform, for providers selling capacity, starts at $1,250 per 10 nodes per month on the published support tiers."
 hreflang_de: /de/blog/2026/05/transport-logistik-cloud-architektur-nis2/
+primary_topic: "compliance-sovereignty"
+blog_topics: ["compliance-sovereignty", "networking-storage"]
+cover_title: "Transport and logistics cloud architecture"
 ---
 
 Transport is the sector where compute follows the freight. A container terminal, a rail marshalling yard, a cross-dock depot and a fleet of trucks all produce data and all need to keep working when the line to headquarters is down. At the same time, NIS2 has put most of these organisations under binding risk-management and reporting duties, and AI has moved from slide decks into dispatch: ETA predictions, route planning and maintenance forecasts now run in production.

@@ -29,6 +29,9 @@ faq:
     a: "No. The certificate is held by AENIX s.r.o., the Czech company that contracts with customers in the European Economic Area. AENIX INC in the United States is not named on it."
   - q: "How do I get a copy?"
     a: "Ask through the contact page. We send the signed certificate, and the ISMS policies under NDA."
+primary_topic: "compliance-sovereignty"
+blog_topics: ["compliance-sovereignty"]
+cover_title: "AENIX s.r.o. is ISO/IEC 27001:2022 certified"
 ---
 
 Customers in banking, insurance and the public sector ask the same question early in every evaluation: how does the vendor itself handle information security? Until now our answer was a set of policies and a lot of explaining. Since February it is also a certificate. **AENIX s.r.o. holds ISO/IEC 27001:2022 certification for its information security management system.**

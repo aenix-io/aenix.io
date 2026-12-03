@@ -24,6 +24,9 @@ quick_facts:
     value: "462 of 462 tests on Kubernetes 1.37 (not yet submitted for certification)"
   - label: "Package manager"
     value: "kubepkg: unmodified Helm charts plus a descriptor, capability-based dependencies, TUF and cosign"
+primary_topic: "open-source-research"
+blog_topics: ["open-source-research", "platform-operations"]
+cover_title: "Kubernetes as the Linux kernel"
 ---
 
 This series began with a simple thought experiment: what if we treated Kubernetes the way we treat the Linux kernel? What if, instead of wrestling vanilla Kubernetes into shape one component at a time, engineers could simply pick up a ready-made distribution? Everything that follows grew out of that question. A caveat up front: the code that comes with this series is a set of experiments, and I doubt anyone will rush to run it in production. But I believe ideas like this deserve to be argued over and examined from every angle. Conversations of this kind are how an industry moves forward, and how we get to see familiar things in a new, sometimes unexpected, light.

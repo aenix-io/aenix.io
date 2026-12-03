@@ -44,6 +44,9 @@ quiz:
         - { text: "When the organisation has 100-200 engineers", correct: false }
         - { text: "When platform engineering already exists in-house", correct: false }
       explanation: "Without executive backing for the discipline shift, SRE engagement degrades to incident response training — helpful but not what Ænix sells. Platform engineering existing is actually a strong-fit signal."
+primary_topic: "platform-operations"
+blog_topics: ["platform-operations"]
+cover_title: "SRE as a product discipline"
 ---
 
 

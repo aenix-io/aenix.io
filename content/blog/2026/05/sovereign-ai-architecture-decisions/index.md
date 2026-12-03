@@ -55,6 +55,9 @@ quiz:
         - { text: "Vendor-held keys in a hardware module", correct: false }
         - { text: "Opt-in per storage class, with a passphrase you hold", correct: true }
       explanation: "The sovereignty-controls section: volume encryption is opt-in per storage class, with a passphrase the customer holds, and key handling is designed with the customer during the build."
+primary_topic: "ai-gpu"
+blog_topics: ["ai-gpu", "compliance-sovereignty"]
+cover_title: "Seven decisions when designing sovereign AI architecture"
 ---
 
 Most sovereign AI projects we see start in the wrong place. Someone picks a model, someone else orders GPUs, and only later does the compliance team ask where the prompts are logged and who can read them. By then the hardware is racked and the architecture has already decided half the answers by accident.

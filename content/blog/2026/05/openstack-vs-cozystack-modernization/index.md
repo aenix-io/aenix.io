@@ -45,6 +45,9 @@ quiz:
         - { text: "4-12 months; 12-18 with complex provider networks or tenant-facing APIs", correct: true }
         - { text: "5+ years elapsed (long-tail parallel-platform operation)", correct: false }
       explanation: "For mid-size (50-500 hosts): a 14- or 28-day assessment, then the Cozystack foundation deployed in parallel, migration cohorts and staged OpenStack decommission. Total: 4-12 months for a mid-size deployment; 12-18 months with complex provider networks or tenant-facing OpenStack APIs."
+primary_topic: "migration"
+blog_topics: ["migration"]
+cover_title: "OpenStack vs Cozystack"
 ---
 
 

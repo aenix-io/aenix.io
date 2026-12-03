@@ -44,6 +44,9 @@ quiz:
         - { text: "A few days, with no pilot", correct: false }
         - { text: "At least five years before any production use", correct: false }
       explanation: "The article follows the operator-scale pattern for the platform: a 3-6 month pilot, then 9-18 months to full multi-region operation. Edge expansion and NFV modernization run as longer parallel tracks."
+primary_topic: "cloud-providers"
+blog_topics: ["cloud-providers", "migration"]
+cover_title: "Telco cloud modernization"
 ---
 
 

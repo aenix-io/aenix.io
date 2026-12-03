@@ -10,6 +10,9 @@ language: "en"
 hreflang_de: "/de/blog/2025/06/evolution-virtualisierungsplattformen-managed-services-lokale-anbieter/"
 cover_image: "/img/blog/medium/the-evolution-of-virtualization-platforms-the-rise-of-managed-services-and-local-providers-edge/cover.jpg"
 source_url: "https://medium.com/p/0cb5db21a330"
+primary_topic: "cloud-providers"
+blog_topics: ["cloud-providers", "virtual-machines"]
+cover_title: "The Evolution of Virtualization Platforms"
 ---
 
 Hello everyone! I’m Andrey Kvapil, CEO of Ænix and developer of Cozystack, an open-source platform and framework for building cloud infrastructure. In this article, I want to share my perspective on how modern cloud patterns have transformed infrastructure approaches, the evolving role of service providers and public clouds in this landscape, and most importantly, how virtualization’s purpose has fundamentally changed in today’s infrastructure stack.

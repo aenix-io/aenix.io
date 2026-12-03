@@ -1,0 +1,12 @@
+{{- /* A post title with its `title_accent` phrase in the heading gradient
+       (featured card and article H1 only). Hyphenated words stay whole.
+       dict: title, accent. Without an accent (or when the phrase is not in
+       the title) the title is printed as is. */ -}}
+{{- $t := string .title -}}
+{{- $a := string (.accent | default "") -}}
+{{- if and $a (in $t $a) -}}
+  {{- $parts := split $t $a -}}
+  {{- partial "v2/nobr.html" (index $parts 0) -}}<span class="blog-accent">{{ partial "v2/nobr.html" $a }}</span>{{ partial "v2/nobr.html" (delimit (after 1 $parts) $a) -}}
+{{- else -}}
+  {{- partial "v2/nobr.html" $t -}}
+{{- end -}}

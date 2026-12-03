@@ -9,7 +9,11 @@ topics: ["DevOps", "Kubernetes", "Open Source", "Platform Engineering", "Cloud"]
 language: "en"
 hreflang_de: "/de/blog/2026/02/platformize-it-teil-1-plattformansatz-kern-moderner-plattform-apis/"
 cover_image: "/img/blog/medium/platformize-it-part-1-platform-approach-core-of-a-modern-platform-and-apis/cover.jpg"
+hide_body_cover: true
 source_url: "https://medium.com/p/3287e55938fe"
+primary_topic: "platform-operations"
+blog_topics: ["platform-operations", "cloud-providers"]
+cover_title: "Platformize It! Part 1: Platform Approach"
 ---
 
 I have spent many years dreaming about building my own cloud platform. After several attempts within different companies, I finally launched my own project, Cozystack. In this article, I am going to share our experience and our approach to building a modern infrastructure platform around Kubernetes and its API. I’ll dive into the “platform approach” — what platform is, how it works, who it’s for, and how to get one off the ground. Plus, I’ll compare different architectures, explain why we went with K8s, and show you how we put together a production-grade solution based on it.

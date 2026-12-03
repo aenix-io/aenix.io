@@ -9,6 +9,7 @@ type: "tutorial"
 topics: ["Proxmox", "Kubernetes", "Cozystack", "Talos", "Hosting", "etcd"]
 language: "en"
 cover_image: "/img/blog/medium/installing-a-kubernetes-cluster-managed-by-cozystack-a-detailed-guide-by-gohost-and-/cover.jpg"
+hide_body_cover: true
 source_url: "https://medium.com/@tym83/installing-a-kubernetes-cluster-managed-by-cozystack-a-detailed-guide-by-gohost-and-%C3%A6nix-2b2d2e0ddbdb"
 quiz:
   title: "Test yourself: Cozystack + Talos installation"
@@ -48,6 +49,9 @@ quiz:
         - { text: "Built-in support for Microsoft Active Directory federation", correct: false }
         - { text: "Free commercial licence for resellers and hosting partners", correct: false }
       explanation: "The author calls out that Cozystack runs tenant Kubernetes control planes inside the host Kubernetes — no virtualization for the control plane — while workers run as VMs. That gives optimal resource use without sacrificing tenant isolation."
+primary_topic: "platform-operations"
+blog_topics: ["platform-operations", "cloud-providers"]
+cover_title: "Installing a Kubernetes Cluster Managed by Cozystack"
 ---
 
 

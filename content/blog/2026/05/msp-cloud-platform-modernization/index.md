@@ -56,6 +56,9 @@ faq:
   - q: "When is this the wrong move for an MSP?"
     a: "When the MSP's value is hands-on work inside each customer's own data centre, when it has only a handful of customers on small estates, or when its customers are committed to a hyperscaler. It is also the wrong move without people or a support tier to cover on-call for a shared platform."
 hreflang_de: /de/blog/2026/05/msp-cloud-plattform-modernisierung/
+primary_topic: "cloud-providers"
+blog_topics: ["cloud-providers", "migration"]
+cover_title: "MSP cloud platform modernization"
 ---
 
 Most managed-service providers did not set out to run a cloud. They grew by looking after other people's infrastructure: a VMware cluster here, a backup appliance there, a Microsoft 365 tenant, a firewall, a patch window every second Tuesday. That model still pays, but customers now ask their MSP for things it cannot deliver from a stack of separately managed estates — a database in ten minutes, a Kubernetes cluster for a new project, a GPU for a pilot, self-service instead of a ticket.

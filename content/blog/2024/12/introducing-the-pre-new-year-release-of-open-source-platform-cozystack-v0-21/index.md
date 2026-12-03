@@ -12,6 +12,9 @@ cover_image: "/img/blog/medium/introducing-the-pre-new-year-release-of-open-sour
 source_url: "https://medium.com/@tym83/introducing-the-pre-new-year-release-of-open-source-platform-cozystack-v0-21-22e84c65b29d"
 companion_landing: "/products/cozystack-enterprise-support/"
 companion_label: "Need SLA-backed support for Cozystack? See enterprise support →"
+primary_topic: "platform-operations"
+blog_topics: ["platform-operations"]
+cover_title: "Cozystack v0.21: New User Dashboard"
 ---
 
 

@@ -43,6 +43,9 @@ quiz:
         - { text: "5+ years (multi-phase decommission alongside legacy)", correct: false }
         - { text: "3-9 months elapsed for a mid-size deployment", correct: true }
       explanation: "Both KubeVirt-based, so VM-level migration is straightforward (image-level compatibility). Architectural delta is in multi-tenancy model, networking, storage, operational tooling. Realistic migration timeline: 3-9 months for mid-size deployment."
+primary_topic: "virtual-machines"
+blog_topics: ["virtual-machines", "platform-operations"]
+cover_title: "OpenShift vs Cozystack"
 ---
 
 

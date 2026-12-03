@@ -9,6 +9,9 @@ topics: ["Open Source", "DevOps", "Kubernetes", "CNCF", "Platform Engineering", 
 language: "en"
 cover_image: "/img/blog/medium/cozystack-have-launched-a-new-oss-health-section-on-a-website/cover.png"
 source_url: "https://blog.aenix.io/cozystack-have-launched-a-new-oss-health-section-on-a-website-fa1f4d889c47"
+primary_topic: "open-source-research"
+blog_topics: ["open-source-research"]
+cover_title: "Cozystack Launches an OSS Health Section on Its Website"
 ---
 
 We have launched a new OSS health section on the Cozystack website, with project stats refreshed automatically every month.

@@ -57,6 +57,9 @@ quiz:
         - { text: "Cozystack keeps running; the commercial modules and Ænix support stop", correct: true }
         - { text: "Only the branding reverts, everything else keeps working unchanged", correct: false }
       explanation: "The ownership section: the open-source platform keeps running on your hardware with your tenants. Billing through the proprietary modules and Ænix support end, so billing has to move elsewhere."
+primary_topic: "cloud-providers"
+blog_topics: ["cloud-providers"]
+cover_title: "White-label cloud playbook"
 ---
 
 A managed service provider already has the hard part of a cloud business: customers who trust it, contracts, a support desk and an invoice they pay every month. What it usually lacks is a cloud product of its own to put on that invoice. Reselling a hyperscaler fills the gap on paper, but the account, the console, the quotas and the support path all live with someone else, and the margin is whatever the partner tier allows.

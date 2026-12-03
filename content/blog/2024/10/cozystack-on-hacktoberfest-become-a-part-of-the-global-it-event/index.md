@@ -9,7 +9,11 @@ type: "news"
 topics: ["Cozystack", "Open Source"]
 language: "en"
 cover_image: "/img/blog/medium/cozystack-on-hacktoberfest-become-a-part-of-the-global-it-event/cover.jpg"
+hide_body_cover: true
 source_url: "https://medium.com/@tym83/cozystack-on-hacktoberfest-become-a-part-of-the-global-it-event-e288144861eb"
+primary_topic: "open-source-research"
+blog_topics: ["open-source-research"]
+cover_title: "Cozystack on Hacktoberfest"
 ---
 
 

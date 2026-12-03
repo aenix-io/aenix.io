@@ -8,7 +8,11 @@ type: "news"
 topics: ["Cozystack", "CNCF"]
 language: "en"
 cover_image: "/img/blog/medium/cozystack-applied-to-cncf-incubated/cover.jpg"
+hide_body_cover: true
 source_url: "https://medium.com/@tym83/cozystack-applied-to-cncf-incubated-7c22faa134a3"
+primary_topic: "open-source-research"
+blog_topics: ["open-source-research"]
+cover_title: "Cozystack Applies for CNCF Incubation"
 ---
 
 

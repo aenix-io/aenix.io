@@ -44,6 +44,9 @@ quiz:
         - { text: "Learning the Cozystack CLI (commands, flags, plugin model)", correct: false }
         - { text: "Reading Kubernetes RBAC docs (Roles and ClusterRoles)", correct: false }
       explanation: "OpenStack operators are used to imperative APIs. Cozystack expects GitOps for production changes — a culture shift, not just a tool shift. Engineers need 4-8 weeks focused training plus 3-6 months practice to internalise GitOps discipline."
+primary_topic: "migration"
+blog_topics: ["migration", "virtual-machines"]
+cover_title: "OpenStack migration playbook"
 ---
 
 

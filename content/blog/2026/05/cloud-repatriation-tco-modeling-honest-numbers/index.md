@@ -49,6 +49,9 @@ quiz:
         - { text: "GPU cost dropped by 95% across every workload", correct: false }
         - { text: "GPU cost stayed the same but egress disappeared", correct: false }
       explanation: "In the 'From public cloud to bare metal' case study, an academic-computing SaaS found GPUs on a sovereign cloud roughly 5× cheaper than its previous hyperscaler setup, accounting for the prior model's margin. The article stresses that this is a GPU-specific result, not a figure to apply to a whole estate."
+primary_topic: "migration"
+blog_topics: ["migration"]
+cover_title: "Honest TCO modelling for cloud repatriation"
 ---
 
 Most repatriation business cases start with two numbers on one slide: the monthly cloud invoice and a quote for servers. The second is smaller, the slide says "repatriate", and eighteen months later the finance team asks why the savings never showed up in the accounts.

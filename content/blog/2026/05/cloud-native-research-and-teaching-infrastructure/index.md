@@ -45,6 +45,9 @@ quiz:
         - { text: "Most universities only run ARM-based academic clusters", correct: false }
         - { text: "University budgets don't scale with compute demand", correct: true }
       explanation: "University IT budgets don't scale with compute demand. Open-source platforms with optional commercial support are sustainable economically; per-CPU subscription pricing typical of commercial alternatives doesn't fit university economics."
+primary_topic: "platform-operations"
+blog_topics: ["platform-operations", "ai-gpu"]
+cover_title: "Cloud-native research and teaching infrastructure"
 ---
 
 

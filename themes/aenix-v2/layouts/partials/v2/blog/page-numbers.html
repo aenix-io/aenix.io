@@ -1,0 +1,24 @@
+{{- /* Which page numbers the pagination shows: every page up to 7, else the
+       first, the last and the current one with its neighbours, with gaps
+       (0) between. assets/v2/js/blog.js draws the same list.
+       dict: current, total. Returns a slice of ints, 0 = gap. */ -}}
+{{- $n := int .current -}}
+{{- $t := int .total -}}
+{{- $out := slice -}}
+{{- if le $t 7 -}}
+  {{- range seq $t }}{{ $out = $out | append . }}{{ end -}}
+{{- else -}}
+  {{- $lo := sub $n 1 -}}
+  {{- $hi := add $n 1 -}}
+  {{- if le $n 3 }}{{ $lo = 2 }}{{ $hi = 4 }}{{ end -}}
+  {{- if ge $n (sub $t 2) }}{{ $lo = sub $t 3 }}{{ $hi = sub $t 1 }}{{ end -}}
+  {{- $prev := 0 -}}
+  {{- range seq $t -}}
+    {{- if or (eq . 1) (eq . $t) (and (ge . $lo) (le . $hi)) -}}
+      {{- if gt (sub . $prev) 1 }}{{ $out = $out | append 0 }}{{ end -}}
+      {{- $out = $out | append . -}}
+      {{- $prev = . -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- return $out -}}

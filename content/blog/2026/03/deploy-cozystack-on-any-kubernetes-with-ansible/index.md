@@ -8,6 +8,7 @@ type: "tutorial"
 topics: ["DevOps", "Open Source", "Ansible", "Kubernetes", "Platform Engineering", "Cozystack"]
 language: "en"
 cover_image: "/img/blog/medium/deploy-cozystack-on-any-kubernetes-with-ansible/cover.jpg"
+hide_body_cover: true
 source_url: "https://blog.aenix.io/deploy-cozystack-on-any-kubernetes-with-ansible-b28e61f586f9"
 quiz:
   title: "Test yourself: Cozystack via Ansible"
@@ -42,6 +43,9 @@ quiz:
         - { text: "For teams that can't adopt Talos due to policy or infra constraints", correct: true }
         - { text: "Ansible is faster than the Talos installer in every benchmark", correct: false }
       explanation: "For teams that can't adopt full Cozystack stack with Talos — due to corporate policies (mandated Linux distros), existing infrastructure (already-built K8s clusters), or OS-specific requirements (specific kernel modules / drivers / packages) — the Ansible collection brings the same Cozystack experience to existing clusters."
+primary_topic: "platform-operations"
+blog_topics: ["platform-operations"]
+cover_title: "Deploy Cozystack on any Kubernetes with Ansible"
 ---
 
 For teams that can’t adopt the full Cozystack stack with Talos Linux — whether due to corporate policies, existing infrastructure, or OS-specific requirements — we now offer an official Ansible collection that brings the same Cozystack experience to your existing clusters.

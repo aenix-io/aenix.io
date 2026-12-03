@@ -43,6 +43,9 @@ quiz:
         - { text: "50% automated and 50% remaining as tickets", correct: false }
         - { text: "80% of cases; the rest goes through escape hatches", correct: true }
       explanation: "Pitfall 2 (too rigid): golden paths must serve 80% of cases; the remaining 20% need escape hatches. Without them, teams that have specialised needs route around the platform entirely."
+primary_topic: "platform-operations"
+blog_topics: ["platform-operations"]
+cover_title: "Developer experience platforms"
 ---
 
 

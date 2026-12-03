@@ -43,6 +43,9 @@ quiz:
         - { text: "Tenant CRD multi-tenancy with per-tenant RBAC", correct: false }
         - { text: "Identity provider integration and observability stack", correct: true }
       explanation: "Week 4 closes the foundation: Keycloak (or chosen IdP) integrated; VictoriaMetrics + VictoriaLogs deployed; initial dashboards and alerts; audit logging configured. Multi-tenancy comes only in week 5-6."
+primary_topic: "platform-operations"
+blog_topics: ["platform-operations"]
+cover_title: "Build your own private cloud: a 90-day playbook"
 ---
 
 

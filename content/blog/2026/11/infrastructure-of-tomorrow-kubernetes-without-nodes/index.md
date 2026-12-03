@@ -73,6 +73,9 @@ quiz:
         - { text: "About the same as \"Kubernetes today\"", correct: false }
         - { text: "84% lower than \"Kubernetes today\"", correct: true }
       explanation: "0.40 g against 2.52 g in the third quarter. Sensitivity changes which special physics wins, not the fact that choosing the physics wins."
+primary_topic: "open-source-research"
+blog_topics: ["open-source-research"]
+cover_title: "Infrastructure of tomorrow: Kubernetes without nodes"
 ---
 
 

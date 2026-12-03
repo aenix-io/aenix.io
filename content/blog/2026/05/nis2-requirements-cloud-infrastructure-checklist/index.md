@@ -45,6 +45,9 @@ quiz:
 aliases:
   - /blog/2026/05/nis2-compliance-checklist-essential-entities/
 hreflang_de: /de/blog/2026/05/nis2-checkliste-cloud-architektur/
+primary_topic: "compliance-sovereignty"
+blog_topics: ["compliance-sovereignty"]
+cover_title: "NIS2 requirements for cloud infrastructure"
 ---
 
 

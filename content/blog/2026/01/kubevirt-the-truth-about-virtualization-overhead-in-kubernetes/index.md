@@ -9,7 +9,11 @@ topics: ["KubeVirt", "DevOps", "Kubernetes", "CNCF"]
 language: "en"
 hreflang_de: "/de/blog/2026/01/kubevirt-virtualisierung-overhead-kubernetes/"
 cover_image: "/img/blog/medium/kubevirt-the-truth-about-virtualization-overhead-in-kubernetes/cover.jpg"
+hide_body_cover: true
 source_url: "https://medium.com/p/ba1a5ec21a79"
+primary_topic: "virtual-machines"
+blog_topics: ["virtual-machines", "networking-storage"]
+cover_title: "KubeVirt: The Truth About Virtualization Overhead"
 ---
 
 When it comes to running virtual machines in Kubernetes via KubeVirt, the first question engineers ask is: “What is the overhead?” Let’s dive into the details and break it down by three key areas: compute, storage, and network.

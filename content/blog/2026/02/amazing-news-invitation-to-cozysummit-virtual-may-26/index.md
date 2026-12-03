@@ -8,7 +8,11 @@ type: "news"
 topics: ["Cozystack", "GitOps", "CNCF", "Platform Engineering", "Compliance", "Observability"]
 language: "en"
 cover_image: "/img/blog/medium/amazing-news-invitation-to-cozysummit-virtual-may-26/cover.jpg"
+hide_body_cover: true
 source_url: "https://medium.com/@tym83/amazing-news-invitation-to-cozysummit-virtual-may-26-db5190fc4afd"
+primary_topic: "open-source-research"
+blog_topics: ["open-source-research"]
+cover_title: "Invitation to CozySummit Virtual — May 26"
 ---
 
 

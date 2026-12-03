@@ -46,6 +46,9 @@ quiz:
       explanation: "Pitfall 2 (model-API-as-private-LLM) says the data still leaves the customer perimeter even when the privacy clause is strong, and for regulated-data workloads this fails the substantive requirement."
 aliases:
   - /blog/2026/05/build-ai-platform-for-startups/
+primary_topic: "ai-gpu"
+blog_topics: ["ai-gpu"]
+cover_title: "When sustained-inference economics beat hyperscaler GPU"
 ---
 
 

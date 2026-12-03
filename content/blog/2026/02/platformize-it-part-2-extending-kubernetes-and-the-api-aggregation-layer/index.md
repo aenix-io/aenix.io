@@ -11,6 +11,9 @@ language: "en"
 cover_image: "/img/blog/medium/platformize-it-part-2-extending-kubernetes-and-the-api-aggregation-layer/cover.jpg"
 source_url: "https://medium.com/p/1b49265edc7f"
 external_only: True
+primary_topic: "platform-operations"
+blog_topics: ["platform-operations"]
+cover_title: "Platformize It! Part 2: Extending Kubernetes"
 ---
 
 **This article is currently published on Medium.** The full text will be imported here once we have the source archive.

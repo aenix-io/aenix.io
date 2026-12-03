@@ -5,6 +5,7 @@ description: "Cozystack v1.5.0 adds opt-in Gateway API via Cilium, a default Bac
 slug: "cozystack-1-5-gateway-api-default-backups-and-tls-for-managed-services"
 date: "2026-06-22"
 cover_image: "/img/blog/covers/cozystack-1-5-gateway-api-default-backups-and-tls-for-managed-services.jpg"
+hide_body_cover: true
 author: "Timur Tukaev"
 type: "announcement"
 topics: ["Cozystack", "Kubernetes", "Cilium", "KubeVirt", "GPU", "Platform Engineering"]
@@ -12,6 +13,9 @@ language: "en"
 hreflang_de: "/de/blog/2026/06/cozystack-1-5-gateway-api-standard-backups-tls-fuer-managed-services/"
 companion_landing: "/products/cozystack-enterprise-support/"
 companion_label: "See enterprise support for Cozystack →"
+primary_topic: "platform-operations"
+blog_topics: ["platform-operations", "networking-storage"]
+cover_title: "Cozystack 1.5"
 ---
 
 

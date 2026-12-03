@@ -44,6 +44,9 @@ quiz:
         - { text: "Organisations with regulated data-residency requirements", correct: false }
         - { text: "Under 50 engineers in a single product team", correct: true }
       explanation: "The 'Poor fit' section lists under 50 engineers with a single product team (DevOps-only is the right fit) and hyperscaler-managed-meets-needs with no sovereignty pressure as the two poor-fit cases."
+primary_topic: "platform-operations"
+blog_topics: ["platform-operations"]
+cover_title: "Developer self-service: the cost of developer drag"
 ---
 
 

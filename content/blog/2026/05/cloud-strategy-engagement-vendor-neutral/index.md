@@ -44,6 +44,9 @@ quiz:
         - { text: "They are the same product under different names", correct: false }
         - { text: "PRA is tactical; Strategy defines target and substrate", correct: true }
       explanation: "PRA = tactical, used when strategic direction is settled, runs 14 or 28 days and produces a remediation plan. Cloud Strategy = strategic, used when the direction is still in question, defines target architecture and substrate position. Most customers engage strategy first, then assessment, then implementation."
+primary_topic: "platform-operations"
+blog_topics: ["platform-operations", "compliance-sovereignty"]
+cover_title: "Vendor-neutral cloud strategy"
 ---
 
 

@@ -44,6 +44,9 @@ quiz:
         - { text: "When customers demand managed PostgreSQL as a service", correct: false }
         - { text: "When the operator needs multi-DC active/active topology", correct: false }
       explanation: "For sub-200-customer providers, SMB IT under 100 internal VMs, lab/dev environments, and mostly-VM workloads, Proxmox stays the better answer — a full migration programme is over-engineered for that scope; a greenfield service line on Ænix Public Cloud Platform at provider scale is the alternative if new services are the goal. Managed services and multi-DC active/active are pressures that justify migration."
+primary_topic: "migration"
+blog_topics: ["migration", "cloud-providers"]
+cover_title: "Proxmox to Cozystack"
 ---
 
 
