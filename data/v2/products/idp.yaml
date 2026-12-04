@@ -4,7 +4,8 @@ title: Give developers
 accent: self-service.
 lead: Let development teams provision environments and launch applications from a single portal, with Cozystack underneath and engineering support from Ænix.
 primary: { label: Request a Quote, url: /contact/ }
-secondary: { label: Open the IDP demo, url: /idp/ }
+# The IDP demo (/idp/) was withdrawn on 2026-12-04 (team decision), so the
+# Figma secondary button "Open the IDP demo" is gone.
 visual:
   type: window
   caption: Ænix Developer Platform

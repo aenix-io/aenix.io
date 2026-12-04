@@ -616,8 +616,10 @@ menus:
       weight: 9
 
 taxonomies:
-  type: types
-  topic: topics
+  # `topics` (free tags, /topics/<tag>/) and `types` were switched off on
+  # 2026-12-04 with the old tag pages; their URLs redirect to /blog/
+  # (data/redirects/retired.yaml). Posts keep the `topics:` field (RSS
+  # categories, article:tag).
   # The eight editorial topics of the 2026 blog (Figma "02 · Blog"): posts
   # list them in `blog_topics:` (slugs, primary first), and each term has a
   # page at /blog/topics/<slug>/ (content/blog_topics/<slug>/_index.md holds

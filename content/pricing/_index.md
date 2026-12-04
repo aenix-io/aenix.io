@@ -12,6 +12,7 @@ hero_title: "Pricing"
 # Enterprise Support lives here now (Figma: "Pricing in the website navigation
 # opens this page"); the old product URL and its alias redirect to /pricing/.
 aliases:
+  - /blog/2026/05/cloud-engineering-disciplines-2026/   # was on /services/cloud-engineering/, withdrawn 2026-12-04
   - /products/cozystack-enterprise-support/
   - /enterprise-support/
   # Former calculator URLs (calculators removed in the 2026 redesign): every

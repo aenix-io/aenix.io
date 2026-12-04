@@ -3,24 +3,21 @@
 # mobile 271:4927 / 271:4812.
 # A landing page, not an embed: the buttons and the screenshot open the demo
 # apps in a new tab. /demo-app/ is the Marketplace (customer portal + Admin
-# workspace), /idp/ the separate developer self-service demo.
+# workspace). The separate IDP demo (/idp/) was withdrawn on 2026-12-04
+# (team decision in the "Новый сайт" chat): its button and card are gone.
 
 # H1 "Ænix Platform live demo"; phones break the line after "Platform".
 title_lines:
   - "Ænix Platform"
   - "live demo"
-lead: "Explore cloud services and developer self-service. Both demos use sample data."
+lead: "Explore cloud services. The demo uses sample data."
 # cta: GA4 cta_click position (static/js/aenix-events.js tracks [data-cta]);
-# /demo-app/ and /idp/ have no analytics of their own.
+# /demo-app/ has no analytics of its own.
 actions:
   - label: "Open Marketplace"
     url: "/demo-app/"
     style: "primary"
     cta: "demo-hero-marketplace"
-  - label: "Open the IDP demo"
-    url: "/idp/"
-    style: "secondary"
-    cta: "demo-hero-idp"
 hint: "To explore the operator workspace, select Admin in the demo."
 new_tab: "(opens in a new tab)"
 
@@ -40,13 +37,6 @@ try:
       text: "In Marketplace, choose VM Instance to step through a sample order."
     - title: "Explore the operator workspace"
       text: "Select Admin in the top bar to switch to the operator workspace."
-  feature:
-    title: "Developer self-service"
-    text: "Try the separate Internal Developer Platform demo to explore the developer experience."
-    link:
-      label: "Open the IDP demo"
-      url: "/idp/"
-      cta: "demo-idp-card"
 
 next:
   title: "See it in your context."

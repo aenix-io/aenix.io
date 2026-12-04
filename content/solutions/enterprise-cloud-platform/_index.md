@@ -10,7 +10,7 @@ seo_title: "Run your own enterprise cloud"   # = the Figma H1 (owner, 2026-12-04
 description: "Ænix Private Cloud Platform: private and hybrid sovereign cloud for banks, insurers, public sector, telco and healthcare. DORA- and NIS2-aligned; per RFP."
 type: "page"
 language: "en"
-hero_cta: {secondary_text: "Open the developer-platform demo", secondary_url: "/idp/"}
+hero_cta: {secondary_text: "Internal Developer Platform", secondary_url: "/solutions/internal-developer-platform/"}
 quick_facts_style: "rows"
 faq_style: "rows"
 primary_keyword: "private cloud platform for regulated enterprises"
@@ -52,6 +52,7 @@ faq:
   - q: "Where are Ænix engineers located?"
     a: "Ænix has about 20 people, in the EU and Central Asia. Contracts with EU customers are signed with AENIX s.r.o. in the Czech Republic. Who may access which environment, and from where, is agreed in the contract."
 aliases:
+  - /blog/2026/05/insurance-cloud-platform-dora-genai/   # was on /industries/insurance/, withdrawn 2026-12-04
   - /products/private-cloud-platform/
   - /products/aenix-platform/enterprise-edition/
   - /products/aenix-platform/idp-edition/

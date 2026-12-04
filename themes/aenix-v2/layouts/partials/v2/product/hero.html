@@ -12,7 +12,9 @@
         <p class="offer-hero__lead">{{ .lead }}</p>
         <div class="offer-hero__actions">
           <a class="btn btn--primary btn--signal" href="{{ .primary.url }}"{{ if .primary.external }} rel="noopener"{{ end }}>{{ .primary.label }}</a>
-          <a class="btn btn--secondary" href="{{ .secondary.url }}"{{ if .secondary.external }} rel="noopener"{{ end }}>{{ .secondary.label }}</a>
+          {{- with .secondary }}
+          <a class="btn btn--secondary" href="{{ .url }}"{{ if .external }} rel="noopener"{{ end }}>{{ .label }}</a>
+          {{- end }}
         </div>
       </div>
       {{- if eq .visual.type "window" }}
