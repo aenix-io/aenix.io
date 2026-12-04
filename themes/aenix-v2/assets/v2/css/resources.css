@@ -188,6 +188,25 @@
   font-weight: 800;
 }
 
+/* Course programme: the FAQ accordion rows (product.css), two columns of
+   eight from 1000px; one list under the other below, so the second list
+   drops its top hairline where the first list's last row already has one. */
+.rs-curriculum { display: grid; gap: 0 48px; }
+@media (min-width: 1000px) { .rs-curriculum { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; } }
+@media (max-width: 999px) { .rs-curriculum__list + .rs-curriculum__list { border-top: 0; } }
+.rs-curriculum__list { margin: 0; padding: 0; list-style: none; }
+.rs-curriculum__q { display: flex; align-items: baseline; }
+.rs-curriculum__n {
+  flex: none;
+  min-width: 2.25em;
+  color: var(--text-link);
+  font-variant-numeric: tabular-nums;
+}
+.rs-curriculum .faq-item__a { padding-left: 2.25em; }
+.rs-curriculum__topics { display: grid; gap: 4px; margin: 0 0 12px; padding-left: 1.1em; list-style: disc; }
+.rs-curriculum__topics li::marker { color: var(--text-muted); }
+.rs-curriculum__outcome strong { color: var(--text-heading); }
+
 .rs-enrol__inner { display: grid; justify-items: start; gap: 0; }
 .rs-enrol__inner > .rs-head { justify-self: stretch; }
 .rs-enrol__form {

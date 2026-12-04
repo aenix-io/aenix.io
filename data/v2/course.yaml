@@ -29,6 +29,126 @@ programme:
       title: Automate with GitOps
       text: Use Flux to manage changes and build a workflow for teams sharing a platform.
 
+# Full module list, restored from the legacy page (content/kubernetes-deep-dive-course.md
+# at 5e34f6c0, archived in 89749c7d) at the team's request of 2026-12-04; prices left out.
+# The hero's "View course programme" button links here (#programme).
+curriculum:
+  title: Course programme
+  text: Sixteen modules, from Linux internals to custom operators. Each lists its topics and what you will be able to do after it.
+  modules:
+    - title: "Containerization Under the Hood"
+      topics:
+        - "Kernel namespaces (PID, NET, MNT, UTS, IPC)"
+        - "cgroups v1/v2 and resource limits"
+        - "veth pairs, bridges, overlay networks"
+        - "iproute2 (ip link|addr|route) and tc"
+        - "Manual containerization with nsenter (no Docker)"
+      outcome: "Understand Linux process/traffic isolation, debug network/resource issues, and manually assemble a \"container.\""
+    - title: "Image Building & Registry Workflows"
+      topics:
+        - "OCI image/artifact specs"
+        - "Working with registries (Harbor, GHCR, ECR)"
+        - "Dockerfile best practices (multi-stage, layer caching)"
+      outcome: "Build secure, optimized images and publish them to repositories."
+    - title: "Kubernetes Fundamentals"
+      topics:
+        - "API objects (Pod → Deployment → ReplicaSet)"
+        - "Reconciliation loop: kube-api, scheduler, controller-manager"
+        - "etcd and desired state"
+        - "CRDs, controller-runtime, operator pattern"
+      outcome: "Describe resources via YAML, troubleshoot lifecycle issues, and write basic controllers."
+    - title: "Kubernetes Networking (Core)"
+      topics:
+        - "CNI plugins and pod network namespaces"
+        - "kube-proxy and service networking"
+        - "ClusterIP/NodePort/LoadBalancer services"
+        - "Service Discovery, DNS, headless services"
+        - "ingress-nginx: architecture, annotations, LB"
+      outcome: "Design/debug cluster networking and configure public-facing ingress."
+    - title: "Talos Linux Deep Dive"
+      topics:
+        - "Talos architecture: immutability, secure boot"
+        - "Cluster deployment and control-plane upgrades"
+        - "talm for configuration management"
+        - "Debugging without SSH: talosctl, kubectl-node-shell"
+      outcome: "Deploy/maintain Kubernetes clusters on Talos Linux and troubleshoot node issues."
+    - title: "Storage in Kubernetes"
+      topics:
+        - "CSI architecture, sidecars, VolumeLifecycle"
+        - "PV/PVC/StorageClass, reclaim policies, topology-aware volumes"
+        - "Snapshots and VolumePopulator"
+        - "In-tree vs. CSI drivers"
+      outcome: "Master Kubernetes storage, select drivers, and manage volumes/backups in production."
+    - title: "LINSTOR as Kubernetes-Native Storage"
+      topics:
+        - "DRBD and block device replication"
+        - "linstor-controller, satellite, linstor-csi"
+        - "Volume/replica/snapshot management"
+        - "Quorum, fencing, replica balancing"
+      outcome: "Deploy LINSTOR, ensure HA volumes, and recover from failures."
+    - title: "Advanced Kubernetes Networking"
+      topics:
+        - "Cilium/Kube-OVN: eBPF datapath"
+        - "CNI chaining"
+        - "MetalLB for external load balancing"
+        - "Ingress/egress traffic"
+        - "NetworkPolicy (L3/L4 + L7 HTTP)"
+        - "Debugging with cilium-dbg, tcpdump -i vxlan"
+      outcome: "Confidently debug Kubernetes networking, enforce security policies, and fix complex issues."
+    - title: "RBAC & OIDC"
+      topics:
+        - "apiserver AuthN/AuthZ"
+        - "JWT tokens, certificates"
+        - "Keycloak integration"
+        - "ServiceAccount and RBAC policies"
+        - "oauth-proxy/oidc-proxy"
+      outcome: "Implement SSO authentication and delegate secure access."
+    - title: "Kubernetes-Native Virtualization (KubeVirt)"
+      topics:
+        - "KubeVirt architecture: virt-operator, virt-launcher, libvirt-qemu"
+        - "VM lifecycle, hot-plug disks/networks"
+        - "Frontend/backend networking"
+        - "Storage and live migration"
+      outcome: "Run/debug VMs inside Kubernetes."
+    - title: "Kubernetes-in-Kubernetes (Cluster API)"
+      topics:
+        - "Cluster API: CRDs, providers"
+        - "etcd, KubeVirt-CSI, CCM, cluster-autoscaler"
+        - "Kamaji, Konnectivity for multi-layer traffic"
+      outcome: "Automate nested Kubernetes cluster lifecycle."
+    - title: "GitOps & Application Delivery"
+      topics:
+        - "CI: buildx, artifact publishing"
+        - "CD: ArgoCD vs. FluxCD"
+        - "Cozystack's cozypkg for developer workflows"
+      outcome: "Automate CI/CD and release cycles."
+    - title: "Observability"
+      topics:
+        - "Metrics/logs with VictoriaMetrics, Grafana"
+        - "Alerting pipeline (IRM via Alerta)"
+        - "Incident resolution best practices"
+      outcome: "Master monitoring, logging, and alerting."
+    - title: "Cozystack API & Aggregation Layer"
+      topics:
+        - "Kubernetes API Aggregation Layer"
+        - "OpenAPI/Swagger"
+        - "Cozystack's Core/System/Apps CRDs"
+      outcome: "Extend Cozystack's platform functionality."
+    - title: "Writing Custom Operators"
+      topics:
+        - "kubebuilder scaffolding, CRD v1"
+        - "controller-runtime: reconcile, watches, ownerRef"
+        - "Validating/Mutating webhooks"
+        - "ChatGPT as a pair-programmer"
+      outcome: "Build operators to automate custom app lifecycles."
+    - title: "SeaweedFS & COSI (Object Storage in Kubernetes)"
+      topics:
+        - "SeaweedFS: master, volume-server, filer-server, S3 gateway"
+        - "Replication backends"
+        - "COSI (Container Object Storage Interface): S3 bucket provisioning via Kubernetes manifests, temporary credentials for apps"
+        - "Debugging with weed shell"
+      outcome: "Deploy S3-compatible storage in-cluster and automate bucket lifecycle."
+
 enrol:
   title: Join a course cohort
   text: Ask about the next dates and a quote for yourself or your team.

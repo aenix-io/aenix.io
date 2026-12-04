@@ -40,10 +40,10 @@
     </section>
 
     {{- with $d.programme }}
-    <section class="rs-section" id="programme" aria-labelledby="programme-title">
+    <section class="rs-section" id="practise" aria-labelledby="practise-title">
       <div class="container">
         <div class="rs-head">
-          <h2 class="rs-head__title" id="programme-title">{{ .title }}</h2>
+          <h2 class="rs-head__title" id="practise-title">{{ .title }}</h2>
           <p class="rs-head__text">{{ partial "v2/nobr.html" .text }}</p>
         </div>
         <ul class="rs-modules" role="list" data-reveal>
@@ -55,6 +55,43 @@
           </li>
           {{- end }}
         </ul>
+      </div>
+    </section>
+    {{- end }}
+
+    {{- /* The full module list (the hero's "View course programme" target),
+           as the FAQ's accordion rows: two columns of eight on wide screens. */}}
+    {{- with $d.curriculum }}
+    {{- $mods := .modules }}
+    {{- $half := div (add (len $mods) 1) 2 }}
+    <section class="rs-section" id="programme" aria-labelledby="programme-title">
+      <div class="container">
+        <div class="rs-head">
+          <h2 class="rs-head__title" id="programme-title">{{ .title }}</h2>
+          <p class="rs-head__text">{{ partial "v2/nobr.html" .text }}</p>
+        </div>
+        <div class="rs-curriculum">
+          {{- range $c, $col := slice (first $half $mods) (after $half $mods) }}
+          <ol class="faq-list rs-curriculum__list" role="list">
+            {{- range $i, $m := $col }}
+            {{- $n := add $i 1 (mul $c $half) }}
+            <li>
+              <details class="faq-item">
+                <summary class="faq-item__q"><span class="rs-curriculum__q"><span class="rs-curriculum__n">{{ printf "%02d" $n }}</span><span>{{ partial "v2/nobr.html" .title }}</span></span><span class="faq-item__icon" aria-hidden="true"></span></summary>
+                <div class="faq-item__a">
+                  <ul class="rs-curriculum__topics">
+                    {{- range .topics }}
+                    <li>{{ . }}</li>
+                    {{- end }}
+                  </ul>
+                  <p class="rs-curriculum__outcome"><strong>Outcome:</strong> {{ .outcome }}</p>
+                </div>
+              </details>
+            </li>
+            {{- end }}
+          </ol>
+          {{- end }}
+        </div>
       </div>
     </section>
     {{- end }}
