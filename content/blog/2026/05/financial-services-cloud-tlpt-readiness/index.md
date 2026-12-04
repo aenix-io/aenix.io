@@ -303,7 +303,7 @@ Poor fit:
   the trigger-led commercial landing
 - **[DORA compliance services](/solutions/dora-compliance/)** —
   buyer-trigger DORA landing
-- **[Enterprise Cloud Platform product page](/products/private-cloud-platform/)** —
+- **[Enterprise Cloud Platform product page](/solutions/enterprise-cloud-platform/)** —
   the product for regulated enterprises
 - **[A DORA compliance checklist for cloud infrastructure](/blog/2026/05/dora-compliance-checklist-cloud-architecture/)** —
   architecture-level DORA walkthrough

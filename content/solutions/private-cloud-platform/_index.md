@@ -4,7 +4,7 @@ seo_title: "What is a private cloud platform? Open-source guide"
 description: "What a private cloud platform is, what it has to provide, and how the open-source Kubernetes-native option compares with VMware VCF, OpenStack and OpenShift."
 primary_keyword: "what is a private cloud platform"
 secondary_keywords: ["private cloud platform", "open source private cloud", "kubernetes private cloud", "vmware cloud foundation alternative"]
-related_pages: ["/products/private-cloud-platform/", "/services/private-cloud-consulting/", "/solutions/data-sovereignty/", "/solutions/cloud-repatriation/", "/alternatives/vmware-alternative/", "/products/cozystack/"]
+related_pages: ["/solutions/enterprise-cloud-platform/", "/services/private-cloud-consulting/", "/solutions/data-sovereignty/", "/solutions/cloud-repatriation/", "/alternatives/vmware-alternative/", "/products/cozystack/"]
 language: "en"
 quick_facts_style: "rows"
 faq_style: "rows"
@@ -49,10 +49,10 @@ faq:
 
 The open-source reference implementation here is [Cozystack](/products/cozystack/) — a CNCF Sandbox project under Apache 2.0, created by Ænix and co-maintained with maintainers from other companies; [nine production deployments](/case-studies/) are written up as case studies.
 
-> **Buying rather than learning?** The supported commercial version for a regulated estate is **[Ænix Private Cloud Platform](/products/private-cloud-platform/)** — architecture, build, support and pricing are on the product page. Heads of infrastructure can start with the [infrastructure guide](/for/head-of-infrastructure/).
+> **Buying rather than learning?** The supported commercial version for a regulated estate is **[Ænix Private Cloud Platform](/solutions/enterprise-cloud-platform/)** — architecture, build, support and pricing are on the product page. Heads of infrastructure can start with the [infrastructure guide](/for/head-of-infrastructure/).
 
 <div class="cta-row">
-  <a class="cta-primary" href="/products/private-cloud-platform/">See Ænix Private Cloud Platform →</a>
+  <a class="cta-primary" href="/solutions/enterprise-cloud-platform/">See Ænix Private Cloud Platform →</a>
   <a class="cta-secondary" href="https://cozystack.io">cozystack.io →</a>
 </div>
 
@@ -110,7 +110,7 @@ VictoriaMetrics + VictoriaLogs included — low-overhead, sovereignty-friendly. 
 Velero + S3 + per-database PITR for managed services. Backups should go to object storage outside the cluster they protect. There is no automated cross-site VM failover; multi-site designs are engineering work. Within a site, VMs move by live migration when a node is drained for maintenance. After an unplanned node loss they restart on healthy nodes once the failed node is fenced, a single operator action or an external fencing mechanism, because Cozystack ships no automatic fencing; worker nodes of tenant Kubernetes clusters are replaced automatically.
 
 **9. Self-service portal and billing**
-Cozystack Dashboard for service provisioning. Operators that bill tenants add the [WHMCS integration](/products/whmcs-integration/), a proprietary Ænix module that is not part of open-source Cozystack.
+Cozystack Dashboard for service provisioning. Operators that bill tenants add the [WHMCS integration](/solutions/whmcs-public-cloud/), a proprietary Ænix module that is not part of open-source Cozystack.
 
 </div>
 
@@ -144,7 +144,7 @@ Cozystack Dashboard for service provisioning. Operators that bill tenants add th
 Two paths:
 
 - **Self-deploy** — Cozystack is open source. Architecture, install and operations documentation: **[cozystack.io](https://cozystack.io)**. Community support in #cozystack on Kubernetes Slack and on Telegram.
-- **Buy the supported product** — **[Ænix Private Cloud Platform](/products/private-cloud-platform/)** adds an architecture built to support DORA and NIS2 work, multi-DC designs and runbooks, opt-in volume encryption with key handling designed with you, audit logging with configurable retention, SLA-backed support and developer self-service. Delivery runs through **[private cloud consulting](/services/private-cloud-consulting/)**.
+- **Buy the supported product** — **[Ænix Private Cloud Platform](/solutions/enterprise-cloud-platform/)** adds an architecture built to support DORA and NIS2 work, multi-DC designs and runbooks, opt-in volume encryption with key handling designed with you, audit logging with configurable retention, SLA-backed support and developer self-service. Delivery runs through **[private cloud consulting](/services/private-cloud-consulting/)**.
 
 For sovereignty / DORA / repatriation / AI-specific motivations, the relevant solution pages:
 
@@ -178,7 +178,7 @@ Hosting providers running Ænix Public Cloud Platform in production. Regulated, 
 
 Cozystack itself is **open source under Apache 2.0** and free to run: no per-CPU, per-VM or per-core meter. The real cost of a private cloud platform is hardware plus the platform team that operates it — which is what an assessment sizes.
 
-Ænix sells two things on top: subscription support for organisations running Cozystack themselves, from $1,250 per 10 nodes per month on the published price list, and **[Ænix Private Cloud Platform](/products/private-cloud-platform/)** as a programme for regulated estates, quoted per RFP. Both are on the **[pricing page](/pricing/)**.
+Ænix sells two things on top: subscription support for organisations running Cozystack themselves, from $1,250 per 10 nodes per month on the published price list, and **[Ænix Private Cloud Platform](/solutions/enterprise-cloud-platform/)** as a programme for regulated estates, quoted per RFP. Both are on the **[pricing page](/pricing/)**.
 
 <!-- /BLOCK 7 -->
 
@@ -198,7 +198,7 @@ Cozystack itself is **open source under Apache 2.0** and free to run: no per-CPU
 </div>
 
 Or:
-- **[Ænix Private Cloud Platform](/products/private-cloud-platform/)** — the supported product for regulated estates
+- **[Ænix Private Cloud Platform](/solutions/enterprise-cloud-platform/)** — the supported product for regulated estates
 - **[cozystack.io](https://cozystack.io)** — install and documentation
 - **[Private cloud consulting](/services/private-cloud-consulting/)** — engineering services
 - **[Platform Readiness Assessment](/services/platform-readiness-assessment/)** — assessment methodology

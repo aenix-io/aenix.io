@@ -9,7 +9,7 @@ secondary_keywords:
   - "opennebula vs cozystack"
 description: "Cozystack vs OpenNebula: both Apache 2.0 cloud platforms. Compare architecture, multi-tenancy, managed services, GPU, subscriptions and where OpenNebula wins."
 related_pages:
-  - /products/public-cloud-platform/
+  - /solutions/public-cloud-platform/
   - /products/cozystack/
   - /migration/
   - /case-studies/unified-cloud-portal-financial-group/
@@ -51,7 +51,7 @@ faq:
 
 **Same licence, different design centre. OpenNebula manages a VM cloud; Cozystack turns Kubernetes into one.**
 
-> **Pairs with:** **[Ænix Public Cloud Platform](/products/public-cloud-platform/)** — Cozystack plus billing, WHMCS integration, a branded customer portal and tenant lock and suspension, for hosting providers and regional clouds. Support tiers from $1,250 per 10 nodes per month.
+> **Pairs with:** **[Ænix Public Cloud Platform](/solutions/public-cloud-platform/)** — Cozystack plus billing, WHMCS integration, a branded customer portal and tenant lock and suspension, for hosting providers and regional clouds. Support tiers from $1,250 per 10 nodes per month.
 
 OpenNebula has been building clouds since long before Kubernetes existed, and it shows in the good sense: a stable VM model, a web UI that covers the whole lifecycle, federation across zones and a commercial company behind it. Cozystack comes from the other direction. It assumes Kubernetes as the control plane and treats virtual machines, databases and tenant clusters as workloads on it. Both are Apache 2.0. The question is which shape matches what you sell or run.
 
@@ -121,7 +121,7 @@ OpenNebula VMs are KVM guests with qcow2 or raw disks, which is the format KubeV
 
 ## When Cozystack fits
 
-Cozystack pays off when the cloud you run is a catalogue rather than a VM pool: managed databases, Kubernetes, S3 and GPU sold or self-served per tenant, with nested tenants for resellers and per-tenant usage feeding billing. It also fits teams already standardising on Kubernetes, who would rather run VMs as one more workload than maintain a second control plane. For providers, [Ænix Public Cloud Platform](/products/public-cloud-platform/) adds the commercial layer; for the open-source engine on its own, see **[Cozystack](/products/cozystack/)**.
+Cozystack pays off when the cloud you run is a catalogue rather than a VM pool: managed databases, Kubernetes, S3 and GPU sold or self-served per tenant, with nested tenants for resellers and per-tenant usage feeding billing. It also fits teams already standardising on Kubernetes, who would rather run VMs as one more workload than maintain a second control plane. For providers, [Ænix Public Cloud Platform](/solutions/public-cloud-platform/) adds the commercial layer; for the open-source engine on its own, see **[Cozystack](/products/cozystack/)**.
 
 <div class="cta-row">
   <a class="cta-primary" href="/contact/">Book a call</a>

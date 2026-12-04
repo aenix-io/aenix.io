@@ -9,7 +9,7 @@ description: "Cozystack vs OpenStack: both are Apache 2.0 private cloud platform
 related_pages:
   - /alternatives/openstack-alternative/
   - /migration/openstack/
-  - /products/public-cloud-platform/
+  - /solutions/public-cloud-platform/
   - /products/cozystack/
 language: "en"
 quick_facts_style: "rows"
@@ -50,7 +50,7 @@ faq:
 
 **Both are open-source private cloud platforms. Both Apache 2.0. Both production-proven. The difference is generation and operational footprint.**
 
-> **Pairs with:** **[Ænix Public Cloud Platform](/products/public-cloud-platform/)** — hosting providers modernizing from OpenStack, and large operators consolidating OpenStack onto a multi-region control plane.
+> **Pairs with:** **[Ænix Public Cloud Platform](/solutions/public-cloud-platform/)** — hosting providers modernizing from OpenStack, and large operators consolidating OpenStack onto a multi-region control plane.
 
 <div class="compare-elevated compare-elevated--col3">
 

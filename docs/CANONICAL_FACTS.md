@@ -29,7 +29,7 @@ Parts of this file are enforced by `scripts/check-content-rules.py` (marked **[C
 
 ## Products
 
-- Three platforms: **Ænix Public Cloud Platform**, **Ænix Enterprise Cloud Platform** (includes developer self-service), **Ænix AI Cloud Platform**. Renamed in the 2026 redesign from "Private Cloud Platform" and "AI Platform"; the URLs (/products/private-cloud-platform/, /products/ai-platform/) are unchanged. The AI Cloud Platform is the third platform, not an add-on module.
+- Three platforms: **Ænix Public Cloud Platform**, **Ænix Enterprise Cloud Platform** (includes developer self-service), **Ænix AI Cloud Platform**. Renamed in the 2026 redesign from "Private Cloud Platform" and "AI Platform"; the URLs (/solutions/enterprise-cloud-platform/, /solutions/ai-cloud-platform/) are unchanged. The AI Cloud Platform is the third platform, not an add-on module.
 
 ## Certifications and conformance
 

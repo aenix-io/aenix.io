@@ -12,9 +12,9 @@
 
 On top of Cozystack, Ænix sells **three platforms**, chosen by who consumes the capacity. They run on the same engine, are not tiers, and can be combined:
 
-- **Ænix Public Cloud Platform** — for organisations selling cloud: hosting providers, MSPs, regional clouds and data centres, and at operator scale telcos, national clouds and banks running a commercial cloud. Adds billing, payments, a white-label customer portal, tenant suspension and the WHMCS integration. https://aenix.io/products/public-cloud-platform/
-- **Ænix Private Cloud Platform** — for enterprises replacing VMware and running cloud for their own users under a regulator: banks, insurers, public administration, telcos, healthcare, energy. Controls aligned with DORA and NIS2, air-gapped installs, multi-site designs; developer self-service is included. https://aenix.io/products/private-cloud-platform/
-- **Ænix AI Platform** — for organisations running AI on their own GPUs and for GPU clouds selling GPU capacity. https://aenix.io/products/ai-platform/
+- **Ænix Public Cloud Platform** — for organisations selling cloud: hosting providers, MSPs, regional clouds and data centres, and at operator scale telcos, national clouds and banks running a commercial cloud. Adds billing, payments, a white-label customer portal, tenant suspension and the WHMCS integration. https://aenix.io/solutions/public-cloud-platform/
+- **Ænix Private Cloud Platform** — for enterprises replacing VMware and running cloud for their own users under a regulator: banks, insurers, public administration, telcos, healthcare, energy. Controls aligned with DORA and NIS2, air-gapped installs, multi-site designs; developer self-service is included. https://aenix.io/solutions/enterprise-cloud-platform/
+- **Ænix AI Platform** — for organisations running AI on their own GPUs and for GPU clouds selling GPU capacity. https://aenix.io/solutions/ai-cloud-platform/
 
 Plus **enterprise support for Cozystack** for teams that run the open-source project themselves: https://aenix.io/products/cozystack-enterprise-support/ — the same subscription as Public Cloud Platform; the commercial modules included in every tier can simply stay unused.
 

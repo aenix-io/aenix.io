@@ -11,8 +11,8 @@ related_pages:
   - /migration/vmware/
   - /alternatives/vmware-alternatives/
   - /compare/cozystack-vs-vmware/
-  - /products/public-cloud-platform/
-  - /products/private-cloud-platform/
+  - /solutions/public-cloud-platform/
+  - /solutions/enterprise-cloud-platform/
   - /products/cozystack/
   - /pricing/
 language: "en"
@@ -56,7 +56,7 @@ faq:
 
 Cozystack is a CNCF Sandbox project. Ænix created it, co-maintains it with maintainers from other companies, runs it in production with hosting providers, and runs the migration end to end.
 
-> **Pairs with:** **[Ænix Public Cloud Platform](/products/public-cloud-platform/)** for anyone selling cloud — hosting providers exiting VMware Cloud Director, MSPs, telcos, national operators; **[Ænix Private Cloud Platform](/products/private-cloud-platform/)** for regulated enterprises exiting VMware Cloud Foundation. Service providers exiting VMware Cloud Director: see [the VCD alternative](/alternatives/vmware-cloud-director-alternative/). Free [VMware Migration Checklist →](/resources/vmware-migration-checklist/).
+> **Pairs with:** **[Ænix Public Cloud Platform](/solutions/public-cloud-platform/)** for anyone selling cloud — hosting providers exiting VMware Cloud Director, MSPs, telcos, national operators; **[Ænix Private Cloud Platform](/solutions/enterprise-cloud-platform/)** for regulated enterprises exiting VMware Cloud Foundation. Service providers exiting VMware Cloud Director: see [the VCD alternative](/alternatives/vmware-cloud-director-alternative/). Free [VMware Migration Checklist →](/resources/vmware-migration-checklist/).
 
 <div class="cta-row">
   <a class="cta-primary" href="/contact/?type=architecture-review">Book an architecture call</a>
@@ -310,8 +310,8 @@ Written-up deployments, including a bank and a financial group, are in the [case
 
 Cozystack is open source and free to run.
 
-- **Regulated enterprises exiting VCF** go through **[Ænix Private Cloud Platform](/products/private-cloud-platform/)**, quoted per RFP after a Platform Readiness Assessment.
-- **Service providers** on **[Ænix Public Cloud Platform](/products/public-cloud-platform/)** and **teams running Cozystack themselves** buy support tiers per 10 physical nodes per month: **Basic $1,250**, **Standard $3,000**, **Plus $5,500**, **Enterprise** per RFP.
+- **Regulated enterprises exiting VCF** go through **[Ænix Private Cloud Platform](/solutions/enterprise-cloud-platform/)**, quoted per RFP after a Platform Readiness Assessment.
+- **Service providers** on **[Ænix Public Cloud Platform](/solutions/public-cloud-platform/)** and **teams running Cozystack themselves** buy support tiers per 10 physical nodes per month: **Basic $1,250**, **Standard $3,000**, **Plus $5,500**, **Enterprise** per RFP.
 
 Migration services are scoped separately. Full breakdown on the **[pricing page](/pricing/)**. No per-CPU, per-VM, or per-core meter.
 

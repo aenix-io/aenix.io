@@ -8,7 +8,7 @@ author: "Timur Tukaev"
 type: "article"
 topics: ["Platform Engineering", "Cozystack", "DevOps", "Multi-tenancy"]
 language: "en"
-companion_landing: "/products/private-cloud-platform/"
+companion_landing: "/solutions/enterprise-cloud-platform/"
 companion_label: "See Enterprise Cloud Platform (incl. developer self-service) →"
 quiz:
   title: "Test yourself: developer self-service economics"
@@ -286,9 +286,9 @@ Engagement size: project plus support subscription, quoted per RFP.
 
 ## Where to dig deeper
 
-- **[Enterprise Cloud Platform landing](/products/private-cloud-platform/)** —
+- **[Enterprise Cloud Platform landing](/solutions/enterprise-cloud-platform/)** —
   feature list, product-specific FAQ
-- **[Internal Developer Platform services](/services/internal-developer-platform/)** —
+- **[Internal Developer Platform services](/solutions/internal-developer-platform/)** —
   engagement details
 - **[Platform Engineering services](/services/platform-engineering/)** —
   broader scope

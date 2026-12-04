@@ -1,4 +1,4 @@
-# /products/public-cloud-platform/ — Figma 165:2682. Button labels ≤ 3 words.
+# /solutions/public-cloud-platform/ — Figma 165:2682. Button labels ≤ 3 words.
 kicker: Public Cloud Platform
 title: Launch your own
 accent: public cloud.
@@ -38,4 +38,4 @@ case:
 contact:
   title: Already using WHMCS?
   text: Add cloud services to the storefront and billing workflow your customers already know.
-  button: { label: Explore WHMCS integration, url: /products/whmcs-integration/ }
+  button: { label: Explore WHMCS integration, url: /solutions/whmcs-public-cloud/ }

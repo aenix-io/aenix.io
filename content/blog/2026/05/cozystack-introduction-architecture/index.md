@@ -67,7 +67,7 @@ A single Kubernetes-based platform that runs on bare metal and provides:
 - Self-service portal (Cozystack Dashboard)
 - Observability (VictoriaMetrics + VictoriaLogs)
 - Backup and DR (Velero + per-app PITR)
-- WHMCS billing integration for the service-provider model (an Ænix [product](/products/whmcs-integration/) on top of Cozystack, not an upstream component)
+- WHMCS billing integration for the service-provider model (an Ænix [product](/solutions/whmcs-public-cloud/) on top of Cozystack, not an upstream component)
 
 All controlled by a cohesive operational model — a single platform team running one stack rather than integrating ten.
 

@@ -16,7 +16,7 @@ secondary_keywords:
   - "GitOps kubernetes"
 related_pages:
   - /alternatives/proxmox-alternative/
-  - /products/public-cloud-platform/
+  - /solutions/public-cloud-platform/
   - /solutions/data-sovereignty/
   - /services/build-private-cloud/
 faq:

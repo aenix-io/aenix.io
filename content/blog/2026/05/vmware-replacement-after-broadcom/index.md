@@ -116,7 +116,7 @@ Cozystack is a single platform you install on bare metal. Once it's up, you have
 - **Multi-tenant control plane** — `Tenant` Kubernetes CRD, nested tenants, per-tenant quotas and presets.
 - **Observability built in** — VictoriaMetrics + VictoriaLogs, open source and included.
 - **Backup and DR** — Velero + S3 + per-database point-in-time recovery for managed services.
-- **Self-service portal** — Cozystack Dashboard. Billing runs in your own system or through the Ænix [WHMCS integration](/products/whmcs-integration/), a proprietary Ænix module (two integration modes) that is not part of open-source Cozystack.
+- **Self-service portal** — Cozystack Dashboard. Billing runs in your own system or through the Ænix [WHMCS integration](/solutions/whmcs-public-cloud/), a proprietary Ænix module (two integration modes) that is not part of open-source Cozystack.
 
 It runs on your bare metal. No public cloud dependency. No phone-home telemetry by default.
 

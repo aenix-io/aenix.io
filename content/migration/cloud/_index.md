@@ -14,7 +14,7 @@ related_pages:
   - /alternatives/vmware-alternative/
   - /solutions/cloud-repatriation/
   - /solutions/data-sovereignty/
-  - /products/private-cloud-platform/
+  - /solutions/enterprise-cloud-platform/
   - /services/platform-readiness-assessment/
   - /migration/vmware/
 direct_answer: |
@@ -58,7 +58,7 @@ service:
 
 The team that ships your migration created and co-maintains [Cozystack](/products/cozystack/) — the open-source platform most private-cloud migrations land on. We work alongside your engineers for assessment, sequencing, and implementation.
 
-> **Pairs with:** one of the **[Ænix platforms](/products/)** — the destination follows the buyer profile. Organizations that sell cloud to external customers (hosters, MSPs, telcos, national operators) land on the **[Public Cloud Platform](/products/public-cloud-platform/)**; regulated organizations running cloud for their own developers land on the **[Private Cloud Platform](/products/private-cloud-platform/)**, whose developer self-service layer replaces the internal PaaS; GPU and inference estates land on the **[AI Platform](/products/ai-platform/)**.
+> **Pairs with:** one of the **[Ænix platforms](/products/)** — the destination follows the buyer profile. Organizations that sell cloud to external customers (hosters, MSPs, telcos, national operators) land on the **[Public Cloud Platform](/solutions/public-cloud-platform/)**; regulated organizations running cloud for their own developers land on the **[Private Cloud Platform](/solutions/enterprise-cloud-platform/)**, whose developer self-service layer replaces the internal PaaS; GPU and inference estates land on the **[AI Platform](/solutions/ai-cloud-platform/)**.
 
 <div class="cta-row">
   <a class="cta-primary" href="/contact/">Book a call</a>
@@ -75,7 +75,7 @@ Migration is worth the disruption when a concrete trigger is driving it. The com
 - **Public-cloud repatriation** driven by cost or sovereignty — steady-state workloads that were cheap to start in a hyperscaler become expensive at scale, and data-residency rules increasingly require customer-controlled infrastructure. See **[cloud repatriation](/solutions/cloud-repatriation/)**.
 - **Sovereignty requirements** — DORA, NIS2, and sectoral rules force critical workloads onto infrastructure with a clear jurisdiction and audit trail. See **[data sovereignty](/solutions/data-sovereignty/)**.
 - **AI and GPU economics** — sustained inference and training workloads are far cheaper on owned GPUs at reasonable utilisation than on rented hyperscaler capacity. See **[Sovereign AI](/solutions/sovereign-ai/)**.
-- **Greenfield projects** — a new platform with no legacy estate to unwind, where modern architecture can be adopted from day one on a **[private cloud platform](/products/private-cloud-platform/)**.
+- **Greenfield projects** — a new platform with no legacy estate to unwind, where modern architecture can be adopted from day one on a **[private cloud platform](/solutions/enterprise-cloud-platform/)**.
 
 If two or more of these apply, a structured migration compounds the benefit. If none applies and your current setup is comfortable, "stay and tune" is the honest recommendation — and one we make regularly.
 

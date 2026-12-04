@@ -9,7 +9,7 @@ description: "Open-source Nutanix alternative: Cozystack runs VMs and containers
 related_pages:
   - /migration/nutanix/
   - /alternatives/vmware-alternative/
-  - /products/private-cloud-platform/
+  - /solutions/enterprise-cloud-platform/
   - /products/cozystack/
 language: "en"
 quick_facts_style: "rows"
@@ -48,7 +48,7 @@ faq:
 
 **Nutanix HCI is operationally simple, mature, and integrated. The trade-offs: closed source, appliance-led lock-in, and a subscription model that follows similar pressure dynamics to VMware. For organizations seeking comparable VM-platform capabilities with open-source foundations and multi-tenant cloud-builder features — Cozystack is the realistic alternative.**
 
-> **Pairs with:** **[Ænix Private Cloud Platform](/products/private-cloud-platform/)** — multi-DC private/hybrid sovereign cloud, customer-controlled hardware (no Nutanix appliance lock-in), built to support DORA / NIS2 work.
+> **Pairs with:** **[Ænix Private Cloud Platform](/solutions/enterprise-cloud-platform/)** — multi-DC private/hybrid sovereign cloud, customer-controlled hardware (no Nutanix appliance lock-in), built to support DORA / NIS2 work.
 
 <div class="cta-row">
   <a class="cta-primary" href="/contact/?type=architecture-review">Book an architecture call</a>

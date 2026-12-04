@@ -7,7 +7,7 @@ secondary_keywords:
   - "virtuozzo infrastructure alternative"
   - "virtuozzo hybrid infrastructure vs kubernetes"
 description: "Cozystack vs Virtuozzo Infrastructure for hosting providers: architecture, tenancy, managed services, GPU, billing, licensing and where Virtuozzo is stronger."
-related_pages: ["/migration/virtuozzo/", "/products/public-cloud-platform/", "/products/whmcs-integration/", "/industries/hosting-providers/"]
+related_pages: ["/migration/virtuozzo/", "/solutions/public-cloud-platform/", "/solutions/whmcs-public-cloud/", "/industries/hosting-providers/"]
 language: "en"
 quick_facts_style: "rows"
 faq_style: "rows"
@@ -45,7 +45,7 @@ faq:
 
 **Two ways to sell cloud from your own racks. One is a licensed hyperconverged stack with OpenStack underneath; the other is open source on Kubernetes with a managed-services catalogue on top.**
 
-> **Pairs with:** **[Ænix Public Cloud Platform](/products/public-cloud-platform/)** — Cozystack with the commercial surfaces a hosting business needs: billing, the [WHMCS integration](/products/whmcs-integration/), a branded customer portal, tenant lock and suspension. Moving an existing estate? The **[Virtuozzo migration hub](/migration/virtuozzo/)** covers the three Virtuozzo products path by path.
+> **Pairs with:** **[Ænix Public Cloud Platform](/solutions/public-cloud-platform/)** — Cozystack with the commercial surfaces a hosting business needs: billing, the [WHMCS integration](/solutions/whmcs-public-cloud/), a branded customer portal, tenant lock and suspension. Moving an existing estate? The **[Virtuozzo migration hub](/migration/virtuozzo/)** covers the three Virtuozzo products path by path.
 
 ## Who this comparison is for
 
@@ -110,7 +110,7 @@ Both platforms put GPUs into virtual machines: Virtuozzo documents GPU passthrou
 
 A hosting platform is only half a product without billing. Virtuozzo documents a connector that provisions Virtuozzo Infrastructure subscriptions ordered through the CloudBlue commerce platform, with customer projects as the billed assets. <!-- source: https://docs.virtuozzo.com/virtuozzo_hybrid_infrastructure_4_7_cloudblue_integration_guide/introduction.html --> WHMCS modules for Virtuozzo products are sold by third parties rather than by Virtuozzo. <!-- source: https://www.modulesgarden.com/products/whmcs/virtuozzo-hybrid-server -->
 
-On the Cozystack side, the commercial layer comes from Ænix and is proprietary, while the platform stays open source. **Ænix Billing** reports usage per tenant and per workload — vCPU, memory, volumes by storage class, IP addresses, S3 — at per-minute granularity through a Kubernetes API, and the **[WHMCS integration](/products/whmcs-integration/)** turns the catalogue into WHMCS products with provisioning and metering. Both are included in every tier of **[Ænix Public Cloud Platform](/products/public-cloud-platform/)**, together with a branded customer portal and automatic tenant lock and suspension for overdue accounts.
+On the Cozystack side, the commercial layer comes from Ænix and is proprietary, while the platform stays open source. **Ænix Billing** reports usage per tenant and per workload — vCPU, memory, volumes by storage class, IP addresses, S3 — at per-minute granularity through a Kubernetes API, and the **[WHMCS integration](/solutions/whmcs-public-cloud/)** turns the catalogue into WHMCS products with provisioning and metering. Both are included in every tier of **[Ænix Public Cloud Platform](/solutions/public-cloud-platform/)**, together with a branded customer portal and automatic tenant lock and suspension for overdue accounts.
 
 ## Licensing and cost
 

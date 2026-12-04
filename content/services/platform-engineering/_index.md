@@ -3,10 +3,10 @@ title: "Platform engineering services — build the internal platform your devel
 seo_title: "Platform engineering services for production platforms"
 description: "Platform engineering from the team that builds Cozystack: golden paths, multi-tenancy and an operational model your team owns. Assess, build or managed."
 related_pages:
-  - /services/internal-developer-platform/
+  - /solutions/internal-developer-platform/
   - /services/kubernetes-consulting/
   - /services/platform-readiness-assessment/
-  - /products/private-cloud-platform/
+  - /solutions/enterprise-cloud-platform/
   - /products/cozystack/
 language: "en"
 quick_facts_style: "rows"
@@ -49,7 +49,7 @@ faq:
 
 Ænix created [Cozystack](/products/cozystack/) and co-maintains it — a CNCF project with deployments across hosting, regulated finance, telecom, AI and academia (see the [case studies](/case-studies/)). We extend our team into yours — building, operating, or accelerating the internal developer platform your organization actually needs.
 
-> **Pairs with:** **[Ænix Private Cloud Platform](/products/private-cloud-platform/)** — its developer self-service layer is the product form of this engagement. Free [Platform Engineering Maturity Assessment →](/resources/platform-engineering-maturity-assessment/).
+> **Pairs with:** **[Ænix Private Cloud Platform](/solutions/enterprise-cloud-platform/)** — its developer self-service layer is the product form of this engagement. Free [Platform Engineering Maturity Assessment →](/resources/platform-engineering-maturity-assessment/).
 
 <div class="cta-row">
   <a class="cta-primary" href="/contact/">Book a call</a>
@@ -243,7 +243,7 @@ Free. No prep needed. We confirm fit, identify your platform engineering stage, 
 
 Or read more:
 - **[Platform engineering vs DevOps vs SRE](/blog/2026/05/platform-engineering-vs-devops-vs-sre/)** — terminology and team structure
-- **[Internal developer platform](/services/internal-developer-platform/)** — IDP-specific engagement
+- **[Internal developer platform](/solutions/internal-developer-platform/)** — IDP-specific engagement
 - **[Kubernetes consulting](/services/kubernetes-consulting/)** — for narrower scope
 - **[Platform Readiness Assessment](/services/platform-readiness-assessment/)** — assessment methodology
 - **[Cozystack](/products/cozystack/)** — the platform we typically build on

@@ -37,19 +37,19 @@
 {{- $entry := dict -}}
 {{- with $offers }}{{ $entry = index . 0 }}{{ end -}}
 {{- $node := dict -}}
-{{- $publicCloud := slice "/products/public-cloud-platform/" "/de/produkte/public-cloud-platform/" -}}
+{{- $publicCloud := slice "/solutions/public-cloud-platform/" "/de/produkte/public-cloud-platform/" -}}
 {{- $pricing := slice "/pricing/" "/de/preise/" -}}
-{{- $private := slice "/products/private-cloud-platform/" "/de/produkte/private-cloud-platform/" -}}
-{{- $ai := slice "/products/ai-platform/" "/de/produkte/ai-platform/" -}}
+{{- $private := slice "/solutions/enterprise-cloud-platform/" "/de/produkte/private-cloud-platform/" -}}
+{{- $ai := slice "/solutions/ai-cloud-platform/" "/de/produkte/ai-platform/" -}}
 {{- $support := slice "/products/cozystack-enterprise-support/" "/de/produkte/cozystack-enterprise-support/" -}}
-{{- $whmcs := slice "/products/whmcs-integration/" "/de/produkte/whmcs-integration/" -}}
+{{- $whmcs := slice "/solutions/whmcs-public-cloud/" "/de/produkte/whmcs-integration/" -}}
 {{- $cozystack := slice "/products/cozystack/" "/de/produkte/cozystack/" -}}
 {{- if or (in $publicCloud $path) (in $pricing $path) -}}
   {{- $node = dict
       "@context" "https://schema.org"
       "@type" "Product"
       "name" "Ænix Public Cloud Platform"
-      "url" ("/products/public-cloud-platform/" | absURL)
+      "url" ("/solutions/public-cloud-platform/" | absURL)
       "description" "Turnkey public cloud platform for hosting and cloud providers, built on open-source Cozystack: multi-tenant virtual machines, managed Kubernetes and databases, billing and a white-label customer portal."
       "brand" (dict "@type" "Brand" "name" "Ænix")
       "manufacturer" $org

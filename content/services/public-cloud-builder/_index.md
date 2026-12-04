@@ -3,8 +3,8 @@ title: "Public cloud builder — launch a customer-facing cloud product on open-
 seo_title: "Public cloud builder: launch your own cloud product"
 description: "Launch a customer-facing cloud product on Cozystack: multi-tenancy, self-service portal, WHMCS billing and the pricing and go-to-market design around it."
 related_pages:
-  - /products/public-cloud-platform/
-  - /products/whmcs-integration/
+  - /solutions/public-cloud-platform/
+  - /solutions/whmcs-public-cloud/
   - /products/cozystack/
   - /services/private-cloud-consulting/
 language: "en"
@@ -46,7 +46,7 @@ faq:
 
 Ænix builds customer-facing public cloud products on Cozystack — the open-source Kubernetes-native platform that powers Ænix Public Cloud Platform deployments at regional hosting providers and several other regional cloud launches.
 
-> **Pairs with:** **[Ænix Public Cloud Platform](/products/public-cloud-platform/)** — WHMCS-integrated, productized installer, from $1,250 per 10 nodes per month for regional providers; the same platform at multi-region operator scale is a programme quoted per RFP.
+> **Pairs with:** **[Ænix Public Cloud Platform](/solutions/public-cloud-platform/)** — WHMCS-integrated, productized installer, from $1,250 per 10 nodes per month for regional providers; the same platform at multi-region operator scale is a programme quoted per RFP.
 
 <div class="cta-row">
   <a class="cta-primary" href="/contact/">Book a call</a>

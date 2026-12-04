@@ -11,7 +11,7 @@ related_pages:
   - /compliance/pci-dss/
   - /compliance/kubernetes-conformance/
   - /solutions/dora-compliance/
-  - /products/private-cloud-platform/
+  - /solutions/enterprise-cloud-platform/
   - /products/cozystack-enterprise-support/
 direct_answer: |
   **The Ænix platforms start from a hardened position, and the published CIS Kubernetes Benchmark run says so: 54 controls pass on a management cluster nobody tuned for the test. The run is CIS Kubernetes Benchmark v1.12, executed with kube-bench v0.12.0 against Cozystack v1.6 on Kubernetes v1.34.3 — Cozystack being the open-source engine the Ænix Public Cloud, Private Cloud and AI platforms are built from, so the result carries directly. Totals: 54 pass, 24 fail, 53 warn. Most failures are architectural rather than security gaps: about fifteen are file-permission checks with no subject on an immutable Talos node, three test an `--authorization-mode` flag that structured authorization replaced, one wants a kubelet unit file Talos does not use, and one wants a kube-proxy that Cilium replaced. Four deviations are genuinely open — 1.2.5, 1.3.7, 1.4.2 and 1.2.30 — and each is discussed below.**

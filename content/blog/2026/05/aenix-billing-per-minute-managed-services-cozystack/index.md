@@ -10,7 +10,7 @@ author: "Timur Tukaev"
 type: "announcement"
 topics: ["Cozystack", "Kubernetes", "Multi-tenancy", "Platform Engineering", "Billing"]
 language: "en"
-companion_landing: "/products/public-cloud-platform/"
+companion_landing: "/solutions/public-cloud-platform/"
 companion_label: "See Public Cloud Platform →"
 primary_topic: "cloud-providers"
 blog_topics: ["cloud-providers", "platform-operations"]
@@ -97,7 +97,7 @@ For hosting providers running on bare metal — Hetzner, OVH, regional data cent
 
 ## Distribution
 
-Ænix Billing is a proprietary Ænix module, delivered alongside Cozystack to customers with an Ænix subscription (for example [Ænix Public Cloud Platform](/products/public-cloud-platform/)). The Cozystack platform stays Apache-2.0 and CNCF-governed; the billing layer is not part of it.
+Ænix Billing is a proprietary Ænix module, delivered alongside Cozystack to customers with an Ænix subscription (for example [Ænix Public Cloud Platform](/solutions/public-cloud-platform/)). The Cozystack platform stays Apache-2.0 and CNCF-governed; the billing layer is not part of it.
 
 If you run a hosting business or a private cloud on Cozystack and want billing working out of the box, [book a discovery call](/contact/) — we'll talk scope, pricing, and rollout.
 

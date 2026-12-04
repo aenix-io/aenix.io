@@ -9,10 +9,10 @@ faq_style: "rows"
 primary_keyword: "vmware cloud director alternative"
 secondary_keywords: ["vcloud director alternative", "vcd alternative for service providers", "vmware vcpp exit", "vcsp vmware exit", "multi-tenant cloud platform for service providers"]
 related_pages:
-  - /products/public-cloud-platform/
+  - /solutions/public-cloud-platform/
   - /migration/vmware/
   - /alternatives/vmware-alternative/
-  - /products/whmcs-integration/
+  - /solutions/whmcs-public-cloud/
   - /industries/hosting-providers/
   - /resources/vmware-migration-checklist/
   - /pricing/
@@ -116,7 +116,7 @@ Selling managed services on the same hardware is where a provider earns more per
 - **Your own billing.** Providers with an in-house system take per-tenant usage from the platform. A Swiss provider on Cozystack bills dedicated resources hourly from its own system ([case study](/case-studies/sovereign-public-cloud/)).
 - **Ænix billing.** Public Cloud Platform includes a billing back-end and front-end with payment processing, for providers replacing their billing at the same time.
 
-[More on the WHMCS integration →](/products/whmcs-integration/)
+[More on the WHMCS integration →](/solutions/whmcs-public-cloud/)
 
 ---
 
@@ -187,7 +187,7 @@ Tell us how many tenants and VMs you run on VMware Cloud Director, what you sell
 
 <div class="cta-row">
   <a class="cta-primary" href="/contact/">Book a call</a>
-  <a class="cta-secondary" href="/products/public-cloud-platform/">Ænix Public Cloud Platform →</a>
+  <a class="cta-secondary" href="/solutions/public-cloud-platform/">Ænix Public Cloud Platform →</a>
 </div>
 
 ---

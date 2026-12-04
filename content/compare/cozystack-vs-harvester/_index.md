@@ -8,7 +8,7 @@ secondary_keywords:
   - "harvester hci vs kubevirt"
   - "harvester vs cozystack"
 description: "Cozystack vs Harvester (SUSE Virtualization): both run VMs on KubeVirt. Compare scope, tenancy, managed services, GPU, storage and where Harvester is better."
-related_pages: ["/products/public-cloud-platform/", "/products/private-cloud-platform/", "/products/cozystack/", "/migration/vmware/"]
+related_pages: ["/solutions/public-cloud-platform/", "/solutions/enterprise-cloud-platform/", "/products/cozystack/", "/migration/vmware/"]
 language: "en"
 quick_facts_style: "rows"
 faq_style: "rows"
@@ -45,7 +45,7 @@ faq:
 
 **Same hypervisor layer. Different products built on top of it.**
 
-> **Pairs with:** **[Ænix Public Cloud Platform](/products/public-cloud-platform/)** for providers selling cloud services, and **[Ænix Private Cloud Platform](/products/private-cloud-platform/)** for enterprises running a multi-tenant internal cloud. The engine underneath both is open-source **[Cozystack](/products/cozystack/)**.
+> **Pairs with:** **[Ænix Public Cloud Platform](/solutions/public-cloud-platform/)** for providers selling cloud services, and **[Ænix Private Cloud Platform](/solutions/enterprise-cloud-platform/)** for enterprises running a multi-tenant internal cloud. The engine underneath both is open-source **[Cozystack](/products/cozystack/)**.
 
 Comparisons between Cozystack and Harvester often start from the wrong question. Both run virtual machines with [KubeVirt](https://kubevirt.io/) and KVM on top of Kubernetes, so the hypervisor layer is close to identical. Both are licensed under Apache 2.0. Neither charges per CPU for the software. The decision is about what each product is trying to be.
 
@@ -123,7 +123,7 @@ Cozystack starts paying off when the requirements include any of the following:
 
 - Tenants are **external customers**, each needing isolation, quotas and their own usage records.
 - You want to sell or offer **managed databases, message brokers, S3 and Kubernetes**, not only VMs.
-- You need **billing**, a **customer portal** or a **WHMCS integration** around the platform; that is what [Ænix Public Cloud Platform](/products/public-cloud-platform/) adds.
+- You need **billing**, a **customer portal** or a **WHMCS integration** around the platform; that is what [Ænix Public Cloud Platform](/solutions/public-cloud-platform/) adds.
 - You want **GPU capacity for Kubernetes workloads** shared between tenants with MIG and HAMi.
 
 ## Cost

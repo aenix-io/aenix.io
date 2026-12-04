@@ -26,23 +26,23 @@ solutions:
       text: Run a commercial cloud with billing and tenant management.
       links:
         - label: Public Cloud Platform
-          url: /products/public-cloud-platform/
+          url: /solutions/public-cloud-platform/
         - label: WHMCS-backed Public Cloud
-          url: /products/whmcs-integration/
+          url: /solutions/whmcs-public-cloud/
     - title: Enterprises
       icon: shield-check
       text: Run a private cloud and give teams self-service access to infrastructure.
       links:
         - label: Enterprise Cloud Platform
-          url: /products/private-cloud-platform/
+          url: /solutions/enterprise-cloud-platform/
         - label: Internal Developer Platform
-          url: /services/internal-developer-platform/
+          url: /solutions/internal-developer-platform/
     - title: AI
       icon: cpu
       text: Offer models, AI applications and GPU compute from your own cloud.
       links:
         - label: AI Cloud Platform
-          url: /products/ai-platform/
+          url: /solutions/ai-cloud-platform/
   foundation:
     text: The open-source foundation of all solutions
     links:
@@ -96,9 +96,9 @@ footer:
     - title: Solutions
       links:
         - { label: Cozystack, url: /products/cozystack/ }
-        - { label: Public Cloud, url: /products/public-cloud-platform/ }
-        - { label: Enterprise Cloud, url: /products/private-cloud-platform/ }
-        - { label: AI Platform, url: /products/ai-platform/ }
+        - { label: Public Cloud, url: /solutions/public-cloud-platform/ }
+        - { label: Enterprise Cloud, url: /solutions/enterprise-cloud-platform/ }
+        - { label: AI Platform, url: /solutions/ai-cloud-platform/ }
     - title: Support
       links:
         - { label: VMware migration, url: /migration/vmware/ }
@@ -125,6 +125,6 @@ search:
   popular_label: Popular searches
   popular: [VMware migration]
   links:
-    - { label: Public Cloud Platform, url: /products/public-cloud-platform/ }
+    - { label: Public Cloud Platform, url: /solutions/public-cloud-platform/ }
     - { label: Cozystack documentation, url: "https://cozystack.io/docs/", external: true }
   empty: No results for

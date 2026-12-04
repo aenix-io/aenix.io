@@ -7,8 +7,8 @@ related_pages:
   - /solutions/dora-compliance/
   - /solutions/nis2-compliance/
   - /services/platform-readiness-assessment/
-  - /products/private-cloud-platform/
-  - /products/public-cloud-platform/
+  - /solutions/enterprise-cloud-platform/
+  - /solutions/public-cloud-platform/
   - /products/cozystack/
 language: "en"
 quick_facts_style: "rows"
@@ -49,7 +49,7 @@ faq:
 
 Ænix builds platforms for public-sector and quasi-public organizations across the EU and Central Asia. Open-source foundation ([Cozystack](/products/cozystack/)), procurement-portal-ready, regulator-aligned. AENIX s.r.o. holds [ISO/IEC 27001:2022 certification](/compliance/iso-27001/) for its own ISMS; security leads can start with the [CISO guide](/for/ciso/).
 
-> **Pairs with:** **[Ænix Private Cloud Platform](/products/private-cloud-platform/)** for sovereign cloud with opt-in encryption and an air-gap option; **[Public Cloud Platform](/products/public-cloud-platform/)** for large public-sector cloud product launches at hyperscaler-adjacent scale.
+> **Pairs with:** **[Ænix Private Cloud Platform](/solutions/enterprise-cloud-platform/)** for sovereign cloud with opt-in encryption and an air-gap option; **[Public Cloud Platform](/solutions/public-cloud-platform/)** for large public-sector cloud product launches at hyperscaler-adjacent scale.
 
 <div class="cta-row">
   <a class="cta-primary" href="/contact/">Book a call</a>

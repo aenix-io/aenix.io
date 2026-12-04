@@ -41,7 +41,7 @@ language: "en"
 ### Decision guides + maturity models
 
 - **[Sovereign AI Architecture Decision Guide](/resources/sovereign-ai-decision-guide/)** — 10-page PDF with a master decision tree. 7 decisions, 4 reference architectures, GPU sizing tables. Pairs with: AI Platform / [Sovereign AI solution](/solutions/sovereign-ai/).
-- **[Platform Engineering Maturity Assessment](/resources/platform-engineering-maturity-assessment/)** — 9-page PDF with an 8-dimension × 5-stage rubric and scoring sheet. Scores your platform engineering practice and points to the priority investment. Pairs with: the developer self-service layer of [Private Cloud Platform](/products/private-cloud-platform/) / [Internal developer platform service](/services/internal-developer-platform/).
+- **[Platform Engineering Maturity Assessment](/resources/platform-engineering-maturity-assessment/)** — 9-page PDF with an 8-dimension × 5-stage rubric and scoring sheet. Scores your platform engineering practice and points to the priority investment. Pairs with: the developer self-service layer of [Private Cloud Platform](/solutions/enterprise-cloud-platform/) / [Internal developer platform service](/solutions/internal-developer-platform/).
 
 ---
 

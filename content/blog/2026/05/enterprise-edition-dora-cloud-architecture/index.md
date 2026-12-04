@@ -8,7 +8,7 @@ author: "Timur Tukaev"
 type: "article"
 topics: ["DORA", "Financial Services", "Compliance", "Sovereignty", "Multi-tenancy", "Cozystack"]
 language: "en"
-companion_landing: "/products/private-cloud-platform/"
+companion_landing: "/solutions/enterprise-cloud-platform/"
 companion_label: "See Enterprise Cloud Platform product details →"
 quiz:
   title: "Test yourself: DORA architecture and third-party risk"
@@ -293,7 +293,7 @@ track rather than as part of the build.
 
 ## Where to dig deeper
 
-- **[Enterprise Cloud Platform landing](/products/private-cloud-platform/)** —
+- **[Enterprise Cloud Platform landing](/solutions/enterprise-cloud-platform/)** —
   feature list, product-specific FAQ, customer evidence
 - **[DORA compliance services](/solutions/dora-compliance/)** —
   DORA-aligned engagement details

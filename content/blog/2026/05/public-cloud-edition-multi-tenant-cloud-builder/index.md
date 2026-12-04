@@ -8,7 +8,7 @@ author: "Timur Tukaev"
 type: "article"
 topics: ["Cozystack", "Multi-tenancy", "Sovereignty", "Cloud", "Platform Engineering"]
 language: "en"
-companion_landing: "/products/public-cloud-platform/"
+companion_landing: "/solutions/public-cloud-platform/"
 companion_label: "See Public Cloud Platform product details →"
 quiz:
   title: "Test yourself: Public Cloud Platform"
@@ -277,7 +277,7 @@ Engagement size: multi-year programme, quoted per RFP.
 
 ## Where to dig deeper
 
-- **[Public Cloud Platform landing](/products/public-cloud-platform/)** —
+- **[Public Cloud Platform landing](/solutions/public-cloud-platform/)** —
   feature list, product-specific FAQ
 - **[Public Cloud Builder services](/services/public-cloud-builder/)** —
   engagement details

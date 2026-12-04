@@ -10,7 +10,7 @@ language: "en"
 images: ["img/og/og-case-ai-universal-installer.jpg"]
 related_pages:
   - /solutions/sovereign-ai/
-  - /products/ai-platform/
+  - /solutions/ai-cloud-platform/
   - /services/ai-platform-build/
   - /industries/telco/
 ---

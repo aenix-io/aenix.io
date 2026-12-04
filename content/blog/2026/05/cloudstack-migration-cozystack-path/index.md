@@ -256,7 +256,7 @@ fully retired.
 
 - **[CloudStack migration hub](/migration/cloudstack/)** — high-level
   migration entry point
-- **[Public Cloud Platform product page](/products/public-cloud-platform/)** —
+- **[Public Cloud Platform product page](/solutions/public-cloud-platform/)** —
   the most common target product for CloudStack migrations
 - **[Hosting providers industry page](/industries/hosting-providers/)** —
   hosting-provider-specific positioning

@@ -1,5 +1,9 @@
 ---
 layout: "v2-product"
+# Moved from /products/ai-platform/ on 2026-12-04 (owner). The old URL is an alias below;
+# page_type is pinned so the /solutions/** cascade (solution-landing) does
+# not change this page's JSON-LD and checks.
+page_type: "product"
 v2_data: "ai-platform"   # copy for the 2026 design: data/v2/products/ai-platform.yaml
 title: "Ænix AI Platform — sovereign AI and GPU infrastructure"
 seo_title: "Turn GPUs into AI services"   # = the Figma H1 (owner, 2026-12-04)
@@ -10,7 +14,7 @@ hero_cta: {secondary_text: "GPU as a Service for providers", secondary_url: "/so
 primary_keyword: "sovereign ai infrastructure"
 secondary_keywords: ["private gpu cloud", "self-hosted llm infrastructure", "multi-tenant gpu scheduling", "on-premise ai platform", "kubernetes ai conformance"]
 images: ["img/og/ai-platform.jpg"]
-related_pages: ["/products/private-cloud-platform/", "/products/public-cloud-platform/", "/solutions/sovereign-ai/", "/solutions/private-llm/", "/case-studies/bare-metal-gpu-inference/"]
+related_pages: ["/solutions/enterprise-cloud-platform/", "/solutions/public-cloud-platform/", "/solutions/sovereign-ai/", "/solutions/private-llm/", "/case-studies/bare-metal-gpu-inference/"]
 quick_facts_style: "rows"
 faq_style: "rows"
 direct_answer_image: "/images/screens/ai-platform-ai-gateway.jpg"
@@ -48,10 +52,11 @@ faq:
   - q: "Is sovereign inference cheaper than hyperscaler AI APIs?"
     a: "For sustained inference — steady production load — owned or leased GPUs typically cost less per token than per-token API pricing. One customer cut GPU cost about five times after moving off a public hyperscaler. The break-even depends on your workload pattern, which the assessment models."
 aliases:
+  - /products/ai-platform/
   - /products/aenix-platform/ai-ml-edition/
 ---
 
-> **One engine, three platforms.** AI Platform is the third Ænix platform. It runs on the same substrate as [Public Cloud Platform](/products/public-cloud-platform/) and [Private Cloud Platform](/products/private-cloud-platform/) and combines with either: a provider sells GPU capacity through the billing surface it already has, and a regulated enterprise runs its own inference inside the tenant boundary its auditor already reviewed.
+> **One engine, three platforms.** AI Platform is the third Ænix platform. It runs on the same substrate as [Public Cloud Platform](/solutions/public-cloud-platform/) and [Private Cloud Platform](/solutions/enterprise-cloud-platform/) and combines with either: a provider sells GPU capacity through the billing surface it already has, and a regulated enterprise runs its own inference inside the tenant boundary its auditor already reviewed.
 
 **Infrastructure for inference, fine-tuning and RAG on your own GPUs: multi-tenant GPU scheduling, model serving, vector databases, object storage and air-gapped deployment, built on a CNCF Kubernetes AI Conformance platform. For AI-heavy organizations and regulated AI deployments.**
 
@@ -175,8 +180,8 @@ Project plus optional managed retainer, quoted per RFP after a discovery call. G
 
 The three Ænix platforms are one engine with different surfaces switched on. AI Platform is not a separate installation — it is GPU tenancy, model serving and the data services around them, running on the same substrate as everything else you operate.
 
-- **[Private Cloud Platform](/products/private-cloud-platform/)** — the usual pairing for regulated buyers. The DORA- and NIS2-aligned architecture, encryption and audit logging designed for the private cloud cover the AI estate too, and GPU workloads sit inside the tenant boundary the auditor already reviewed.
-- **[Public Cloud Platform](/products/public-cloud-platform/)** — for providers selling GPU capacity. Billing, the WHMCS integration and the customer portal come from that side; GPU scheduling and HAMi sharing come from this one, with GPU usage measured per tenant. Providers commonly start with VMs and databases and switch GPU on when demand appears. How a data centre or GPU cloud sells this capacity is described on [GPU as a service platform](/solutions/gpu-as-a-service/).
+- **[Private Cloud Platform](/solutions/enterprise-cloud-platform/)** — the usual pairing for regulated buyers. The DORA- and NIS2-aligned architecture, encryption and audit logging designed for the private cloud cover the AI estate too, and GPU workloads sit inside the tenant boundary the auditor already reviewed.
+- **[Public Cloud Platform](/solutions/public-cloud-platform/)** — for providers selling GPU capacity. Billing, the WHMCS integration and the customer portal come from that side; GPU scheduling and HAMi sharing come from this one, with GPU usage measured per tenant. Providers commonly start with VMs and databases and switch GPU on when demand appears. How a data centre or GPU cloud sells this capacity is described on [GPU as a service platform](/solutions/gpu-as-a-service/).
 
 ## How to start
 

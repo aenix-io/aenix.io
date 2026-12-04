@@ -67,7 +67,7 @@ faq:
   - q: "How does this compare to Run:ai or OpenShift AI?"
     a: "That was agenda item 08, not a footnote: buying a platform, renting capacity, or assembling open source, compared across licensing, GPU sharing, tenant isolation, inference and metering — including the honest trade-offs of the open build."
   - q: "Where is the platform behind this session described?"
-    a: "For the platform behind this session, see [GPU as a service for GPU clouds and data centres](/solutions/gpu-as-a-service/) and the [Ænix AI Platform](/products/ai-platform/)."
+    a: "For the platform behind this session, see [GPU as a service for GPU clouds and data centres](/solutions/gpu-as-a-service/) and the [Ænix AI Platform](/solutions/ai-cloud-platform/)."
   - q: "Is there a recording?"
     a: "The webinar took place on 10 September 2026; the recording is not published yet. To go through a GPU platform for your own setup, [talk to the team](/contact/)."
 
@@ -138,7 +138,7 @@ final_cta:
 <div class="ws-story__text">
 <h2 class="ws-h2" id="wb-platform-h">What turns cards into a platform</h2>
 <p>Cozystack is an open-source cloud platform and CNCF Sandbox project that turns nodes with GPUs into GPU-ready tenant clusters, managed databases, S3-compatible storage and inference — each one a Kubernetes resource behind one API. Teams get their own cluster, not a namespace, with the cards visible inside.</p>
-<p>On top of it, the <a href="/products/ai-platform/">Ænix AI platform modules</a> turn it into a business: <strong>GPU usage measured per tenant, tenant quotas, a self-service panel, and integrations that pass consumption to your billing system (WHMCS or your own), where charging happens.</strong></p>
+<p>On top of it, the <a href="/solutions/ai-cloud-platform/">Ænix AI platform modules</a> turn it into a business: <strong>GPU usage measured per tenant, tenant quotas, a self-service panel, and integrations that pass consumption to your billing system (WHMCS or your own), where charging happens.</strong></p>
 </div>
 <div class="ws-story__visual ws-story__visual--platform">
 <div class="ws-platform wb-platform">

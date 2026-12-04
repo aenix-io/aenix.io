@@ -7,8 +7,8 @@ related_pages:
   - /solutions/nis2-compliance/
   - /solutions/sovereign-ai/
   - /services/platform-readiness-assessment/
-  - /products/private-cloud-platform/
-  - /products/ai-platform/
+  - /solutions/enterprise-cloud-platform/
+  - /solutions/ai-cloud-platform/
   - /products/cozystack/
 language: "en"
 quick_facts_style: "rows"
@@ -51,7 +51,7 @@ faq:
 
 Ænix applies a multi-site platform pattern built to support NIS2, with emphasis on IT/OT convergence, edge resilience, and air-gap support for OT systems. AENIX s.r.o. holds [ISO/IEC 27001:2022 certification](/compliance/iso-27001/) for its own ISMS.
 
-> **Pairs with:** **[Ænix Private Cloud Platform](/products/private-cloud-platform/)** for NIS2-aligned multi-site architecture with air-gap option for OT; **[AI Platform](/products/ai-platform/)** for grid-optimization AI workloads.
+> **Pairs with:** **[Ænix Private Cloud Platform](/solutions/enterprise-cloud-platform/)** for NIS2-aligned multi-site architecture with air-gap option for OT; **[AI Platform](/solutions/ai-cloud-platform/)** for grid-optimization AI workloads.
 
 <div class="cta-row">
   <a class="cta-primary" href="/contact/">Book a call</a>

@@ -2,7 +2,7 @@
 title: "White label cloud — branded cloud product for MSPs and resellers"
 seo_title: "White-label cloud for MSPs and resellers"
 description: "Branded cloud for MSPs and resellers on Cozystack: nested tenancy, a Cozystack Dashboard under your brand, WHMCS billing and a catalog you curate."
-related_pages: ["/services/public-cloud-builder/", "/products/public-cloud-platform/", "/partners/", "/products/cozystack/"]
+related_pages: ["/services/public-cloud-builder/", "/solutions/public-cloud-platform/", "/partners/", "/products/cozystack/"]
 language: "en"
 quick_facts_style: "rows"
 faq_style: "rows"
@@ -42,7 +42,7 @@ faq:
 
 **Managed Service Providers (MSPs) and resellers in 2026 face customer demand for cloud capabilities that are price-competitive with hyperscalers but with the customer-relationship advantages MSPs already have. White-label cloud — branded with the MSP's identity, run on shared or dedicated infrastructure — is the realistic answer. Ænix builds these end-to-end.**
 
-> **Pairs with:** **[Ænix Public Cloud Platform](/products/public-cloud-platform/)** — Cozystack Dashboard with your branding, multi-tier reseller model (Ænix → MSP → MSP customers), WHMCS-integrated billing. White-label configuration support from the Standard tier ($3,000 per 10 nodes per month). See also: **[Partner Program](/partners/)** for up to 40% margin on resold engagements.
+> **Pairs with:** **[Ænix Public Cloud Platform](/solutions/public-cloud-platform/)** — Cozystack Dashboard with your branding, multi-tier reseller model (Ænix → MSP → MSP customers), WHMCS-integrated billing. White-label configuration support from the Standard tier ($3,000 per 10 nodes per month). See also: **[Partner Program](/partners/)** for up to 40% margin on resold engagements.
 
 <div class="cta-row">
   <a class="cta-primary" href="/contact/">Book a call</a>

@@ -64,8 +64,8 @@ paths:
   title: Explore deployment options
   lead: Explore Enterprise Cloud or AI Platform, or start with an assessment to choose the right path.
   items:
-    - { title: Enterprise Cloud, text: "For enterprise workloads, VMware migration and compliance requirements.", button: { label: Request a quote, url: /contact/ }, link: { label: Platform details, url: /products/private-cloud-platform/ } }
-    - { title: AI Platform, text: For GPU infrastructure and model serving on hardware you control., button: { label: Request a quote, url: /contact/ }, link: { label: Platform details, url: /products/ai-platform/ } }
+    - { title: Enterprise Cloud, text: "For enterprise workloads, VMware migration and compliance requirements.", button: { label: Request a quote, url: /contact/ }, link: { label: Platform details, url: /solutions/enterprise-cloud-platform/ } }
+    - { title: AI Platform, text: For GPU infrastructure and model serving on hardware you control., button: { label: Request a quote, url: /contact/ }, link: { label: Platform details, url: /solutions/ai-cloud-platform/ } }
     - { title: Platform Readiness Assessment, text: "Unsure which platform fits? Start with a focused 14‑day assessment and get a written plan.", button: { label: Explore the assessment, url: /services/platform-readiness-assessment/ }, accent: true }
 
 cta:

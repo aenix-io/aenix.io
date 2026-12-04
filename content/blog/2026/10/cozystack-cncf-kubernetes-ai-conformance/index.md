@@ -9,7 +9,7 @@ author: "Timur Tukaev"
 type: "announcement"
 topics: ["Cozystack", "CNCF", "AI and ML", "GPU", "Kubernetes"]
 language: "en"
-companion_landing: "/products/ai-platform/"
+companion_landing: "/solutions/ai-cloud-platform/"
 companion_label: "See Ænix AI Cloud Platform →"
 direct_answer: "**Cozystack was accepted into the CNCF Kubernetes AI Conformance program on 14 September 2026: version 1.6.1, on Kubernetes v1.35, with all 12 requirements of the program implemented.** It is listed alongside GKE, EKS, AKS, OpenShift, RKE2 and other platforms. The program checks that a Kubernetes platform provides what AI and ML workloads rely on — accelerator access, inference traffic management, gang scheduling, operators for training frameworks, and observability — and Cozystack's evidence, including two limitations, is published on cozystack.io."
 quick_facts:
@@ -60,6 +60,6 @@ The full evidence, requirement by requirement, is on [cozystack.io](https://cozy
 
 ## What it means for Ænix customers
 
-Every tenant cluster on the [Ænix AI Platform](/products/ai-platform/) and the other Ænix platforms is created by the same Cozystack engine that passed the program, so the capabilities checked here are the ones you get. For a GPU cloud selling capacity to its own customers, this is the mark tenders increasingly ask for; how such a cloud is built on Cozystack is described on the [GPU as a service page](/solutions/gpu-as-a-service/).
+Every tenant cluster on the [Ænix AI Platform](/solutions/ai-cloud-platform/) and the other Ænix platforms is created by the same Cozystack engine that passed the program, so the capabilities checked here are the ones you get. For a GPU cloud selling capacity to its own customers, this is the mark tenders increasingly ask for; how such a cloud is built on Cozystack is described on the [GPU as a service page](/solutions/gpu-as-a-service/).
 
 The submission was prepared by Ænix engineers for the Cozystack project, which Ænix created and co-maintains with maintainers from other companies.

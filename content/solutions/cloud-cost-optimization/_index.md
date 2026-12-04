@@ -8,8 +8,8 @@ related_pages:
   - /solutions/cloud-repatriation/
   - /solutions/data-sovereignty/
   - /services/platform-readiness-assessment/
-  - /products/public-cloud-platform/
-  - /products/private-cloud-platform/
+  - /solutions/public-cloud-platform/
+  - /solutions/enterprise-cloud-platform/
   - /products/cozystack/
 language: "en"
 quick_facts_style: "rows"
@@ -50,7 +50,7 @@ faq:
 
 **Public-cloud bills don't shrink by themselves. The combination of underutilized commitments, idle resources, egress charges, and hyperscaler-managed-service premiums means most cloud spend is 20-40% higher than it needs to be — before any architectural change. The right cloud cost optimization engagement names where the spend leaks, what's worth fixing inside the hyperscaler, and what's worth moving to a platform you control.**
 
-> **Pairs with:** **[Ænix Public Cloud Platform](/products/public-cloud-platform/)** if you sell cloud to customers; **[Private Cloud Platform](/products/private-cloud-platform/)** if you run it for your own organisation. Free [Cloud Repatriation TCO Worksheet →](/resources/cloud-repatriation-tco-worksheet/). CTOs: see the [CTO guide](/for/cto/).
+> **Pairs with:** **[Ænix Public Cloud Platform](/solutions/public-cloud-platform/)** if you sell cloud to customers; **[Private Cloud Platform](/solutions/enterprise-cloud-platform/)** if you run it for your own organisation. Free [Cloud Repatriation TCO Worksheet →](/resources/cloud-repatriation-tco-worksheet/). CTOs: see the [CTO guide](/for/cto/).
 
 <div class="cta-row">
   <a class="cta-primary" href="/contact/">Book a call</a>

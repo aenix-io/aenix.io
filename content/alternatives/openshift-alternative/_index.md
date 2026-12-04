@@ -9,7 +9,7 @@ description: "An OpenShift alternative without a Red Hat subscription: Cozystack
 related_pages:
   - /compare/cozystack-vs-openshift/
   - /alternatives/vmware-alternative/
-  - /products/private-cloud-platform/
+  - /solutions/enterprise-cloud-platform/
   - /products/cozystack/
   - /services/platform-engineering/
   - /migration/ibm/
@@ -50,7 +50,7 @@ faq:
 
 **OpenShift is a strong commercial Kubernetes distribution with mature enterprise tooling. The trade-off is the Red Hat subscription model and tight coupling to the Red Hat / IBM ecosystem. For organizations seeking an open-source-first foundation with comparable capabilities — including KubeVirt-based virtualization and multi-tenancy — Cozystack is the realistic alternative.**
 
-> **Pairs with:** **[Ænix Private Cloud Platform](/products/private-cloud-platform/)** — regulated enterprises, including the developer self-service layer that replaces the OpenShift developer experience.
+> **Pairs with:** **[Ænix Private Cloud Platform](/solutions/enterprise-cloud-platform/)** — regulated enterprises, including the developer self-service layer that replaces the OpenShift developer experience.
 
 <div class="cta-row">
   <a class="cta-primary" href="/contact/?type=architecture-review">Book an architecture call</a>

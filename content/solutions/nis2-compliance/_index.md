@@ -8,7 +8,7 @@ related_pages:
   - /solutions/dora-compliance/
   - /solutions/data-sovereignty/
   - /services/platform-readiness-assessment/
-  - /products/private-cloud-platform/
+  - /solutions/enterprise-cloud-platform/
   - /products/cozystack/
 language: "en"
 quick_facts_style: "rows"
@@ -52,7 +52,7 @@ faq:
 
 Ænix runs NIS2-aligned platform readiness engagements for in-scope entities and the ICT third parties serving them. Output: a control-level map of where you stand today, where the gaps are, and what an architecture-level remediation plan looks like.
 
-> **Pairs with:** **[Ænix Private Cloud Platform](/products/private-cloud-platform/)** — built to support NIS2 work (Art. 21 risk-management measures, Art. 23 incident reporting, and a published vulnerability disclosure process — see Art. 12). Tenant isolation with NetworkPolicy / Cilium segmentation, opt-in volume encryption, audit logging with configurable retention. Free [NIS2 Compliance Checklist →](/resources/nis2-compliance-checklist/).
+> **Pairs with:** **[Ænix Private Cloud Platform](/solutions/enterprise-cloud-platform/)** — built to support NIS2 work (Art. 21 risk-management measures, Art. 23 incident reporting, and a published vulnerability disclosure process — see Art. 12). Tenant isolation with NetworkPolicy / Cilium segmentation, opt-in volume encryption, audit logging with configurable retention. Free [NIS2 Compliance Checklist →](/resources/nis2-compliance-checklist/).
 
 <div class="cta-row">
   <a class="cta-primary" href="/contact/">Book a call</a>

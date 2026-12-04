@@ -6,7 +6,7 @@ secondary_keywords:
   - "proxmox alternative multi-tenant"
   - "proxmox ve alternative"
 description: "A Proxmox alternative for teams that need multi-tenancy, managed databases, S3 and GPU: Cozystack runs VMs and containers on one Kubernetes API, open source."
-related_pages: ["/compare/cozystack-vs-proxmox/", "/migration/proxmox/", "/products/public-cloud-platform/", "/products/cozystack/", "/case-studies/bare-metal-kubernetes-messaging-saas/"]
+related_pages: ["/compare/cozystack-vs-proxmox/", "/migration/proxmox/", "/solutions/public-cloud-platform/", "/products/cozystack/", "/case-studies/bare-metal-kubernetes-messaging-saas/"]
 language: "en"
 quick_facts_style: "rows"
 faq_style: "rows"
@@ -46,7 +46,7 @@ faq:
 
 Cozystack is the open-source platform built for that next stage. Kubernetes-native virtualization (KubeVirt), multi-tenant control plane, managed database services, S3 object storage, GPU as a service — on the same hardware Proxmox runs on, with a different operational model.
 
-> **Pairs with:** **[Ænix Public Cloud Platform](/products/public-cloud-platform/)** — a complete public-cloud product for hosting providers and regional clouds outgrowing Proxmox: customer portal, billing and service catalog. WHMCS billing integration (a proprietary Ænix module), multi-tenant by design, productized installer. Support tiers from $1,250 per 10 nodes per month.
+> **Pairs with:** **[Ænix Public Cloud Platform](/solutions/public-cloud-platform/)** — a complete public-cloud product for hosting providers and regional clouds outgrowing Proxmox: customer portal, billing and service catalog. WHMCS billing integration (a proprietary Ænix module), multi-tenant by design, productized installer. Support tiers from $1,250 per 10 nodes per month.
 
 <div class="cta-row">
   <a class="cta-primary" href="/contact/?type=architecture-review">Book an architecture call</a>

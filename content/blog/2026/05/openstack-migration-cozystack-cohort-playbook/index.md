@@ -351,5 +351,5 @@ Poor fit:
   the modernization path analysis
 - **[OpenStack alternative](/alternatives/openstack-alternative/)** —
   alternative-focused commercial landing
-- **[Public Cloud Platform product page](/products/public-cloud-platform/)** —
+- **[Public Cloud Platform product page](/solutions/public-cloud-platform/)** —
   common target product for hosting-provider OpenStack migrations

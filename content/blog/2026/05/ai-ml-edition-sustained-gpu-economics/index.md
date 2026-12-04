@@ -8,7 +8,7 @@ author: "Timur Tukaev"
 type: "article"
 topics: ["AI and ML", "GPU", "Cozystack", "Sovereignty", "Multi-tenancy", "KubeVirt"]
 language: "en"
-companion_landing: "/products/ai-platform/"
+companion_landing: "/solutions/ai-cloud-platform/"
 companion_label: "See AI Cloud Platform product details →"
 quiz:
   title: "Test yourself: sustained GPU economics"
@@ -304,7 +304,7 @@ Engagement size: project plus support subscription, quoted per RFP.
 
 ## Where to dig deeper
 
-- **[AI Cloud Platform landing](/products/ai-platform/)** —
+- **[AI Cloud Platform landing](/solutions/ai-cloud-platform/)** —
   feature list, GPU sizing tables, product-specific FAQ
 - **[Sovereign AI services](/solutions/sovereign-ai/)** — buyer-trigger
   landing for sovereign AI

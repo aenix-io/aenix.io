@@ -9,8 +9,8 @@ related_pages:
   - /solutions/data-sovereignty/
   - /services/private-cloud-consulting/
   - /services/platform-readiness-assessment/
-  - /products/private-cloud-platform/
-  - /products/public-cloud-platform/
+  - /solutions/enterprise-cloud-platform/
+  - /solutions/public-cloud-platform/
   - /products/cozystack/
 language: "en"
 quick_facts_style: "rows"
@@ -56,7 +56,7 @@ faq:
 
 Ænix builds and operates hybrid cloud platforms based on [Cozystack](/products/cozystack/) — Kubernetes-native, multi-tenant, with consistent operations across customer hardware, public cloud regions, and edge sites.
 
-> **Pairs with:** **[Ænix Private Cloud Platform](/products/private-cloud-platform/)** — a single self-service portal and API over existing VMware or OpenNebula estates while workloads move (see the [financial-group portal case](/case-studies/unified-cloud-portal-financial-group/)). For large operators or telcos: combine with **[Public Cloud Platform](/products/public-cloud-platform/)** for multi-region public-cloud-class control plane.
+> **Pairs with:** **[Ænix Private Cloud Platform](/solutions/enterprise-cloud-platform/)** — a single self-service portal and API over existing VMware or OpenNebula estates while workloads move (see the [financial-group portal case](/case-studies/unified-cloud-portal-financial-group/)). For large operators or telcos: combine with **[Public Cloud Platform](/solutions/public-cloud-platform/)** for multi-region public-cloud-class control plane.
 
 <div class="cta-row">
   <a class="cta-primary" href="/contact/">Book a call</a>

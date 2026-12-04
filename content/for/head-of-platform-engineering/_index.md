@@ -9,8 +9,8 @@ images: ["img/og/og-head-of-platform-engineering.jpg"]
 primary_keyword: "internal developer platform for platform teams"
 related_pages:
   - /solutions/developer-self-service/
-  - /services/internal-developer-platform/
-  - /products/private-cloud-platform/
+  - /solutions/internal-developer-platform/
+  - /solutions/enterprise-cloud-platform/
   - /services/platform-engineering/
   - /products/cozystack/
 hide_closing_cta: true
@@ -20,7 +20,7 @@ hide_closing_cta: true
 
 **You build the platform every other team builds on. The win is golden paths and real self-service — multi-tenant Kubernetes, databases and environments developers spin up themselves — with no ticket queue and no closed vendor. Ænix delivers that as a turnkey internal developer platform, or builds yours on open foundations.**
 
-> **Pairs with:** **[Ænix Private Cloud Platform](/products/private-cloud-platform/)** (developer self-service included) for a ready internal developer platform, or **[Internal Developer Platform build](/services/internal-developer-platform/)** to design one to your org. Open-source core: **[Cozystack](/products/cozystack/)**, Apache 2.0.
+> **Pairs with:** **[Ænix Private Cloud Platform](/solutions/enterprise-cloud-platform/)** (developer self-service included) for a ready internal developer platform, or **[Internal Developer Platform build](/solutions/internal-developer-platform/)** to design one to your org. Open-source core: **[Cozystack](/products/cozystack/)**, Apache 2.0.
 
 <div class="cta-row">
   <a class="cta-primary" href="/contact/">Book a call</a>
@@ -52,9 +52,9 @@ Turn infrastructure into a product: self-service provisioning of VMs, managed Ku
 
 ## Two ways Ænix helps you
 
-**1. Run a turnkey IDP.** The developer self-service in [Ænix Private Cloud Platform](/products/private-cloud-platform/) ships the multi-tenant control plane, self-service portal, service catalog and golden-path provisioning on the open-source Cozystack core. Your platform team curates; developers self-serve.
+**1. Run a turnkey IDP.** The developer self-service in [Ænix Private Cloud Platform](/solutions/enterprise-cloud-platform/) ships the multi-tenant control plane, self-service portal, service catalog and golden-path provisioning on the open-source Cozystack core. Your platform team curates; developers self-serve.
 
-**2. Build your own, with our team.** Cozystack is the framework; **Ænix is your outsourced platform-engineering team**. We design tenancy, golden paths and the catalog around your org, integrate your CI/CD and identity, and hand over a platform your team owns. See [platform engineering](/services/platform-engineering/) and [IDP build](/services/internal-developer-platform/).
+**2. Build your own, with our team.** Cozystack is the framework; **Ænix is your outsourced platform-engineering team**. We design tenancy, golden paths and the catalog around your org, integrate your CI/CD and identity, and hand over a platform your team owns. See [platform engineering](/services/platform-engineering/) and [IDP build](/solutions/internal-developer-platform/).
 
 ---
 
@@ -102,7 +102,7 @@ Free, no prep. We look at how your teams provision today and tell you whether Pr
 
 <div class="cta-row">
   <a class="cta-primary" href="/contact/">Book a call</a>
-  <a class="cta-secondary" href="/services/internal-developer-platform/">IDP build service →</a>
+  <a class="cta-secondary" href="/solutions/internal-developer-platform/">IDP build service →</a>
 </div>
 
 ---

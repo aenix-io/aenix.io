@@ -7,8 +7,8 @@ related_pages:
   - /solutions/cloud-repatriation/
   - /services/platform-engineering/
   - /services/platform-readiness-assessment/
-  - /products/private-cloud-platform/
-  - /products/public-cloud-platform/
+  - /solutions/enterprise-cloud-platform/
+  - /solutions/public-cloud-platform/
   - /products/cozystack/
 language: "en"
 quick_facts_style: "rows"
@@ -54,7 +54,7 @@ faq:
 
 Ænix created [Cozystack](/products/cozystack/) and co-maintains it — an open-source CNCF project and Kubernetes-native private cloud platform with deployments across hosting, regulated finance, telecom, AI and academia (see the [case studies](/case-studies/)). Our private cloud consulting engagements bring those same engineers to your engagement.
 
-> **Pairs with:** **[Ænix Private Cloud Platform](/products/private-cloud-platform/)** for regulated enterprises building private/hybrid sovereign cloud; **[Public Cloud Platform](/products/public-cloud-platform/)** for large operators running their own public-cloud-class platform.
+> **Pairs with:** **[Ænix Private Cloud Platform](/solutions/enterprise-cloud-platform/)** for regulated enterprises building private/hybrid sovereign cloud; **[Public Cloud Platform](/solutions/public-cloud-platform/)** for large operators running their own public-cloud-class platform.
 
 <div class="cta-row">
   <a class="cta-primary" href="/contact/">Book a call</a>

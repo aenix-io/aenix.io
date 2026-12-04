@@ -5,8 +5,8 @@ description: "Build a sovereign cloud product on open-source Cozystack: opt-in e
 related_pages:
   - /solutions/data-sovereignty/
   - /industries/public-sector/
-  - /products/private-cloud-platform/
-  - /products/public-cloud-platform/
+  - /solutions/enterprise-cloud-platform/
+  - /solutions/public-cloud-platform/
   - /products/cozystack/
 language: "en"
 quick_facts_style: "rows"
@@ -49,7 +49,7 @@ faq:
 
 Ænix builds sovereign cloud products on Cozystack for governments, quasi-public entities, and regional operators serving sovereignty-mandated markets.
 
-> **Pairs with:** **[Ænix Private Cloud Platform](/products/private-cloud-platform/)** for sovereign clouds that need opt-in volume encryption with a passphrase you hold and air-gap support; **[Public Cloud Platform](/products/public-cloud-platform/)** for large sovereign-cloud product launches at hyperscaler-adjacent scale.
+> **Pairs with:** **[Ænix Private Cloud Platform](/solutions/enterprise-cloud-platform/)** for sovereign clouds that need opt-in volume encryption with a passphrase you hold and air-gap support; **[Public Cloud Platform](/solutions/public-cloud-platform/)** for large sovereign-cloud product launches at hyperscaler-adjacent scale.
 
 <div class="cta-row">
   <a class="cta-primary" href="/contact/">Book a call</a>

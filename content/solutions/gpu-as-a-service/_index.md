@@ -9,9 +9,9 @@ faq_style: "rows"
 primary_keyword: "gpu as a service platform"
 secondary_keywords: ["gpu cloud platform", "gpu cloud software for data centers", "neocloud platform", "multi-tenant gpu cloud", "gpuaas"]
 related_pages:
-  - /products/public-cloud-platform/
-  - /products/ai-platform/
-  - /products/whmcs-integration/
+  - /solutions/public-cloud-platform/
+  - /solutions/ai-cloud-platform/
+  - /solutions/whmcs-public-cloud/
   - /case-studies/sovereign-public-cloud/
   - /case-studies/bare-metal-gpu-inference/
   - /webinars/build-your-gpu-cloud/
@@ -56,7 +56,7 @@ faq:
 
 **Turn your NVIDIA servers into a GPU cloud you can sell. Tenants order GPU virtual machines, Kubernetes clusters with GPU nodes, managed databases and S3 storage from your own branded portal. Each tenant stays isolated, and its usage goes to WHMCS or your own billing system. It runs on hardware you own, with an open-source CNCF project underneath.**
 
-> **Pairs with:** **[Ænix Public Cloud Platform](/products/public-cloud-platform/)**, the platform for organisations that sell cloud, and **[Ænix AI Platform](/products/ai-platform/)** for model serving and AI services on top. Try the customer portal in the **[live demo](/demo/)**.
+> **Pairs with:** **[Ænix Public Cloud Platform](/solutions/public-cloud-platform/)**, the platform for organisations that sell cloud, and **[Ænix AI Platform](/solutions/ai-cloud-platform/)** for model serving and AI services on top. Try the customer portal in the **[live demo](/demo/)**.
 
 <div class="cta-row">
   <a class="cta-primary" href="/contact/">Book a call</a>
@@ -124,7 +124,7 @@ GPU support covers NVIDIA data-centre GPUs through the NVIDIA GPU Operator. Æni
 - **Managed Kubernetes** with GPU node groups. Each tenant cluster has its own control plane.
 - **Managed databases and queues:** PostgreSQL, MariaDB, Valkey, Kafka, ClickHouse, RabbitMQ, NATS, MongoDB, OpenSearch, and Qdrant as a vector database.
 - **S3-compatible object storage** for datasets and model checkpoints.
-- **AI services** delivered with [Ænix AI Platform](/products/ai-platform/): model serving and the AI stack around it. A telecom operator and integrator, for example, runs NVIDIA Dynamo inference and RAG on Qdrant on its platform, packaged as Cozystack services ([case study](/case-studies/ai-universal-installer/)).
+- **AI services** delivered with [Ænix AI Platform](/solutions/ai-cloud-platform/): model serving and the AI stack around it. A telecom operator and integrator, for example, runs NVIDIA Dynamo inference and RAG on Qdrant on its platform, packaged as Cozystack services ([case study](/case-studies/ai-universal-installer/)).
 
 ### Kubernetes for AI, with third-party proof
 
@@ -134,7 +134,7 @@ Cozystack is a CNCF Certified Kubernetes distribution. In September 2026 it was 
 
 ## How do billing and the portal work?
 
-- **WHMCS.** The Ænix WHMCS integration, a proprietary Ænix module, sells GPU VMs, Kubernetes, databases and storage as WHMCS products. It works in two modes: WHMCS as the customer storefront, or the Ænix portal as the storefront with WHMCS as the billing back-end. [More on WHMCS →](/products/whmcs-integration/)
+- **WHMCS.** The Ænix WHMCS integration, a proprietary Ænix module, sells GPU VMs, Kubernetes, databases and storage as WHMCS products. It works in two modes: WHMCS as the customer storefront, or the Ænix portal as the storefront with WHMCS as the billing back-end. [More on WHMCS →](/solutions/whmcs-public-cloud/)
 - **Your own billing.** Providers with their own system take per-tenant usage from the platform. A Swiss provider on Cozystack bills dedicated resources hourly from its in-house system ([case study](/case-studies/sovereign-public-cloud/)).
 - **Ænix billing.** Ænix Public Cloud Platform also includes a billing back-end and front-end with payment processing, for providers that have neither.
 

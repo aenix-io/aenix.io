@@ -12,8 +12,8 @@ secondary_keywords: ["migrate from openstack", "openstack to kubernetes", "opens
 related_pages:
   - /alternatives/openstack-alternative/
   - /compare/cozystack-vs-openstack/
-  - /products/public-cloud-platform/
-  - /products/private-cloud-platform/
+  - /solutions/public-cloud-platform/
+  - /solutions/enterprise-cloud-platform/
   - /products/cozystack/
   - /services/platform-readiness-assessment/
   - /migration/vmware/
@@ -61,7 +61,7 @@ service:
 
 **OpenStack is not a failed platform. It is a platform whose operating cost is paid in scarce people. This page covers when that trade stops working, what the move to a Kubernetes-native control plane actually involves service by service, and which parts are genuinely hard.**
 
-> **Pairs with:** **[Ænix Public Cloud Platform](/products/public-cloud-platform/)** if the OpenStack cloud is sold to external customers (hosters, MSPs, telcos, national operators); **[Ænix Private Cloud Platform](/products/private-cloud-platform/)** if it serves internal consumers under DORA / NIS2 / sectoral rules.
+> **Pairs with:** **[Ænix Public Cloud Platform](/solutions/public-cloud-platform/)** if the OpenStack cloud is sold to external customers (hosters, MSPs, telcos, national operators); **[Ænix Private Cloud Platform](/solutions/enterprise-cloud-platform/)** if it serves internal consumers under DORA / NIS2 / sectoral rules.
 
 <div class="cta-row">
   <a class="cta-primary" href="/contact/">Book a call</a>

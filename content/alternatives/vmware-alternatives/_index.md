@@ -45,7 +45,7 @@ faq:
 
 If you're early in the evaluation and want a single recommendation focused on multi-tenant + sovereign + AI-ready cloud — see **[VMware alternative — our recommendation](/alternatives/vmware-alternative/)**, which goes deep on Cozystack. For a feature-by-feature view see **[Cozystack vs VMware — head to head](/compare/cozystack-vs-vmware/)**. This page is the broader market scan.
 
-> **Pairs with:** **[Ænix Public Cloud Platform](/products/public-cloud-platform/)** if you sell cloud to customers, or **[Ænix Private Cloud Platform](/products/private-cloud-platform/)** if you run it for your own organisation. Free [VMware Migration Checklist →](/resources/vmware-migration-checklist/).
+> **Pairs with:** **[Ænix Public Cloud Platform](/solutions/public-cloud-platform/)** if you sell cloud to customers, or **[Ænix Private Cloud Platform](/solutions/enterprise-cloud-platform/)** if you run it for your own organisation. Free [VMware Migration Checklist →](/resources/vmware-migration-checklist/).
 
 <div class="cta-row">
   <a class="cta-primary" href="/alternatives/vmware-alternative/">See recommendation →</a>

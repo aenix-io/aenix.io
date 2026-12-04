@@ -8,7 +8,7 @@ secondary_keywords:
   - "platform9 vs kubevirt"
   - "platform9 vs cozystack"
 description: "Cozystack vs Platform9 Private Cloud Director: management plane, tenancy, managed services, GPU, VMware migration and pricing, and where Platform9 is stronger."
-related_pages: ["/alternatives/vmware-alternative/", "/alternatives/vmware-cloud-director-alternative/", "/migration/vmware/", "/products/public-cloud-platform/", "/products/private-cloud-platform/", "/products/cozystack/", "/pricing/"]
+related_pages: ["/alternatives/vmware-alternative/", "/alternatives/vmware-cloud-director-alternative/", "/migration/vmware/", "/solutions/public-cloud-platform/", "/solutions/enterprise-cloud-platform/", "/products/cozystack/", "/pricing/"]
 language: "en"
 quick_facts_style: "rows"
 faq_style: "rows"
@@ -45,7 +45,7 @@ faq:
 
 **Both run KVM on the servers you already own. One gives a virtualization team a familiar console quickly; the other gives a provider a catalogue of services to sell.**
 
-> **Pairs with:** **[Ænix Public Cloud Platform](/products/public-cloud-platform/)** for hosting providers and former VMware Cloud Service Provider partners — customer portal, billing, WHMCS integration and a service catalogue beyond VMs — and **[Ænix Private Cloud Platform](/products/private-cloud-platform/)** for enterprises replacing vSphere internally.
+> **Pairs with:** **[Ænix Public Cloud Platform](/solutions/public-cloud-platform/)** for hosting providers and former VMware Cloud Service Provider partners — customer portal, billing, WHMCS integration and a service catalogue beyond VMs — and **[Ænix Private Cloud Platform](/solutions/enterprise-cloud-platform/)** for enterprises replacing vSphere internally.
 
 ## What Platform9 Private Cloud Director is
 

@@ -5,8 +5,8 @@ description: "End-to-end private cloud build on hardware you control: sizing, pl
 related_pages:
   - /services/private-cloud-consulting
   - /solutions/cloud-repatriation
-  - /products/private-cloud-platform/
-  - /products/public-cloud-platform/
+  - /solutions/enterprise-cloud-platform/
+  - /solutions/public-cloud-platform/
   - /products/cozystack
 language: "en"
 quick_facts_style: "rows"
@@ -47,7 +47,7 @@ faq:
 
 Ænix builds private clouds end-to-end based on [Cozystack](/products/cozystack/), an open-source CNCF project that Ænix created and co-maintains, with deployments across hosting, regulated finance, telecom, AI and academia (see the [case studies](/case-studies/)).
 
-> **Pairs with:** **[Ænix Private Cloud Platform](/products/private-cloud-platform/)** for regulated enterprises building private/hybrid sovereign cloud; **[Public Cloud Platform](/products/public-cloud-platform/)** for large operators needing multi-region public-cloud-class platform.
+> **Pairs with:** **[Ænix Private Cloud Platform](/solutions/enterprise-cloud-platform/)** for regulated enterprises building private/hybrid sovereign cloud; **[Public Cloud Platform](/solutions/public-cloud-platform/)** for large operators needing multi-region public-cloud-class platform.
 
 <div class="cta-row">
   <a class="cta-primary" href="/contact/">Book a call</a>

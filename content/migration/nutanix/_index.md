@@ -54,7 +54,7 @@ faq:
 
 **Leaving Nutanix is a planned project, not an emergency — and done well it produces a virtualization platform you own instead of one you rent under a renewal that keeps climbing. Ænix migrates Nutanix AOS/AHV estates to a Kubernetes-native platform where VMs and containers share one cluster, storage is replicated with LINSTOR, and there is no per-node hypervisor licence. The destination is [Cozystack](/products/cozystack/), created and co-maintained by the engineers who run your migration.**
 
-> **Pairs with:** the Ænix platform that matches your estate — **[Private Cloud Platform](/products/private-cloud-platform/)** for regulated organisations running cloud for themselves, **[Public Cloud Platform](/products/public-cloud-platform/)** if you sell cloud to customers. Decide the destination on the **[Nutanix alternative](/alternatives/nutanix-alternative/)** comparison.
+> **Pairs with:** the Ænix platform that matches your estate — **[Private Cloud Platform](/solutions/enterprise-cloud-platform/)** for regulated organisations running cloud for themselves, **[Public Cloud Platform](/solutions/public-cloud-platform/)** if you sell cloud to customers. Decide the destination on the **[Nutanix alternative](/alternatives/nutanix-alternative/)** comparison.
 
 <div class="cta-row">
   <a class="cta-primary" href="/contact/">Book a call</a>

@@ -2,7 +2,7 @@
 title: "Cloud platform for SMB and mid-market — honest answer when Cozystack fits"
 seo_title: "Cloud platform for SMB and mid-market: when it fits"
 description: "Cozystack is usually over-engineering below about 100 people. This page says when it is, what to use instead, and the narrow cases where it genuinely fits."
-related_pages: ["/products/cozystack/", "/products/public-cloud-platform/", "/partners/", "/services/platform-readiness-assessment/"]
+related_pages: ["/products/cozystack/", "/solutions/public-cloud-platform/", "/partners/", "/services/platform-readiness-assessment/"]
 language: "en"
 quick_facts_style: "rows"
 faq_style: "rows"
@@ -38,7 +38,7 @@ faq:
 
 **Cozystack is purpose-built for service providers, regulated enterprises, and multi-tenant cloud builders. For SMB and small mid-market organizations (under ~100 employees, single-tenant, simple infrastructure), Cozystack is over-engineering. The honest answer matters more than the sales pitch.**
 
-> **Pairs with:** **[Ænix Public Cloud Platform](/products/public-cloud-platform/)** — but **only via an Ænix [Partner](/partners/)** (regional MSP / hosting provider). SMB customers consume cloud as a product from the partner, who runs Ænix Public Cloud Platform underneath. Direct Ænix engagement is rarely fit at SMB scale.
+> **Pairs with:** **[Ænix Public Cloud Platform](/solutions/public-cloud-platform/)** — but **only via an Ænix [Partner](/partners/)** (regional MSP / hosting provider). SMB customers consume cloud as a product from the partner, who runs Ænix Public Cloud Platform underneath. Direct Ænix engagement is rarely fit at SMB scale.
 
 <div class="arch-section__fig">
 <div class="diagram">

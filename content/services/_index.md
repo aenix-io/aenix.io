@@ -26,7 +26,7 @@ language: "en"
 ### Build engagements
 
 - **[Platform engineering](/services/platform-engineering/)** — Build a production cloud platform; pairs with any Ænix platform
-- **[Internal developer platform](/services/internal-developer-platform/)** — IDP build for product / SaaS organizations; pairs with the developer self-service layer of Private Cloud Platform
+- **[Internal developer platform](/solutions/internal-developer-platform/)** — IDP build for product / SaaS organizations; pairs with the developer self-service layer of Private Cloud Platform
 - **[Build private cloud](/services/build-private-cloud/)** — Private cloud build for enterprises; pairs with Private Cloud Platform
 - **[Public cloud builder](/services/public-cloud-builder/)** — Customer-facing cloud product build; pairs with Public Cloud Platform
 - **[Sovereign cloud builder](/services/sovereign-cloud-builder/)** — Government / public-sector sovereign cloud builds; pairs with Private Cloud Platform

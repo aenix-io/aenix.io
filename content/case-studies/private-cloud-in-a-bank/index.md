@@ -17,7 +17,7 @@ secondary_keywords:
   - "internal cloud portal bank"
   - "on-premise cloud financial services"
 related_pages:
-  - /products/private-cloud-platform/
+  - /solutions/enterprise-cloud-platform/
   - /industries/financial-services/
   - /solutions/dora-compliance/
 faq:

@@ -23,7 +23,7 @@ related_pages:
   - /alternatives/openshift-alternative/
   - /compare/cozystack-vs-openshift/
   - /compare/cozystack-vs-openstack/
-  - /products/private-cloud-platform/
+  - /solutions/enterprise-cloud-platform/
   - /industries/financial-services/
   - /solutions/data-sovereignty/
   - /services/platform-readiness-assessment/
@@ -74,7 +74,7 @@ faq:
 
 Ænix runs IBM AIX/Power migrations end-to-end. The engineers who created and co-maintain [Cozystack](/products/cozystack/) — the open-source destination platform — work alongside your team for assessment, sequencing, and execution.
 
-> **Pairs with:** **[Ænix Private Cloud Platform](/products/private-cloud-platform/)** for regulated banks (air-gapped installs, chargeback, migration delivered as a quoted service), or the **[OpenShift alternative](/alternatives/openshift-alternative/)** if you're specifically replacing IBM Cloud Pak / OpenShift.
+> **Pairs with:** **[Ænix Private Cloud Platform](/solutions/enterprise-cloud-platform/)** for regulated banks (air-gapped installs, chargeback, migration delivered as a quoted service), or the **[OpenShift alternative](/alternatives/openshift-alternative/)** if you're specifically replacing IBM Cloud Pak / OpenShift.
 
 <div class="cta-row">
   <a class="cta-primary" href="/contact/">Book a call</a>
@@ -298,7 +298,7 @@ Hosting providers running Ænix Public Cloud Platform in production. For regulat
 
 - **[OpenShift alternative](/alternatives/openshift-alternative/)** — replacing Cloud Pak / OpenShift
 - **[Cozystack vs OpenShift](/compare/cozystack-vs-openshift/)** — direct comparison
-- **[Private Cloud Platform](/products/private-cloud-platform/)** — turnkey for regulated banks
+- **[Private Cloud Platform](/solutions/enterprise-cloud-platform/)** — turnkey for regulated banks
 - **[Financial services](/industries/financial-services/)** — sector context
 - **[Data sovereignty](/solutions/data-sovereignty/)** — open, customer-controlled infrastructure
 - **[Cozystack](/products/cozystack/)** — the open-source destination platform

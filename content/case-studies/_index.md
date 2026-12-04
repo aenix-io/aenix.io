@@ -84,7 +84,7 @@ Production deployments of Ænix Public Cloud Platform: WHMCS-integrated billing,
 
 These customers use Ænix Public Cloud Platform to deliver multi-tenant cloud products to their end customers.
 
-[Ænix Public Cloud Platform →](/products/public-cloud-platform/)
+[Ænix Public Cloud Platform →](/solutions/public-cloud-platform/)
 
 ### Banks and regulated finance (under NDA)
 

@@ -10,7 +10,7 @@ v2_data: "swiss"
 language: "en"
 images: ["img/og/og-case-sovereign-public-cloud.jpg"]
 related_pages:
-  - /products/public-cloud-platform/
+  - /solutions/public-cloud-platform/
   - /solutions/data-sovereignty/
   - /industries/hosting-providers/
   - /services/sovereign-cloud-builder/

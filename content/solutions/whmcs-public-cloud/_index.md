@@ -1,5 +1,9 @@
 ---
 layout: "v2-product"
+# Moved from /products/whmcs-integration/ on 2026-12-04 (owner). The old URL is an alias below;
+# page_type is pinned so the /solutions/** cascade (solution-landing) does
+# not change this page's JSON-LD and checks.
+page_type: "product"
 v2_data: "whmcs"   # copy for the 2026 design: data/v2/products/whmcs.yaml
 faq_skip: [4]   # hidden in the 2026 design: answer quotes prices
 title: "WHMCS Kubernetes and cloud: the Ænix module for hosters"
@@ -11,7 +15,7 @@ faq_style: "rows"
 primary_keyword: "whmcs kubernetes"
 secondary_keywords: ["whmcs cloud", "sell kubernetes via whmcs", "kubernetes billing", "whmcs cozystack integration"]
 related_pages:
-  - /products/public-cloud-platform/
+  - /solutions/public-cloud-platform/
   - /industries/hosting-providers/
   - /industries/msp/
   - /services/white-label-cloud/
@@ -53,12 +57,13 @@ service:
   areaServed: ["EU", "DACH", "MENA", "Central Asia"]
   audience: "Hosting Providers"
 aliases:
+  - /products/whmcs-integration/
   - /products/whmcs-cozystack-integration/
 ---
 
 **Sell Kubernetes clusters, managed databases, virtual machines, message brokers, object storage and GPU straight from WHMCS. Your customers order, you bill, Cozystack provisions — no separate control plane, no rip-and-replace.**
 
-> **Pairs with:** **[Ænix Public Cloud Platform](/products/public-cloud-platform/)** — the full platform for organisations selling cloud (branded portal, service catalog, support), of which this integration is one component. New to the engine underneath? Start with **[Cozystack](/products/cozystack/)**.
+> **Pairs with:** **[Ænix Public Cloud Platform](/solutions/public-cloud-platform/)** — the full platform for organisations selling cloud (branded portal, service catalog, support), of which this integration is one component. New to the engine underneath? Start with **[Cozystack](/products/cozystack/)**.
 
 <div class="cta-row">
   <a class="cta-primary" href="/contact/">Book a call</a>
@@ -134,7 +139,7 @@ Not on WHMCS, or running something else? We also help hosters and clouds:
 - **Integrate** Cozystack and billing with other control panels.
 - **Package and add** the specific apps and services your customers ask for.
 
-See the **[Ænix Public Cloud Platform](/products/public-cloud-platform/)**, read the anonymized **[sovereign public cloud case study](/case-studies/sovereign-public-cloud/)**, and watch the recorded webinar **[Add Kubernetes, databases and GPU to your price list](/webinars/launch-public-cloud/)**, which uses WHMCS as a worked example.
+See the **[Ænix Public Cloud Platform](/solutions/public-cloud-platform/)**, read the anonymized **[sovereign public cloud case study](/case-studies/sovereign-public-cloud/)**, and watch the recorded webinar **[Add Kubernetes, databases and GPU to your price list](/webinars/launch-public-cloud/)**, which uses WHMCS as a worked example.
 
 ---
 

@@ -11,7 +11,7 @@ related_pages:
   - /compliance/pci-dss/
   - /compliance/dora/
   - /solutions/data-sovereignty/
-  - /products/private-cloud-platform/
+  - /solutions/enterprise-cloud-platform/
   - /industries/healthcare/
 direct_answer: |
   **Personal data on an Ænix platform stays where you put it. The platforms run on your own hardware in a facility you choose: no control plane in someone else's cloud, no vendor account, no telemetry channel required for the software to work. On top of that they supply the measures GDPR Article 32 asks about — encryption in transit and for backups, centralized identity through Keycloak, tenant isolation enforced by Cilium network policy, audit logging, backup and restore. Some measures are available but off until you enable them, notably volume encryption at rest, and this page marks each one. Compliance itself belongs to the organisation holding the data: why it holds it, on what legal basis, for how long. A platform supplies measures and makes them demonstrable — Ænix makes no claim that any configuration satisfies a supervisory authority.**

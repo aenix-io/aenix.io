@@ -41,4 +41,4 @@ related:
 cta:
   title: Planning a private cloud?
   text: Discuss your existing identity and storage, and which services your teams need to provision on demand.
-  secondary: { label: Explore Enterprise Cloud, url: /products/private-cloud-platform/ }
+  secondary: { label: Explore Enterprise Cloud, url: /solutions/enterprise-cloud-platform/ }

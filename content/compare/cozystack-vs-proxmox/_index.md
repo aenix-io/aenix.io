@@ -6,7 +6,7 @@ secondary_keywords:
   - "proxmox vs cozystack"
   - "proxmox vs kubevirt"
 description: "Cozystack vs Proxmox VE: both open source, built for different scales. Compare multi-tenancy, managed services, GPU, licensing and where Proxmox is better."
-related_pages: ["/alternatives/proxmox-alternative/", "/migration/proxmox/", "/products/public-cloud-platform/", "/products/cozystack/"]
+related_pages: ["/alternatives/proxmox-alternative/", "/migration/proxmox/", "/solutions/public-cloud-platform/", "/products/cozystack/"]
 language: "en"
 quick_facts_style: "rows"
 faq_style: "rows"
@@ -42,7 +42,7 @@ faq:
 
 **Different scales. Different design centers. Both open source.**
 
-> **Pairs with:** **[Ænix Public Cloud Platform](/products/public-cloud-platform/)** — a complete public-cloud product for hosting providers and regional clouds outgrowing Proxmox's design center: customer portal, billing and service catalog. Support tiers from $1,250 per 10 nodes per month.
+> **Pairs with:** **[Ænix Public Cloud Platform](/solutions/public-cloud-platform/)** — a complete public-cloud product for hosting providers and regional clouds outgrowing Proxmox's design center: customer portal, billing and service catalog. Support tiers from $1,250 per 10 nodes per month.
 
 <div class="compare-elevated compare-elevated--col3">
 

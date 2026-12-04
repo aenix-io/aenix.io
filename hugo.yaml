@@ -107,11 +107,11 @@ menus:
       weight: 10
       params: { heading: true }
     - name: Public Cloud Platform
-      url: /products/public-cloud-platform/
+      url: /solutions/public-cloud-platform/
       parent: solutions-cloud
       weight: 1
     - name: WHMCS-backed Public Cloud
-      url: /products/whmcs-integration/
+      url: /solutions/whmcs-public-cloud/
       parent: solutions-cloud
       weight: 2
     - name: Enterprises
@@ -120,11 +120,11 @@ menus:
       weight: 20
       params: { heading: true }
     - name: Enterprise Cloud Platform
-      url: /products/private-cloud-platform/
+      url: /solutions/enterprise-cloud-platform/
       parent: solutions-enterprise
       weight: 1
     - name: Internal Developer Platform
-      url: /services/internal-developer-platform/
+      url: /solutions/internal-developer-platform/
       parent: solutions-enterprise
       weight: 2
     - name: AI
@@ -133,7 +133,7 @@ menus:
       weight: 30
       params: { heading: true }
     - name: AI Cloud Platform
-      url: /products/ai-platform/
+      url: /solutions/ai-cloud-platform/
       parent: solutions-ai
       weight: 1
     - name: Foundation

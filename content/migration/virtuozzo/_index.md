@@ -10,8 +10,8 @@ faq_style: "rows"
 primary_keyword: "virtuozzo migration"
 secondary_keywords: ["jelastic migration", "virtuozzo application platform alternative", "virtuozzo hybrid server end of life", "openvz container migration", "ploop convert qcow2"]
 related_pages:
-  - /products/public-cloud-platform/
-  - /products/private-cloud-platform/
+  - /solutions/public-cloud-platform/
+  - /solutions/enterprise-cloud-platform/
   - /products/cozystack/
   - /services/platform-readiness-assessment/
   - /alternatives/openstack-alternative/
@@ -57,7 +57,7 @@ service:
 
 **"Migrating off Virtuozzo" is three different projects wearing one name. Get the product right before anyone estimates anything, and note that Virtuozzo renamed all three in 2026, so your own documentation and every search result you find will mix the old and new names.**
 
-> **Pairs with:** **[Ænix Public Cloud Platform](/products/public-cloud-platform/)** if you resell Virtuozzo capacity to customers, which is the majority case — the product is sold largely through regional hosting providers who rebrand it; **[Ænix Private Cloud Platform](/products/private-cloud-platform/)** if it runs internal workloads.
+> **Pairs with:** **[Ænix Public Cloud Platform](/solutions/public-cloud-platform/)** if you resell Virtuozzo capacity to customers, which is the majority case — the product is sold largely through regional hosting providers who rebrand it; **[Ænix Private Cloud Platform](/solutions/enterprise-cloud-platform/)** if it runs internal workloads.
 
 <div class="cta-row">
   <a class="cta-primary" href="/contact/">Book a call</a>

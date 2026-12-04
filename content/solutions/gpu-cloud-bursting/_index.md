@@ -15,7 +15,7 @@ related_pages:
   - /solutions/private-llm/
   - /solutions/sovereign-ai/
   - /solutions/hybrid-cloud-platform/
-  - /products/ai-platform/
+  - /solutions/ai-cloud-platform/
   - /services/ai-platform-build/
   - /industries/universities/
   - /case-studies/bare-metal-gpu-inference/
@@ -61,7 +61,7 @@ faq:
 
 Bursting is delivered as an engagement on Cozystack and Cluster API, designed around your burst targets; it is not a one-click feature you switch on in a proof of concept.
 
-> **Pairs with:** **[Ænix AI Platform](/products/ai-platform/)** — multi-tenant GPU scheduling and fractional sharing (HAMi) for inference and fine-tuning; quoted per RFP. For the elastic self-service cloud underneath it, combine with **[Public Cloud Platform](/products/public-cloud-platform/)**. Watch the [build-your-GPU-cloud webinar](/webinars/build-your-gpu-cloud/). ML platform leads: see the [Head of AI/ML guide](/for/head-of-ai-ml/).
+> **Pairs with:** **[Ænix AI Platform](/solutions/ai-cloud-platform/)** — multi-tenant GPU scheduling and fractional sharing (HAMi) for inference and fine-tuning; quoted per RFP. For the elastic self-service cloud underneath it, combine with **[Public Cloud Platform](/solutions/public-cloud-platform/)**. Watch the [build-your-GPU-cloud webinar](/webinars/build-your-gpu-cloud/). ML platform leads: see the [Head of AI/ML guide](/for/head-of-ai-ml/).
 
 <div class="cta-row">
   <a class="cta-primary" href="/contact/">Book a call</a>

@@ -89,11 +89,11 @@ Procurement documents are often written as if each district will operate its own
 
 ### Public-sector IT and shared-service centres
 
-Municipal IT departments, county or regional education authorities, ministries of education and the shared-service centres that serve several of them already run infrastructure for many schools. For them a school cloud is an internal platform: they run it for their own districts and schools, not for sale. That is the profile of [Ænix Enterprise Cloud Platform](/products/private-cloud-platform/) — a private cloud for organisations that run cloud for themselves, quoted per RFP. The procurement side of these programmes, from RFI to tender, is covered in [sovereign cloud procurement for the public sector](/blog/2026/05/public-sector-sovereign-cloud-procurement/).
+Municipal IT departments, county or regional education authorities, ministries of education and the shared-service centres that serve several of them already run infrastructure for many schools. For them a school cloud is an internal platform: they run it for their own districts and schools, not for sale. That is the profile of [Ænix Enterprise Cloud Platform](/solutions/enterprise-cloud-platform/) — a private cloud for organisations that run cloud for themselves, quoted per RFP. The procurement side of these programmes, from RFI to tender, is covered in [sovereign cloud procurement for the public sector](/blog/2026/05/public-sector-sovereign-cloud-procurement/).
 
 ### Regional cloud and hosting providers
 
-A regional provider can offer an education cloud to many districts at once, in the country and under the jurisdiction those districts need. Here the districts are customers, so the provider needs what a commercial cloud needs: a branded self-service portal, billing, and a catalogue of services it can actually support. That is [Ænix Public Cloud Platform](/products/public-cloud-platform/), and the branded-portal model is described in [white-label cloud](/services/white-label-cloud/). White-labelling itself is an open-source Cozystack feature; the subscription decides how much of it Ænix supports.
+A regional provider can offer an education cloud to many districts at once, in the country and under the jurisdiction those districts need. Here the districts are customers, so the provider needs what a commercial cloud needs: a branded self-service portal, billing, and a catalogue of services it can actually support. That is [Ænix Public Cloud Platform](/solutions/public-cloud-platform/), and the branded-portal model is described in [white-label cloud](/services/white-label-cloud/). White-labelling itself is an open-source Cozystack feature; the subscription decides how much of it Ænix supports.
 
 ### System integrators
 
@@ -123,7 +123,7 @@ GDPR and FERPA obligations stay with the district or authority; the platform is 
 
 ### AI and analytics on student data
 
-Learning analytics and AI assistants are where student data most easily drifts to an external endpoint; running them locally keeps it in place. In tenant Kubernetes clusters, the NVIDIA GPU Operator exposes MIG partitions on MIG-capable cards and HAMi provides time-sliced sharing. Virtual machines get whole GPUs through passthrough, or NVIDIA vGPU with the authority's own NVIDIA vGPU licence. GPU usage is measured per tenant, which matters when several districts share the hardware. The [Ænix AI Cloud Platform](/products/ai-platform/) uses the same tenant boundaries.
+Learning analytics and AI assistants are where student data most easily drifts to an external endpoint; running them locally keeps it in place. In tenant Kubernetes clusters, the NVIDIA GPU Operator exposes MIG partitions on MIG-capable cards and HAMi provides time-sliced sharing. Virtual machines get whole GPUs through passthrough, or NVIDIA vGPU with the authority's own NVIDIA vGPU licence. GPU usage is measured per tenant, which matters when several districts share the hardware. The [Ænix AI Cloud Platform](/solutions/ai-cloud-platform/) uses the same tenant boundaries.
 
 ## Consortia: shared core, per-district isolation
 

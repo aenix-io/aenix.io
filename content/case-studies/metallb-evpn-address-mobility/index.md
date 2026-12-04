@@ -15,7 +15,7 @@ secondary_keywords:
   - "evpn type-2 route kubernetes"
   - "loadbalancer ip mobility"
 related_pages:
-  - /products/public-cloud-platform/
+  - /solutions/public-cloud-platform/
   - /industries/hosting-providers/
   - /products/cozystack/
   - /services/kubernetes-consulting/

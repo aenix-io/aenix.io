@@ -11,22 +11,22 @@ pair:
   - icon: layers
     title: Enterprise Cloud
     text: Run an internal cloud on Cozystack with enterprise support.
-    url: /products/private-cloud-platform/
+    url: /solutions/enterprise-cloud-platform/
     configs:
-      - { title: With enterprise support, url: /products/private-cloud-platform/, includes: [Cozystack, Enterprise support from Ænix] }
-      - { title: With IDP, url: /services/internal-developer-platform/, includes: [IDP, Cozystack, Enterprise support from Ænix] }
+      - { title: With enterprise support, url: /solutions/enterprise-cloud-platform/, includes: [Cozystack, Enterprise support from Ænix] }
+      - { title: With IDP, url: /solutions/internal-developer-platform/, includes: [IDP, Cozystack, Enterprise support from Ænix] }
   - icon: cloud
     title: Public Cloud
     text: Offer cloud services to your customers.
-    url: /products/public-cloud-platform/
+    url: /solutions/public-cloud-platform/
     configs:
-      - { title: With Ænix Platform, url: /products/public-cloud-platform/, includes: [Ænix Platform, Cozystack, Enterprise support from Ænix] }
-      - { title: With WHMCS, url: /products/whmcs-integration/, includes: [WHMCS module, Cozystack, Enterprise support from Ænix] }
+      - { title: With Ænix Platform, url: /solutions/public-cloud-platform/, includes: [Ænix Platform, Cozystack, Enterprise support from Ænix] }
+      - { title: With WHMCS, url: /solutions/whmcs-public-cloud/, includes: [WHMCS module, Cozystack, Enterprise support from Ænix] }
 ai:
   icon: cpu
   title: AI Platform
   text: Run AI services and workloads on infrastructure you control.
-  url: /products/ai-platform/
+  url: /solutions/ai-cloud-platform/
   components: { title: Platform components, includes: [Ænix Platform, Enterprise support from Ænix, Cozystack] }
   workloads: { title: Workload types, items: [Inference-as-a-Service, AI workloads, Agent sandboxes, GPU Serverless] }
 support_url: /pricing/

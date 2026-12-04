@@ -9,7 +9,7 @@ description: "An OpenStack alternative with a lighter footprint: Cozystack runs 
 related_pages:
   - /compare/cozystack-vs-openstack/
   - /migration/openstack/
-  - /products/public-cloud-platform/
+  - /solutions/public-cloud-platform/
   - /products/cozystack/
   - /services/private-cloud-consulting/
 language: "en"
@@ -51,7 +51,7 @@ faq:
 
 Cozystack is the open-source alternative for organizations that want OpenStack's open-source-and-multi-tenant guarantees with a lighter operational footprint. Same-licence (Apache 2.0), Kubernetes-native foundation, fewer moving parts.
 
-> **Pairs with:** **[Ænix Public Cloud Platform](/products/public-cloud-platform/)** — hosting providers and regional clouds modernizing from OpenStack, and large operators consolidating OpenStack onto a multi-region control plane.
+> **Pairs with:** **[Ænix Public Cloud Platform](/solutions/public-cloud-platform/)** — hosting providers and regional clouds modernizing from OpenStack, and large operators consolidating OpenStack onto a multi-region control plane.
 
 <div class="cta-row">
   <a class="cta-primary" href="/contact/?type=architecture-review">Book an architecture call</a>

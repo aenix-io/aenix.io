@@ -1,5 +1,9 @@
 ---
 layout: "v2-product"
+# Moved from /products/public-cloud-platform/ on 2026-12-04 (owner). The old URL is an alias below;
+# page_type is pinned so the /solutions/** cascade (solution-landing) does
+# not change this page's JSON-LD and checks.
+page_type: "product"
 v2_data: "public-cloud"   # copy for the 2026 design: data/v2/products/public-cloud.yaml
 title: "Ænix Public Cloud Platform — for everyone who sells cloud"
 seo_title: "Launch your own public cloud"   # = the Figma H1 (owner, 2026-12-04)
@@ -13,7 +17,7 @@ secondary_keywords: ["cloud platform for hosting providers", "openstack alternat
 direct_answer_image: "/images/screens/public-cloud-marketplace.jpg"
 direct_answer_image_alt: "Ænix Public Cloud Platform customer portal: the service marketplace with VMs, Kubernetes, S3, AI Gateway and VMware Cloud Director tenants"
 images: ["img/og/public-cloud-platform.jpg"]
-related_pages: ["/products/private-cloud-platform/", "/products/ai-platform/", "/products/whmcs-integration/", "/migration/vmware/", "/alternatives/openstack-alternative/"]
+related_pages: ["/solutions/enterprise-cloud-platform/", "/solutions/ai-cloud-platform/", "/solutions/whmcs-public-cloud/", "/migration/vmware/", "/alternatives/openstack-alternative/"]
 direct_answer: |
   **Ænix Public Cloud Platform is a complete, Kubernetes-native public-cloud product for organizations that sell cloud capacity to someone else — hosting providers, MSPs and regional clouds at one end, telcos, national operators and banks running a commercial cloud at the other. It is the productized, supported distribution of Cozystack (Apache 2.0, a CNCF project that Ænix created and maintains with maintainers from other companies), adding the commercial surfaces a cloud business needs: full billing back-end and front-end, WHMCS integration, a brandable customer portal, payment processing, automatic tenant lock and suspension, and service-creation wizards for VMs, Kubernetes clusters, managed databases, S3 storage and GPU workloads. It runs multi-region and alongside an existing VMware or OpenStack estate during migration, rather than forcing a rip-and-replace. A subscription starts at $1,250 per 10 physical nodes per month (Basic support tier plus the proprietary Ænix commercial modules); national multi-region programmes are quoted per RFP.**
 quick_facts:
@@ -45,6 +49,7 @@ faq:
   - q: "Can we add GPU or developer self-service later?"
     a: "Yes. AI and GPU capability and the developer self-service layer are ordinary tenant workloads on the same platform, so adding either is a configuration decision rather than a second procurement. Providers commonly start with VMs and managed databases and switch on GPU-as-a-Service once demand appears."
 aliases:
+  - /products/public-cloud-platform/
   - /products/aenix-platform/provider-edition/
   - /products/aenix-platform/isp-edition/
   - /products/aenix-platform/public-cloud-edition/
@@ -84,7 +89,7 @@ Usage metering, invoicing, payment processing. Stripe, regional payment provider
 
 ### WHMCS integration
 
-A production-ready module with billing templates for the panel you already run. Two integration modes: WHMCS as the customer-facing front, or Cozystack Dashboard as the front with WHMCS as the billing back-end. Full usage data tracked and stored behind a documented API. [More on the WHMCS integration →](/products/whmcs-integration/)
+A production-ready module with billing templates for the panel you already run. Two integration modes: WHMCS as the customer-facing front, or Cozystack Dashboard as the front with WHMCS as the billing back-end. Full usage data tracked and stored behind a documented API. [More on the WHMCS integration →](/solutions/whmcs-public-cloud/)
 
 ### Hosting panel and customer portal
 
@@ -151,8 +156,8 @@ The honest read: if VPS resale is your whole business and the margin satisfies y
 
 The three Ænix platforms are the same engine with different surfaces switched on, so they compose rather than compete. Nothing here is a separate installation.
 
-- **[AI Platform](/products/ai-platform/)** — multi-tenant GPU scheduling, fractional GPU sharing, model serving, vector databases. Providers sell this as GPU-as-a-Service on the hardware they already have.
-- **[Private Cloud Platform](/products/private-cloud-platform/)** — DORA- and NIS2-aligned architecture, encryption and audit logging designed for your regulator. Relevant when you are a regulated entity yourself, or when you run internal workloads next to the ones you sell.
+- **[AI Platform](/solutions/ai-cloud-platform/)** — multi-tenant GPU scheduling, fractional GPU sharing, model serving, vector databases. Providers sell this as GPU-as-a-Service on the hardware they already have.
+- **[Private Cloud Platform](/solutions/enterprise-cloud-platform/)** — DORA- and NIS2-aligned architecture, encryption and audit logging designed for your regulator. Relevant when you are a regulated entity yourself, or when you run internal workloads next to the ones you sell.
 
 A telco selling a sovereign cloud product while running its own regulated internal estate takes both, on one platform, under one operations team.
 

@@ -24,7 +24,7 @@ One question settles it: who consumes the capacity? The same Cozystack engine ru
 <div class="edition-selector__panels">
 
 <div class="edition-panel" id="edition-panel-0" role="tabpanel" aria-labelledby="edition-tab-0">
-  <a href="/products/public-cloud-platform/" class="card card--edition">
+  <a href="/solutions/public-cloud-platform/" class="card card--edition">
     <div class="card-body">
       <div class="card-tag">Capacity goes to your customers</div>
       <h3 class="card-title">Ænix Public Cloud Platform</h3>
@@ -36,7 +36,7 @@ One question settles it: who consumes the capacity? The same Cozystack engine ru
 </div>
 
 <div class="edition-panel" id="edition-panel-1" role="tabpanel" aria-labelledby="edition-tab-1">
-  <a href="/products/private-cloud-platform/" class="card card--edition">
+  <a href="/solutions/enterprise-cloud-platform/" class="card card--edition">
     <div class="card-body">
       <div class="card-tag">Capacity goes to your own business units</div>
       <h3 class="card-title">Ænix Private Cloud Platform</h3>
@@ -48,7 +48,7 @@ One question settles it: who consumes the capacity? The same Cozystack engine ru
 </div>
 
 <div class="edition-panel" id="edition-panel-2" role="tabpanel" aria-labelledby="edition-tab-2">
-  <a href="/products/ai-platform/" class="card card--edition">
+  <a href="/solutions/ai-cloud-platform/" class="card card--edition">
     <div class="card-body">
       <div class="card-tag">Capacity goes to inference and training</div>
       <h3 class="card-title">Ænix AI Platform</h3>
@@ -148,7 +148,7 @@ If you came here for one of these, start at the linked page.
     </div>
   </a>
 
-  <a href="/products/public-cloud-platform/" class="card card--replace card--neutral">
+  <a href="/solutions/public-cloud-platform/" class="card card--replace card--neutral">
     <div class="card-body">
       <div class="card-tag">Or — building from scratch</div>
       <h3 class="card-title">Launch a public cloud on bare metal</h3>

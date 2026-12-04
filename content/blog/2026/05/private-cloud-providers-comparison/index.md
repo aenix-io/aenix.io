@@ -7,7 +7,7 @@ author: "Timur Tukaev"
 type: "article"
 topics: ["VMware", "OpenStack", "Proxmox", "OpenShift", "Kubernetes", "Cozystack"]
 language: "en"
-companion_landing: "/products/private-cloud-platform/"
+companion_landing: "/solutions/enterprise-cloud-platform/"
 quiz:
   title: "Test yourself: private cloud providers and platforms"
   questions:
@@ -184,7 +184,7 @@ Most modern private-cloud deployments are migrations from existing infrastructur
 
 ## Want to dig deeper?
 
-- **[Enterprise Cloud Platform — private cloud on Cozystack](/products/private-cloud-platform/)**
+- **[Enterprise Cloud Platform — private cloud on Cozystack](/solutions/enterprise-cloud-platform/)**
 - **[Private cloud consulting](/services/private-cloud-consulting/)** — engineering services
 - **[VMware alternative](/alternatives/vmware-alternative/)** — VMware exit
 - **[Cloud repatriation](/solutions/cloud-repatriation/)** — public cloud exit

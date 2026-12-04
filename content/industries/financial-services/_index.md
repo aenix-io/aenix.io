@@ -7,8 +7,8 @@ related_pages:
   - /solutions/data-sovereignty/
   - /solutions/sovereign-ai/
   - /services/platform-readiness-assessment/
-  - /products/private-cloud-platform/
-  - /products/ai-platform/
+  - /solutions/enterprise-cloud-platform/
+  - /solutions/ai-cloud-platform/
   - /products/cozystack/
   - /migration/ibm/
 language: "en"
@@ -53,7 +53,7 @@ faq:
 
 Ænix builds and operates platforms for financial-services organizations across the EU, DACH, and Central Asia, on [Cozystack](/products/cozystack/). AENIX s.r.o. holds [ISO/IEC 27001:2022 certification](/compliance/iso-27001/) for its own ISMS. If you are the CISO, start with the [CISO guide](/for/ciso/).
 
-> **Pairs with:** **[Ænix Private Cloud Platform](/products/private-cloud-platform/)** for the regulated cloud foundation; **[AI Platform](/products/ai-platform/)** for claims AI / fraud detection / sovereign AI workloads. Free [DORA Compliance Checklist →](/resources/dora-compliance-checklist/).
+> **Pairs with:** **[Ænix Private Cloud Platform](/solutions/enterprise-cloud-platform/)** for the regulated cloud foundation; **[AI Platform](/solutions/ai-cloud-platform/)** for claims AI / fraud detection / sovereign AI workloads. Free [DORA Compliance Checklist →](/resources/dora-compliance-checklist/).
 
 <div class="cta-row">
   <a class="cta-primary" href="/contact/">Book a call</a>

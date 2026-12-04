@@ -4,8 +4,8 @@ seo_title: "Enterprise platform engineering at scale"
 description: "Internal platforms at enterprise scope, where multi-tenancy, cross-BU isolation, governance and multi-region fleet operations stop being optional."
 related_pages:
   - /services/platform-engineering
-  - /services/internal-developer-platform
-  - /products/private-cloud-platform/
+  - /solutions/internal-developer-platform
+  - /solutions/enterprise-cloud-platform/
   - /products/cozystack
 language: "en"
 quick_facts_style: "rows"
@@ -42,7 +42,7 @@ faq:
 
 **Enterprise platform engineering is the discipline of building and operating internal platforms for organizations with multiple product teams, cross-BU isolation, and sustained scale. It's a different scope from "platform engineering for a single team" — multi-tenancy, governance, and ops-at-scale are non-negotiable.**
 
-> **Pairs with:** **[Ænix Private Cloud Platform](/products/private-cloud-platform/)** — regulated multi-DC operation plus the developer self-service layer that an enterprise IDP needs.
+> **Pairs with:** **[Ænix Private Cloud Platform](/solutions/enterprise-cloud-platform/)** — regulated multi-DC operation plus the developer self-service layer that an enterprise IDP needs.
 
 <div class="cta-row">
   <a class="cta-primary" href="/contact/">Book a call</a>

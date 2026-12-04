@@ -10,7 +10,7 @@ related_pages:
   - /alternatives/vmware-alternative/
   - /migration/vmware/
   - /services/build-private-cloud/
-  - /products/private-cloud-platform/
+  - /solutions/enterprise-cloud-platform/
   - /solutions/data-sovereignty/
   - /products/cozystack/
 ---
@@ -19,7 +19,7 @@ related_pages:
 
 **Broadcom turned your VMware renewal into a board-level line item. The exit: an open, Kubernetes-native platform that runs your VMs, containers, storage and networking on hardware you own — no per-core tax. Ænix delivers it two ways — a turnkey product you run, or our engineers building it with you.**
 
-> **Pairs with:** **[Ænix Private Cloud Platform](/products/private-cloud-platform/)** for a turnkey private cloud, or **[Build a Private Cloud](/services/build-private-cloud/)** when you want us to design and stand it up to your spec. Both run on **[Cozystack](/products/cozystack/)** — open source, Apache 2.0.
+> **Pairs with:** **[Ænix Private Cloud Platform](/solutions/enterprise-cloud-platform/)** for a turnkey private cloud, or **[Build a Private Cloud](/services/build-private-cloud/)** when you want us to design and stand it up to your spec. Both run on **[Cozystack](/products/cozystack/)** — open source, Apache 2.0.
 
 <div class="cta-row">
   <a class="cta-primary" href="/contact/">Book a call</a>
@@ -52,7 +52,7 @@ Replace the hypervisor layer without re-platforming the business overnight: one 
 
 ## Two ways Ænix helps you
 
-**1. Run a turnkey platform.** [Ænix Private Cloud Platform](/products/private-cloud-platform/) is a complete private cloud on the open-source Cozystack core: VMs, managed Kubernetes, managed databases, object storage, observability, multi-tenancy — with enterprise SLA. You operate it; we support it.
+**1. Run a turnkey platform.** [Ænix Private Cloud Platform](/solutions/enterprise-cloud-platform/) is a complete private cloud on the open-source Cozystack core: VMs, managed Kubernetes, managed databases, object storage, observability, multi-tenancy — with enterprise SLA. You operate it; we support it.
 
 **2. Build your own, with our team.** When you want a platform tuned to your estate and processes, Cozystack is the framework and **Ænix is your outsourced engineering team**: we design the architecture, run the [VMware migration](/migration/vmware/), and stand up a [private cloud](/services/build-private-cloud/) you own. This fills the KubeVirt/Kubernetes gap without a hiring cycle.
 

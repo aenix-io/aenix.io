@@ -8,8 +8,8 @@ faq_style: "rows"
 primary_keyword: "billing for managed cloud services hosting provider"
 secondary_keywords: ["cloud billing for hosting providers", "usage-based billing managed databases", "sell managed kubernetes hosting provider", "dbaas billing whmcs", "per-minute billing kubernetes"]
 related_pages:
-  - /products/public-cloud-platform/
-  - /products/whmcs-integration/
+  - /solutions/public-cloud-platform/
+  - /solutions/whmcs-public-cloud/
   - /industries/hosting-providers/
   - /webinars/launch-public-cloud/
   - /pricing/
@@ -51,7 +51,7 @@ faq:
 
 **Selling VPS means competing on price per vCPU. Selling a managed PostgreSQL, a Kubernetes cluster or an S3 bucket means charging for a service, and that is where the margin of a hosting business moves. The hard part is rarely the database. The hard part is the commercial surface around it: a catalogue customers can order from, usage you can bill without a spreadsheet, and a way to stop serving a customer who stopped paying.**
 
-This page describes that commercial surface on [Ænix Public Cloud Platform](/products/public-cloud-platform/), and which parts are open source and which are not.
+This page describes that commercial surface on [Ænix Public Cloud Platform](/solutions/public-cloud-platform/), and which parts are open source and which are not.
 
 ---
 
@@ -112,7 +112,7 @@ Under the hood are a small controller that turns workload state into metrics, th
 
 Usage becomes an invoice in one of three ways:
 
-1. **WHMCS as the storefront.** Your customers order Cozystack services as WHMCS products, and provisioning, metering and invoicing run through the WHMCS billing you already operate. See the [WHMCS integration](/products/whmcs-integration/).
+1. **WHMCS as the storefront.** Your customers order Cozystack services as WHMCS products, and provisioning, metering and invoicing run through the WHMCS billing you already operate. See the [WHMCS integration](/solutions/whmcs-public-cloud/).
 2. **Cozystack Dashboard as the storefront, WHMCS as the billing back-end.** Customers work in your branded portal, and WHMCS handles invoicing.
 3. **The platform's own billing front-end.** Pre-paid balance, post-paid invoicing, Stripe and regional payment providers, B2B invoicing. At operator scale it adds multi-currency, multi-jurisdiction, channel-partner and reseller margin handling.
 

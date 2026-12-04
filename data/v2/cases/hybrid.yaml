@@ -42,4 +42,4 @@ related:
 cta:
   title: Planning AI infrastructure?
   text: "Compare options for your baseline workload, burst capacity and where your data needs to stay."
-  secondary: { label: Explore AI Cloud, url: /products/ai-platform/ }
+  secondary: { label: Explore AI Cloud, url: /solutions/ai-cloud-platform/ }

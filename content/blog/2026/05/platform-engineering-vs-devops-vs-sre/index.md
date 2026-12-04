@@ -242,6 +242,6 @@ It's the wrong call when:
 ## Want to dig deeper?
 
 - **[Platform engineering services page](/services/platform-engineering/)** — engagement details
-- **[Internal developer platform](/services/internal-developer-platform/)** — IDP-specific engagement
+- **[Internal developer platform](/solutions/internal-developer-platform/)** — IDP-specific engagement
 - **[Platform Readiness Assessment](/services/platform-readiness-assessment/)** — assessment methodology
 - **[Cozystack](/products/cozystack/)** — the platform we typically build on

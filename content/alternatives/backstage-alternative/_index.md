@@ -6,7 +6,7 @@ secondary_keywords:
   - "internal developer portal alternative"
   - "backstage vs platform"
 description: "When you need a Backstage alternative and when you need a platform underneath it: Cozystack provides the self-service platform any developer portal sits on."
-related_pages: ["/services/internal-developer-platform/", "/products/private-cloud-platform/", "/products/cozystack/", "/for/head-of-platform-engineering/"]
+related_pages: ["/solutions/internal-developer-platform/", "/solutions/enterprise-cloud-platform/", "/products/cozystack/", "/for/head-of-platform-engineering/"]
 language: "en"
 quick_facts_style: "rows"
 faq_style: "rows"
@@ -46,7 +46,7 @@ faq:
 
 Cozystack provides the underlying platform that Backstage (or any developer portal) sits on top of — Kubernetes-native virtualization, multi-tenancy, managed services, observability — open-source and operationally coherent.
 
-> **Pairs with:** **[Ænix Private Cloud Platform (developer self-service included)](/products/private-cloud-platform/)** — full internal developer platform with cloud foundation underneath. GitLab automation, Argo CD workflows, golden-path templates. Backstage UI can be integrated as the front-end if you prefer; the foundation underneath is what makes the IDP work.
+> **Pairs with:** **[Ænix Private Cloud Platform (developer self-service included)](/solutions/enterprise-cloud-platform/)** — full internal developer platform with cloud foundation underneath. GitLab automation, Argo CD workflows, golden-path templates. Backstage UI can be integrated as the front-end if you prefer; the foundation underneath is what makes the IDP work.
 
 <div class="cta-row">
   <a class="cta-primary" href="/contact/?type=architecture-review">Book an architecture call</a>
@@ -110,7 +110,7 @@ These two come up most often in IDP evaluations, and neither competes with Cozys
 - **Port** is a hosted developer portal: a software catalogue, scorecards, self-service actions. Its actions call your infrastructure; it does not have any. Fast to stand up, and a genuinely better fit than Backstage for a team that does not want to run a portal.
 - **Humanitec** is a platform orchestrator: golden paths, environment templates, a resource-graph abstraction over what your clusters expose. It orchestrates infrastructure it does not own.
 
-Both leave the same question unanswered: what actually provisions the database, the cluster, the VM, the GPU when a developer clicks the button. On Cozystack those are first-class API objects with tenancy, quotas and backup already attached, so a self-service action is a Kubernetes API call rather than a Terraform pipeline someone has to maintain. Run Port or Humanitec on top if you want their developer experience — the developer self-service layer of [Ænix Private Cloud Platform](/products/private-cloud-platform/) ships Cozystack Dashboard for teams that would rather not add a third vendor.
+Both leave the same question unanswered: what actually provisions the database, the cluster, the VM, the GPU when a developer clicks the button. On Cozystack those are first-class API objects with tenancy, quotas and backup already attached, so a self-service action is a Kubernetes API call rather than a Terraform pipeline someone has to maintain. Run Port or Humanitec on top if you want their developer experience — the developer self-service layer of [Ænix Private Cloud Platform](/solutions/enterprise-cloud-platform/) ships Cozystack Dashboard for teams that would rather not add a third vendor.
 
 ---
 
@@ -123,7 +123,7 @@ A focused review answers: do you need a portal at all? If yes, which one fits yo
 </div>
 
 - **[Internal developer portal vs platform](/blog/2026/05/internal-developer-portal-vs-platform/)** — entity disambiguation
-- **[Internal developer platform services](/services/internal-developer-platform/)** — platform engagement
+- **[Internal developer platform services](/solutions/internal-developer-platform/)** — platform engagement
 - **[Cozystack](/products/cozystack/)** — the platform Backstage can sit on
 - **[For heads of platform engineering](/for/head-of-platform-engineering/)** — how we work with platform teams
 

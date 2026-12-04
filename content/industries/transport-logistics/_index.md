@@ -5,7 +5,7 @@ description: "NIS2-scope cloud for freight, ports and depots: the TOS keeps its 
 related_pages:
   - /solutions/nis2-compliance/
   - /solutions/data-sovereignty/
-  - /products/private-cloud-platform/
+  - /solutions/enterprise-cloud-platform/
   - /products/cozystack/
 language: "en"
 quick_facts_style: "rows"
@@ -46,7 +46,7 @@ faq:
 
 **Transport and logistics is in NIS2 scope as an essential-entity sector (Annex I, covering air, rail, water and road), and it is the sector where the compute follows the freight: a terminal, a depot, a marshalling yard and a vehicle each need to keep working when the link to headquarters does not. The architectural consequence is that site autonomy, not central elegance, is the property the platform is judged on.**
 
-> **Pairs with:** **[Ænix Private Cloud Platform](/products/private-cloud-platform/)** — multi-DC + edge architecture built to support NIS2, sovereign-cloud option for cross-border logistics data. AENIX s.r.o. holds [ISO/IEC 27001:2022 certification](/compliance/iso-27001/) for its own ISMS.
+> **Pairs with:** **[Ænix Private Cloud Platform](/solutions/enterprise-cloud-platform/)** — multi-DC + edge architecture built to support NIS2, sovereign-cloud option for cross-border logistics data. AENIX s.r.o. holds [ISO/IEC 27001:2022 certification](/compliance/iso-27001/) for its own ISMS.
 
 <div class="cta-row">
   <a class="cta-primary" href="/contact/">Book a call</a>

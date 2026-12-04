@@ -14,9 +14,9 @@ hero:
   diagram:
     title: Platform architecture
     products:
-      - { name: Public Cloud, sub: Build a cloud, icon: cloud, url: /products/public-cloud-platform/ }
-      - { name: Enterprise, sub: Internal cloud, icon: layers, url: /products/private-cloud-platform/ }
-      - { name: AI Platform, sub: Run AI, icon: cpu, url: /products/ai-platform/ }
+      - { name: Public Cloud, sub: Build a cloud, icon: cloud, url: /solutions/public-cloud-platform/ }
+      - { name: Enterprise, sub: Internal cloud, icon: layers, url: /solutions/enterprise-cloud-platform/ }
+      - { name: AI Platform, sub: Run AI, icon: cpu, url: /solutions/ai-cloud-platform/ }
     foundation: { name: Cozystack, sub: Open-source cloud foundation, badge: CNCF }
     hardware: { name: Your hardware, sub: "Compute, storage, network" }
 
@@ -25,9 +25,9 @@ solutions:
   title: What are you building?
   intro: Start with the outcome you need. Each solution runs on the same Cozystack foundation.
   items:
-    - { icon: cloud, title: Public Cloud Platform, text: "Give customers your own cloud storefront, portal and billing on infrastructure you operate.", link: Explore Public Cloud, url: /products/public-cloud-platform/ }
-    - { icon: layers, title: Enterprise Cloud Platform, text: "Run a private cloud on your infrastructure, with an internal developer platform and support.", link: Explore Enterprise Cloud, url: /products/private-cloud-platform/ }
-    - { icon: cpu, title: AI Cloud Platform, text: "Offer models, applications and GPU compute services on infrastructure you control.", link: Explore AI Platform, url: /products/ai-platform/ }
+    - { icon: cloud, title: Public Cloud Platform, text: "Give customers your own cloud storefront, portal and billing on infrastructure you operate.", link: Explore Public Cloud, url: /solutions/public-cloud-platform/ }
+    - { icon: layers, title: Enterprise Cloud Platform, text: "Run a private cloud on your infrastructure, with an internal developer platform and support.", link: Explore Enterprise Cloud, url: /solutions/enterprise-cloud-platform/ }
+    - { icon: cpu, title: AI Cloud Platform, text: "Offer models, applications and GPU compute services on infrastructure you control.", link: Explore AI Platform, url: /solutions/ai-cloud-platform/ }
 
   # Figma "Review · Swiss case on homepage" (362:5783), now in all home frames
   # (369:3800): one proof strip under the three cards.
@@ -47,7 +47,7 @@ platform:
       title: Provision cloud services from one catalogue.
       points: [Order virtual machines and Kubernetes clusters, S3-compatible object storage, A self-service catalogue for teams and customers]
       button: { label: Open the marketplace, url: /demo-app/, new_tab: true }   # Figma 4:223
-      link: { label: Explore Public Cloud, url: /products/public-cloud-platform/ }
+      link: { label: Explore Public Cloud, url: /solutions/public-cloud-platform/ }
       window: Ænix Platform · Marketplace
       image: { src: v2/img/portal-marketplace.png, width: 1720, height: 1012, alt: "Ænix Platform marketplace: virtual machines, Kubernetes, S3 buckets, AI Gateway and managed databases, each with an Order button" }
     - tab: Infrastructure
@@ -63,7 +63,7 @@ platform:
       title: Let customers manage their cloud and billing.
       points: [Manage cloud projects and ordered resources, "View usage, invoices and balance", Manage billing from the same portal]
       button: { label: Open billing demo, url: "/demo-app/?route=%2Faccounting%2Faccount-acme-corp%2Finvoices%3Fproject%3Dproduction" }
-      link: { label: Explore Public Cloud Platform, url: /products/public-cloud-platform/ }
+      link: { label: Explore Public Cloud Platform, url: /solutions/public-cloud-platform/ }
       window: Ænix Platform · Billing
       image: { src: v2/img/portal-billing-invoices.png, width: 1260, height: 740, alt: "Ænix Platform billing: invoices, usage and account balance for a customer project", fit: cover }
     - tab: Databases
@@ -78,7 +78,7 @@ platform:
       kicker: AI Gateway
       title: Test models and track usage.
       points: [Connect your app through the API, Choose a model and test it in the playground, Track usage against your budget]
-      button: { label: Explore AI Platform, url: /products/ai-platform/ }
+      button: { label: Explore AI Platform, url: /solutions/ai-cloud-platform/ }
       link: { label: See a GPU deployment, url: /case-studies/bare-metal-gpu-inference/ }
       window: Ænix Platform · AI Gateway
       image: { src: v2/img/portal-ai-gateway.png, width: 1525, height: 1000, alt: "Ænix AI Gateway: model playground, API keys and token usage against a budget", fit: cover }
@@ -90,7 +90,7 @@ cases:
     - { category: Public cloud, title: "Resilient Cloud Portal for 10,000+ Users", text: "A financial group automated service requests across OpenNebula, VMware and Kubernetes through one portal.", link: Read the unified portal case, url: /case-studies/unified-cloud-portal-financial-group/, icon: layers }
     - { category: Public cloud, title: Swiss Sovereign Cloud with Three-Site Replication, text: "A Swiss provider built a public cloud with synchronous storage replication and recovered from an incident without losing data.", link: Read the Swiss cloud case, url: /case-studies/sovereign-public-cloud/, icon: network }
     - { category: Academic computing, title: Hybrid AI Cloud for Large-Scale Research, text: "An academic platform uses GPUs across its own hardware and public and sovereign clouds, with around 11,000 active users.", link: Read the academic GPU case, url: /case-studies/multicloud-academic-gpu/, icon: cpu }
-    - { category: Hosting providers, title: Hyperscaler-Grade Services via WHMCS, text: "Hosters can offer cloud services in their existing storefront, meter usage and bill customers through WHMCS.", link: Explore the WHMCS integration, url: /products/whmcs-integration/, icon: file-text }
+    - { category: Hosting providers, title: Hyperscaler-Grade Services via WHMCS, text: "Hosters can offer cloud services in their existing storefront, meter usage and bill customers through WHMCS.", link: Explore the WHMCS integration, url: /solutions/whmcs-public-cloud/, icon: file-text }
   more: { label: All customer stories, url: /case-studies/ }
 
 testimonials:

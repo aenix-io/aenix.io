@@ -9,7 +9,7 @@ related_pages:
   - /solutions/sovereign-ai/
   - /services/platform-readiness-assessment/
   - /industries/financial-services/
-  - /products/private-cloud-platform/
+  - /solutions/enterprise-cloud-platform/
   - /products/cozystack/
 language: "en"
 quick_facts_style: "rows"
@@ -52,7 +52,7 @@ faq:
 
 Ænix runs a DORA-aligned platform readiness engagement for financial entities and the ICT third parties serving them.
 
-> **Pairs with:** **[Ænix Private Cloud Platform](/products/private-cloud-platform/)** — built to support DORA work: opt-in volume encryption with key handling designed with you, audit logs with configurable retention that can be shipped to your own immutable store, tenant isolation that maps to ICT risk classification, an open-source stack that makes exit plans testable, and supplier transparency to the second hop. Free [DORA Compliance Checklist →](/resources/dora-compliance-checklist/).
+> **Pairs with:** **[Ænix Private Cloud Platform](/solutions/enterprise-cloud-platform/)** — built to support DORA work: opt-in volume encryption with key handling designed with you, audit logs with configurable retention that can be shipped to your own immutable store, tenant isolation that maps to ICT risk classification, an open-source stack that makes exit plans testable, and supplier transparency to the second hop. Free [DORA Compliance Checklist →](/resources/dora-compliance-checklist/).
 
 <div class="cta-row">
   <a class="cta-primary" href="/contact/">Book a call</a>

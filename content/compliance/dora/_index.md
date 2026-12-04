@@ -12,7 +12,7 @@ related_pages:
   - /compliance/cis-benchmark/
   - /compliance/gdpr/
   - /industries/financial-services/
-  - /products/private-cloud-platform/
+  - /solutions/enterprise-cloud-platform/
 direct_answer: |
   **This page is the platform-side half of a DORA conversation: what the Ænix platforms actually provide against Regulation (EU) 2022/2554, and what no infrastructure can hold for you. For the chapter that decides most platform discussions — dependence on a single ICT provider — the answer is unusually strong. The engine is open-source software under Apache 2.0, it runs on your own hardware, and leaving it means moving standard Kubernetes objects and virtual machines rather than unwinding a proprietary format, so the Article 28(8) exit strategy is something you can rehearse rather than a clause promising cooperation. On resilience the platform brings replicated storage, live migration, continuously reconciled declared state, multi-datacenter topologies and encrypted backups. DORA itself binds financial entities, not platforms; Ænix makes no claim to be DORA compliant or DORA certified. For the assessment programme, see the DORA compliance engagement.**
 quick_facts:

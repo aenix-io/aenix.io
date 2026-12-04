@@ -2,7 +2,7 @@
 title: "Cloud platform for MSPs — branded cloud product for managed-service providers"
 seo_title: "White-label cloud platform for MSPs"
 description: "White-label cloud for MSPs where nested tenancy is the product: your brand, your billing, your customer relationship, margin that does not compress."
-related_pages: ["/services/white-label-cloud/", "/services/public-cloud-builder/", "/products/public-cloud-platform/", "/partners/", "/products/cozystack/"]
+related_pages: ["/services/white-label-cloud/", "/services/public-cloud-builder/", "/solutions/public-cloud-platform/", "/partners/", "/products/cozystack/"]
 language: "en"
 quick_facts_style: "rows"
 faq_style: "rows"
@@ -38,7 +38,7 @@ faq:
 
 **Managed Service Providers (MSPs) in 2026 are asked by enterprise customers for cloud capabilities that combine MSP managed-service relationship with hyperscaler-class capabilities. Cozystack-based platform with white-label branding is the realistic path — and what Ænix delivers.**
 
-> **Pairs with:** **[Ænix Public Cloud Platform](/products/public-cloud-platform/)** — white-labelable Cozystack Dashboard, multi-tier reseller model, WHMCS-integrated billing. Support tiers from $1,250 per 10 nodes per month; white-label configuration support from Standard ($3,000). See **[Partner Program](/partners/)** for up to 40% margin on resold engagements.
+> **Pairs with:** **[Ænix Public Cloud Platform](/solutions/public-cloud-platform/)** — white-labelable Cozystack Dashboard, multi-tier reseller model, WHMCS-integrated billing. Support tiers from $1,250 per 10 nodes per month; white-label configuration support from Standard ($3,000). See **[Partner Program](/partners/)** for up to 40% margin on resold engagements.
 
 <div class="cta-row">
   <a class="cta-primary" href="/contact/">Book a call</a>

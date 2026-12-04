@@ -4,7 +4,7 @@ seo_title: "Kubernetes consulting for multi-tenant production"
 description: "Kubernetes consulting from engineers who operate multi-tenant clusters in production. Ænix sells no licensed distribution, so the recommendation stays neutral."
 related_pages:
   - /services/platform-engineering/
-  - /services/internal-developer-platform/
+  - /solutions/internal-developer-platform/
   - /services/platform-readiness-assessment/
   - /products/
   - /products/cozystack/

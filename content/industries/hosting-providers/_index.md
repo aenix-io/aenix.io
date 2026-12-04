@@ -2,7 +2,7 @@
 title: "Cloud platform for hosting providers — modernize beyond VPS, launch cloud products"
 seo_title: "Public cloud platform for hosting providers"
 description: "Move beyond VPS to a cloud product: multi-tenant isolation, WHMCS billing in two modes, managed databases, S3 and GPU, with no per-CPU licensing on the margin."
-related_pages: ["/services/public-cloud-builder/", "/services/white-label-cloud/", "/products/public-cloud-platform/", "/partners/", "/products/cozystack/", "/migration/virtuozzo/"]
+related_pages: ["/services/public-cloud-builder/", "/services/white-label-cloud/", "/solutions/public-cloud-platform/", "/partners/", "/products/cozystack/", "/migration/virtuozzo/"]
 language: "en"
 quick_facts_style: "rows"
 faq_style: "rows"
@@ -40,7 +40,7 @@ faq:
 
 **Hosting providers in 2026 face customer demand for cloud capabilities competitive with hyperscalers but with the customer-relationship advantages and pricing flexibility that hosting providers already have. The architectural answer is a Kubernetes-native platform with multi-tenant customer isolation, billing integration, and a service catalog beyond VMs — Cozystack's design center.**
 
-> **Pairs with:** **[Ænix Public Cloud Platform](/products/public-cloud-platform/)** — modern alternative to OpenStack for hosting providers. WHMCS-integrated billing, tenant lock/suspension, fast feature delivery, productized installer, migration tooling from VMware/OpenStack/Virtuozzo ([Virtuozzo migration](/migration/virtuozzo/)). Selling cloud from VMware Cloud Director today? See [the VMware Cloud Director alternative for service providers](/alternatives/vmware-cloud-director-alternative/). Support tiers from $1,250 per 10 nodes per month; white-label configuration support from Standard ($3,000). Hosting providers running it in production: GoHost.kz, HDReady, Beby Cloud, HiKube, UseTech, Cloupard, Cloudsy. See **[Partner Program](/partners/)** for up to 40% margin on resold engagements.
+> **Pairs with:** **[Ænix Public Cloud Platform](/solutions/public-cloud-platform/)** — modern alternative to OpenStack for hosting providers. WHMCS-integrated billing, tenant lock/suspension, fast feature delivery, productized installer, migration tooling from VMware/OpenStack/Virtuozzo ([Virtuozzo migration](/migration/virtuozzo/)). Selling cloud from VMware Cloud Director today? See [the VMware Cloud Director alternative for service providers](/alternatives/vmware-cloud-director-alternative/). Support tiers from $1,250 per 10 nodes per month; white-label configuration support from Standard ($3,000). Hosting providers running it in production: GoHost.kz, HDReady, Beby Cloud, HiKube, UseTech, Cloupard, Cloudsy. See **[Partner Program](/partners/)** for up to 40% margin on resold engagements.
 
 <div class="cta-row">
   <a class="cta-primary" href="/contact/">Book a call</a>

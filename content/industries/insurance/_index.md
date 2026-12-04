@@ -7,8 +7,8 @@ related_pages:
   - /solutions/data-sovereignty/
   - /solutions/sovereign-ai/
   - /services/platform-readiness-assessment/
-  - /products/private-cloud-platform/
-  - /products/ai-platform/
+  - /solutions/enterprise-cloud-platform/
+  - /solutions/ai-cloud-platform/
   - /products/cozystack/
 language: "en"
 quick_facts_style: "rows"
@@ -51,7 +51,7 @@ aliases:
 
 Ænix builds platforms for insurance organizations across the EU, DACH, and Central Asia. AENIX s.r.o. holds [ISO/IEC 27001:2022 certification](/compliance/iso-27001/) for its own ISMS; security leads can start with the [CISO guide](/for/ciso/).
 
-> **Pairs with:** **[Ænix Private Cloud Platform](/products/private-cloud-platform/)** for DORA-aligned regulated cloud foundation; **[AI Platform](/products/ai-platform/)** for claims-processing AI and underwriting AI workloads on regulated data. Free [DORA Compliance Checklist →](/resources/dora-compliance-checklist/).
+> **Pairs with:** **[Ænix Private Cloud Platform](/solutions/enterprise-cloud-platform/)** for DORA-aligned regulated cloud foundation; **[AI Platform](/solutions/ai-cloud-platform/)** for claims-processing AI and underwriting AI workloads on regulated data. Free [DORA Compliance Checklist →](/resources/dora-compliance-checklist/).
 
 <div class="cta-row">
   <a class="cta-primary" href="/contact/">Book a call</a>

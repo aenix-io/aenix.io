@@ -48,7 +48,7 @@ faq:
 
 For the wider market, see **[Best VMware alternatives 2026 — market comparison](/alternatives/vmware-alternatives/)**. For our focused recommendation, see **[VMware alternative — our recommendation](/alternatives/vmware-alternative/)**. This page assumes you're already considering Cozystack specifically.
 
-> **Pairs with:** **[Ænix Public Cloud Platform](/products/public-cloud-platform/)** if you sell cloud to customers, or **[Ænix Private Cloud Platform](/products/private-cloud-platform/)** if you run it for your own organisation. Which side of that line you are on post-VMware decides it.
+> **Pairs with:** **[Ænix Public Cloud Platform](/solutions/public-cloud-platform/)** if you sell cloud to customers, or **[Ænix Private Cloud Platform](/solutions/enterprise-cloud-platform/)** if you run it for your own organisation. Which side of that line you are on post-VMware decides it.
 
 ---
 

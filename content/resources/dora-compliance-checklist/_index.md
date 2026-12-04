@@ -12,7 +12,7 @@ related_pages:
   - /solutions/dora-compliance/
   - /compliance/dora/
   - /resources/nis2-compliance-checklist/
-  - /products/private-cloud-platform/
+  - /solutions/enterprise-cloud-platform/
 language: "en"
 quick_facts_style: "rows"
 faq_style: "rows"
@@ -50,7 +50,7 @@ faq:
 
 **A 35-point checklist for financial entities and ICT third-party providers evaluating DORA compliance posture for their cloud infrastructure. Covers the ICT risk-management framework (Articles 5-16), incident classification and reporting (Articles 17-19), resilience testing and TLPT (Articles 24-27), ICT third-party risk, exit strategies and key contractual provisions (Articles 28-30), encryption and audit-readiness. Used by Ænix during DORA-aligned readiness engagements.**
 
-> **Pairs with:** **[Ænix Private Cloud Platform](/products/private-cloud-platform/)** — built to supply the platform-side controls a DORA programme draws on: opt-in volume encryption, audit logging with configurable retention that you can ship to your own immutable store, Tenant CRD multi-tenancy you can align with ICT risk classification, an open supplier record, and an exit you can rehearse. See the [DORA evidence page](/compliance/dora/) for what it does and does not cover.
+> **Pairs with:** **[Ænix Private Cloud Platform](/solutions/enterprise-cloud-platform/)** — built to supply the platform-side controls a DORA programme draws on: opt-in volume encryption, audit logging with configurable retention that you can ship to your own immutable store, Tenant CRD multi-tenancy you can align with ICT risk classification, an open supplier record, and an exit you can rehearse. See the [DORA evidence page](/compliance/dora/) for what it does and does not cover.
 
 <div class="lead-magnet-form">
 {{< pipedrive-form type="lead-magnet" resource="dora-compliance-checklist" >}}

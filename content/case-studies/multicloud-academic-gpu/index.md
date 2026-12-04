@@ -13,7 +13,7 @@ related_pages:
   - /solutions/gpu-cloud-bursting/
   - /industries/universities/
   - /solutions/cloud-repatriation/
-  - /products/ai-platform/
+  - /solutions/ai-cloud-platform/
 ---
 
 <div class="cs-tags">

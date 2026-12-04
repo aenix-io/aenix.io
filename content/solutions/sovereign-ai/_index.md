@@ -9,7 +9,7 @@ related_pages:
   - /solutions/dora-compliance/
   - /services/platform-readiness-assessment/
   - /services/ai-platform-build/
-  - /products/ai-platform/
+  - /solutions/ai-cloud-platform/
   - /products/cozystack/
 language: "en"
 quick_facts_style: "rows"
@@ -52,7 +52,7 @@ faq:
 
 Ænix builds and operates these platforms end-to-end: an architecture, a deployment, and an operations model your team can actually run.
 
-> **Pairs with:** **[Ænix AI Platform](/products/ai-platform/)** — multi-tenant GPU scheduling, inference, fine-tuning and RAG on one platform, with vector database and object storage; add [Private Cloud Platform](/products/private-cloud-platform/) for a broader sovereign cloud, or the free [Sovereign AI Decision Guide →](/resources/sovereign-ai-decision-guide/).
+> **Pairs with:** **[Ænix AI Platform](/solutions/ai-cloud-platform/)** — multi-tenant GPU scheduling, inference, fine-tuning and RAG on one platform, with vector database and object storage; add [Private Cloud Platform](/solutions/enterprise-cloud-platform/) for a broader sovereign cloud, or the free [Sovereign AI Decision Guide →](/resources/sovereign-ai-decision-guide/).
 
 <div class="cta-row">
   <a class="cta-primary" href="/contact/">Book a call</a>

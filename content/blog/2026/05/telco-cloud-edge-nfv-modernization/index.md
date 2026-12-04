@@ -280,7 +280,7 @@ Marginal fit:
 ## Where to dig deeper
 
 - **[Telco industry page](/industries/telco/)** — commercial landing
-- **[Public Cloud Platform product page](/products/public-cloud-platform/)** —
+- **[Public Cloud Platform product page](/solutions/public-cloud-platform/)** —
   the product for telcos that sell cloud services
 - **[Sovereign cloud builder services](/services/sovereign-cloud-builder/)** —
   for sovereign cloud product line builds

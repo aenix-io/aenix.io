@@ -15,7 +15,7 @@ secondary_keywords:
   - "self-hosted H100 inference"
   - "GPU cloud repatriation"
 related_pages:
-  - /products/ai-platform/
+  - /solutions/ai-cloud-platform/
   - /solutions/sovereign-ai/
   - /solutions/gpu-cloud-bursting/
   - /solutions/cloud-repatriation/

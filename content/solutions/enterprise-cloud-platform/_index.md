@@ -1,5 +1,9 @@
 ---
 layout: "v2-product"
+# Moved from /products/private-cloud-platform/ on 2026-12-04 (owner). The old URL is an alias below;
+# page_type is pinned so the /solutions/** cascade (solution-landing) does
+# not change this page's JSON-LD and checks.
+page_type: "product"
 v2_data: "enterprise-cloud"   # copy for the 2026 design: data/v2/products/enterprise-cloud.yaml
 title: "Ænix Private Cloud Platform for regulated enterprises"
 seo_title: "Run your own enterprise cloud"   # = the Figma H1 (owner, 2026-12-04)
@@ -14,7 +18,7 @@ secondary_keywords: ["sovereign cloud platform", "dora compliant cloud", "nis2 c
 direct_answer_image: "/images/screens/private-cloud-idp-apps.jpg"
 direct_answer_image_alt: "Developer self-service in Ænix Private Cloud Platform: the application catalog with running apps, environments and deploy history"
 images: ["img/og/private-cloud-platform.jpg"]
-related_pages: ["/products/public-cloud-platform/", "/products/ai-platform/", "/solutions/dora-compliance/", "/solutions/nis2-compliance/", "/migration/vmware/"]
+related_pages: ["/solutions/public-cloud-platform/", "/solutions/ai-cloud-platform/", "/solutions/dora-compliance/", "/solutions/nis2-compliance/", "/migration/vmware/"]
 direct_answer: |
   **Ænix Private Cloud Platform is a private and hybrid sovereign cloud for regulated organizations that run cloud for themselves rather than sell it — banks, insurance carriers, public administration, telco and healthcare operators. It runs on Cozystack, the CNCF project Ænix created and maintains with maintainers from other companies, and runs alongside existing VMware, OpenNebula and OpenShift estates while workloads move, instead of forcing a rip-and-replace. Ænix designs it for your regulator: DORA- and NIS2-aligned architecture, volume encryption where you need it, audit-log retention and archive set to your requirement, multi-site designs, and control evidence for your own ISO 27001 work. A developer self-service layer with GitLab CI/CD and Argo CD golden paths is part of the platform. It is quoted per RFP: a 14- or 28-day assessment, then a 3-12 month build depending on scope, with the support tier chosen during scoping. No per-CPU or per-core licensing.**
 quick_facts:
@@ -48,6 +52,7 @@ faq:
   - q: "Where are Ænix engineers located?"
     a: "Ænix has about 20 people, in the EU and Central Asia. Contracts with EU customers are signed with AENIX s.r.o. in the Czech Republic. Who may access which environment, and from where, is agreed in the contract."
 aliases:
+  - /products/private-cloud-platform/
   - /products/aenix-platform/enterprise-edition/
   - /products/aenix-platform/idp-edition/
 ---
@@ -138,8 +143,8 @@ The Tenant CRD that carries the compliance boundary is the same object that carr
 
 The three Ænix platforms are the same engine with different surfaces switched on, so they compose rather than compete. Nothing below is a separate installation or a second procurement.
 
-- **[AI Platform](/products/ai-platform/)** — GPU tenancy on NVIDIA data-centre GPUs, model serving and vector databases, inside the same tenant boundary the regulator already reviewed.
-- **[Public Cloud Platform](/products/public-cloud-platform/)** — billing, payments and customer-facing portals, for when the same organization also sells capacity externally. A telco running a regulated internal estate and a commercial sovereign cloud product runs both on one platform under one operations team.
+- **[AI Platform](/solutions/ai-cloud-platform/)** — GPU tenancy on NVIDIA data-centre GPUs, model serving and vector databases, inside the same tenant boundary the regulator already reviewed.
+- **[Public Cloud Platform](/solutions/public-cloud-platform/)** — billing, payments and customer-facing portals, for when the same organization also sells capacity externally. A telco running a regulated internal estate and a commercial sovereign cloud product runs both on one platform under one operations team.
 
 The practical consequence: choosing Private Cloud Platform now does not foreclose anything later. Adding GPU tenancy or a customer-facing commercial layer is a configuration decision on the platform you already run.
 

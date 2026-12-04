@@ -52,4 +52,4 @@ related:
 cta:
   title: Planning a public cloud?
   text: Talk through your deployment, from the first service to availability and support across sites.
-  secondary: { label: Explore Public Cloud, url: /products/public-cloud-platform/ }
+  secondary: { label: Explore Public Cloud, url: /solutions/public-cloud-platform/ }

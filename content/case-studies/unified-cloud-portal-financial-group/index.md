@@ -17,7 +17,7 @@ secondary_keywords:
   - "cloud service catalog"
   - "private cloud billing portal"
 related_pages:
-  - /products/public-cloud-platform/
+  - /solutions/public-cloud-platform/
   - /industries/financial-services/
   - /services/public-cloud-builder/
 faq:

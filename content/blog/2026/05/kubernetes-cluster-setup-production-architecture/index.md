@@ -221,5 +221,5 @@ Before building or scaling, an architecture review is the cheapest insurance. Th
 
 - **[Kubernetes consulting services](/services/kubernetes-consulting/)** — engagement details
 - **[Platform engineering services](/services/platform-engineering/)** — broader scope
-- **[Internal Developer Platform](/services/internal-developer-platform/)** — IDP layer
+- **[Internal Developer Platform](/solutions/internal-developer-platform/)** — IDP layer
 - **[Cozystack](/products/cozystack/)** — open-source platform foundation

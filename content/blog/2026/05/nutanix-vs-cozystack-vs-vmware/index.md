@@ -113,15 +113,15 @@ Finally, there is the investment around vCenter: ServiceNow workflows, Ansible p
 
 Cozystack is strongest where the organisation runs cloud for someone else, or must prove it controls its own stack.
 
-**Service providers and multi-tenant cloud builders.** The Tenant CRD gives each customer an isolated tenant with its own quotas, RBAC and audit scope, and tenants can nest — a customer can split its tenant into production, development and test. The service catalogue offers VMs, tenant Kubernetes clusters and managed databases from the same dashboard, which can be white-labelled. Nutanix projects delegate well inside one company; a customer-facing model with untrusted tenants needs more. This is the ground of the **[Ænix Public Cloud Platform](/products/public-cloud-platform/)**, and one anonymised example is a provider that moved off its previous hypervisor stack to a **[sovereign public cloud on Cozystack](/case-studies/sovereign-public-cloud/)** across three data centres.
+**Service providers and multi-tenant cloud builders.** The Tenant CRD gives each customer an isolated tenant with its own quotas, RBAC and audit scope, and tenants can nest — a customer can split its tenant into production, development and test. The service catalogue offers VMs, tenant Kubernetes clusters and managed databases from the same dashboard, which can be white-labelled. Nutanix projects delegate well inside one company; a customer-facing model with untrusted tenants needs more. This is the ground of the **[Ænix Public Cloud Platform](/solutions/public-cloud-platform/)**, and one anonymised example is a provider that moved off its previous hypervisor stack to a **[sovereign public cloud on Cozystack](/case-studies/sovereign-public-cloud/)** across three data centres.
 
-**Sovereignty and open-source-first procurement.** The code is public, the licence is Apache 2.0, and the platform runs on hardware you own, including air-gapped installs. That makes it easier to show where data lives and who can change the stack; see **[data sovereignty](/solutions/data-sovereignty/)**. For regulated organisations running cloud for themselves, the **[Ænix Enterprise Cloud Platform](/products/private-cloud-platform/)** is built to support DORA and NIS2 work and runs alongside existing VMware estates while workloads move.
+**Sovereignty and open-source-first procurement.** The code is public, the licence is Apache 2.0, and the platform runs on hardware you own, including air-gapped installs. That makes it easier to show where data lives and who can change the stack; see **[data sovereignty](/solutions/data-sovereignty/)**. For regulated organisations running cloud for themselves, the **[Ænix Enterprise Cloud Platform](/solutions/enterprise-cloud-platform/)** is built to support DORA and NIS2 work and runs alongside existing VMware estates while workloads move.
 
 **Mixed VM and container workloads.** If you already run Kubernetes next to your hypervisor, consolidating both onto one platform removes a parallel stack and a parallel operations model.
 
 **GPU workloads.** Virtual machines get whole GPUs through PCI passthrough, or NVIDIA vGPU with your own NVIDIA vGPU licence.
 
-In tenant Kubernetes clusters, the NVIDIA GPU Operator exposes MIG partitions on cards that support it, and HAMi adds time-sliced sharing. The **[Ænix AI Cloud Platform](/products/ai-platform/)** builds on this.
+In tenant Kubernetes clusters, the NVIDIA GPU Operator exposes MIG partitions on cards that support it, and HAMi adds time-sliced sharing. The **[Ænix AI Cloud Platform](/solutions/ai-cloud-platform/)** builds on this.
 
 ## What Cozystack does not give you
 

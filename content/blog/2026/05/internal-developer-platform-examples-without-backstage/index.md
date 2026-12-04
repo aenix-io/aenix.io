@@ -8,7 +8,7 @@ author: "Andrei Kvapil"
 type: "article"
 topics: ["Backstage", "Kubernetes", "KubeVirt", "Sovereignty", "Multi-tenancy", "Platform Engineering"]
 language: "en"
-companion_landing: "/services/internal-developer-platform/"
+companion_landing: "/solutions/internal-developer-platform/"
 quiz:
   title: "Test yourself: IDPs (without Backstage as the centerpiece)"
   questions:
@@ -219,7 +219,7 @@ The platform team's customers are product teams. Architecture optimized for engi
 
 ## Want to dig deeper?
 
-- **[Internal developer platform services](/services/internal-developer-platform/)** — engagement details
+- **[Internal developer platform services](/solutions/internal-developer-platform/)** — engagement details
 - **[Platform engineering services](/services/platform-engineering/)** — broader scope
 - **[Platform engineering vs DevOps vs SRE](/blog/2026/05/platform-engineering-vs-devops-vs-sre/)** — terminology
 - **[Cozystack](/products/cozystack/)** — multi-tenant Kubernetes-native foundation

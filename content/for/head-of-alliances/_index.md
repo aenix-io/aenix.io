@@ -11,7 +11,7 @@ related_pages:
   - /partners/
   - /products/
   - /services/white-label-cloud/
-  - /products/public-cloud-platform/
+  - /solutions/public-cloud-platform/
   - /products/cozystack/
 ---
 

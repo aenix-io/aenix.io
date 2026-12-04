@@ -78,7 +78,7 @@ The third change is what the MSP sells. Instead of "we look after your servers",
 
 ## The target architecture, briefly
 
-The platform Ænix builds for this is the [Ænix Public Cloud Platform](/products/public-cloud-platform/), running on [Cozystack](https://cozystack.io), the open-source CNCF Sandbox project Ænix created and co-maintains. A few properties matter for an MSP specifically.
+The platform Ænix builds for this is the [Ænix Public Cloud Platform](/solutions/public-cloud-platform/), running on [Cozystack](https://cozystack.io), the open-source CNCF Sandbox project Ænix created and co-maintains. A few properties matter for an MSP specifically.
 
 Virtual machines and containers run on one Kubernetes API. VMs run through KubeVirt, so a customer's existing Windows or Linux servers land as VMs, while new workloads can go straight to managed Kubernetes. The MSP does not operate two platforms to serve old and new.
 
@@ -86,7 +86,7 @@ Tenants nest. The MSP has its own tenant, inside it there is a tenant per custom
 
 The managed services catalog is curated. The MSP decides what to expose. If it can back PostgreSQL with real operational expertise but not Kafka, it exposes PostgreSQL and hides Kafka. The catalog should match what the MSP can support at three in the morning, not everything the platform can technically run.
 
-The customer-facing portal is the Cozystack Dashboard with the MSP's logo, titles and favicon, branded once for the whole platform, and each customer tenant can publish its services on its own domain. White-labelling is an open-source Cozystack feature. Billing runs through the [WHMCS integration](/products/whmcs-integration/), a proprietary Ænix module included in the subscription, either with WHMCS as the customer-facing front or with the Dashboard in front and WHMCS as the billing back-end. Overdue accounts can be suspended from the platform without an engineering ticket.
+The customer-facing portal is the Cozystack Dashboard with the MSP's logo, titles and favicon, branded once for the whole platform, and each customer tenant can publish its services on its own domain. White-labelling is an open-source Cozystack feature. Billing runs through the [WHMCS integration](/solutions/whmcs-public-cloud/), a proprietary Ænix module included in the subscription, either with WHMCS as the customer-facing front or with the Dashboard in front and WHMCS as the billing back-end. Overdue accounts can be suspended from the platform without an engineering ticket.
 
 ## Bringing existing customer estates across
 

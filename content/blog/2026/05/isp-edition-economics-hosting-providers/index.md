@@ -8,7 +8,7 @@ author: "Timur Tukaev"
 type: "article"
 topics: ["Hosting", "Cozystack", "Multi-tenancy", "Platform Engineering", "Cloud"]
 language: "en"
-companion_landing: "/products/public-cloud-platform/"
+companion_landing: "/solutions/public-cloud-platform/"
 companion_label: "See Public Cloud Platform product details →"
 quiz:
   title: "Test yourself: Public Cloud Platform unit economics"
@@ -302,7 +302,7 @@ full multi-region operation.
 
 ## Where to dig deeper
 
-- **[Public Cloud Platform landing page](/products/public-cloud-platform/)** —
+- **[Public Cloud Platform landing page](/solutions/public-cloud-platform/)** —
   feature list, pricing block, FAQ
 - **[Hosting providers industry page](/industries/hosting-providers/)** —
   hosting-provider-specific positioning

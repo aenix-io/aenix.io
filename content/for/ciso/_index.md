@@ -11,7 +11,7 @@ related_pages:
   - /solutions/dora-compliance/
   - /solutions/nis2-compliance/
   - /solutions/data-sovereignty/
-  - /products/private-cloud-platform/
+  - /solutions/enterprise-cloud-platform/
   - /products/cozystack/
 ---
 
@@ -19,7 +19,7 @@ related_pages:
 
 **DORA, NIS2 and data-residency turned cloud into a control-and-evidence problem: prove where data lives, who holds the keys, how far the supplier chain reaches. You need a platform where the answers are structural — your hardware, your jurisdiction, your access rules. Ænix delivers it turnkey, or builds it with you.**
 
-> **Pairs with:** **[DORA](/solutions/dora-compliance/)**, **[NIS2](/solutions/nis2-compliance/)** and **[data-sovereignty](/solutions/data-sovereignty/)** engagements, **[Ænix Private Cloud Platform](/products/private-cloud-platform/)**, on open-source **[Cozystack](/products/cozystack/)**.
+> **Pairs with:** **[DORA](/solutions/dora-compliance/)**, **[NIS2](/solutions/nis2-compliance/)** and **[data-sovereignty](/solutions/data-sovereignty/)** engagements, **[Ænix Private Cloud Platform](/solutions/enterprise-cloud-platform/)**, on open-source **[Cozystack](/products/cozystack/)**.
 
 <div class="cta-row">
   <a class="cta-primary" href="/contact/">Book a call</a>
@@ -51,7 +51,7 @@ Move regulated workloads onto infrastructure where sovereignty is a property of 
 
 ## Two ways Ænix helps you
 
-**1. Run a turnkey platform.** [Ænix Private Cloud Platform](/products/private-cloud-platform/) runs on your hardware in your jurisdiction, with opt-in volume encryption whose key handling is designed with you, backups to storage outside the cluster, and an air-gapped option — the regulated cloud you operate, with Ænix support behind it. The measured evidence for each control is on the [compliance evidence pages](/certification/#security-compliance).
+**1. Run a turnkey platform.** [Ænix Private Cloud Platform](/solutions/enterprise-cloud-platform/) runs on your hardware in your jurisdiction, with opt-in volume encryption whose key handling is designed with you, backups to storage outside the cluster, and an air-gapped option — the regulated cloud you operate, with Ænix support behind it. The measured evidence for each control is on the [compliance evidence pages](/certification/#security-compliance).
 
 **2. Assess and build with our team.** Cozystack is the framework; **Ænix is your engineering and assessment team** for [DORA](/solutions/dora-compliance/), [NIS2](/solutions/nis2-compliance/) and [data-sovereignty](/solutions/data-sovereignty/) work — a control-level map of where data lives today, the gaps, and the remediation build.
 

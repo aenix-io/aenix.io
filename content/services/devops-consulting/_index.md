@@ -6,7 +6,7 @@ related_pages:
   - /services/platform-engineering/
   - /services/kubernetes-consulting/
   - /services/platform-readiness-assessment/
-  - /products/private-cloud-platform/
+  - /solutions/enterprise-cloud-platform/
   - /products/cozystack/
 language: "en"
 quick_facts_style: "rows"
@@ -48,7 +48,7 @@ faq:
 
 **Most "DevOps consulting" engagements are sold by Big-4 firms and delivered by management consultants whose deepest production experience is reading Gartner reports. The deliverable is usually a transformation roadmap that sits on a shelf. We do the opposite: senior engineers who build and operate platforms in production, working alongside your team, with written runbooks your team owns afterwards.**
 
-> **Pairs with:** **[Developer self-service](/products/private-cloud-platform/)** when DevOps work scales into a full Internal Developer Platform. For technical scope on existing infrastructure: stand-alone consulting engagement.
+> **Pairs with:** **[Developer self-service](/solutions/enterprise-cloud-platform/)** when DevOps work scales into a full Internal Developer Platform. For technical scope on existing infrastructure: stand-alone consulting engagement.
 
 Ænix created [Cozystack](/products/cozystack/) and co-maintains it — an open-source CNCF project with deployments across hosting, regulated finance, telecom, AI and academia (see the [case studies](/case-studies/)). Our DevOps consulting engagements extend our engineers into yours — for assessment, transformation, or sustained operations.
 

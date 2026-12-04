@@ -15,8 +15,8 @@ related_pages:
   - /solutions/nis2-compliance/
   - /solutions/sovereign-ai/
   - /industries/public-sector/
-  - /products/private-cloud-platform/
-  - /products/ai-platform/
+  - /solutions/enterprise-cloud-platform/
+  - /solutions/ai-cloud-platform/
   - /services/platform-readiness-assessment/
   - /resources/nis2-compliance-checklist/
   - /case-studies/sovereign-public-cloud/
@@ -63,7 +63,7 @@ faq:
 
 AENIX s.r.o. holds [ISO/IEC 27001:2022 certification](/compliance/iso-27001/) for its own ISMS. Security leads can start with the [CISO guide](/for/ciso/).
 
-> **Pairs with:** **[Ænix Private Cloud Platform](/products/private-cloud-platform/)** for the regulated cloud foundation; **[AI Platform](/products/ai-platform/)** for medical imaging, clinical NLP, and decision-support AI on patient data. Free [NIS2 Compliance Checklist →](/resources/nis2-compliance-checklist/).
+> **Pairs with:** **[Ænix Private Cloud Platform](/solutions/enterprise-cloud-platform/)** for the regulated cloud foundation; **[AI Platform](/solutions/ai-cloud-platform/)** for medical imaging, clinical NLP, and decision-support AI on patient data. Free [NIS2 Compliance Checklist →](/resources/nis2-compliance-checklist/).
 
 <div class="cta-row">
   <a class="cta-primary" href="/contact/">Book a call</a>

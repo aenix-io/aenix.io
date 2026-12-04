@@ -10,8 +10,8 @@ faq_style: "rows"
 primary_keyword: "cloudstack migration"
 secondary_keywords: ["apache cloudstack migration", "cloudstack to kubernetes", "cloudstack alternative", "migrate from cloudstack"]
 related_pages:
-  - /products/public-cloud-platform/
-  - /products/whmcs-integration/
+  - /solutions/public-cloud-platform/
+  - /solutions/whmcs-public-cloud/
   - /products/cozystack/
   - /services/platform-readiness-assessment/
   - /alternatives/openstack-alternative/
@@ -54,7 +54,7 @@ service:
 
 **Apache CloudStack is not dying — it is an active Apache project that picked up users during the VMware exodus. Providers leave it for a different reason: their customers now want managed Kubernetes, databases and object storage next to the VMs, and running CloudStack plus a separate Kubernetes stack means paying for two control planes and staffing both.**
 
-> **Pairs with:** **[Ænix Public Cloud Platform](/products/public-cloud-platform/)** — CloudStack estates are almost always sold to external customers, so the tenant model, service catalogue and billing are the parts that have to survive the move. See also **[WHMCS integration](/products/whmcs-integration/)** if CloudStack is billed through WHMCS.
+> **Pairs with:** **[Ænix Public Cloud Platform](/solutions/public-cloud-platform/)** — CloudStack estates are almost always sold to external customers, so the tenant model, service catalogue and billing are the parts that have to survive the move. See also **[WHMCS integration](/solutions/whmcs-public-cloud/)** if CloudStack is billed through WHMCS.
 
 <div class="cta-row">
   <a class="cta-primary" href="/contact/">Book a call</a>

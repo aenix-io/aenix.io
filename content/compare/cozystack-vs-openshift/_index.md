@@ -8,7 +8,7 @@ secondary_keywords:
 description: "Cozystack vs OpenShift Virtualization: both run VMs on Kubernetes with KubeVirt; they differ in licensing, operational footprint, multi-tenancy and support."
 related_pages:
   - /alternatives/openshift-alternative/
-  - /products/private-cloud-platform/
+  - /solutions/enterprise-cloud-platform/
   - /products/cozystack/
   - /migration/ibm/
 language: "en"
@@ -48,7 +48,7 @@ faq:
 
 **Both KubeVirt-based. Different commercial models, different operational footprints.**
 
-> **Pairs with:** **[Ænix Private Cloud Platform](/products/private-cloud-platform/)** — regulated enterprises evaluating an OpenShift alternative, including the developer self-service layer that replaces the OpenShift developer experience.
+> **Pairs with:** **[Ænix Private Cloud Platform](/solutions/enterprise-cloud-platform/)** — regulated enterprises evaluating an OpenShift alternative, including the developer self-service layer that replaces the OpenShift developer experience.
 
 <div class="compare-elevated compare-elevated--col3">
 

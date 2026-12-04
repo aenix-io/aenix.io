@@ -2,7 +2,7 @@
 title: "AI platform build — custom AI infrastructure for startups and enterprises"
 seo_title: "AI platform build: dedicated GPU infrastructure"
 description: "Dedicated GPU infrastructure for sustained inference, fine-tuning and training on NVIDIA data-centre GPUs, with vLLM or Triton serving, built on Cozystack."
-related_pages: ["/solutions/sovereign-ai/", "/products/ai-platform/", "/products/cozystack/", "/case-studies/bare-metal-gpu-inference/"]
+related_pages: ["/solutions/sovereign-ai/", "/solutions/ai-cloud-platform/", "/products/cozystack/", "/case-studies/bare-metal-gpu-inference/"]
 language: "en"
 quick_facts_style: "rows"
 faq_style: "rows"
@@ -40,7 +40,7 @@ faq:
 
 **AI startups and AI-heavy enterprises in 2026 face the same architectural choice: rent inference at hyperscaler economics, or build dedicated infrastructure that pays back at scale. For sustained workloads (24/7 inference, fine-tuning, training), dedicated infrastructure usually wins after a year of operation. Ænix builds these platforms end-to-end.**
 
-> **Pairs with:** **[Ænix AI Platform](/products/ai-platform/)** — AI infrastructure with multi-tenant GPU scheduling on NVIDIA data-centre GPUs, blueprints for inference + fine-tuning + RAG, sovereignty controls for regulated AI workloads. Free [Sovereign AI Decision Guide →](/resources/sovereign-ai-decision-guide/).
+> **Pairs with:** **[Ænix AI Platform](/solutions/ai-cloud-platform/)** — AI infrastructure with multi-tenant GPU scheduling on NVIDIA data-centre GPUs, blueprints for inference + fine-tuning + RAG, sovereignty controls for regulated AI workloads. Free [Sovereign AI Decision Guide →](/resources/sovereign-ai-decision-guide/).
 
 <div class="cta-row">
   <a class="cta-primary" href="/contact/">Book a call</a>

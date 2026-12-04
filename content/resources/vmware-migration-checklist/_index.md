@@ -10,8 +10,8 @@ related_pages:
   - /migration/vmware/
   - /alternatives/vmware-alternative/
   - /services/platform-readiness-assessment/
-  - /products/public-cloud-platform/
-  - /products/private-cloud-platform/
+  - /solutions/public-cloud-platform/
+  - /solutions/enterprise-cloud-platform/
 language: "en"
 quick_facts_style: "rows"
 faq_style: "rows"
@@ -47,7 +47,7 @@ faq:
 
 **A 25-point checklist for organizations evaluating a VMware exit. Covers inventory, dependencies, networking, storage, multi-tenancy, AI/GPU, sovereignty, and operational readiness. Used by Ænix during Platform Readiness Assessments (14 or 28 days) and offered free to teams in early evaluation.**
 
-> **Pairs with:** **[Ænix Public Cloud Platform](/products/public-cloud-platform/)** for hosting providers exiting VMware Cloud Director; **[Private Cloud Platform](/products/private-cloud-platform/)** for regulated enterprises exiting VCF.
+> **Pairs with:** **[Ænix Public Cloud Platform](/solutions/public-cloud-platform/)** for hosting providers exiting VMware Cloud Director; **[Private Cloud Platform](/solutions/enterprise-cloud-platform/)** for regulated enterprises exiting VCF.
 
 <div class="lead-magnet-form">
 {{< pipedrive-form type="lead-magnet" resource="vmware-migration-checklist" >}}

@@ -7,7 +7,7 @@ secondary_keywords:
   - "Proxmox to Cozystack migration"
   - "Proxmox to KubeVirt"
   - "migrate from Proxmox"
-related_pages: ["/alternatives/proxmox-alternative/", "/compare/cozystack-vs-proxmox/", "/products/public-cloud-platform/", "/products/cozystack/", "/services/platform-readiness-assessment/"]
+related_pages: ["/alternatives/proxmox-alternative/", "/compare/cozystack-vs-proxmox/", "/solutions/public-cloud-platform/", "/products/cozystack/", "/services/platform-readiness-assessment/"]
 language: "en"
 quick_facts_style: "rows"
 faq_style: "rows"
@@ -47,7 +47,7 @@ faq:
 
 **Proxmox VE is excellent at SMB scale. When deployments grow into multi-tenant cloud builders or service-provider models, the operational model strains. Ænix runs Proxmox-to-Cozystack migrations end-to-end.**
 
-> **Pairs with:** **[Ænix Public Cloud Platform](/products/public-cloud-platform/)** — a complete public-cloud product for hosting providers and regional clouds outgrowing Proxmox: customer portal, billing and service catalog. WHMCS-integrated billing, multi-tenant Tenant CRD, productized installer. Support tiers from $1,250 per 10 nodes per month.
+> **Pairs with:** **[Ænix Public Cloud Platform](/solutions/public-cloud-platform/)** — a complete public-cloud product for hosting providers and regional clouds outgrowing Proxmox: customer portal, billing and service catalog. WHMCS-integrated billing, multi-tenant Tenant CRD, productized installer. Support tiers from $1,250 per 10 nodes per month.
 
 <div class="cta-row">
   <a class="cta-primary" href="/contact/">Book a call</a>

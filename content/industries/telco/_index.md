@@ -8,8 +8,8 @@ related_pages:
   - /solutions/cloud-repatriation/
   - /services/private-cloud-consulting/
   - /services/platform-readiness-assessment/
-  - /products/public-cloud-platform/
-  - /products/private-cloud-platform/
+  - /solutions/public-cloud-platform/
+  - /solutions/enterprise-cloud-platform/
   - /products/cozystack/
 language: "en"
 quick_facts_style: "rows"
@@ -50,7 +50,7 @@ faq:
 
 Ænix builds platforms for telecom operators across the EU, DACH, and Central Asia. Same platform, [Cozystack](/products/cozystack/), at core and edge. AENIX s.r.o. holds [ISO/IEC 27001:2022 certification](/compliance/iso-27001/) for its own ISMS; cloud leads can start with the [head of cloud guide](/for/head-of-cloud/).
 
-> **Pairs with:** **[Ænix Public Cloud Platform](/products/public-cloud-platform/)** for telcos launching customer-facing sovereign cloud products at multi-region scale; **[Private Cloud Platform](/products/private-cloud-platform/)** for NIS2-aligned internal cloud and edge platforms.
+> **Pairs with:** **[Ænix Public Cloud Platform](/solutions/public-cloud-platform/)** for telcos launching customer-facing sovereign cloud products at multi-region scale; **[Private Cloud Platform](/solutions/enterprise-cloud-platform/)** for NIS2-aligned internal cloud and edge platforms.
 
 <div class="cta-row">
   <a class="cta-primary" href="/contact/">Book a call</a>

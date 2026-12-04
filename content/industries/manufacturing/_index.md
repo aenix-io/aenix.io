@@ -6,7 +6,7 @@ related_pages:
   - /solutions/data-sovereignty/
   - /solutions/nis2-compliance/
   - /services/platform-readiness-assessment/
-  - /products/private-cloud-platform/
+  - /solutions/enterprise-cloud-platform/
   - /products/cozystack/
 language: "en"
 quick_facts_style: "rows"
@@ -49,7 +49,7 @@ faq:
 
 Ænix builds platforms for manufacturing organizations across the EU, DACH, and Central Asia.
 
-> **Pairs with:** **[Ænix Private Cloud Platform](/products/private-cloud-platform/)** — multi-DC + edge architecture for industrial IT/OT, built to support NIS2 for critical-product manufacturing, air-gap support for OT networks.
+> **Pairs with:** **[Ænix Private Cloud Platform](/solutions/enterprise-cloud-platform/)** — multi-DC + edge architecture for industrial IT/OT, built to support NIS2 for critical-product manufacturing, air-gap support for OT networks.
 
 <div class="cta-row">
   <a class="cta-primary" href="/contact/">Book a call</a>

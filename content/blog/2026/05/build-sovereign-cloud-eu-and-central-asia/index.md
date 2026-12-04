@@ -130,4 +130,4 @@ A sovereign cloud product takes longer to build than a non-sovereign one:
 
 Ænix builds sovereign cloud products end-to-end, with a team of about 20 people in the EU and Central Asia. Open-source foundation. Procurement-ready documentation.
 
-For details, see the **[sovereign cloud builder service](/services/sovereign-cloud-builder/)** and **[Ænix Public Cloud Platform](/products/public-cloud-platform/)**.
+For details, see the **[sovereign cloud builder service](/services/sovereign-cloud-builder/)** and **[Ænix Public Cloud Platform](/solutions/public-cloud-platform/)**.

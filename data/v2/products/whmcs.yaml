@@ -1,4 +1,4 @@
-# /products/whmcs-integration/ — Figma 189:8394.
+# /solutions/whmcs-public-cloud/ — Figma 189:8394.
 kicker: WHMCS-backed Public Cloud
 title: Sell cloud services
 accent: through WHMCS.
@@ -28,4 +28,4 @@ details:
 contact:
   title: Planning a new storefront?
   text: Public Cloud Platform includes the Ænix customer portal and billing.
-  button: { label: Explore Public Cloud, url: /products/public-cloud-platform/ }
+  button: { label: Explore Public Cloud, url: /solutions/public-cloud-platform/ }

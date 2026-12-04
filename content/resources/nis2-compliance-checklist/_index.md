@@ -11,7 +11,7 @@ type: "page"
 related_pages:
   - /solutions/nis2-compliance/
   - /resources/dora-compliance-checklist/
-  - /products/private-cloud-platform/
+  - /solutions/enterprise-cloud-platform/
 language: "en"
 quick_facts_style: "rows"
 faq_style: "rows"
@@ -45,7 +45,7 @@ faq:
 
 **A 35-point checklist for essential and important entities subject to NIS2. Covers Article 21 risk management measures (10 areas), Article 23 incident reporting timelines, supply-chain transparency, business continuity, MFA, encryption, and architecture-level controls. Used by Ænix during NIS2-aligned readiness engagements.**
 
-> **Pairs with:** **[Ænix Private Cloud Platform](/products/private-cloud-platform/)** — built to supply the platform-side controls NIS2 work draws on: Tenant CRD with Cilium NetworkPolicy for segmentation, opt-in volume encryption (LUKS on LINSTOR), and audit logging with configurable retention that you can ship to your own immutable store.
+> **Pairs with:** **[Ænix Private Cloud Platform](/solutions/enterprise-cloud-platform/)** — built to supply the platform-side controls NIS2 work draws on: Tenant CRD with Cilium NetworkPolicy for segmentation, opt-in volume encryption (LUKS on LINSTOR), and audit logging with configurable retention that you can ship to your own immutable store.
 
 <div class="lead-magnet-form">
 {{< pipedrive-form type="lead-magnet" resource="nis2-compliance-checklist" >}}

@@ -48,7 +48,7 @@ What customers can self-provision: VMs, K8s clusters, managed databases (Postgre
 Self-service UI (Cozystack Dashboard or custom). Catalog browsing, provisioning, monitoring, billing visibility.
 
 ### 5. Billing
-Production-ready WHMCS integration in two modes — shipped by Ænix as the [WHMCS integration](/products/whmcs-integration/) rather than as part of open-source Cozystack. Custom billing for specific markets.
+Production-ready WHMCS integration in two modes — shipped by Ænix as the [WHMCS integration](/solutions/whmcs-public-cloud/) rather than as part of open-source Cozystack. Custom billing for specific markets.
 
 ### 6. Operations
 24×7 NOC, customer support, SLA management, observability per tenant, incident response.
@@ -103,4 +103,4 @@ Generic cloud product with no differentiation from the hyperscalers. Customers d
 - **Platform build** — platform live in weeks once hardware is ready; portal, billing, operations workflows and first-cohort onboarding follow. Multi-region programmes: 3-6 month pilot, then 9-18 months to full multi-region
 - **Ongoing (optional)** — support subscription from the [published tiers](/pricing/), plus managed services during ramp
 
-For details, see the **[public cloud builder service](/services/public-cloud-builder/)** and **[Ænix Public Cloud Platform](/products/public-cloud-platform/)**.
+For details, see the **[public cloud builder service](/services/public-cloud-builder/)** and **[Ænix Public Cloud Platform](/solutions/public-cloud-platform/)**.

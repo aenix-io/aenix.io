@@ -9,8 +9,8 @@ related_pages:
   - /solutions/cloud-repatriation/
   - /solutions/sovereign-ai/
   - /services/platform-readiness-assessment/
-  - /products/private-cloud-platform/
-  - /products/public-cloud-platform/
+  - /solutions/enterprise-cloud-platform/
+  - /solutions/public-cloud-platform/
   - /products/cozystack/
 language: "en"
 quick_facts_style: "rows"
@@ -53,7 +53,7 @@ faq:
 
 Ænix runs a structured engagement that produces a control-level map of where your data actually lives today, where the gaps are, and what sovereignty-by-design looks like for your stack.
 
-> **Pairs with:** **[Ænix Private Cloud Platform](/products/private-cloud-platform/)** for regulated enterprises consuming sovereign cloud internally, or **[Public Cloud Platform](/products/public-cloud-platform/)** for operators offering it as a product — your hardware, your jurisdiction, opt-in volume encryption, air-gapped installation optional.
+> **Pairs with:** **[Ænix Private Cloud Platform](/solutions/enterprise-cloud-platform/)** for regulated enterprises consuming sovereign cloud internally, or **[Public Cloud Platform](/solutions/public-cloud-platform/)** for operators offering it as a product — your hardware, your jurisdiction, opt-in volume encryption, air-gapped installation optional.
 
 <div class="cta-row">
   <a class="cta-primary" href="/contact/">Book a call</a>

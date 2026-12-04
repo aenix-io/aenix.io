@@ -333,11 +333,11 @@ Poor fit:
   the commercial landing
 - **[Platform engineering services](/services/platform-engineering/)** —
   the smaller-scope engagement
-- **[Internal Developer Platform services](/services/internal-developer-platform/)** —
+- **[Internal Developer Platform services](/solutions/internal-developer-platform/)** —
   the IDP-layer engagement
 - **[Developer self-service solution page](/solutions/developer-self-service/)** —
   for product-engineering-focused organisations
-- **[Enterprise Cloud Platform product page](/products/private-cloud-platform/)** —
+- **[Enterprise Cloud Platform product page](/solutions/enterprise-cloud-platform/)** —
   for regulated organisations
 - **[Internal developer platform — 6 patterns without Backstage lock-in](/blog/2026/05/internal-developer-platform-examples-without-backstage/)** —
   six production patterns

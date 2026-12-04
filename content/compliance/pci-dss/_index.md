@@ -11,7 +11,7 @@ related_pages:
   - /compliance/cis-benchmark/
   - /compliance/gdpr/
   - /industries/financial-services/
-  - /products/private-cloud-platform/
+  - /solutions/enterprise-cloud-platform/
   - /alternatives/vmware-alternative/
 direct_answer: |
   **The Ænix platforms provide most of the technical controls a PCI DSS v4.0.1 assessment depends on, and several are active on a fresh installation: tenant network isolation enforced by Cilium policies, privileged workloads refused by admission, automatic TLS for published services, and encrypted backups. Others ship but stay off until you enable them — single sign-on with MFA, volume encryption, restricted egress, encrypted east-west traffic, longer audit retention — and each is a configuration option rather than a development project. No platform passes a PCI DSS audit: a Qualified Security Assessor certifies a scoped cardholder data environment, not a product, and Ænix claims no PCI DSS certification. The controls below were verified against Cozystack v1.6, the open-source engine the Ænix platforms are built from, with commands you can run on your own cluster.**
@@ -262,7 +262,7 @@ Cozystack is Apache 2.0 and its source is public, so nothing above has to be tak
 
 <div class="cta-row">
   <a class="cta-primary" href="/contact/">Talk to an engineer</a>
-  <a class="cta-secondary" href="/products/private-cloud-platform/">Ænix Private Cloud Platform →</a>
+  <a class="cta-secondary" href="/solutions/enterprise-cloud-platform/">Ænix Private Cloud Platform →</a>
 </div>
 
 ---

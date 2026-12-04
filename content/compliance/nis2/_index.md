@@ -14,7 +14,7 @@ related_pages:
   - /compliance/dora/
   - /compliance/cis-benchmark/
   - /compliance/iso-27001/
-  - /products/private-cloud-platform/
+  - /solutions/enterprise-cloud-platform/
 direct_answer: |
   **This page is the platform-side half of a NIS2 conversation: for each of the ten measures in Article 21(2) of Directive (EU) 2022/2555, what the Ænix platforms supply, what ships but stays off until you enable it, and what remains the entity's own work. The platform supports incident handling, business continuity, access control, encryption and vulnerability management with concrete mechanisms — tenant network isolation, an immutable node OS, replicated storage, encrypted backups, Keycloak single sign-on with multi-factor authentication, audit logs and alerting. It also feeds the Article 23 reporting clock with the records an early warning and a final report draw on. It cannot hold the obligation: NIS2 binds essential and important entities and their management bodies (Article 20), not software. The platforms are built to support NIS2-aligned architectures; Ænix makes no claim that a platform is "NIS2 compliant".**
 quick_facts:
