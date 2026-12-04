@@ -91,8 +91,11 @@ params:
 
 menus:
   main:
-    # Header of the pages still on the legacy theme. It mirrors the 2026
-    # header (data/v2/nav.yaml), so every page offers the same navigation.
+    # NOTE: not rendered since 2026-12-04 — the legacy pages now carry the
+    # 2026 header itself (partials/v2/header.html via layouts/_default/
+    # baseof.html, menu from data/v2/nav.yaml). Kept for reference until
+    # the legacy header partial is removed.
+    # It mirrored the 2026 header, so every page offered the same navigation.
     # The sections waiting for a decision (industries, alternatives, compare,
     # migration, services, the old solutions, for) stay live and indexed but
     # are in no menu (owner, 2026-12-04: "только из меню"). The footer keeps

@@ -3,7 +3,8 @@
 {{- if or (eq .Params.language "de") (hasPrefix .RelPermalink "/de/") -}}{{- $lang = "de" -}}
 {{- else if or (eq .Params.language "ru") (hasPrefix .RelPermalink "/ru/") -}}{{- $lang = "ru" -}}
 {{- else if or (eq .Params.language "fr") (hasPrefix .RelPermalink "/fr/") -}}{{- $lang = "fr" -}}{{- end -}}
-<html lang="{{ $lang }}">
+{{- /* data-theme: the 2026 header uses the dark tokens; legacy pages are dark only. */}}
+<html lang="{{ $lang }}" data-theme="dark">
 <head>
   <meta charset="utf-8">
   {{- if or (eq .Kind "404") (eq .RelPermalink "/404.html") }}
@@ -66,6 +67,14 @@
   {{ partial "seo/head.html" . }}
 
   {{ block "head" . }}{{ end }}
+
+  {{/* The 2026 header (partials/v2/header.html, below): its tokens, header and
+       search styles plus v2/css/legacy-shell.css, which scopes the 2026 base
+       rules to it and undoes the legacy rules sharing its class names. After
+       every legacy sheet so it wins the shared names. */}}
+  <link rel="preload" href="/v2/fonts/nunito-sans-var-latin.woff2" as="font" type="font/woff2" crossorigin>
+  {{- $shell := slice (resources.Get "v2/css/tokens.css") (resources.Get "v2/css/header.css") (resources.Get "v2/css/search.css") (resources.Get "v2/css/legacy-shell.css") | resources.Concat "v2/css/legacy-shell.bundle.css" | minify | fingerprint }}
+  <link rel="stylesheet" href="{{ $shell.RelPermalink }}" integrity="{{ $shell.Data.Integrity }}">
 </head>
 <body class="{{ with .Params.bodyClass }}{{ . }}{{ end }}">
   {{/* GTM <noscript> fallback (only renders when GTM container is configured AND consent granted; here we emit it always so GTM works for no-JS visitors after consent decision is reflected in a cookie, but since cookie-gating happens client-side this is best-effort) */}}
@@ -74,7 +83,11 @@
     height="0" width="0" style="display:none;visibility:hidden" aria-hidden="true"></iframe></noscript>
   {{ end }}
 
-  {{ partial "header.html" . }}
+  {{/* The same header as the 2026 pages (owner, 2026-12-04: the legacy menu
+       looked broken next to them). "legacy-shell" leaves out the theme toggle:
+       legacy pages have no light theme. */}}
+  {{ .Store.Set "legacy-shell" true }}
+  {{ partial "v2/header.html" . }}
 
   {{/* Site search (Pagefind) indexes <main> only, so header, footer and the
        cookie banner stay out of results. Noindex pages and tag pages are left
@@ -116,6 +129,11 @@
     <script src="{{ $orb.RelPermalink }}" defer></script>
   {{ end }}
   {{ end }}
+
+  {{/* 2026 header behaviour: dropdowns, mobile menu, search. Every other feature
+       in site.js waits for 2026-only data attributes, so it stays idle here. */}}
+  {{- $v2js := resources.Get "v2/js/site.js" | js.Build (dict "minify" hugo.IsProduction "target" "es2019") | fingerprint }}
+  <script src="{{ $v2js.RelPermalink }}" integrity="{{ $v2js.Data.Integrity }}" defer></script>
 
   {{ block "scripts" . }}{{ end }}
 </body>

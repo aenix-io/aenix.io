@@ -24,6 +24,9 @@ function applyTheme(theme) {
 }
 
 function initTheme() {
+  /* Legacy-theme pages carry the 2026 header without a toggle and are dark
+     only: leave the stored choice alone there. */
+  if (!document.querySelector("[data-theme-toggle]")) return;
   const current = doc.getAttribute("data-theme") === "light" ? "light" : "dark";
   applyTheme(current);
   document.querySelectorAll("[data-theme-toggle]").forEach((btn) => {
