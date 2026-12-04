@@ -8,7 +8,7 @@ secondary_keywords:
   - "Forklift VMware migration"
   - "VCF exit"
 description: "VMware migration end to end: Forklift cold and warm transfer, VDDK and virt-v2v realities, cohort cutover with parallel-run validation, VCF decommission."
-related_pages: ["/alternatives/vmware-alternative/", "/compare/cozystack-vs-vmware/", "/alternatives/vmware-alternatives/", "/solutions/cloud-repatriation/", "/services/platform-readiness-assessment/", "/products/", "/products/cozystack/", "/partners/", "/for/head-of-infrastructure/"]
+related_pages: ["/alternatives/vmware-alternative/", "/compare/cozystack-vs-vmware/", "/alternatives/vmware-alternatives/", "/solutions/cloud-repatriation/", "/services/platform-readiness-assessment/", "/products/cozystack/", "/partners/", "/for/head-of-infrastructure/"]
 language: "en"
 quick_facts_style: "rows"
 faq_style: "rows"

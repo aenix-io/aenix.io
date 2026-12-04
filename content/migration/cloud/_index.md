@@ -58,7 +58,7 @@ service:
 
 The team that ships your migration created and co-maintains [Cozystack](/products/cozystack/) — the open-source platform most private-cloud migrations land on. We work alongside your engineers for assessment, sequencing, and implementation.
 
-> **Pairs with:** one of the **[Ænix platforms](/products/)** — the destination follows the buyer profile. Organizations that sell cloud to external customers (hosters, MSPs, telcos, national operators) land on the **[Public Cloud Platform](/solutions/public-cloud-platform/)**; regulated organizations running cloud for their own developers land on the **[Private Cloud Platform](/solutions/enterprise-cloud-platform/)**, whose developer self-service layer replaces the internal PaaS; GPU and inference estates land on the **[AI Platform](/solutions/ai-cloud-platform/)**.
+> **Pairs with:** one of the **[Ænix platforms](/#solutions)** — the destination follows the buyer profile. Organizations that sell cloud to external customers (hosters, MSPs, telcos, national operators) land on the **[Public Cloud Platform](/solutions/public-cloud-platform/)**; regulated organizations running cloud for their own developers land on the **[Private Cloud Platform](/solutions/enterprise-cloud-platform/)**, whose developer self-service layer replaces the internal PaaS; GPU and inference estates land on the **[AI Platform](/solutions/ai-cloud-platform/)**.
 
 <div class="cta-row">
   <a class="cta-primary" href="/contact/">Book a call</a>

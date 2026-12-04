@@ -2,7 +2,7 @@
 title: "Cloud strategy consultancy — engineers who run platforms, not slide-deck strategists"
 seo_title: "Cloud strategy consultancy from platform engineers"
 description: "Cloud strategy from architects who run production platforms: workload classification, an honest TCO model and migration sequencing in a written report."
-related_pages: ["/services/platform-readiness-assessment", "/solutions/cloud-cost-optimization", "/solutions/cloud-repatriation", "/products/", "/products/cozystack"]
+related_pages: ["/services/platform-readiness-assessment", "/solutions/cloud-cost-optimization", "/solutions/cloud-repatriation", "/products/cozystack"]
 language: "en"
 quick_facts_style: "rows"
 faq_style: "rows"
@@ -38,7 +38,7 @@ faq:
 
 **Cloud strategy is a question architects and senior engineers can answer better than management consultants. Ænix runs cloud strategy engagements as part of the same Platform Readiness Assessment that delivers actionable architecture — written report with named workloads, costs, and timelines, not a 200-page transformation plan.**
 
-> **Pairs with:** all three **[Ænix platforms](/products/)** — the strategy output names which one fits your buyer profile and engagement scope.
+> **Pairs with:** all three **[Ænix platforms](/#solutions)** — the strategy output names which one fits your buyer profile and engagement scope.
 
 <div class="cta-row">
   <a class="cta-primary" href="/contact/">Book a call</a>

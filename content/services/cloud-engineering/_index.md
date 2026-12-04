@@ -2,7 +2,7 @@
 title: "Cloud engineering services — practical engineering across hyperscaler, hybrid, and on-prem"
 seo_title: "Cloud engineering services from platform engineers"
 description: "Senior cloud engineers who do the work: architecture, IaC, observability, CI/CD and FinOps across hyperscaler, hybrid and on-prem. Review, build or managed."
-related_pages: ["/services/platform-engineering", "/services/devops-consulting", "/services/platform-readiness-assessment", "/products/", "/products/cozystack"]
+related_pages: ["/services/platform-engineering", "/services/devops-consulting", "/services/platform-readiness-assessment", "/products/cozystack"]
 language: "en"
 quick_facts_style: "rows"
 faq_style: "rows"
@@ -42,7 +42,7 @@ aliases:
 
 **"Cloud engineering" covers the full spectrum from hyperscaler-native architecture to private-cloud platform engineering. The Ænix engagement applies senior engineers — not consultants — to the cloud architecture, automation, and operations work your team needs.**
 
-> **Pairs with:** any of the three **[Ænix platforms](/products/)** once scope expands into a productized cloud platform. Stand-alone engineering augmentation is available without one.
+> **Pairs with:** any of the three **[Ænix platforms](/#solutions)** once scope expands into a productized cloud platform. Stand-alone engineering augmentation is available without one.
 
 <div class="cta-row">
   <a class="cta-primary" href="/contact/">Book a call</a>

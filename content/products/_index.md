@@ -36,8 +36,14 @@ faq:
     a: "Yes, and the growth path is deliberately not a replatform. A provider that starts on the price list at provider scale and grows into a multi-region national operator switches multi-region on and keeps its portal, its billing and its tenants. An enterprise that starts with a regulated private cloud and later wants GPU tenancy adds it on the same substrate, inside the tenancy boundary the auditor already reviewed."
   - q: "Is there vendor lock-in?"
     a: "The core is Apache 2.0 with no per-CPU or per-core licensing, and it is a CNCF project rather than an Ænix-owned codebase, so the engine outlives any commercial relationship with us. The proprietary Ænix modules (billing system, WHMCS integration) and Ænix support are what stop if you leave; you keep running the open-source platform on the same hardware."
-aliases:
-  - /products/aenix-platform/
+# Not built since 2026-12-04 (team review of PR #220: the lineup page was a
+# Figma overview, reachable only from the 404 page). /products/ and its old
+# alias redirect to the home page's solutions block (content/_index.md).
+# The section stays: it holds /products/cozystack/ and the support page.
+build:
+  render: never
+sitemap:
+  disable: true
 ---
 
 **Three platforms on one engine, plus two products around it. The platforms are not tiers and not alternatives — they are different surfaces on the same Cozystack foundation, and they combine.**

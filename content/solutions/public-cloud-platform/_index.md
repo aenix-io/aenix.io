@@ -63,7 +63,7 @@ The live demo runs in your browser on demo data: the customer portal (marketplac
 <div class="cta-row">
   <a class="cta-primary" href="/demo/" target="_blank" rel="noopener">Open the live demo →</a>
   <a class="cta-secondary" href="/contact/">Book a call</a>
-  <a class="cta-secondary" href="/products/">Compare platforms →</a>
+  <a class="cta-secondary" href="/#solutions">Compare platforms →</a>
 </div>
 
 ## One platform, two ends of the same scale

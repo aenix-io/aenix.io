@@ -52,7 +52,7 @@ faq:
 
 Ænix runs the technical engagement that turns "we need to leave AWS / Azure / GCP" from a board statement into a working plan with workloads ranked, costs modelled, and a destination architecture that won't reinvent the public cloud the wrong way.
 
-> **Pairs with** the **[Ænix platform](/products/)** that matches the destination: **[Private Cloud Platform](/solutions/enterprise-cloud-platform/)** if you run the capacity for your own business units, **[Public Cloud Platform](/solutions/public-cloud-platform/)** if you sell it on, **[AI Platform](/solutions/ai-cloud-platform/)** if the repatriated workloads are GPU-bound. Free [Cloud Repatriation TCO Worksheet →](/resources/cloud-repatriation-tco-worksheet/). CTOs weighing the decision: see the [CTO guide](/for/cto/).
+> **Pairs with** the **[Ænix platform](/#solutions)** that matches the destination: **[Private Cloud Platform](/solutions/enterprise-cloud-platform/)** if you run the capacity for your own business units, **[Public Cloud Platform](/solutions/public-cloud-platform/)** if you sell it on, **[AI Platform](/solutions/ai-cloud-platform/)** if the repatriated workloads are GPU-bound. Free [Cloud Repatriation TCO Worksheet →](/resources/cloud-repatriation-tco-worksheet/). CTOs weighing the decision: see the [CTO guide](/for/cto/).
 
 <div class="cta-row">
   <a class="cta-primary" href="/contact/">Book a call</a>

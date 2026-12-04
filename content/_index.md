@@ -2,6 +2,10 @@
 title: "Cloud platforms for providers, enterprises and GPU clouds"
 description: "Ænix builds cloud platforms on Cozystack (CNCF): public cloud for hosting providers, private cloud to replace VMware, and GPU/AI clouds."
 language: "en"
+# /products/ (the lineup page) stopped being built on 2026-12-04; its URLs land here.
+aliases:
+  - /products/
+  - /products/aenix-platform/
 hero_h1: "Your own cloud — for hosting providers, enterprises leaving VMware, and GPU clouds."
 hero_subtitle: "Hosting and cloud providers launch a public cloud with billing and WHMCS. Enterprises replace VMware with a private cloud they control. GPU and AI clouds turn the GPUs they own into a multi-tenant service. All three run on Cozystack, the CNCF project Ænix created and co-maintains."
 ---
@@ -78,7 +82,7 @@ One question settles it: who consumes the capacity? The same Cozystack engine ru
 
 <div style="width: min(1140px, calc(100vw - 3rem)); margin: 0 auto;">
 
-**They combine.** A provider adds GPU-as-a-Service on hardware it already runs. A bank adds the AI Platform inside the same tenancy boundary its auditor already reviewed. A telco sells a sovereign cloud product while running its regulated internal estate on the same engine. Adding a second surface is a configuration decision, not a second procurement. [How the platforms fit together →](/products/)
+**They combine.** A provider adds GPU-as-a-Service on hardware it already runs. A bank adds the AI Platform inside the same tenancy boundary its auditor already reviewed. A telco sells a sovereign cloud product while running its regulated internal estate on the same engine. Adding a second surface is a configuration decision, not a second procurement. [How the platforms fit together →](/#solutions)
 
 </div>
 
@@ -280,7 +284,7 @@ What that buys you in practice:
 
 <div class="cta-row cta-final__actions">
   <a class="cta-primary" href="/contact/">Book a call →</a>
-  <a class="cta-secondary" href="/products/">Explore platform →</a>
+  <a class="cta-secondary" href="/#solutions">Explore platform →</a>
   <a class="cta-secondary" href="/pricing/">See pricing</a>
 </div>
 

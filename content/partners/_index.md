@@ -16,7 +16,7 @@ aliases:
 
 <div class="cta-row">
   <a class="cta-primary" href="/partners/#apply">Become a partner</a>
-  <a class="cta-secondary" href="/products/">Explore the platforms →</a>
+  <a class="cta-secondary" href="/#solutions">Explore the platforms →</a>
 </div>
 
 ---
@@ -214,4 +214,4 @@ Or email [sales@aenix.io](mailto:sales@aenix.io).
 
 ---
 
-*Ænix created [Cozystack](https://cozystack.io), a CNCF project, and maintains it with maintainers from other companies. Ænix sells [three platforms](/products/) built on it — Public Cloud, Private Cloud and AI. AENIX s.r.o. (Czech Republic) and AENIX INC (Delaware, USA).*
+*Ænix created [Cozystack](https://cozystack.io), a CNCF project, and maintains it with maintainers from other companies. Ænix sells [three platforms](/#solutions) built on it — Public Cloud, Private Cloud and AI. AENIX s.r.o. (Czech Republic) and AENIX INC (Delaware, USA).*

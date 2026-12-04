@@ -10,7 +10,7 @@ language: "en"
 
 <div class="cta-row">
   <a class="cta-primary" href="/contact/">Book a call</a>
-  <a class="cta-secondary" href="/products/">Explore platform →</a>
+  <a class="cta-secondary" href="/#solutions">Explore platform →</a>
 </div>
 
 ---
@@ -108,4 +108,4 @@ CloudStack legacy environments — modernization patterns to Cozystack-based sta
 
 ---
 
-*See also: [Solutions →](/solutions/) for trigger-led entry; [Migration hubs →](/migration/) for practical patterns; [Products →](/products/) for what you buy.*
+*See also: [Solutions →](/solutions/) for trigger-led entry; [Migration hubs →](/migration/) for practical patterns; [Products →](/#solutions) for what you buy.*

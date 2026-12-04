@@ -80,4 +80,4 @@ These are 2025 surveys, two of them published by infrastructure vendors (Broadco
 
 ---
 
-*See also: [Solutions →](/solutions/) for trigger-led entry; [Services →](/services/) for engagement-led entry; [Products →](/products/) for what you buy; [Role guides →](/for/) for CTOs, CISOs and heads of infrastructure, cloud and AI.*
+*See also: [Solutions →](/solutions/) for trigger-led entry; [Services →](/services/) for engagement-led entry; [Products →](/#solutions) for what you buy; [Role guides →](/for/) for CTOs, CISOs and heads of infrastructure, cloud and AI.*

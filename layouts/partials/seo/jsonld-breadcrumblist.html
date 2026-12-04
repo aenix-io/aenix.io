@@ -44,9 +44,10 @@
                none and is a 404, and humanize made "2026th" and "9th" of them.
                A section that is only a redirect stub (/compliance/,
                /webinars/) is left out too: a crumb must not point at a
-               noindex redirect. */ -}}
+               noindex redirect. Nor is a section that is not built
+               (build.render: never, /products/): it has no URL. */ -}}
         {{- $seg := site.GetPage $cumulative -}}
-        {{- if and $seg (ne (string (or $seg.Params.layout $seg.Layout "")) "redirect") -}}
+        {{- if and $seg $seg.RelPermalink (ne (string (or $seg.Params.layout $seg.Layout "")) "redirect") -}}
           {{- $crumbs = $crumbs | append (dict "name" $seg.LinkTitle "url" $seg.RelPermalink) -}}
         {{- end -}}
       {{- end -}}

@@ -19,11 +19,11 @@ related_pages:
 
 **Broadcom reshaped the VMware partner program — and your clients want what's next. Add an open, sovereign cloud line your team co-sells into every VMware account: up to 40% margin, deal protection. Resell it, or co-deliver with Ænix as the engineering team behind it.**
 
-> **Pairs with:** the **[Ænix Partner Program](/partners/)** (up to 40% margin, deal protection, sales kit, L3 access), **[the Ænix platforms](/products/)** (Public Cloud, Private Cloud and AI, plus support and the WHMCS integration), and **[white-label cloud](/services/white-label-cloud/)** delivery. Core: open-source **[Cozystack](/products/cozystack/)**.
+> **Pairs with:** the **[Ænix Partner Program](/partners/)** (up to 40% margin, deal protection, sales kit, L3 access), **[the Ænix platforms](/#solutions)** (Public Cloud, Private Cloud and AI, plus support and the WHMCS integration), and **[white-label cloud](/services/white-label-cloud/)** delivery. Core: open-source **[Cozystack](/products/cozystack/)**.
 
 <div class="cta-row">
   <a class="cta-primary" href="/partners/#apply">Become a partner</a>
-  <a class="cta-secondary" href="/products/">Explore the platforms →</a>
+  <a class="cta-secondary" href="/#solutions">Explore the platforms →</a>
 </div>
 
 <div class="trust-badges">
@@ -51,7 +51,7 @@ Add a portfolio line that your sales team can take into every VMware renewal con
 
 ## Two ways your firm engages
 
-**1. Resell.** Sell [the Ænix platforms](/products/) (Public Cloud / Private Cloud / AI) with up to 40% margin via the [Partner Program](/partners/): deal protection, sales kit, technical pre-sales, L3 support access, training.
+**1. Resell.** Sell [the Ænix platforms](/#solutions) (Public Cloud / Private Cloud / AI) with up to 40% margin via the [Partner Program](/partners/): deal protection, sales kit, technical pre-sales, L3 support access, training.
 
 **2. Co-deliver.** For partners who deliver the build, Cozystack is the framework and **Ænix is the engineering bench** behind your team — [white-label cloud](/services/white-label-cloud/) and platform builds where you own the client and we provide the deep-tech capacity.
 
@@ -92,7 +92,7 @@ Yes — registered opportunities are reserved to the partner; no channel conflic
 No. Resell only, or co-deliver with Ænix as your engineering bench — your choice per deal.
 
 **What do we sell, exactly?**
-Three platforms on one engine — Public Cloud, Private Cloud and AI — plus enterprise support for Cozystack, the WHMCS integration and services. Because they share an engine, a customer who starts on one can add another without a second procurement, which is where the expansion revenue is. See [the platforms](/products/).
+Three platforms on one engine — Public Cloud, Private Cloud and AI — plus enterprise support for Cozystack, the WHMCS integration and services. Because they share an engine, a customer who starts on one can add another without a second procurement, which is where the expansion revenue is. See [the platforms](/#solutions).
 
 **How do we start?**
 [Become a partner](/partners/#apply) or book a call; we enable your sales team with the kit and pre-sales support.

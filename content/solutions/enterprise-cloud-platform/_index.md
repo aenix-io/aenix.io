@@ -62,7 +62,7 @@ aliases:
 
 <div class="cta-row">
   <a class="cta-primary" href="/contact/">Book a call</a>
-  <a class="cta-secondary" href="/products/">Compare platforms →</a>
+  <a class="cta-secondary" href="/#solutions">Compare platforms →</a>
 </div>
 
 ## What's included

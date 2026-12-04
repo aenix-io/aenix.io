@@ -107,7 +107,6 @@ AI:
 ## Products
 
 - **Ænix platforms** — commercial cloud products on one engine: Public Cloud Platform, Private Cloud Platform (developer self-service included) and AI Platform, plus enterprise support for self-run Cozystack and the WHMCS integration. The platforms combine; they are not tiers.
-  - [Products overview](https://aenix.io/products/)
   - [Public Cloud Platform](https://aenix.io/solutions/public-cloud-platform/)
   - [Private Cloud Platform](https://aenix.io/solutions/enterprise-cloud-platform/) (developer self-service included)
   - [AI Platform](https://aenix.io/solutions/ai-cloud-platform/)

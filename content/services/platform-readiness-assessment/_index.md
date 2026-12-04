@@ -2,7 +2,7 @@
 title: "Platform Readiness Assessment — for cloud sovereignty, migration, and cost posture in 14 or 28 days"
 seo_title: "Platform Readiness Assessment: 14 or 28 days, fixed price"
 description: "Fixed-price 14 or 28-day assessment: time-to-environment metric, compliance-by-design map across DORA, NIS2 and GDPR, and a 12-month cost trajectory."
-related_pages: ["/solutions/data-sovereignty/", "/solutions/dora-compliance/", "/solutions/cloud-repatriation/", "/solutions/sovereign-ai/", "/services/platform-engineering/", "/products/", "/products/cozystack/", "/pricing"]
+related_pages: ["/solutions/data-sovereignty/", "/solutions/dora-compliance/", "/solutions/cloud-repatriation/", "/solutions/sovereign-ai/", "/services/platform-engineering/", "/products/cozystack/", "/pricing"]
 language: "en"
 quick_facts_style: "rows"
 faq_style: "rows"
@@ -40,7 +40,7 @@ faq:
 
 **If you're evaluating data sovereignty, DORA / NIS2 compliance, cloud repatriation, sovereign AI, or a self-service platform for your developers — this is the engagement that turns the question into a written plan with numbers, owners, and a timeline.**
 
-> **Pairs with:** all three **[Ænix platforms](/products/)** — the assessment names which one fits your scope, or says none of them does.
+> **Pairs with:** all three **[Ænix platforms](/#solutions)** — the assessment names which one fits your scope, or says none of them does.
 
 <div class="cta-row">
   <a class="cta-primary" href="/contact/">Book a call</a>

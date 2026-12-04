@@ -7,7 +7,7 @@ secondary_keywords:
   - "public cloud vs private cloud TCO template"
 description: "A free worksheet that takes your actual public-cloud spend and turns it into an honest five-year TCO comparison against private cloud. PDF plus editable CSV."
 type: "page"
-related_pages: ["/solutions/cloud-repatriation/", "/solutions/cloud-cost-optimization/", "/products/"]
+related_pages: ["/solutions/cloud-repatriation/", "/solutions/cloud-cost-optimization/"]
 language: "en"
 quick_facts_style: "rows"
 faq_style: "rows"
@@ -45,7 +45,7 @@ faq:
 
 **A nine-page worksheet — PDF plus an editable CSV that opens in Excel or Google Sheets — that takes your actual public-cloud spend and produces an honest five-year TCO comparison against private cloud. Models hidden costs (egress, idle resources, commitment underutilization, hyperscaler-managed-service premiums) plus realistic destination costs (hardware, datacenter, platform-team capacity, ops). Used by Ænix during the cost workstream of a Platform Readiness Assessment.**
 
-> **Pairs with:** any **[Ænix platform](/products/)** — the repatriation destination depends on buyer profile. If you sell cloud to customers → [Public Cloud Platform](/solutions/public-cloud-platform/). If you run it for your own organisation → [Private Cloud Platform](/solutions/enterprise-cloud-platform/). GPU-heavy either way → add the [AI Platform](/solutions/ai-cloud-platform/).
+> **Pairs with:** any **[Ænix platform](/#solutions)** — the repatriation destination depends on buyer profile. If you sell cloud to customers → [Public Cloud Platform](/solutions/public-cloud-platform/). If you run it for your own organisation → [Private Cloud Platform](/solutions/enterprise-cloud-platform/). GPU-heavy either way → add the [AI Platform](/solutions/ai-cloud-platform/).
 
 <div class="lead-magnet-form">
 {{< pipedrive-form type="lead-magnet" resource="cloud-repatriation-tco-worksheet" >}}

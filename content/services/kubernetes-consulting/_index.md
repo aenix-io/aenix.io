@@ -50,7 +50,7 @@ faq:
 
 Ænix created [Cozystack](/products/cozystack/) and co-maintains it — an open-source CNCF project and multi-tenant Kubernetes-native platform with deployments across hosting, regulated finance, telecom, AI and academia (see the [case studies](/case-studies/)). Our Kubernetes consulting engagements bring the same engineers into your team.
 
-> **Pairs with:** any of the three **[Ænix platforms](/products/)** once scope expands into a productized cloud platform. Stand-alone consulting is available without one.
+> **Pairs with:** any of the three **[Ænix platforms](/#solutions)** once scope expands into a productized cloud platform. Stand-alone consulting is available without one.
 
 <div class="cta-row">
   <a class="cta-primary" href="/contact/">Book a call</a>

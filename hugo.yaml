@@ -98,7 +98,7 @@ menus:
     # are in no menu (owner, 2026-12-04: "только из меню"). The footer keeps
     # Figma's two links into them (VMware migration, Readiness assessment).
     - name: Solutions
-      url: /products/
+      url: "/#solutions"
       identifier: solutions
       weight: 10
     - name: Cloud Providers
@@ -585,7 +585,7 @@ menus:
   # builds its own locale-aware link map. Kept in sync so it does not rot.
   footer:
     - name: Products
-      url: /products/
+      url: "/#solutions"
       weight: 1
     - name: Solutions
       url: /solutions/

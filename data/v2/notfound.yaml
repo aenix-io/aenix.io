@@ -18,6 +18,6 @@ scene:
   reroute: Find another route
   routes_label: Other routes
   routes:
-    - { label: Solutions, url: /products/ }
+    - { label: Solutions, url: "/#solutions" }
     - { label: Docs, url: "https://cozystack.io/docs/", external: true }
     - { label: Live Demo, url: /demo/ }

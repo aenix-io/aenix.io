@@ -73,4 +73,4 @@ Public Cloud Platform subscriptions and support for self-run Cozystack start at 
 
 ---
 
-*See also: [Solutions →](/solutions/) for trigger-led entry; [Industries →](/industries/) for vertical proof; [Products →](/products/) for what you buy.*
+*See also: [Solutions →](/solutions/) for trigger-led entry; [Industries →](/industries/) for vertical proof; [Products →](/#solutions) for what you buy.*

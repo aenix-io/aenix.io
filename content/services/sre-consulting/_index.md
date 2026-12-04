@@ -2,7 +2,7 @@
 title: "SRE consulting — site reliability practices for production at scale"
 seo_title: "SRE consulting for production platforms"
 description: "SRE consulting that installs SLOs, error budgets, incident command and toil reduction as a system, not a habit. Architecture review, embedded build or on-call."
-related_pages: ["/services/devops-consulting", "/services/platform-engineering", "/services/platform-readiness-assessment", "/products/"]
+related_pages: ["/services/devops-consulting", "/services/platform-engineering", "/services/platform-readiness-assessment"]
 language: "en"
 quick_facts_style: "rows"
 faq_style: "rows"
@@ -38,7 +38,7 @@ faq:
 
 **Site Reliability Engineering as a discipline applies software engineering to operations. The Ænix SRE engagement covers SLOs, error budgets, incident response, and the operational practices that keep production reliable at scale — built into the platform foundation, not bolted on.**
 
-> **Pairs with:** any of the three **[Ænix platforms](/products/)** when you want the SLOs tied to the platform you actually run. Stand-alone SRE consulting is available without one.
+> **Pairs with:** any of the three **[Ænix platforms](/#solutions)** when you want the SLOs tied to the platform you actually run. Stand-alone SRE consulting is available without one.
 
 <div class="cta-row">
   <a class="cta-primary" href="/contact/">Book a call</a>

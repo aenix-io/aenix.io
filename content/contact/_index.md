@@ -129,4 +129,4 @@ About 20 people work in the EU and Central Asia, with customers across the EU, t
 
 ---
 
-*Ænix is the open-core company that created [Cozystack](https://cozystack.io) (CNCF project) and builds the [three Ænix platforms](/products/) on it.*
+*Ænix is the open-core company that created [Cozystack](https://cozystack.io) (CNCF project) and builds the [three Ænix platforms](/#solutions) on it.*
