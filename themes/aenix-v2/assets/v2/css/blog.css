@@ -896,24 +896,6 @@ ol.blog-grid > li { display: grid; }
 }
 .spoiler__body > :first-child { margin-top: 0; }
 
-/* GEO intro: direct_answer and quick_facts (partials/seo/geo-intro.html). */
-.blog-prose .seo-direct-answer {
-  padding: 20px 24px;
-  border: 1px solid var(--border-default);
-  border-radius: 12px;
-  background: var(--surface-subtle);
-  font-size: 0.95em;
-  line-height: 1.62;
-}
-.blog-prose .seo-direct-answer .answer-clamp__body > :first-child { margin-top: 0; }
-.blog-prose .seo-quick-facts > h2 { margin-top: 0; }
-.blog-prose .seo-direct-answer + .seo-quick-facts { margin-top: clamp(31px, 21.71px + 2.381vw, 56px); }
-.blog-prose .seo-quick-facts { }
-.blog-prose .quick-facts-list { margin-top: 15px; padding: 0; list-style: none; border-top: 1px solid var(--border-default); }
-.blog-prose .quick-facts-list > li { margin: 0; padding: 11px 0; border-bottom: 1px solid var(--border-default); }
-.blog-prose .quick-facts-list > li > p { display: inline; }
-.blog-prose .quick-facts-source { margin-top: 12px; font-size: var(--fs-small); line-height: 1.5; color: var(--text-muted); }
-
 /* FAQ (partials/v2/blog/faq.html): rows with hairlines, a +/× marker. */
 .blog-faq { margin-top: clamp(31px, 21.71px + 2.381vw, 56px); }
 .blog-faq__title {

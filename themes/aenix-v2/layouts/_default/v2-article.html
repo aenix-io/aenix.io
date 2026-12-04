@@ -13,9 +13,9 @@
 {{- $author := .Params.author | default "" -}}
 {{- $a := index hugo.Data.authors $author -}}
 
-{{- /* "On this page": the H2s of the text, plus the Quick facts and FAQ
-       blocks, which are H2s around it. No box when the text has no H2, nor
-       when it would list a single row. */ -}}
+{{- /* "On this page": the H2s of the text, plus the FAQ block, an H2
+       after it. No box when the text has no H2, nor when it would list a
+       single row. */ -}}
 {{- $h2 := slice -}}
 {{- range .Fragments.Headings -}}
   {{- if eq .Level 2 }}{{ $h2 = $h2 | append (dict "id" .ID "title" (.Title | plainify | htmlUnescape)) }}{{ end -}}
@@ -25,7 +25,6 @@
 {{- end -}}
 {{- $toc := slice -}}
 {{- if $h2 -}}
-  {{- with .Params.quick_facts }}{{ $toc = $toc | append (dict "id" "quick-facts" "title" "Quick facts") }}{{ end -}}
   {{- $toc = $toc | append $h2 -}}
   {{- with .Params.faq }}{{ $toc = $toc | append (dict "id" "faq" "title" "Frequently asked questions") }}{{ end -}}
 {{- end -}}
@@ -85,11 +84,10 @@
           {{- end }}
           <div class="blog-article__body">
             <div class="blog-prose">
-              {{- /* direct_answer + quick_facts: the shared GEO partial; the Quick
-                     facts section gets the id the contents box links to. */}}
-              {{- with partial "seo/geo-intro.html" . }}
-              {{ replace (string .) `<section class="seo-quick-facts` `<section id="quick-facts" class="seo-quick-facts` 1 | safeHTML }}
-              {{- end }}
+              {{- /* No direct_answer box and no Quick facts on articles (team
+                     decision of 2026-12-04): they read as generated. The fields
+                     stay in front matter; direct_answer still feeds the
+                     BlogPosting "abstract" in JSON-LD. */}}
               {{ .Content }}
             </div>
 
