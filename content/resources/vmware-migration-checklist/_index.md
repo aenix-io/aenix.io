@@ -8,11 +8,10 @@ secondary_keywords:
 type: "page"
 related_pages:
   - /migration/vmware/
-  - /alternatives/vmware-alternative/
+  - /blog/2026/05/cozystack-vs-vmware-deep-dive/
   - /services/platform-readiness-assessment/
-  - /products/public-cloud-platform/
-  - /products/private-cloud-platform/
-hreflang_de: /de/ressourcen/vmware-migrations-checkliste/
+  - /solutions/public-cloud-platform/
+  - /solutions/enterprise-cloud-platform/
 language: "en"
 quick_facts_style: "rows"
 faq_style: "rows"
@@ -48,7 +47,7 @@ faq:
 
 **A 25-point checklist for organizations evaluating a VMware exit. Covers inventory, dependencies, networking, storage, multi-tenancy, AI/GPU, sovereignty, and operational readiness. Used by Ænix during Platform Readiness Assessments (14 or 28 days) and offered free to teams in early evaluation.**
 
-> **Pairs with:** **[Ænix Public Cloud Platform](/products/public-cloud-platform/)** for hosting providers exiting VMware Cloud Director; **[Private Cloud Platform](/products/private-cloud-platform/)** for regulated enterprises exiting VCF.
+> **Pairs with:** **[Ænix Public Cloud Platform](/solutions/public-cloud-platform/)** for hosting providers exiting VMware Cloud Director; **[Private Cloud Platform](/solutions/enterprise-cloud-platform/)** for regulated enterprises exiting VCF.
 
 <div class="lead-magnet-form">
 {{< pipedrive-form type="lead-magnet" resource="vmware-migration-checklist" >}}
@@ -98,10 +97,9 @@ The checklist gives you the structured discovery your organization can do intern
 ## Related resources
 
 - **[VMware migration](/migration/vmware/)** — how the migration itself runs
-- **[VMware alternative](/alternatives/vmware-alternative/)** — our recommendation
-- **[Cozystack vs VMware](/compare/cozystack-vs-vmware/)** — head-to-head comparison
-- **[Best VMware alternatives 2026](/alternatives/vmware-alternatives/)** — market comparison
-- **[Cloud repatriation](/solutions/cloud-repatriation/)** — when VMware exit aligns with hyperscaler exit
+- **[Cozystack vs VMware deep dive](/blog/2026/05/cozystack-vs-vmware-deep-dive/)** — head-to-head comparison
+- **[Best VMware alternatives in 2026](/blog/2026/05/best-vmware-alternatives-2026-detailed-comparison/)** — market comparison
+- **[Enterprise Cloud Platform](/solutions/enterprise-cloud-platform/)** — when VMware exit aligns with hyperscaler exit
 
 ---
 

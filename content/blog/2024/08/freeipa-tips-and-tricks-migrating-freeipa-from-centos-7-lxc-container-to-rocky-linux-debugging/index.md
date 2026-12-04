@@ -4,8 +4,8 @@ seo_title: "Migrating FreeIPA from CentOS 7 LXC to Rocky Linux"
 description: "How we revived a broken FreeIPA in a CentOS 7 LXC container on Proxmox: debugging systemd, renewing expired certificates and moving it to Rocky Linux."
 date: "2024-08-01"
 cover_image: "/img/blog/medium/freeipa-tips-and-tricks-migrating-freeipa-from-centos-7-lxc-container-to-rocky-linux-debugging/01.jpg"
+hide_body_cover: true
 author: "Timur Tukaev"
-hreflang_de: "/de/blog/2024/08/freeipa-migration-centos-7-lxc-rocky-linux-zertifikate/"
 type: "article"
 topics: ["Proxmox", "Cozystack", "Migration", "Backup and DR", "FreeIPA"]
 language: "en"
@@ -47,6 +47,12 @@ quiz:
         - { text: "ipa cert-show --all --raw", correct: false }
         - { text: "kinit admin && klist -e -f", correct: false }
       explanation: "`getcert list` (from certmonger) gives the canonical view of FreeIPA-tracked certs. Grep narrows to the ID/status/path/expiry lines. ipa-getcert resubmit -i <ID> then drives the renewal."
+primary_topic: "migration"
+blog_topics: ["migration"]
+cover_title: "Migrating FreeIPA from CentOS 7 LXC to Rocky Linux"
+# dateModified as before the 2026 redesign (front-matter-only edits on
+# 2026-12-03 are not content changes).
+lastmod: "2026-10-09T11:45:08+05:00"
 ---
 
 

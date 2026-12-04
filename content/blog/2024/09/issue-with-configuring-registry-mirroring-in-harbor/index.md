@@ -3,12 +3,18 @@ title: "Issue with Configuring Registry Mirroring in Harbor"
 description: "Harbor proxies docker.io, ghcr.io and other registries only as separate projects, which breaks Docker registry mirrors. How we worked around it."
 date: "2024-09-10"
 author: "Andrei Kvapil"
-hreflang_de: "/de/blog/2024/09/registry-mirroring-harbor-konfigurieren/"
 type: "article"
 topics: ["DevOps", "Kubernetes"]
 language: "en"
 cover_image: "/img/blog/medium/issue-with-configuring-registry-mirroring-in-harbor/cover.jpg"
+hide_body_cover: true
 source_url: "https://medium.com/p/dd200311885f"
+primary_topic: "platform-operations"
+blog_topics: ["platform-operations"]
+cover_title: "Issue with Configuring Registry Mirroring in Harbor"
+# dateModified as before the 2026 redesign (front-matter-only edits on
+# 2026-12-03 are not content changes).
+lastmod: "2026-10-09T11:46:05+05:00"
 ---
 
 ![Registry mirroring in Harbor](/img/blog/medium/issue-with-configuring-registry-mirroring-in-harbor/cover.jpg)

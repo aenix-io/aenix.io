@@ -8,9 +8,8 @@ secondary_keywords:
   - "Forklift VMware migration"
   - "VCF exit"
 description: "VMware migration end to end: Forklift cold and warm transfer, VDDK and virt-v2v realities, cohort cutover with parallel-run validation, VCF decommission."
-related_pages: ["/alternatives/vmware-alternative/", "/compare/cozystack-vs-vmware/", "/alternatives/vmware-alternatives/", "/solutions/cloud-repatriation/", "/services/platform-readiness-assessment/", "/products/", "/products/cozystack/", "/resources/vmware-cost-calculator/", "/partners/vmware-exit/", "/for/head-of-infrastructure/"]
+related_pages: ["/blog/2026/05/cozystack-vs-vmware-deep-dive/", "/blog/2026/05/best-vmware-alternatives-2026-detailed-comparison/", "/solutions/enterprise-cloud-platform/", "/services/platform-readiness-assessment/", "/products/cozystack/", "/partners/"]
 language: "en"
-hreflang_de: /de/migration/vmware/
 quick_facts_style: "rows"
 faq_style: "rows"
 direct_answer: |
@@ -50,7 +49,7 @@ faq:
   - q: "What platform do you migrate to?"
     a: "Cozystack by default — an Apache 2.0 CNCF Sandbox project that runs VMs and containers on one Kubernetes API via KubeVirt, with Cilium networking, LINSTOR storage, and Tenant CRD multi-tenancy. Other destinations are used where technically appropriate."
   - q: "How much can a VMware migration save?"
-    a: "In the engagements Ænix has modelled, a structured migration produces a 30-60% cost reduction on the workloads that move, driven by removing per-core VMware licensing. That is our own engagement data rather than a published industry benchmark, and VCF pricing is quote-driven and non-public, so the number is recomputed on your estate with the VMware cost calculator before anything is committed."
+    a: "In the engagements Ænix has modelled, a structured migration produces a 30-60% cost reduction on the workloads that move, driven by removing per-core VMware licensing. That is our own engagement data rather than a published industry benchmark, and VCF pricing is quote-driven and non-public, so the number is recomputed on your estate before anything is committed."
   - q: "How does Ænix engage on a VMware migration?"
     a: "It starts with a fixed-price Platform Readiness Assessment of 14 or 28 days (estate inventory, destination architecture, workload classification, cutover sequencing), followed by an implementation phase with Ænix engineers integrated into your team — a 100-VM estate typically completes in 8-12 months, a 1,000-VM estate in 18-24 months — and optional managed Cozystack operations afterward. Implementation is quoted after the assessment."
 ---
@@ -62,7 +61,7 @@ faq:
 
 Ænix runs end-to-end VMware migrations for organizations exiting VCF. The engineers who created and co-maintain [Cozystack](/products/cozystack/) — the destination platform we typically recommend — work alongside your team for assessment, sequencing, and implementation.
 
-> **Pairs with:** **[Ænix Public Cloud Platform](/products/public-cloud-platform/)** for anyone selling cloud — hosters exiting VMware Cloud Director (the most common 2026 pattern), MSPs, telcos, national operators; **[Ænix Private Cloud Platform](/products/private-cloud-platform/)** for regulated enterprises exiting VCF for their own consumption. Free [VMware Migration Checklist →](/resources/vmware-migration-checklist/).
+> **Pairs with:** **[Ænix Public Cloud Platform](/solutions/public-cloud-platform/)** for anyone selling cloud — hosters exiting VMware Cloud Director (the most common 2026 pattern), MSPs, telcos, national operators; **[Ænix Private Cloud Platform](/solutions/enterprise-cloud-platform/)** for regulated enterprises exiting VCF for their own consumption. Free [VMware Migration Checklist →](/resources/vmware-migration-checklist/).
 
 <div class="cta-row">
   <a class="cta-primary" href="/contact/">Book a call</a>
@@ -203,18 +202,6 @@ Networking and storage on Cozystack (or alternative) are different from NSX/vSAN
 
 ---
 
-<!-- BLOCK 4b: COST CALCULATOR -->
-
-## Estimate the cost difference
-
-Before committing, model the delta. Enter your estate size and current VMware price; the calculator shows the annual saving, the three-year net after migration, and how fast the migration pays back. For the standalone tool and methodology, see the **[VMware cost calculator](/resources/vmware-cost-calculator/)**.
-
-{{< vmware-calculator >}}
-
-<!-- /BLOCK 4b -->
-
----
-
 <!-- BLOCK 5: HOW WE ENGAGE -->
 
 ## How Ænix engages on VMware migration
@@ -225,7 +212,7 @@ The engagement structure mirrors our **[Platform Readiness Assessment](/services
 - **Phase 2 implementation** — Ænix engineers integrated with your team for migration cohorts. Parallel-run validation. Knowledge transfer throughout. A 100-VM estate typically completes in 8-12 months, a 1,000-VM estate in 18-24 months.
 - **Phase 3 (optional)** — managed Cozystack operations after migration completes.
 
-For destination guidance, see **[VMware alternative](/alternatives/vmware-alternative/)** (our recommendation), **[Cozystack vs VMware](/compare/cozystack-vs-vmware/)** (head-to-head comparison) or **[Best VMware alternatives 2026](/alternatives/vmware-alternatives/)** (market comparison). Running the decision for infrastructure? See the **[guide for heads of infrastructure](/for/head-of-infrastructure/)**.
+For destination guidance, see **[Cozystack vs VMware](/blog/2026/05/cozystack-vs-vmware-deep-dive/)** (head-to-head comparison) or **[Best VMware alternatives 2026](/blog/2026/05/best-vmware-alternatives-2026-detailed-comparison/)** (market comparison). Running the decision for infrastructure? See **[Enterprise Cloud Platform](/solutions/enterprise-cloud-platform/)**.
 
 <!-- /BLOCK 5 -->
 
@@ -299,9 +286,8 @@ The Platform Readiness Assessment is fixed-price (14 or 28 days). Implementation
 </div>
 
 - **[VMware migration tools & strategy](/blog/2026/05/vmware-migration-tools-and-strategy/)**
-- **[VMware alternative](/alternatives/vmware-alternative/)** — our recommendation
-- **[Cozystack vs VMware](/compare/cozystack-vs-vmware/)** — head-to-head comparison
-- **[Best VMware alternatives 2026](/alternatives/vmware-alternatives/)** — market comparison
+- **[Cozystack vs VMware deep dive](/blog/2026/05/cozystack-vs-vmware-deep-dive/)** — head-to-head comparison
+- **[Best VMware alternatives in 2026](/blog/2026/05/best-vmware-alternatives-2026-detailed-comparison/)** — market comparison
 - **[Platform Readiness Assessment](/services/platform-readiness-assessment/)**
 - **[Cozystack](/products/cozystack/)**
 

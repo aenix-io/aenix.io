@@ -8,8 +8,7 @@ author: "Timur Tukaev"
 type: "article"
 topics: ["Hosting", "Cozystack", "Multi-tenancy", "Platform Engineering", "Cloud"]
 language: "en"
-hreflang_de: "/de/blog/2026/05/public-cloud-platform-wirtschaftlichkeit-hosting-anbieter/"
-companion_landing: "/products/public-cloud-platform/"
+companion_landing: "/solutions/public-cloud-platform/"
 companion_label: "See Public Cloud Platform product details →"
 quiz:
   title: "Test yourself: Public Cloud Platform unit economics"
@@ -44,6 +43,12 @@ quiz:
         - { text: "EU regulators forbid commercial clouds with under 300 tenants", correct: false }
         - { text: "A dedicated team's fixed cost overwhelms the margin contribution at that scale", correct: true }
       explanation: "Below ~300 customers, a full programme with a dedicated 3-5 person platform team usually costs more than the margin it earns. The article suggests a smaller start instead: 10 nodes on the Basic tier, a narrow catalogue and existing staff."
+primary_topic: "cloud-providers"
+blog_topics: ["cloud-providers"]
+cover_title: "When Public Cloud Platform pays back"
+# dateModified as before the 2026 redesign (front-matter-only edits on
+# 2026-12-03 are not content changes).
+lastmod: "2026-10-09T07:27:00+05:00"
 ---
 
 
@@ -60,12 +65,12 @@ business — not the abstract one.
 ## What Public Cloud Platform actually delivers
 
 Before economics, scope. Public Cloud Platform is a complete public-cloud
-product Ænix sells to hosting providers, MSPs, regional clouds, and small-to-
-mid data centres. It includes:
+product Ænix sells to hosting providers, MSPs, regional clouds, and
+small-to-mid data centres. It includes:
 
 - **Multi-tenant Cozystack platform** running on customer-controlled
   bare metal (KubeVirt + Cilium + Kube-OVN + LINSTOR + Tenant CRD).
-- **Cozystack Dashboard** — customer-facing self-service portal, brandable to
+- **Cozystack Dashboard** — customer-facing self-service portal, brandable with
   your hosting brand.
 - **WHMCS integration** — billing flows through the customer-management
   system most hosting providers already operate.
@@ -75,7 +80,7 @@ mid data centres. It includes:
 - **Tenant lock / suspension** — operational hooks for non-payment
   and policy enforcement.
 - **Migration tooling** — productized patterns for VMware, OpenStack,
-  Virtuozzo, Proxmox sources.
+  Virtuozzo and Proxmox sources.
 
 What it is *not*: a hyperscaler. It is a sovereign, multi-tenant cloud
 product for hosting providers who want to compete on regional presence,
@@ -111,7 +116,7 @@ serve one tenant, and what can we realistically charge?*
 Infrastructure cost per tenant is dominated by the underlying compute,
 storage, and bandwidth, not by Cozystack itself. Cozystack overhead is
 ~5-10% of node capacity (typical Kubernetes-platform overhead, well
-within acceptable for production). For a tenant consuming roughly:
+within acceptable limits for production). For a tenant consuming roughly:
 
 - 2 vCPU
 - 4 GB RAM
@@ -129,13 +134,13 @@ the resource consumption profile.
 ### What you can charge
 
 Hosting-provider ARPU for a comparable resource profile in 2026 EU
-markets typically lands in €40-80/month. Higher in DACH and Western
+markets typically lands at €40-80/month. Higher in DACH and Western
 Europe, lower in Central / Eastern Europe and Central Asia. Add managed
 services (managed PostgreSQL, managed S3, GPU access) and ARPU lifts
 to €80-200+/month per tenant.
 
 That puts margin at roughly **2-3× cost** at the low end, **4-6× cost**
-on managed-service-heavy tenants. Not hyperscaler-margins; not VMware
+on managed-service-heavy tenants. Not hyperscaler margins; not VMware
 reseller margins either. Closer to traditional hosting margins in the
 post-Broadcom 2026 reality.
 
@@ -148,7 +153,7 @@ The fixed cost stack for a mid-size hosting provider on Public Cloud Platform:
 | Item | Monthly | Annual |
 |---|---|---|
 | Ænix support (Standard tier, 50 nodes = 5 × $3,000) | $15k | $180k |
-| Platform operations (ISP calculator default model: about 1.3 FTE at 10 nodes, about 2.6 at 40; more at 50 nodes and for 24×7 on-call) | €20-35k | €240-420k |
+| Platform operations (Ænix estimate: about 1.3 FTE at 10 nodes, about 2.6 at 40; more at 50 nodes and for 24×7 on-call) | €20-35k | €240-420k |
 | Hardware amortisation (50 nodes) | €5-8k | €60-100k |
 | Colocation / power / bandwidth | €4-7k | €50-85k |
 | Customer support team, separate from platform operations (2-4 FTE for cloud customers) | €10-20k | €120-240k |
@@ -160,13 +165,12 @@ With €25-50/month margin per tenant (€40-80 ARPU after €15-30 direct
 infrastructure cost), break-even sits at **roughly 1,200-4,000 paying tenants** depending on ARPU
 mix and where you are in the salary band. This is the full-programme
 case with a dedicated team; a 10-node start on the Basic tier with
-existing staff breaks even far earlier — model your own numbers in the
-[ISP calculator](/isp-calculator/).
+existing staff breaks even far earlier.
 
 For providers currently running ~500 customers on legacy infrastructure
 who are evaluating the move, this matters: you need a credible path to
-at least double tenant count within 18-24 months for the economics to actually
-work. Without growth, Public Cloud Platform is a cost reduction (modest) but not
+at least double your tenant count within 18-24 months for the economics to actually
+work. Without growth, Public Cloud Platform is a (modest) cost reduction but not
 a transformation.
 
 For providers below ~300 customers, a full programme with a dedicated
@@ -188,7 +192,7 @@ comes from polish (UX flows that match how *your* customers think about
 ordering, configuring, paying). Providers who treat the portal as
 "good enough" lose conversion to providers who invest in it.
 
-Ænix engagement includes Cozystack Dashboard brand customization; deeper UX
+An Ænix engagement includes Cozystack Dashboard brand customization; deeper UX
 work is typically a separate Phase 2.
 
 ### 2. Service-catalog mismatch
@@ -202,13 +206,13 @@ cohorts is the standard playbook.
 
 ### 3. Operations team under-staffed for growth
 
-The biggest single failure mode in our pipeline: Public Cloud Platform deployed,
+The biggest single failure mode in our pipeline: the provider deploys Public Cloud Platform,
 launches successfully, signs 200 customers in the first quarter — and
 then the 4-person operations team that worked at 50 customers can't
 scale. Customer support response time degrades, SLA breaches multiply,
 churn picks up.
 
-Plan operations team size for 18-month-out customer count, not current.
+Plan the operations team size for the 18-month-out customer count, not the current one.
 Hire ahead.
 
 ## How Public Cloud Platform compares to alternatives for hosting providers
@@ -229,7 +233,7 @@ OpenStack remains valid for providers with deep OpenStack expertise
 and large-scale (>500 nodes) deployments where operational complexity
 is amortised. For mid-size providers, OpenStack's operational footprint
 (50+ services, distinct upgrade lifecycles per component) overshoots
-what the team can sustain. Public Cloud Platform substantially smaller surface.
+what the team can sustain. Public Cloud Platform has a substantially smaller surface.
 
 **Versus building it yourself on vanilla Kubernetes + KubeVirt + Helm:**
 
@@ -255,24 +259,24 @@ increasingly view as a structural risk).
 
 It fits when at least three of the following hold:
 
-1. **You operate today on bare metal or commercial hypervisor with
-   recurring licence pressure** — VMware, OpenStack, Virtuozzo, or
+1. **You operate today on bare metal or a commercial hypervisor with
+   recurring licence pressure** — VMware, OpenStack, Virtuozzo, or a
    commercial KVM distribution.
 2. **You have direct customer relationships you can monetise** — not
-   pure reseller of someone else's cloud.
+   a pure reseller of someone else's cloud.
 3. **You have or can hire a 3-5 engineer platform team** — Cozystack
    needs operational ownership.
 4. **You target regional, regulated, or sovereignty-sensitive
-   customers** — where European-EU positioning matters.
-5. **Your customer count is 300+ today or you have credible growth
+   customers** — where EU positioning matters.
+5. **Your customer count is 300+ today or you have a credible growth
    path to 1,000+** — for fixed-cost amortisation.
 6. **You're willing to invest in customer-facing portal polish** —
-   not just treat Cozystack Dashboard as "good enough."
+   not just treat the Cozystack Dashboard as "good enough."
 
 Fewer than three: usually a different answer is better — staying on
 existing infrastructure with cost optimisation, partnering with a
-larger sovereign provider as their channel, or going hyperscaler-
-managed-cloud-product as a smaller-margin route.
+larger sovereign provider as their channel, or going with a
+hyperscaler-managed cloud product as a smaller-margin route.
 
 ## Engagement structure
 
@@ -287,7 +291,7 @@ For providers where Public Cloud Platform fits:
   customers migrated, billing validated
 - **Limited GA** (2-4 months) — 50-100 customers, operational
   workflows stabilised
-- **General availability** — open market launch
+- **General availability** — open-market launch
 - **Support subscription** (ongoing) — one of the [published tiers](/pricing/);
   Plus or Enterprise for 24×7 coverage
 
@@ -298,9 +302,5 @@ full multi-region operation.
 
 ## Where to dig deeper
 
-- **[Public Cloud Platform landing page](/products/public-cloud-platform/)** —
+- **[Public Cloud Platform landing page](/solutions/public-cloud-platform/)** —
   feature list, pricing block, FAQ
-- **[Hosting providers industry page](/industries/hosting-providers/)** —
-  hosting-provider-specific positioning
-- **[White-label cloud services](/services/white-label-cloud/)** —
-  for MSP / channel-partner extensions of the model

@@ -5,7 +5,6 @@ robots: "noindex, nofollow"
 language: "en"
 page_type: "flag-page"
 hide_closing_cta: true
-hreflang_de: /de/kontakt/thank-you/
 ---
 
 **Thank you — your message reached the Ænix team.** We reply by email, usually within one business day.
@@ -20,5 +19,4 @@ Want to skip the back-and-forth? Pick a time for the 30-minute discovery call yo
 ## Before the call
 
 - See what each tier includes on the **[pricing page](/pricing/)**.
-- Model your numbers in the **[calculators](/roi-calculator/)**.
 - Browse the **[free resources](/resources/)**.

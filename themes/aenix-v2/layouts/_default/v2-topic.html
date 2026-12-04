@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+{{- /* Blog topic page /blog/topics/<slug>/, 2026 theme (Figma "02 · Blog",
+       topic template, AI & GPU 113:43744 / 113:43966). A term of the
+       blog_topics taxonomy; name and description from
+       content/blog_topics/<slug>/_index.md. Every card is labelled with this
+       topic. A series listed in `blog_series:` shows as one card first, and
+       its parts are left out of the grid. */ -}}
+{{- $slug := .Params.slug | default (path.Base .RelPermalink) -}}
+{{- $posts := .Pages.ByDate.Reverse -}}
+{{- $list := $posts -}}
+{{- $seriesKeys := slice -}}
+{{- with .Params.blog_series -}}
+  {{- $lead := slice -}}
+  {{- range . -}}
+    {{- with site.GetPage . -}}
+      {{- $s := . -}}
+      {{- $lead = $lead | append $s.RelPermalink -}}
+      {{- $seriesKeys = $seriesKeys | append (lower (string $s.Params.series_name)) -}}
+      {{- range partialCached "v2/blog/series-parts.html" $s $s.RelPermalink }}{{ $list = where $list "RelPermalink" "ne" .RelPermalink }}{{ end -}}
+    {{- end -}}
+  {{- end -}}
+  {{- /* series cards first, then the posts (one Pages collection, so the paginator takes it) */ -}}
+  {{- with $lead }}{{ $list = (where site.Pages "RelPermalink" "in" .) | append $list }}{{ end -}}
+{{- end -}}
+{{- $pag := .Paginate $list 12 -}}
+{{- /* Page 2+ gets its own <title> and a self canonical (v2/head.html, seo/head.html). */ -}}
+{{- .Store.Set "v2_pager" $pag -}}
+{{- $first := eq $pag.PageNumber 1 -}}
+<html lang="{{ site.LanguageCode | default "en" }}" data-theme="dark">
+<head>
+  {{ partial "v2/head.html" . }}
+</head>
+<body class="v2 v2-blog v2-blog-topic">
+  {{- partial "v2/blog/js-flag.html" . }}
+  <a class="skip-link" href="#content">Skip to content</a>
+  {{ partial "v2/header.html" . }}
+  <main id="content" class="blog-main"{{ if $first }} data-pagefind-body data-pagefind-meta="title:{{ .Title }}"{{ end }}>
+    <section class="blog-intro blog-intro--topic" aria-labelledby="topic-title">
+      <div class="container blog-intro__inner">
+        <a class="blog-back" href="{{ "blog/" | relURL }}">{{ partial "v2/icon.html" (dict "name" "arrow-left" "size" 16) }}<span>Blog</span></a>
+        <h1 class="blog-intro__title blog-intro__title--topic" id="topic-title">{{ partial "v2/nobr.html" .Title }}<span class="sr-only" data-blog-title-suffix>{{ if not $first }}, page {{ $pag.PageNumber }}{{ end }}</span></h1>
+        {{ with .Description }}<p class="blog-intro__lead blog-intro__lead--topic">{{ partial "v2/nobr.html" . }}</p>{{ end }}
+      </div>
+    </section>
+
+    <section class="blog-results blog-results--topic" aria-label="{{ .Title }} posts" data-pagefind-ignore>
+      <div class="container blog-results__inner" id="blog-results">
+        {{ partial "v2/blog/filters.html" (dict "topic" $slug) }}
+        {{ partial "v2/blog/results.html" (dict "page" . "pag" $pag "topic" $slug "label" .Title "level" 2 "series" $seriesKeys) }}
+      </div>
+    </section>
+  </main>
+  {{ partial "v2/footer.html" . }}
+  {{ .Store.Set "v2-blog" true }}
+  {{ partial "v2/scripts.html" . }}
+</body>
+</html>

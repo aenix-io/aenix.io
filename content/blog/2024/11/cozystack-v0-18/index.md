@@ -4,14 +4,22 @@ seo_title: "Cozystack v0.18: public API server and tenant logs"
 description: "Cozystack v0.18 adds its own Kubernetes API server for granular user access, metrics and log collection from tenant clusters, and Talos Linux v1.8.2."
 date: "2024-11-07"
 author: "Timur Tukaev"
-hreflang_de: "/de/blog/2024/11/cozystack-v0-18-oeffentlicher-api-server-metriken-logs-tenant-cluster/"
 type: "announcement"
 topics: ["Kubernetes", "Cozystack", "Talos", "Multi-tenancy", "Observability"]
 language: "en"
 cover_image: "/img/blog/medium/cozystack-v0-18/cover.jpg"
 source_url: "https://medium.com/@tym83/cozystack-v0-18-d724cd6d2fa1"
-companion_landing: "/products/cozystack-enterprise-support/"
+companion_landing: "/pricing/"
 companion_label: "Need SLA-backed support for Cozystack? See enterprise support →"
+primary_topic: "platform-operations"
+blog_topics: ["platform-operations"]
+cover_title: "Cozystack v0.18: Public API Server and Tenant Logs"
+# The cover_image is a screenshot/diagram/scan, kept in the body; until the
+# cover is redrawn the card shows the generated Figma-template cover.jpg.
+cover_placeholder: true
+# dateModified as before the 2026 redesign (front-matter-only edits on
+# 2026-12-03 are not content changes).
+lastmod: "2026-10-09T11:45:28+05:00"
 ---
 
 

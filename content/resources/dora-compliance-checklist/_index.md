@@ -9,11 +9,9 @@ secondary_keywords:
 description: "A free 35-point checklist for financial entities and ICT third-party providers evaluating the DORA compliance posture of their cloud infrastructure."
 type: "page"
 related_pages:
-  - /solutions/dora-compliance/
+  - /solutions/enterprise-cloud-platform/
   - /compliance/dora/
   - /resources/nis2-compliance-checklist/
-  - /products/private-cloud-platform/
-hreflang_de: /de/ressourcen/dora-compliance-checkliste/
 language: "en"
 quick_facts_style: "rows"
 faq_style: "rows"
@@ -51,7 +49,7 @@ faq:
 
 **A 35-point checklist for financial entities and ICT third-party providers evaluating DORA compliance posture for their cloud infrastructure. Covers the ICT risk-management framework (Articles 5-16), incident classification and reporting (Articles 17-19), resilience testing and TLPT (Articles 24-27), ICT third-party risk, exit strategies and key contractual provisions (Articles 28-30), encryption and audit-readiness. Used by Ænix during DORA-aligned readiness engagements.**
 
-> **Pairs with:** **[Ænix Private Cloud Platform](/products/private-cloud-platform/)** — built to supply the platform-side controls a DORA programme draws on: opt-in volume encryption, audit logging with configurable retention that you can ship to your own immutable store, Tenant CRD multi-tenancy you can align with ICT risk classification, an open supplier record, and an exit you can rehearse. See the [DORA evidence page](/compliance/dora/) for what it does and does not cover.
+> **Pairs with:** **[Ænix Private Cloud Platform](/solutions/enterprise-cloud-platform/)** — built to supply the platform-side controls a DORA programme draws on: opt-in volume encryption, audit logging with configurable retention that you can ship to your own immutable store, Tenant CRD multi-tenancy you can align with ICT risk classification, an open supplier record, and an exit you can rehearse. See the [DORA evidence page](/compliance/dora/) for what it does and does not cover.
 
 <div class="lead-magnet-form">
 {{< pipedrive-form type="lead-magnet" resource="dora-compliance-checklist" >}}
@@ -96,15 +94,13 @@ The PDF closes with architecture-level recommendations and a generic reference p
 
 ## After downloading
 
-The checklist gives you the working surface to assess your current cloud architecture against DORA. For full DORA-aligned engagement see **[DORA compliance services page](/solutions/dora-compliance/)**.
+The checklist gives you the working surface to assess your current cloud architecture against DORA. For full DORA-aligned engagement see **[Enterprise Cloud Platform](/solutions/enterprise-cloud-platform/)**.
 
 ---
 
 ## Related resources
 
-- **[DORA compliance services](/solutions/dora-compliance/)** — full engagement
-- **[NIS2 compliance services](/solutions/nis2-compliance/)** — adjacent regulatory
-- **[Data sovereignty services](/solutions/data-sovereignty/)** — adjacent
+- **[Enterprise Cloud Platform](/solutions/enterprise-cloud-platform/)** — full engagement
 - **[DORA evidence page](/compliance/dora/)** — what the platform does and does not provide, control by control
 - **[ISO/IEC 27001 certificate](/compliance/iso-27001/)** — AENIX s.r.o. holds ISO/IEC 27001:2022 for its own ISMS
 - **[Bank case study](/case-studies/private-cloud-in-a-bank/)** — a private cloud with developer self-service at a bank

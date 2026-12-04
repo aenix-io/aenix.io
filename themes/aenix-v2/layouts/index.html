@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+{{- /* Home page, 2026 theme. A complete document on purpose (no "main"
+       block): it does not inherit the legacy baseof while the rest of the
+       site migrates. Copy lives in data/v2/home.yaml. */ -}}
+{{- $home := site.Data.v2.home -}}
+<html lang="{{ site.LanguageCode | default "en" }}" data-theme="dark">
+<head>
+  {{ partial "v2/head.html" . }}
+</head>
+<body class="v2 v2-home">
+  <a class="skip-link" href="#content">Skip to content</a>
+  {{ partial "v2/header.html" . }}
+  <main id="content" data-pagefind-body data-pagefind-meta="title:Home">
+    {{ partial "v2/home/hero.html" $home.hero }}
+    {{ partial "v2/home/solutions.html" $home.solutions }}
+    {{ partial "v2/home/platform.html" $home.platform }}
+    {{ partial "v2/home/cases.html" $home.cases }}
+    {{ partial "v2/home/testimonials.html" $home.testimonials }}
+    {{ partial "v2/home/logos.html" $home.logos }}
+    {{ partial "v2/home/roadmap.html" $home.roadmap }}
+    {{ partial "v2/home/reliability.html" $home.reliability }}
+    {{ partial "v2/home/cta.html" $home.cta }}
+  </main>
+  {{ partial "v2/footer.html" . }}
+  {{ partial "v2/scripts.html" . }}
+</body>
+</html>

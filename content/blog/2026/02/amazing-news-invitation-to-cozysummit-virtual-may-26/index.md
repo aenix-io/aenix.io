@@ -3,12 +3,18 @@ title: "Invitation to CozySummit Virtual — May 26"
 description: "Join the second CozySummit Virtual on May 26, the online conference for Cozystack developers and adopters. The call for proposals is open."
 date: "2026-02-11"
 author: "Timur Tukaev"
-hreflang_de: "/de/blog/2026/02/einladung-cozysummit-virtual-26-mai/"
 type: "news"
 topics: ["Cozystack", "GitOps", "CNCF", "Platform Engineering", "Compliance", "Observability"]
 language: "en"
 cover_image: "/img/blog/medium/amazing-news-invitation-to-cozysummit-virtual-may-26/cover.jpg"
+hide_body_cover: true
 source_url: "https://medium.com/@tym83/amazing-news-invitation-to-cozysummit-virtual-may-26-db5190fc4afd"
+primary_topic: "open-source-research"
+blog_topics: ["open-source-research"]
+cover_title: "Invitation to CozySummit Virtual — May 26"
+# dateModified as before the 2026 redesign (front-matter-only edits on
+# 2026-12-03 are not content changes).
+lastmod: "2026-10-09T11:44:29+05:00"
 ---
 
 

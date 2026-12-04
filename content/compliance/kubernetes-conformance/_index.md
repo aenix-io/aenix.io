@@ -7,13 +7,12 @@ quick_facts_style: "rows"
 faq_style: "rows"
 primary_keyword: "kubernetes conformance cozystack"
 secondary_keywords: ["cncf certified kubernetes conformance results", "sonobuoy certified-conformance talos", "is it real kubernetes vendor dialect", "kubernetes conformance hosted platform listing"]
-hreflang_de: /de/compliance/kubernetes-conformance/
 related_pages:
   - /compliance/cis-benchmark/
   - /compliance/pci-dss/
-  - /products/public-cloud-platform/
-  - /products/private-cloud-platform/
-  - /alternatives/openshift-alternative/
+  - /solutions/public-cloud-platform/
+  - /solutions/enterprise-cloud-platform/
+  - /blog/2026/05/openshift-vs-cozystack-comparison/
 direct_answer: |
   **Kubernetes clusters created on the Ænix platforms pass the CNCF conformance suite in full. The suite answers one narrow question, and it is the question every evaluation starts with: is this real Kubernetes, or something Kubernetes-shaped? A conformant cluster runs standard manifests, Helm charts and operators without a vendor dialect. The published runs were executed against Cozystack v1.6.1 — the open-source, Apache 2.0, CNCF engine the Ænix platforms are built from — one run per Kubernetes version against its own tenant cluster, with Sonobuoy in certified-conformance mode: 441 of 441 on v1.35.6, and no failures on v1.34, v1.33, v1.32 or v1.31. Cozystack v1.6.1 is listed in the CNCF conformance repository as a CNCF Certified Kubernetes distribution for v1.34 and v1.35, submitted by Ænix, and a hosted platform built on the same engine, Hikube, is listed for v1.33, v1.34 and v1.35 by Hidora. A listing certifies one named product at one named version — it does not certify your installation; a conformance run tells you the software behaves as Kubernetes should.**
 quick_facts:
@@ -56,7 +55,7 @@ Two independent sets of results are recorded below, from the two shapes the plat
 
 <div class="cta-row">
   <a class="cta-primary" href="/contact/">Talk to an engineer</a>
-  <a class="cta-secondary" href="/compliance/">All compliance evidence →</a>
+  <a class="cta-secondary" href="/certification/#security-compliance">All compliance evidence →</a>
 </div>
 
 ---
@@ -166,7 +165,7 @@ Expect two to three hours, several hundred short-lived pods and namespaces, and 
 
 In September 2026 Cozystack was accepted into the [CNCF Kubernetes AI Conformance program](https://github.com/cncf/k8s-ai-conformance) for Kubernetes v1.35, with all 12 of the programme's requirements implemented. The programme sits on top of ordinary Kubernetes conformance: it checks that a platform provides what AI and ML workloads expect from Kubernetes, such as access to accelerators and the scheduling of batch and distributed jobs, in a portable way.
 
-The same limits apply as for the conformance listing above. It covers a named product at a named version, it does not certify your installation, and it says nothing about security, performance or which GPU models a particular deployment has been run on. GPU support in the Ænix platforms goes through the NVIDIA GPU Operator; see the [Ænix AI Platform](/products/ai-platform/) for the allocation modes that ship today.
+The same limits apply as for the conformance listing above. It covers a named product at a named version, it does not certify your installation, and it says nothing about security, performance or which GPU models a particular deployment has been run on. GPU support in the Ænix platforms goes through the NVIDIA GPU Operator; see the [Ænix AI Platform](/solutions/ai-cloud-platform/) for the allocation modes that ship today.
 
 ---
 
@@ -180,7 +179,7 @@ It also says nothing about virtual machines, managed databases or the rest of th
 
 <div class="cta-row">
   <a class="cta-primary" href="/contact/">Ask for the raw artefacts</a>
-  <a class="cta-secondary" href="/products/public-cloud-platform/">Ænix Public Cloud Platform →</a>
+  <a class="cta-secondary" href="/solutions/public-cloud-platform/">Ænix Public Cloud Platform →</a>
 </div>
 
 ---

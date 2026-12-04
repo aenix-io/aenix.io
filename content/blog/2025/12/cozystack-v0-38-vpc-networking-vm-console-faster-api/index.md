@@ -4,14 +4,20 @@ seo_title: "Cozystack v0.38: VPC networking and VM console"
 description: "Cozystack v0.38 adds Virtual Private Cloud networking for tenant applications, a VNC console for virtual machines, additional repositories and a faster API."
 date: "2025-12-17"
 author: "Timur Tukaev"
-hreflang_de: "/de/blog/2025/12/cozystack-v0-38-vpc-vm-konsole-schnellere-api/"
 type: "announcement"
 topics: ["Kubernetes", "Cozystack", "Talos", "LINSTOR", "Multi-tenancy"]
 language: "en"
 cover_image: "/img/blog/medium/cozystack-v0-38-vpc-networking-vm-console-faster-api/cover.jpg"
+hide_body_cover: true
 source_url: "https://medium.com/@tym83/cozystack-v0-38-vpc-networking-vm-console-faster-api-34032464b94f"
-companion_landing: "/products/cozystack-enterprise-support/"
+companion_landing: "/pricing/"
 companion_label: "Need SLA-backed support for Cozystack? See enterprise support →"
+primary_topic: "platform-operations"
+blog_topics: ["platform-operations", "networking-storage", "virtual-machines"]
+cover_title: "Cozystack v0.38: VPC Networking and VM Console"
+# dateModified as before the 2026 redesign (front-matter-only edits on
+# 2026-12-03 are not content changes).
+lastmod: "2026-10-09T11:45:55+05:00"
 ---
 
 

@@ -1,0 +1,63 @@
+# /solutions/ai-cloud-platform/ — Figma 165:4417. Overview = AI platform map, Details = fit table + GPU providers.
+kicker: AI Cloud Platform
+title: Turn GPUs into
+accent: AI services.
+lead: Offer models through an API, give teams ready-to-use AI applications, and run GPU workspaces, agent environments or jobs on infrastructure you control. In the live demo, select AI Gateway.
+primary: { label: Discuss AI workloads, url: /contact/ }
+secondary: { label: Open the live demo, url: /demo/ }   # Figma 189:6444
+visual:
+  type: window
+  caption: AI Gateway
+  context: Demo environment
+  image: { src: v2/img/portal-ai-gateway.png, alt: "Ænix AI Gateway: model playground, API keys and token usage against a budget", position: top }
+onpage:
+  - { label: Platform map, target: overview }
+  - { label: Use cases, target: details }
+  - { label: Case study, target: case-study }
+overview:
+  title: From infrastructure to AI services.
+  intro: "All five service types share infrastructure, quotas, usage metering and billing. Workspaces, sandboxes and jobs can be offered independently of models and applications."
+  special: ai-map
+  map:
+    products_label: AI products
+    products:
+      - { label: Models, title: Inference as a Service, text: "Offer models by API. Customers select a model, get a key, set spend limits and try it in the console." }
+      - { label: Applications, title: AI Applications as a Service, text: "Offer ready-to-use assistants, document processing, transcription, agents and knowledge search from the catalogue." }
+    compute_label: GPU compute services
+    compute:
+      - { label: Compute, title: Managed GPU Workspaces, text: Give teams a GPU machine with a configured environment for development and training. }
+      - { label: Compute, title: Agent Sandbox, text: Run agents in isolated environments where they can execute code and work with files. }
+      - { label: Compute, title: Serverless Jobs, text: "Run submitted jobs on demand, release resources when they finish and meter runtime." }
+    foundation:
+      label: Shared foundation
+      title: Infrastructure
+      text: "GPU-enabled VMs and Kubernetes, full or shared GPUs, model and data storage, databases, quotas and billing."
+details:
+  title: Find the right AI service.
+  intro: Start with the task you want to solve, then choose which services to run or sell.
+  special: ai-fit
+  fit:
+    head: [Who it’s for, What they need, Services to explore]
+    rows:
+      - [GPU providers and neoclouds, Offer several AI services from one GPU fleet., "Inference, AI applications, workspaces and jobs"]
+      - [Enterprises, Run AI inside your own environment., Model APIs and internal AI applications]
+      - [AI development teams, "Build, test and run GPU workloads.", "Managed workspaces, agent sandboxes and serverless jobs"]
+  providers:
+    label: For providers
+    title: Build more than one revenue stream.
+    text: "Use the same GPU infrastructure to sell models, applications and compute as separate services."
+    paths:
+      - { label: "01", title: Sell model access, text: Meter API usage and set spend limits for each customer. }
+      - { label: "02", title: Offer ready-to-use applications, text: List assistants and other AI applications in your service catalogue. }
+      - { label: "03", title: Offer compute separately, text: "Give customers workspaces, isolated agent environments and on-demand jobs." }
+case:
+  category: Case study · Academic computing
+  title: Hybrid AI Cloud for Large-Scale Research
+  text: "An academic computing platform runs workloads across bare metal, a public hyperscaler and a sovereign Swiss cloud, adding GPU capacity when demand spikes."
+  url: /case-studies/multicloud-academic-gpu/
+  metric: "≈11,000"
+  context: active users on the platform
+contact:
+  title: Plan your AI cloud.
+  text: "Tell us what models, applications or GPU services you want to offer."
+  button: { label: Ask an engineer, url: /contact/ }

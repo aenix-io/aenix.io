@@ -4,11 +4,11 @@ seo_title: "Installing a Cozystack cluster: a GoHost.kz guide"
 description: "A step-by-step guide from GoHost.kz: cluster topology, booting Talos Linux, talos-bootstrap, installing Cozystack and configuring the disk subsystem."
 date: "2024-08-16"
 author: "Timur Tukaev"
-hreflang_de: "/de/blog/2024/08/kubernetes-cluster-cozystack-installieren-anleitung-gohost/"
 type: "tutorial"
 topics: ["Proxmox", "Kubernetes", "Cozystack", "Talos", "Hosting", "etcd"]
 language: "en"
 cover_image: "/img/blog/medium/installing-a-kubernetes-cluster-managed-by-cozystack-a-detailed-guide-by-gohost-and-/cover.jpg"
+hide_body_cover: true
 source_url: "https://medium.com/@tym83/installing-a-kubernetes-cluster-managed-by-cozystack-a-detailed-guide-by-gohost-and-%C3%A6nix-2b2d2e0ddbdb"
 quiz:
   title: "Test yourself: Cozystack + Talos installation"
@@ -48,6 +48,12 @@ quiz:
         - { text: "Built-in support for Microsoft Active Directory federation", correct: false }
         - { text: "Free commercial licence for resellers and hosting partners", correct: false }
       explanation: "The author calls out that Cozystack runs tenant Kubernetes control planes inside the host Kubernetes — no virtualization for the control plane — while workers run as VMs. That gives optimal resource use without sacrificing tenant isolation."
+primary_topic: "platform-operations"
+blog_topics: ["platform-operations", "cloud-providers"]
+cover_title: "Installing a Kubernetes Cluster Managed by Cozystack"
+# dateModified as before the 2026 redesign (front-matter-only edits on
+# 2026-12-03 are not content changes).
+lastmod: "2026-10-09T11:45:55+05:00"
 ---
 
 

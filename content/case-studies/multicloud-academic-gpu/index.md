@@ -1,19 +1,17 @@
 ---
-title: "From public cloud to bare metal — and bursting compute on demand"
-seo_title: "Public cloud to bare metal, with GPU bursting"
+title: "Hybrid AI Cloud for Large-Scale Research"
 description: "An academic-computing SaaS moved from a hyperscaler to owned bare metal on Cozystack, kept one Cluster API across three clouds and cut GPU cost about 5x."
 hero_subtitle: "Off hyperscaler onto bare metal, GPU cost cut ~5x"
 date: 2026-06-15
 lastmod: 2026-06-15
 page_type: "case-study"
+layout: "v2-case"
+v2_data: "hybrid"
 language: "en"
-hreflang_de: "/de/case-studies/multicloud-academic-gpu/"
 images: ["img/og/og-case-multicloud-academic-gpu.jpg"]
 related_pages:
-  - /solutions/gpu-cloud-bursting/
-  - /industries/universities/
-  - /solutions/cloud-repatriation/
-  - /products/ai-platform/
+  - /solutions/ai-cloud-platform/
+  - /solutions/enterprise-cloud-platform/
 ---
 
 <div class="cs-tags">

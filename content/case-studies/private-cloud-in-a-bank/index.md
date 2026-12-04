@@ -5,8 +5,9 @@ hero_subtitle: "Self-service environments for internal teams, three months to pr
 date: 2026-08-21
 lastmod: 2026-08-21
 page_type: "case-study"
+layout: "v2-case"
+v2_data: "bank"
 language: "en"
-hreflang_de: "/de/case-studies/private-cloud-in-a-bank/"
 images: ["img/og/og-case-private-cloud-in-a-bank.jpg"]
 primary_keyword: "private cloud for banks"
 secondary_keywords:
@@ -16,9 +17,7 @@ secondary_keywords:
   - "internal cloud portal bank"
   - "on-premise cloud financial services"
 related_pages:
-  - /products/private-cloud-platform/
-  - /industries/financial-services/
-  - /solutions/dora-compliance/
+  - /solutions/enterprise-cloud-platform/
 faq:
   - q: "Did the bank have to adopt a new identity system?"
     a: "No. The bank's existing Keycloak stayed the source of truth and the platform integrated with it, mapping the bank's groups and roles onto platform roles. Nobody got a second set of credentials, and joiner-mover-leaver processes kept working the way audit already understood them."

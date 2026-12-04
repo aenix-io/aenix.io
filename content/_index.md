@@ -2,9 +2,12 @@
 title: "Cloud platforms for providers, enterprises and GPU clouds"
 description: "Ænix builds cloud platforms on Cozystack (CNCF): public cloud for hosting providers, private cloud to replace VMware, and GPU/AI clouds."
 language: "en"
+# /products/ (the lineup page) stopped being built on 2026-12-04; its URLs land here.
+aliases:
+  - /products/
+  - /products/aenix-platform/
 hero_h1: "Your own cloud — for hosting providers, enterprises leaving VMware, and GPU clouds."
 hero_subtitle: "Hosting and cloud providers launch a public cloud with billing and WHMCS. Enterprises replace VMware with a private cloud they control. GPU and AI clouds turn the GPUs they own into a multi-tenant service. All three run on Cozystack, the CNCF project Ænix created and co-maintains."
-hreflang_de: /de/
 ---
 
 <div class="band band--tint">
@@ -25,7 +28,7 @@ One question settles it: who consumes the capacity? The same Cozystack engine ru
 <div class="edition-selector__panels">
 
 <div class="edition-panel" id="edition-panel-0" role="tabpanel" aria-labelledby="edition-tab-0">
-  <a href="/products/public-cloud-platform/" class="card card--edition">
+  <a href="/solutions/public-cloud-platform/" class="card card--edition">
     <div class="card-body">
       <div class="card-tag">Capacity goes to your customers</div>
       <h3 class="card-title">Ænix Public Cloud Platform</h3>
@@ -37,7 +40,7 @@ One question settles it: who consumes the capacity? The same Cozystack engine ru
 </div>
 
 <div class="edition-panel" id="edition-panel-1" role="tabpanel" aria-labelledby="edition-tab-1">
-  <a href="/products/private-cloud-platform/" class="card card--edition">
+  <a href="/solutions/enterprise-cloud-platform/" class="card card--edition">
     <div class="card-body">
       <div class="card-tag">Capacity goes to your own business units</div>
       <h3 class="card-title">Ænix Private Cloud Platform</h3>
@@ -49,7 +52,7 @@ One question settles it: who consumes the capacity? The same Cozystack engine ru
 </div>
 
 <div class="edition-panel" id="edition-panel-2" role="tabpanel" aria-labelledby="edition-tab-2">
-  <a href="/products/ai-platform/" class="card card--edition">
+  <a href="/solutions/ai-cloud-platform/" class="card card--edition">
     <div class="card-body">
       <div class="card-tag">Capacity goes to inference and training</div>
       <h3 class="card-title">Ænix AI Platform</h3>
@@ -79,7 +82,7 @@ One question settles it: who consumes the capacity? The same Cozystack engine ru
 
 <div style="width: min(1140px, calc(100vw - 3rem)); margin: 0 auto;">
 
-**They combine.** A provider adds GPU-as-a-Service on hardware it already runs. A bank adds the AI Platform inside the same tenancy boundary its auditor already reviewed. A telco sells a sovereign cloud product while running its regulated internal estate on the same engine. Adding a second surface is a configuration decision, not a second procurement. [How the platforms fit together →](/products/)
+**They combine.** A provider adds GPU-as-a-Service on hardware it already runs. A bank adds the AI Platform inside the same tenancy boundary its auditor already reviewed. A telco sells a sovereign cloud product while running its regulated internal estate on the same engine. Adding a second surface is a configuration decision, not a second procurement. [How the platforms fit together →](/#solutions)
 
 </div>
 
@@ -149,7 +152,7 @@ If you came here for one of these, start at the linked page.
     </div>
   </a>
 
-  <a href="/products/public-cloud-platform/" class="card card--replace card--neutral">
+  <a href="/solutions/public-cloud-platform/" class="card card--replace card--neutral">
     <div class="card-body">
       <div class="card-tag">Or — building from scratch</div>
       <h3 class="card-title">Launch a public cloud on bare metal</h3>
@@ -281,7 +284,7 @@ What that buys you in practice:
 
 <div class="cta-row cta-final__actions">
   <a class="cta-primary" href="/contact/">Book a call →</a>
-  <a class="cta-secondary" href="/products/">Explore platform →</a>
+  <a class="cta-secondary" href="/#solutions">Explore platform →</a>
   <a class="cta-secondary" href="/pricing/">See pricing</a>
 </div>
 

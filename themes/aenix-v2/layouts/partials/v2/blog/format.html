@@ -1,0 +1,9 @@
+{{- /* A post's format from its `type:`: the filter key, the chip label and
+       the article eyebrow (the type itself, in title case). News and
+       announcements are one format under the "News" chip. */ -}}
+{{- $t := lower (string (. | default "article")) -}}
+{{- $f := dict "key" "articles" "label" "Articles" "eyebrow" "Article" -}}
+{{- if eq $t "tutorial" }}{{ $f = dict "key" "tutorials" "label" "Tutorials" "eyebrow" "Tutorial" }}{{ end -}}
+{{- if eq $t "news" }}{{ $f = dict "key" "news" "label" "News" "eyebrow" "News" }}{{ end -}}
+{{- if eq $t "announcement" }}{{ $f = dict "key" "news" "label" "News" "eyebrow" "Announcement" }}{{ end -}}
+{{- return $f -}}

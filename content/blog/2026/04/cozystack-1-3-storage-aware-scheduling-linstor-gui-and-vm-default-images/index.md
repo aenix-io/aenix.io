@@ -4,14 +4,20 @@ seo_title: "Cozystack 1.3: storage-aware scheduling, LINSTOR GUI"
 description: "Cozystack v1.3.0 is now available. The release also rolls up every fix shipped in the v1.2.1 → v1.2.4 patch line."
 date: "2026-04-27"
 author: "Timur Tukaev"
-hreflang_de: "/de/blog/2026/04/cozystack-1-3-storage-aware-scheduling-linstor-gui-vm-standard-images/"
 type: "announcement"
 topics: ["Kubernetes", "Cozystack", "KubeVirt", "Cilium", "LINSTOR", "GPU"]
 language: "en"
 cover_image: "/img/blog/medium/cozystack-1-3-storage-aware-scheduling-linstor-gui-and-vm-default-images/cover.jpg"
+hide_body_cover: true
 source_url: "https://medium.com/@tym83/cozystack-1-3-storage-aware-scheduling-linstor-gui-and-vm-default-images-3ad9b04a39de"
-companion_landing: "/products/cozystack-enterprise-support/"
+companion_landing: "/pricing/"
 companion_label: "Need SLA-backed support for Cozystack? See enterprise support →"
+primary_topic: "platform-operations"
+blog_topics: ["platform-operations", "networking-storage", "virtual-machines"]
+cover_title: "Cozystack 1.3: Storage-Aware Scheduling and LINSTOR GUI"
+# dateModified as before the 2026 redesign (front-matter-only edits on
+# 2026-12-03 are not content changes).
+lastmod: "2026-10-09T11:39:37+05:00"
 ---
 
 

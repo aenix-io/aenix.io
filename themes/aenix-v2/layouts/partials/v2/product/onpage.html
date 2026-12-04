@@ -1,0 +1,8 @@
+<nav class="onpage section--subtle" aria-label="On this page">
+  <div class="container onpage__row">
+    <span class="onpage__title">On this page</span>
+    {{- range . }}
+    <a class="onpage__link" href="#{{ .target }}">{{ .label }}{{ partial "v2/icon.html" (dict "name" "arrow-down" "size" 15 "stroke" 2) }}</a>
+    {{- end }}
+  </div>
+</nav>

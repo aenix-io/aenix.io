@@ -1,0 +1,20 @@
+{{- /* FAQ from the page's front matter (GEO). Entries listed in
+       `faq_skip` are hidden here and in the FAQPage JSON-LD. */ -}}
+{{- $skip := .Params.faq_skip | default slice -}}
+{{- with .Params.faq }}
+<section class="offer-faq" id="faq" aria-labelledby="faq-title">
+  <div class="container offer-faq__grid">
+    <div class="offer-head">
+      <h2 class="offer-head__title" id="faq-title">{{ $.Params.faq_title | default "Frequently asked questions" }}</h2>
+    </div>
+    <div class="faq-list">
+      {{- range $i, $item := . }}{{ if not (in $skip $i) }}
+      <details class="faq-item">
+        <summary class="faq-item__q"><span>{{ $item.q }}</span><span class="faq-item__icon" aria-hidden="true"></span></summary>
+        <div class="faq-item__a">{{ $item.a | markdownify }}</div>
+      </details>
+      {{- end }}{{ end }}
+    </div>
+  </div>
+</section>
+{{- end }}

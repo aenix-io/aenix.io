@@ -9,7 +9,7 @@ author: "Timur Tukaev"
 type: "article"
 topics: ["Cozystack", "Multi-tenancy", "Hosting", "Observability"]
 language: "en"
-companion_landing: "/industries/msp/"
+companion_landing: "/solutions/public-cloud-platform/"
 quiz:
   title: "Test yourself: MSP cloud platform modernization"
   questions:
@@ -55,7 +55,9 @@ faq:
     a: "A subscription per 10 nodes per month, not a per-CPU licence: Basic $1,250, Standard $3,000, Plus $5,500 on annual billing, Enterprise quoted individually. For a branded product, plan on Standard or higher, which includes white-label configuration support and platform installation. Partners can earn up to 40% margin on resold subscriptions and support."
   - q: "When is this the wrong move for an MSP?"
     a: "When the MSP's value is hands-on work inside each customer's own data centre, when it has only a handful of customers on small estates, or when its customers are committed to a hyperscaler. It is also the wrong move without people or a support tier to cover on-call for a shared platform."
-hreflang_de: /de/blog/2026/05/msp-cloud-plattform-modernisierung/
+primary_topic: "cloud-providers"
+blog_topics: ["cloud-providers", "migration"]
+cover_title: "MSP cloud platform modernization"
 ---
 
 Most managed-service providers did not set out to run a cloud. They grew by looking after other people's infrastructure: a VMware cluster here, a backup appliance there, a Microsoft 365 tenant, a firewall, a patch window every second Tuesday. That model still pays, but customers now ask their MSP for things it cannot deliver from a stack of separately managed estates — a database in ten minutes, a Kubernetes cluster for a new project, a GPU for a pilot, self-service instead of a ticket.
@@ -76,7 +78,7 @@ The third change is what the MSP sells. Instead of "we look after your servers",
 
 ## The target architecture, briefly
 
-The platform Ænix builds for this is the [Ænix Public Cloud Platform](/products/public-cloud-platform/), running on [Cozystack](https://cozystack.io), the open-source CNCF Sandbox project Ænix created and co-maintains. A few properties matter for an MSP specifically.
+The platform Ænix builds for this is the [Ænix Public Cloud Platform](/solutions/public-cloud-platform/), running on [Cozystack](https://cozystack.io), the open-source CNCF Sandbox project Ænix created and co-maintains. A few properties matter for an MSP specifically.
 
 Virtual machines and containers run on one Kubernetes API. VMs run through KubeVirt, so a customer's existing Windows or Linux servers land as VMs, while new workloads can go straight to managed Kubernetes. The MSP does not operate two platforms to serve old and new.
 
@@ -84,7 +86,7 @@ Tenants nest. The MSP has its own tenant, inside it there is a tenant per custom
 
 The managed services catalog is curated. The MSP decides what to expose. If it can back PostgreSQL with real operational expertise but not Kafka, it exposes PostgreSQL and hides Kafka. The catalog should match what the MSP can support at three in the morning, not everything the platform can technically run.
 
-The customer-facing portal is the Cozystack Dashboard with the MSP's logo, titles and favicon, branded once for the whole platform, and each customer tenant can publish its services on its own domain. White-labelling is an open-source Cozystack feature. Billing runs through the [WHMCS integration](/products/whmcs-integration/), a proprietary Ænix module included in the subscription, either with WHMCS as the customer-facing front or with the Dashboard in front and WHMCS as the billing back-end. Overdue accounts can be suspended from the platform without an engineering ticket.
+The customer-facing portal is the Cozystack Dashboard with the MSP's logo, titles and favicon, branded once for the whole platform, and each customer tenant can publish its services on its own domain. White-labelling is an open-source Cozystack feature. Billing runs through the [WHMCS integration](/solutions/whmcs-public-cloud/), a proprietary Ænix module included in the subscription, either with WHMCS as the customer-facing front or with the Dashboard in front and WHMCS as the billing back-end. Overdue accounts can be suspended from the platform without an engineering ticket.
 
 ## Bringing existing customer estates across
 
@@ -92,7 +94,7 @@ No MSP moves its whole customer base in one go, and it should not try. In practi
 
 The first group wants something new: a Kubernetes cluster for a product team, a managed database, a GPU for an AI pilot. These customers can start on the platform as soon as it is live, and they are the best first cohort, because nothing has to be migrated.
 
-The second group runs on VMware or another hypervisor that the MSP manages today. They move in waves. During the migration the platform runs alongside existing VMware, OpenStack or OpenNebula infrastructure, and Ænix provides migration tooling and runbooks. The [VMware migration guide](/migration/vmware/) is the reference for timing: including planning and waves, a ~100-VM estate typically takes about 8–12 months, a ~1,000-VM estate 18–24 months. Plan customer contracts and notice periods around those ranges, not around the date the platform goes live.
+The second group runs on VMware or another hypervisor that the MSP manages today. They move in waves. During the migration the platform runs alongside the existing VMware, OpenStack or OpenNebula infrastructure, and Ænix provides migration tooling and runbooks. The [VMware migration guide](/migration/vmware/) is the reference for timing: including planning and waves, a ~100-VM estate typically takes about 8–12 months, a ~1,000-VM estate 18–24 months. Plan customer contracts and notice periods around those ranges, not around the date the platform goes live.
 
 The third group needs hardware inside its own building, for latency, regulation or habit. For them the MSP keeps managing on-site infrastructure, and the platform simply does not apply. Being honest about that group early avoids forcing a migration nobody benefits from.
 
@@ -112,7 +114,7 @@ At provider scale, the platform then goes live in weeks once the hardware is rea
 
 ## Economics in one paragraph
 
-There is no per-CPU or per-core licence: Cozystack is Apache 2.0, and Ænix sells a subscription priced per 10 nodes per month — Basic $1,250, Standard $3,000, Plus $5,500 on annual billing, Enterprise quoted individually. For a branded customer-facing product, plan on Standard or higher. MSPs that also resell Ænix subscriptions and support can join the [Partner Program](/partners/) for up to 40% margin. The [hosting-provider unit economics calculator](/isp-calculator/) models the rest, and the [white-label playbook](/blog/2026/05/white-label-cloud-msp-reseller-playbook/) goes into reseller pricing.
+There is no per-CPU or per-core licence: Cozystack is Apache 2.0, and Ænix sells a subscription priced per 10 nodes per month — Basic $1,250, Standard $3,000, Plus $5,500 on annual billing, Enterprise quoted individually. For a branded customer-facing product, plan on Standard or higher. MSPs that also resell Ænix subscriptions and support can join the [Partner Program](/partners/) for up to 40% margin. The [white-label playbook](/blog/2026/05/white-label-cloud-msp-reseller-playbook/) goes into reseller pricing.
 
 ## When this doesn't fit
 
@@ -124,4 +126,4 @@ People matter as well. A shared platform means a shared outage, so someone has t
 
 Finally, two expectations to correct early. The platform is built to support customers' DORA and NIS2 obligations, but it does not take those obligations off the MSP or its customers. And while stretched multi-site designs exist, disaster recovery between sites is backup, restore and rehearsed runbooks, not automated failover.
 
-If the fit looks right, the [MSP industry page](/industries/msp/) and the [white-label cloud service](/services/white-label-cloud/) describe the engagement, and a discovery call is the quickest way to test it against your own customer base.
+If the fit looks right, the [Public Cloud Platform](/solutions/public-cloud-platform/) page describes the engagement, and a discovery call is the quickest way to test it against your own customer base.

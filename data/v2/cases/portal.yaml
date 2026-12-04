@@ -1,0 +1,48 @@
+# /case-studies/unified-cloud-portal-financial-group/ — Figma 314:7641
+industry: Public cloud · Financial services
+# As in Figma 314:7641; "10,000+ users" confirmed by the owner 2026-12-03.
+title: Resilient Cloud Portal
+accent: "for 10,000+ Users"
+lead: "A financial group brought OpenNebula, VMware and Kubernetes into one self-service portal. Customers and internal teams could order services, track usage and get support in one place."
+outcome: { value: "4", label: Months to production, scope: From project kickoff }
+stats: [ { value: "3", label: Infrastructure systems }, { value: "1", label: Catalogue and sign-in } ]
+challenge:
+  title: Three platforms, three ways to order.
+  paragraphs:
+    - "OpenNebula, VMware and Kubernetes-as-a-Service each had their own entry point. Users needed to know where a service lived, then ask support to provision it."
+    - "The group wanted a common catalogue, billing and support while keeping all three systems in service."
+  panel: Project requirements
+  needs:
+    - { title: Single point of access, text: Give customers and internal teams one login and one catalogue. }
+    - { title: On-demand provisioning, text: Automate the orders and access requests that support handled manually. }
+    - { title: Integrated operations, text: "Bring billing, usage, tickets and audit into the same portal." }
+architecture:
+  title: One portal across three infrastructures.
+  text: The Kubernetes API connects the customer-facing tools to independently operated backend services and infrastructure integrations.
+  diagram: Unified cloud portal
+  rows:
+    - { type: band, tone: card, title: Customer portal, text: "One sign-in for the catalogue, console, billing and support." }
+    - { type: vertical }
+    - { type: band, tone: page, title: Kubernetes API, text: "Shared API for service controllers, permissions, audit and updates." }
+    - { type: split, cols: 3 }
+    - { type: cards, items: [ { icon: server, title: OpenNebula, text: Existing cloud estate. }, { icon: layers, title: VMware, text: Existing virtualisation estate. }, { icon: cloud, title: Kubernetes-as-a-Service, text: Managed cluster offering. } ] }
+  support_band: { title: Backend services, text: "Provisioning, usage, accounting, tickets and notifications run as separate services behind the API." }
+implementation:
+  title: How the portal works
+  items:
+    - { icon: cloud, title: One service catalogue, text: "Users find services, request resources and follow their status from one console." }
+    - { icon: layers, title: Modular provisioning, text: Backend controllers and integrations handle requests through the same Kubernetes API. }
+    - { icon: receipt-text, title: Billing and support in one place, text: "Usage, tariffs, invoices and help desk requests sit alongside the services they relate to." }
+results:
+  title: What changed for the financial group
+  items:
+    - { icon: check, title: Orders became self-service, text: The team automated provisioning that previously went through support tickets. }
+    - { icon: server, title: Existing infrastructure stayed in use, text: The same service catalogue now spans all three platforms. }
+    - { icon: shield-check, title: The team took over operations, text: Training and a structured handover accompanied first-year L3 support. }
+  disclosure: This case is published anonymously. A customer reference is available under NDA on request.
+related:
+  cards: [swiss, hybrid]
+cta:
+  title: Bringing several clouds into one portal?
+  text: Tell us which systems you operate and what you want customers to order through one catalogue.
+  secondary: { label: Explore Public Cloud, url: /solutions/public-cloud-platform/ }

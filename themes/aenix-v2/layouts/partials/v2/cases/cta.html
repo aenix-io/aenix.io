@@ -1,0 +1,19 @@
+{{- /* "Next step" panel shared by the hub and every case page. Primary is
+       always Book a call; the secondary button is case-specific. */ -}}
+{{- $primary := .primary | default (dict "label" "Book a call" "url" "/contact/") -}}
+<section class="case-section case-next" aria-labelledby="next-title">
+  <div class="container">
+    <div class="case-cta">
+      <div class="case-cta__copy">
+        <h2 class="case-cta__title" id="next-title">{{ partial "v2/nobr.html" .title }}</h2>
+        <p>{{ .text }}</p>
+      </div>
+      <div class="case-cta__actions">
+        <a class="btn btn--primary btn--signal" href="{{ $primary.url }}">{{ $primary.label }}</a>
+        {{- with .secondary }}
+        <a class="btn btn--secondary" href="{{ .url }}">{{ .label }}</a>
+        {{- end }}
+      </div>
+    </div>
+  </div>
+</section>

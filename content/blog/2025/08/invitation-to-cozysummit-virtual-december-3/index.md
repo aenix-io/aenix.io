@@ -4,12 +4,18 @@ seo_title: "CozySummit Virtual on December 3: invitation"
 description: "Join us on December 3 for CozySummit Virtual, the first conference for CozyStack developers and users."
 date: "2025-08-14"
 author: "Timur Tukaev"
-hreflang_de: "/de/blog/2025/08/einladung-cozysummit-virtual-3-dezember/"
 type: "news"
 topics: ["Kubernetes", "Cozystack", "AI and ML", "CNCF"]
 language: "en"
 cover_image: "/img/blog/medium/invitation-to-cozysummit-virtual-december-3/cover.jpg"
+hide_body_cover: true
 source_url: "https://medium.com/@tym83/invitation-to-cozysummit-virtual-december-3-050bc72f1b4b"
+primary_topic: "open-source-research"
+blog_topics: ["open-source-research"]
+cover_title: "Invitation to CozySummit Virtual"
+# dateModified as before the 2026 redesign (front-matter-only edits on
+# 2026-12-03 are not content changes).
+lastmod: "2026-10-09T11:45:30+05:00"
 ---
 
 

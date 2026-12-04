@@ -1,0 +1,21 @@
+{{- /* FAQ of a 2026 blog article, from the post's `faq:` front matter: the
+       same data partials/seo/jsonld-faqpage.html turns into FAQPage JSON-LD,
+       so the visible answers and the structured data stay in sync (the old
+       template rendered partials/seo/geo-faq.html). Each question is the
+       plain-text summary of a <details> (a heading inside <summary> is
+       flattened by several screen readers); the first answer starts open.
+       Own class names, so the site-wide .faq-item rules do not apply.
+       Context: the page. */ -}}
+{{- with .Params.faq }}
+<section class="blog-faq" id="faq" aria-labelledby="faq-title">
+  <h2 class="blog-faq__title" id="faq-title">Frequently asked questions</h2>
+  <div class="blog-faq__list">
+    {{- range $i, $qa := . }}
+    <details class="blog-faq__item"{{ if eq $i 0 }} open{{ end }}>
+      <summary class="blog-faq__q"><span>{{ partial "v2/nobr.html" (index $qa "q") }}</span></summary>
+      <div class="blog-faq__a">{{ index $qa "a" | markdownify }}</div>
+    </details>
+    {{- end }}
+  </div>
+</section>
+{{- end }}

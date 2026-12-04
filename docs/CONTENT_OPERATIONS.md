@@ -106,6 +106,8 @@ aenix.io/
 
 ## DE slug map
 
+> **The German site was withdrawn on 2026-12-03.** Every former `/de/` URL is a redirect stub generated from `data/redirects/de.yaml` (see `CLAUDE.md`, Rule 4). New pages and posts are English only and carry no `hreflang_de`. The map below is historical: it explains the old German URLs listed in `data/redirects/de.yaml`.
+
 When translating EN paths to DE paths, use this map:
 
 | EN section | DE section |
@@ -157,6 +159,8 @@ All other child slugs map 1:1 (e.g., `dora-compliance` stays `dora-compliance`, 
 ---
 
 ## Cross-locale linking (hreflang)
+
+German alternates are no longer emitted (DE locale withdrawn 2026-12-03); the EN ↔ RU pairs (`hreflang_ru` / `hreflang_en`) work as described below.
 
 The `seo/head.html` partial emits hreflang annotations from frontmatter fields:
 

@@ -5,7 +5,6 @@ robots: "noindex, nofollow"
 language: "en"
 page_type: "flag-page"
 hide_closing_cta: true
-hreflang_de: /de/ressourcen/dora-compliance-checkliste/thank-you/
 ---
 
 **Thank you — your download is ready.** The DORA Compliance Cloud Architecture Checklist is below. We've also sent a copy to the email you provided.
@@ -18,7 +17,6 @@ hreflang_de: /de/ressourcen/dora-compliance-checkliste/thank-you/
 
 ## While you're here
 
-- Model your numbers with the **[ROI & TCO calculators](/roi-calculator/)**.
 - See how this maps to an engagement — **[book a 30-minute discovery call](/contact/)**.
 - Browse the rest of the **[free resources](/resources/)**.
 

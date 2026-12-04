@@ -8,8 +8,14 @@ type: "article"
 topics: ["Kubernetes", "LINSTOR", "Storage", "AI and ML", "Cozystack", "Open Source"]
 language: "en"
 cover_image: "/img/blog/medium/what-dozens-of-ai-agents-taught-me-how-i-wrote-the-blockstor-storage-system-as-an-experiment/cover.jpg"
+hide_body_cover: true
 source_url: "https://blog.aenix.io/what-dozens-of-ai-agents-taught-me-how-i-wrote-the-blockstor-storage-system-as-an-experiment-921f7d3a1137"
-hreflang_de: /de/blog/2026/08/was-mich-dutzende-ki-agenten-gelehrt-haben-blockstor-speichersystem/
+primary_topic: "open-source-research"
+blog_topics: ["open-source-research", "networking-storage"]
+cover_title: "Blockstor: what dozens of AI agents taught me"
+# dateModified as before the 2026 redesign (front-matter-only edits on
+# 2026-12-03 are not content changes).
+lastmod: "2026-10-08T11:52:09+05:00"
 ---
 
 

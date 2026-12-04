@@ -1,18 +1,22 @@
 ---
+layout: "v2-partners"   # 2026 design: data/v2/partners.yaml (Figma 09 · Partners); the body below is not rendered
 title: "Ænix Partner Program for resellers and integrators"
+seo_title: "Build cloud businesses with Ænix"
 description: "Ænix Partner Program: up to 40% margin on Ænix subscriptions and support for resellers, integrators and distributors. Deal protection, training, L3 support."
 hero_subtitle: "Resell an open cloud platform, up to 40% margin"
 language: "en"
 aliases:
   - /our-partners/
-hreflang_de: /de/partner/
+  # VMware Exit for Partners was withdrawn (meeting of 2026-11-27); its URL
+  # redirects here. The German /de/partner/vmware-exit/ is in data/redirects/de.yaml.
+  - /partners/vmware-exit/
 ---
 
 **Sell the Ænix platforms and support for Cozystack with up to 40% margin, deal protection, and direct access to the Ænix core team. For integrators, resellers, distributors, and regional cloud / sovereign-cloud builders.**
 
 <div class="cta-row">
   <a class="cta-primary" href="/partners/#apply">Become a partner</a>
-  <a class="cta-secondary" href="/products/">Explore the platforms →</a>
+  <a class="cta-secondary" href="/#solutions">Explore the platforms →</a>
 </div>
 
 ---
@@ -206,10 +210,8 @@ Or email [sales@aenix.io](mailto:sales@aenix.io).
 
 ## Partner resources
 
-- **[VMware exit for integrators & MSPs](/partners/vmware-exit/)** — the post-Broadcom offer you resell or co-deliver.
 - **[For Heads of Alliances](/for/head-of-alliances/)** and **[For Heads of Cloud](/for/head-of-cloud/)** — role pages for your champions.
-- **[VMware cost calculator](/resources/vmware-cost-calculator/)** — a client-facing savings model for the renewal conversation.
 
 ---
 
-*Ænix created [Cozystack](https://cozystack.io), a CNCF project, and maintains it with maintainers from other companies. Ænix sells [three platforms](/products/) built on it — Public Cloud, Private Cloud and AI. AENIX s.r.o. (Czech Republic) and AENIX INC (Delaware, USA).*
+*Ænix created [Cozystack](https://cozystack.io), a CNCF project, and maintains it with maintainers from other companies. Ænix sells [three platforms](/#solutions) built on it — Public Cloud, Private Cloud and AI. AENIX s.r.o. (Czech Republic) and AENIX INC (Delaware, USA).*

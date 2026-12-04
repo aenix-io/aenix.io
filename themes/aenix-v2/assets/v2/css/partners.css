@@ -1,0 +1,189 @@
+/* partners page (Figma page "09 · About, Partners, Company, Demo & Certification"). */
+/* ==========================================================================
+   /partners/ (frames 271:6029 dark 1440, 271:6399 dark 390). Desktop sizes
+   from the 1440 frames, phone sizes from the 390 frames; clamp() runs
+   between the two. The H1 accent line (.rs-line / .rs-accent) and the
+   enrolment form frame (.rs-enrol__form) come from resources.css.
+   Backgrounds follow the drawing: page, subtle, subtle, page, page.
+   ========================================================================== */
+
+.pt-main { --pt-y: clamp(52px, 42.34px + 2.476vw, 78px); }
+.pt-hero,
+.pt-section { background: var(--surface-page); }
+.pt-section--subtle { background: var(--surface-subtle); }
+.pt-section { padding-block: var(--pt-y); }
+
+/* ---- Hero --------------------------------------------------------------- */
+.pt-hero {
+  padding-block: clamp(48px, 36.86px + 2.857vw, 78px) clamp(54px, 42.86px + 2.857vw, 84px);
+  overflow: clip;
+}
+.pt-hero__grid { display: grid; gap: 24px 78px; align-items: center; }
+@media (min-width: 1100px) {
+  .pt-hero__grid { grid-template-columns: minmax(0, 570px) minmax(0, 600px); justify-content: space-between; }
+}
+.pt-hero__intro { display: grid; gap: clamp(18px, 16.51px + 0.381vw, 22px); justify-items: start; }
+.pt-eyebrow {
+  color: var(--text-link);
+  font-size: var(--fs-label);
+  line-height: 17px;
+  letter-spacing: 0.0667em;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+.pt-hero__title {
+  font-size: clamp(2.625rem, 2.068rem + 2.286vw, 4.125rem);      /* 42 → 66 */
+  line-height: 1.1;
+  letter-spacing: -0.0294em;
+  font-weight: 800;
+}
+/* max-width keeps the one-column hero (760–1099) at the drawn 570 measure. */
+.pt-hero__lead { max-width: 600px; font-size: clamp(1.0625rem, 0.993rem + 0.286vw, 1.25rem); line-height: 1.5; }
+
+.pt-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+@media (max-width: 559px) {
+  .pt-actions { flex-direction: column; align-items: flex-start; gap: 9px; }
+}
+
+/* Figma glyphs are --text-link (#8fc8ff / #075dbf), not base --text-accent
+   (same override as certification.css). */
+.pt-main .icon-tile { color: var(--text-link); }
+
+/* Partner program offer: the margin figure and three benefits. The icon
+   badge shares the panel's accent surface, so it reads borderless (as drawn). */
+.pt-offer {
+  display: grid;
+  gap: 18px;
+  align-content: start;
+  padding: 23px;
+  border: 1px solid var(--border-default);
+  border-radius: 20px;
+  background: var(--surface-accent);
+}
+/* The panel's 18px gap runs between every child, the note included (as drawn). */
+.pt-offer__head { display: grid; gap: 18px; }
+.pt-offer__value {
+  color: var(--text-heading);
+  font-size: clamp(1.6875rem, 1.432rem + 1.048vw, 2.375rem);     /* 27 → 38 */
+  line-height: 1.16;
+  letter-spacing: -0.0294em;
+  font-weight: 800;
+}
+.pt-offer__note,
+.pt-benefit__text { font-size: 0.9375rem; line-height: 22px; }
+.pt-benefits { display: grid; gap: 18px; margin: 0; padding: 0; list-style: none; }
+.pt-benefit { display: flex; gap: 14px; align-items: center; }
+.pt-benefit__copy { display: grid; gap: 4px; min-width: 0; }
+.pt-benefit__title {
+  color: var(--text-heading);
+  font-size: clamp(1.0625rem, 0.97rem + 0.381vw, 1.3125rem);     /* 17 → 21 */
+  line-height: 1.29;
+  font-weight: 800;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .pt-hero__intro > *, .pt-offer, .pt-benefit {
+    animation: hero-rise var(--dur-enter) var(--ease-out-expo) both;
+  }
+  .pt-hero__title { animation-delay: 50ms; }
+  .pt-hero__lead { animation-delay: 120ms; }
+  .pt-hero__intro > .pt-actions { animation-delay: 190ms; }
+  .pt-offer { animation-delay: 200ms; }
+  /* The benefits settle into the panel one after another. */
+  .pt-benefit:nth-child(1) { animation-delay: 320ms; }
+  .pt-benefit:nth-child(2) { animation-delay: 390ms; }
+  .pt-benefit:nth-child(3) { animation-delay: 460ms; }
+}
+
+/* ---- Section heads ------------------------------------------------------ */
+.pt-head { display: grid; gap: 10px; margin-bottom: clamp(24px, 20.29px + 0.952vw, 34px); }
+.pt-head__title {
+  font-size: clamp(1.875rem, 1.55rem + 1.333vw, 2.75rem);        /* 30 → 44 */
+  line-height: 1.14;
+  letter-spacing: -0.0294em;
+  font-weight: 800;
+}
+.pt-head__text { max-width: 720px; font-size: clamp(1rem, 0.954rem + 0.19vw, 1.125rem); line-height: 1.5; }
+/* "Find a partner" is set without tracking and a smaller intro (as drawn). */
+.pt-head--directory { gap: 8px; }
+.pt-head--directory .pt-head__title { letter-spacing: 0; }
+.pt-head--directory .pt-head__text { max-width: 760px; font-size: 1.0625rem; line-height: 25px; }
+
+/* ---- Card grids --------------------------------------------------------- */
+.pt-grid { display: grid; gap: clamp(12px, 9.77px + 0.571vw, 18px); margin: 0; padding: 0; list-style: none; }
+@media (min-width: 760px) { .pt-grid--two { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 880px) { .pt-grid--three { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+
+/* Partner directory: the whole card links to the partner's site. */
+.pt-partner {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 16px;
+  min-height: 244px;
+  padding: 22px;
+  border-radius: 18px;
+}
+.pt-partner:hover { border-color: var(--border-strong); }
+.pt-partner__top { display: grid; gap: 8px; justify-items: start; }
+.pt-partner__logo { display: flex; align-items: flex-start; width: 155px; max-width: 100%; height: 45px; padding-top: 2px; }
+.pt-logo { flex: none; max-width: 100%; }
+.pt-logo--light { display: none; }
+:root[data-theme="light"] .pt-logo--dark { display: none; }
+:root[data-theme="light"] .pt-logo--light { display: block; }
+.pt-logo--mark { border-radius: 6px; }
+.pt-partner__location { color: var(--text-link); font-size: var(--fs-caption); line-height: 18px; font-weight: 800; }
+.pt-partner__name { font-size: 1.4375rem; line-height: 28px; font-weight: 800; }
+.pt-partner__text { line-height: 23px; }
+.pt-partner__link {
+  align-self: flex-start;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  color: var(--text-link);
+  font-size: var(--fs-button);
+  line-height: 20px;
+  font-weight: 800;
+}
+.pt-partner__link svg { flex: none; transition: transform var(--dur-fast) var(--ease-out); }
+.pt-partner:hover .pt-partner__link { color: var(--text-link-hover); }
+.pt-partner:hover .pt-partner__link svg { transform: translateX(3px); }
+@supports selector(:has(*)) {
+  .pt-partner:has(.card__stretch:focus-visible) { outline: 2px solid var(--focus-ring); outline-offset: 3px; }
+  .pt-partner .card__stretch:focus-visible { outline: none; }
+}
+
+/* Partner tracks and levels */
+.pt-card {
+  display: grid;
+  gap: 12px;
+  align-content: start;
+  justify-items: start;
+  padding: 22px;
+  border-radius: 16px;
+}
+@media (min-width: 760px) {
+  .pt-card--tracks { min-height: 169px; }
+  .pt-card--levels { min-height: 193px; }
+}
+.pt-card__title,
+.pt-panel__title {
+  font-size: clamp(1.3125rem, 1.243rem + 0.286vw, 1.5rem);       /* 21 → 24 */
+  line-height: 1.25;
+  font-weight: 800;
+}
+.pt-card__text { line-height: 24px; }
+
+/* ---- Apply -------------------------------------------------------------- */
+.pt-apply__inner { display: grid; }
+.pt-panel {
+  display: grid;
+  gap: 14px;
+  justify-items: start;
+  padding: 22px;
+  border: 1px solid var(--border-default);
+  border-radius: 20px;
+  background: var(--surface-accent);
+}
+.pt-panel__text { line-height: 24px; }
+.pt-panel .pt-actions { margin-top: 2px; }

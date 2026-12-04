@@ -3,12 +3,18 @@ title: "Cozystack Becomes a CNCF Sandbox Project"
 description: "On 28 February 2025 the CNCF Technical Oversight Committee accepted Cozystack as a CNCF Sandbox project. What Cozystack is and what Sandbox means."
 date: "2025-03-13"
 author: "Andrei Kvapil"
-hreflang_de: "/de/blog/2025/03/cozystack-wird-cncf-sandbox-projekt/"
 type: "announcement"
 topics: ["Kubernetes", "Open Source", "CNCF", "Platform Engineering", "DevOps", "Cozystack"]
 language: "en"
 cover_image: "/img/blog/medium/cozystack-becomes-a-cncf-sandbox-project/cover.png"
+hide_body_cover: true
 source_url: "https://medium.com/p/3702b8906971"
+primary_topic: "open-source-research"
+blog_topics: ["open-source-research"]
+cover_title: "Cozystack Becomes a CNCF Sandbox Project"
+# dateModified as before the 2026 redesign (front-matter-only edits on
+# 2026-12-03 are not content changes).
+lastmod: "2026-10-09T12:45:29+05:00"
 ---
 
 On February 28, members of the CNCF Technical Oversight Committee [completed their voting](https://github.com/cncf/sandbox/issues/322) and unanimously accepted [Cozystack](https://cozystack.io), a platform for building private clouds and PaaS, into the CNCF Sandbox. The project is currently undergoing the [onboarding process](https://github.com/cncf/sandbox/issues/351). Let’s break down what this means in practice, what Cozystack is, and what the CNCF Sandbox represents.

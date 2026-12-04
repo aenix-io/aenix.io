@@ -9,10 +9,8 @@ secondary_keywords:
 description: "A free 35-point checklist for essential and important entities subject to NIS2. Covers Article 21 risk-management measures, Article 23 reporting, and more."
 type: "page"
 related_pages:
-  - /solutions/nis2-compliance/
+  - /solutions/enterprise-cloud-platform/
   - /resources/dora-compliance-checklist/
-  - /products/private-cloud-platform/
-hreflang_de: /de/ressourcen/nis2-compliance-checkliste/
 language: "en"
 quick_facts_style: "rows"
 faq_style: "rows"
@@ -46,7 +44,7 @@ faq:
 
 **A 35-point checklist for essential and important entities subject to NIS2. Covers Article 21 risk management measures (10 areas), Article 23 incident reporting timelines, supply-chain transparency, business continuity, MFA, encryption, and architecture-level controls. Used by Ænix during NIS2-aligned readiness engagements.**
 
-> **Pairs with:** **[Ænix Private Cloud Platform](/products/private-cloud-platform/)** — built to supply the platform-side controls NIS2 work draws on: Tenant CRD with Cilium NetworkPolicy for segmentation, opt-in volume encryption (LUKS on LINSTOR), and audit logging with configurable retention that you can ship to your own immutable store.
+> **Pairs with:** **[Ænix Private Cloud Platform](/solutions/enterprise-cloud-platform/)** — built to supply the platform-side controls NIS2 work draws on: Tenant CRD with Cilium NetworkPolicy for segmentation, opt-in volume encryption (LUKS on LINSTOR), and audit logging with configurable retention that you can ship to your own immutable store.
 
 <div class="lead-magnet-form">
 {{< pipedrive-form type="lead-magnet" resource="nis2-compliance-checklist" >}}
@@ -79,16 +77,15 @@ The PDF closes with architecture-level recommendations and a generic reference p
 
 ## After downloading
 
-The checklist gives you the working surface to assess your architecture against NIS2. For deeper engagement see **[NIS2 compliance services](/solutions/nis2-compliance/)**.
+The checklist gives you the working surface to assess your architecture against NIS2. For deeper engagement see **[Enterprise Cloud Platform](/solutions/enterprise-cloud-platform/)**.
 
 ---
 
 ## Related resources
 
-- **[NIS2 compliance services](/solutions/nis2-compliance/)** — full engagement
+- **[Enterprise Cloud Platform](/solutions/enterprise-cloud-platform/)** — full engagement
 - **[NIS2 platform evidence](/compliance/nis2/)** — Article 21(2)(a)–(j) mapped to what the platform provides and what stays with you
 - **[DORA compliance checklist](/resources/dora-compliance-checklist/)** — for financial services
-- **[Data sovereignty services](/solutions/data-sovereignty/)** — adjacent
 
 ---
 

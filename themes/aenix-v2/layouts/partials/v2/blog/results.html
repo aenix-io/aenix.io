@@ -1,0 +1,47 @@
+{{- /* Result grid of /blog/ and the topic pages (Figma "02 · Blog" §3.2, §5):
+       12 cards per page from Hugo's paginator and numbered page links (the
+       owner chose pagination only, no "Load more"); blog.js adds the format
+       filter.
+       dict: page (the list page), pag (paginator), topic (slug, "" on /blog/),
+       label (topic label for every card, "" = each post's primary topic),
+       level (card heading level), pinned (URL of the pinned post, /blog/ only).
+       Page links end in #blog-results, so the new
+       page opens at the filters, not at the top (Figma §3.2: "scroll to the
+       filters"); blog.js draws the same hrefs. */ -}}
+{{- $pag := .pag -}}
+{{- $base := .page.RelPermalink -}}
+{{- $label := .label | default "" -}}
+{{- $level := .level | default 3 -}}
+{{- $hash := "#blog-results" -}}
+<div class="blog-list" data-blog-list data-level="{{ $level }}" data-base="{{ $base }}" data-title="{{ .page.Params.seo_title | default .page.Title }}" data-page="{{ $pag.PageNumber }}" data-pages="{{ $pag.TotalPages }}"
+  {{- with .topic }} data-topic="{{ . }}" data-topic-label="{{ $label }}"{{ end }}
+  {{- with .series }} data-series="{{ delimit . " " }}"{{ end }}
+  {{- with .pinned }} data-pinned="{{ . }}"{{ end }} data-index="{{ "blog/index.json" | relURL }}">
+  <div class="blog-grid" data-blog-grid>
+    {{- range $pag.Pages }}
+    {{- $l := $label -}}
+    {{- if not $l }}{{ $l = partialCached "v2/blog/topic-label.html" .Params.primary_topic (string .Params.primary_topic) }}{{ end }}
+    {{ partial "v2/blog/card.html" (dict "page" . "label" $l "level" $level) }}
+    {{- end }}
+  </div>
+  <div class="blog-empty" data-blog-empty hidden>
+    <p>No posts in this format yet.</p>
+    <button class="blog-empty__reset" type="button" data-blog-format="all">Show all formats</button>
+  </div>
+  <p class="sr-only" role="status" data-blog-status></p>
+  {{- if gt $pag.TotalPages 1 }}
+  <nav class="blog-pages" aria-label="Pages" data-blog-pages>
+    <ul class="blog-pages__list" role="list">
+      {{- range partial "v2/blog/page-numbers.html" (dict "current" $pag.PageNumber "total" $pag.TotalPages) }}
+      {{- if eq . 0 }}
+      <li class="blog-pages__gap" aria-hidden="true">…</li>
+      {{- else }}
+      <li><a class="blog-page" href="{{ if eq . 1 }}{{ $base }}{{ else }}{{ printf "%spage/%d/" $base . }}{{ end }}{{ $hash }}"{{ if eq . $pag.PageNumber }} aria-current="page"{{ end }} aria-label="Page {{ . }}">{{ . }}</a></li>
+      {{- end }}
+      {{- end }}
+    </ul>
+  </nav>
+  {{- else }}
+  <nav class="blog-pages" aria-label="Pages" data-blog-pages hidden><ul class="blog-pages__list" role="list"></ul></nav>
+  {{- end }}
+</div>

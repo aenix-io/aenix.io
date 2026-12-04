@@ -1,0 +1,11 @@
+{{- /* Byline avatar: the author's photo from data/authors.yaml (a static/
+       path), resized to 80x80 WebP for the 40 px circle. Falls back to the
+       original file when it cannot be read. Context: the photo path. */ -}}
+{{- $src := string . -}}
+{{- $out := dict "src" $src -}}
+{{- $file := printf "static/%s" (strings.TrimPrefix "/" $src) -}}
+{{- if and $src (fileExists $file) -}}
+  {{- $res := resources.FromString (printf "v2/blog/authors/%s" (path.Base $src)) (readFile $file) -}}
+  {{- with $res.Fill "80x80 webp q82 Center" }}{{ $out = dict "src" .RelPermalink }}{{ end -}}
+{{- end -}}
+{{- return $out -}}

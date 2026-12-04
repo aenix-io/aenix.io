@@ -1,0 +1,28 @@
+<section class="section roadmap" aria-labelledby="roadmap-title">
+  <div class="container roadmap__grid">
+    <div class="roadmap__copy">
+      <div>
+        {{- with .kicker }}<span class="t-label section-head__kicker">{{ . }}</span>{{ end }}
+        <h2 class="t-section" id="roadmap-title">{{ .title }}</h2>
+      </div>
+      <p class="t-lead">{{ .lead }}</p>
+      <a class="btn btn--primary" href="{{ .button.url }}">{{ .button.label }}</a>
+    </div>
+    <div class="steps-panel">
+      <div class="steps-panel__atmosphere" aria-hidden="true"></div>
+      <div class="steps-wrap" data-sequence>
+      <ol class="steps" role="list">
+        {{- range $i, $s := .steps }}
+        <li class="step" style="--i: {{ $i }}">
+          <span class="step__num" aria-hidden="true">{{ add $i 1 }}</span>
+          <div class="step__card">
+            <h3 class="step__title"><span class="sr-only">Step {{ add $i 1 }}: </span>{{ $s.title }}</h3>
+            <p>{{ $s.text }}</p>
+          </div>
+        </li>
+        {{- end }}
+      </ol>
+      </div>
+    </div>
+  </div>
+</section>

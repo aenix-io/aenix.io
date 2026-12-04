@@ -6,7 +6,6 @@ date: 2026-08-21
 lastmod: 2026-08-21
 page_type: "case-study"
 language: "en"
-hreflang_de: "/de/case-studies/internal-data-and-ai-platform/"
 images: ["img/og/og-case-internal-data-and-ai-platform.jpg"]
 primary_keyword: "internal AI platform GPU"
 secondary_keywords:
@@ -16,10 +15,8 @@ secondary_keywords:
   - "GPU lifecycle management"
   - "data platform and AI infrastructure"
 related_pages:
-  - /products/ai-platform/
-  - /solutions/sovereign-ai/
-  - /solutions/private-llm/
-  - /products/private-cloud-platform/
+  - /solutions/ai-cloud-platform/
+  - /solutions/enterprise-cloud-platform/
 faq:
   - q: "Why one platform for both data and AI workloads?"
     a: "Because they are the same infrastructure problem seen twice. Analytics, data lakes and marts, model training and model serving all want object storage, databases, scheduling, quotas and pipelines. Splitting them into two platforms means two operating models, two capacity plans and a copy of every dataset between them."

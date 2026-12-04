@@ -1,0 +1,6 @@
+{{- /* Name of a blog topic from its slug ("ai-gpu" -> "AI & GPU"), read from
+       the topic's own page (content/blog_topics/<slug>/_index.md).
+       Use partialCached "v2/blog/topic-label.html" $slug $slug. */ -}}
+{{- $label := humanize (string .) -}}
+{{- with site.GetPage (printf "/blog_topics/%s" .) }}{{ $label = .Title }}{{ end -}}
+{{- return $label -}}

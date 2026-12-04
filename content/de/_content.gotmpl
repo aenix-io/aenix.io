@@ -1,0 +1,46 @@
+{{- /*
+  The withdrawn German site (2026-12-03): one redirect stub per former German
+  URL, generated from data/redirects/de.yaml (a list of {from, to, note}).
+
+  Each stub is an ordinary page with layout "redirect" and `target: <to>`, so
+  it renders layouts/_default/redirect.html (meta refresh + canonical +
+  noindex) and seo/noindex.html keeps it out of the sitemap. page_type is
+  pinned to flag-page so the hugo.yaml cascade does not turn a stub under
+  /de/loesungen/ and the like into a landing page, and build.list "never"
+  keeps the stubs out of page collections (lists, related pages, feeds).
+  Spell out all three build options: a partial build map leaves the others
+  at their zero value, and the stubs were then not rendered at all.
+  /de/ itself is content/de/_index.md.
+
+  Content adapters exist since Hugo 0.126 and hugo.Data since 0.156;
+  production builds with 0.160.1.
+*/ -}}
+{{- range $i, $r := hugo.Data.redirects.de -}}
+  {{- if or (not (hasPrefix $r.from "/de/")) (not (hasSuffix $r.from "/")) -}}
+    {{- errorf "data/redirects/de.yaml entry %d: from %q must start with /de/ and end with /" $i $r.from -}}
+  {{- end -}}
+  {{- if or (not (hasPrefix $r.to "/")) (hasPrefix $r.to "/de/") -}}
+    {{- errorf "data/redirects/de.yaml entry %d: to %q must be an English site path" $i $r.to -}}
+  {{- end -}}
+  {{- $path := $r.from | strings.TrimPrefix "/de/" | strings.TrimSuffix "/" -}}
+  {{- $params := dict "target" $r.to "page_type" "flag-page" "language" "en" -}}
+  {{- $outputs := slice "HTML" -}}
+  {{- /* The German blog feed /de/blog/index.xml had subscribers. A feed
+         reader cannot follow a meta refresh, so that URL keeps serving a
+         feed: the English blog's (layouts/_default/rss.xml, feed_of). */ -}}
+  {{- if eq $r.from "/de/blog/" -}}
+    {{- $params = merge $params (dict "feed_of" "/blog") -}}
+    {{- $outputs = slice "HTML" "RSS" -}}
+  {{- end -}}
+  {{- with $path -}}
+    {{- $.AddPage (dict
+        "path" .
+        "kind" "page"
+        "title" "Redirecting…"
+        "layout" "redirect"
+        "params" $params
+        "outputs" $outputs
+        "build" (dict "list" "never" "render" "always" "publishResources" true)
+    ) -}}
+  {{- end -}}
+{{- end -}}

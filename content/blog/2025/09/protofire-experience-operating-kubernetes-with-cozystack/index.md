@@ -3,11 +3,11 @@ title: "Protofire Experience Operating Kubernetes with Cozystack"
 description: "Protofire moved from nearly a hundred AWS accounts on ECS to two Kubernetes clusters on Cozystack, and expects a 7–10x reduction in infrastructure spend."
 date: "2025-09-10"
 author: "Timur Tukaev"
-hreflang_de: "/de/blog/2025/09/protofire-erfahrung-kubernetes-betrieb-cozystack/"
 type: "article"
 topics: ["Kubernetes", "Cozystack", "Talos", "Financial Services", "CNCF", "Migration"]
 language: "en"
 cover_image: "/img/blog/medium/protofire-experience-operating-kubernetes-with-cozystack/cover.png"
+hide_body_cover: true
 source_url: "https://medium.com/@tym83/protofire-experience-operating-kubernetes-with-cozystack-1daa682945f5"
 quiz:
   title: "Test yourself: Protofire moves to Cozystack"
@@ -42,6 +42,12 @@ quiz:
         - { text: "Loki for centralised log collection alongside Grafana", correct: true }
         - { text: "Datadog Logs with a hosted retention plan", correct: false }
       explanation: "They restructured observability tooling and adopted Loki for centralized log collection, complementing the existing metrics and Grafana dashboards already available through the platform."
+primary_topic: "migration"
+blog_topics: ["migration", "platform-operations"]
+cover_title: "Protofire Experience Operating Kubernetes with Cozystack"
+# dateModified as before the 2026 redesign (front-matter-only edits on
+# 2026-12-03 are not content changes).
+lastmod: "2026-10-09T11:45:19+05:00"
 ---
 
 

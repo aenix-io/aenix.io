@@ -4,14 +4,22 @@ seo_title: "Cozystack v0.22: telemetry and WorkloadMonitor"
 description: "Cozystack v0.22 adds Workload and WorkloadMonitor to show service health in the dashboard, opt-in telemetry, a patched Talos v1.9.1 and component updates."
 date: "2025-01-17"
 author: "Timur Tukaev"
-hreflang_de: "/de/blog/2025/01/cozystack-v0-22-telemetrie-talos-workloadmonitor/"
 type: "announcement"
 topics: ["Kubernetes", "Cozystack", "Talos", "Observability", "Storage", "etcd"]
 language: "en"
 cover_image: "/img/blog/medium/cozystack-v0-22-release-telemetry-patched-talos-v1-9-1-new-entities-workload-/cover.png"
 source_url: "https://medium.com/@tym83/cozystack-v0-22-release-telemetry-patched-talos-v1-9-1-new-entities-workload-%D0%B8-workloadmonitor-ff22e6d20b17"
-companion_landing: "/products/cozystack-enterprise-support/"
+companion_landing: "/pricing/"
 companion_label: "Need SLA-backed support for Cozystack? See enterprise support →"
+primary_topic: "platform-operations"
+blog_topics: ["platform-operations"]
+cover_title: "Cozystack v0.22"
+# The cover_image is a screenshot/diagram/scan, kept in the body; until the
+# cover is redrawn the card shows the generated Figma-template cover.jpg.
+cover_placeholder: true
+# dateModified as before the 2026 redesign (front-matter-only edits on
+# 2026-12-03 are not content changes).
+lastmod: "2026-10-09T11:44:28+05:00"
 ---
 
 

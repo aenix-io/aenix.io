@@ -1,0 +1,74 @@
+# /pricing/ — Figma "04 · Pricing · Enterprise Support" (113:62037), the source of
+# truth for Pricing and Enterprise Support ("Pricing in the website navigation
+# opens this page"). The FAQ lives in content/pricing/_index.md front matter so
+# the FAQPage JSON-LD and the page stay in sync. No prices on the site.
+# Before publication: final sign-off on the eight SLA rows (designer's note).
+
+intro:
+  title: Enterprise Support
+  lead: Compare Ænix support tiers for Cozystack deployments, from day‑to‑day guidance to incident response and migration support.
+  primary: { label: See support plans, url: "#support-plans" }
+  secondary: { label: Request a quote, url: /contact/ }
+  card:
+    title: How to get a quote
+    text: Tell us what you plan to deploy and what support you need. We’ll use that to scope your quote.
+    link: { label: Talk to us about your deployment, url: /contact/ }
+
+plans:
+  title: Support plans
+  lead: Compare coverage, response times and the engineering help included in each tier.
+  compare_link: { label: Compare SLA, url: "#compare-support" }
+  items:
+    - { kicker: Business hours, name: Basic, lines: ["8‑hour emergency response", "5 covered incidents", "2 engineering hours per month"], footnote_line: 2, button: { label: Talk about Basic, url: /contact/ } }
+    - { kicker: Production support, name: Standard, lines: ["4‑hour emergency response", Unlimited incidents, Platform installation], button: { label: Talk about Standard, url: /contact/ } }
+    - { kicker: 24×7 support, name: Plus, lines: ["4‑hour emergency response", Guided migration, "15 engineering hours per month"], button: { label: Talk about Plus, url: /contact/ } }
+    - { kicker: Custom agreement, name: Enterprise, lines: ["1‑hour emergency response", Managed migration, "40 engineering hours per month"], button: { label: Request a quote, url: /contact/ }, primary: true }
+  customers:
+    title: Running in production
+    text: Hosting providers using Ænix Public Cloud
+    logos:
+      - { name: GoHost.kz, file: gohost }
+      - { name: HDReady, file: hdready }
+      - { name: BeBy Cloud, file: beby }
+      - { name: HiKube, file: hikube }
+
+compare:
+  title: Compare support
+  lead: "Compare coverage, response times, engineering hours, installation, migration and training."
+  tiers:
+    head: [Support feature, Basic, Standard, Plus, Enterprise]
+    rows:
+      - [Coverage, Business hours, Business hours, 24/7, 24/7]
+      - [Emergency response, 8 h, 4 h, 4 h, 1 h]
+      - [Standard request, 2 business days, 2 business days, 8 h, 4 h]
+      - [Incidents, "5¹", Unlimited, Unlimited, Unlimited]
+      - [Engineering per month, 2 h, 4 h, 15 h, 40 h]
+      - [Installation, "—", Included, Included, Included]
+      - [Migration, Documentation, Documentation, Ænix assistance, Ænix‑led]
+      - [Training per month, 1 h, 2 h, 3 h, 5 h]
+  footnote: "¹ Basic includes five incidents for the period defined in the contract. Incidents during the 30‑day installation‑support period are excluded."
+  notes:
+    - "Business hours are Mon–Fri, 09:00–18:00 CET, excluding holidays. Emergency response applies to production outages with no workaround."
+    - "Priority engineering time is a monthly allocation for feature, integration or review requests."
+
+extensions:
+  title: Ænix Enterprise extensions
+  text: Commercial modules can be scoped for your deployment. Software licences are agreed separately from support plans.
+  button: { label: Discuss extensions, url: /contact/ }
+
+faq:
+  title: Questions before you buy
+  link: { label: Read the Cozystack docs, url: "https://cozystack.io/docs/" }
+
+paths:
+  title: Explore deployment options
+  lead: Explore Enterprise Cloud or AI Platform, or start with an assessment to choose the right path.
+  items:
+    - { title: Enterprise Cloud, text: "For enterprise workloads, VMware migration and compliance requirements.", button: { label: Request a quote, url: /contact/ }, link: { label: Platform details, url: /solutions/enterprise-cloud-platform/ } }
+    - { title: AI Platform, text: For GPU infrastructure and model serving on hardware you control., button: { label: Request a quote, url: /contact/ }, link: { label: Platform details, url: /solutions/ai-cloud-platform/ } }
+    - { title: Platform Readiness Assessment, text: "Unsure which platform fits? Start with a focused 14‑day assessment and get a written plan.", button: { label: Explore the assessment, url: /services/platform-readiness-assessment/ }, accent: true }
+
+cta:
+  title: Let’s scope your deployment.
+  text: Tell us about your workloads, deployment and support needs.
+  button: { label: Ask an engineer, url: /contact/ }

@@ -4,12 +4,18 @@ seo_title: "Cozystack adds GPU passthrough for AI/ML VMs"
 description: "Cozystack now passes GPUs directly through to KubeVirt virtual machines, so tenants can run AI, machine learning and other GPU workloads in their VMs."
 date: "2025-04-18"
 author: "Timur Tukaev"
-hreflang_de: "/de/blog/2025/04/cozystack-gpu-passthrough-ai-ml-vms/"
 type: "news"
 topics: ["Kubernetes", "Cozystack", "KubeVirt", "AI and ML", "GPU", "Multi-tenancy"]
 language: "en"
 cover_image: "/img/blog/medium/cozystack-now-offers-gpu-passthrough-for-ai-ml-virtual-machines/cover.jpg"
+hide_body_cover: true
 source_url: "https://medium.com/@tym83/cozystack-now-offers-gpu-passthrough-for-ai-ml-virtual-machines-b8783c0ce358"
+primary_topic: "ai-gpu"
+blog_topics: ["ai-gpu", "virtual-machines"]
+cover_title: "GPU Passthrough for AI/ML Virtual Machines"
+# dateModified as before the 2026 redesign (front-matter-only edits on
+# 2026-12-03 are not content changes).
+lastmod: "2026-10-09T11:45:30+05:00"
 ---
 
 

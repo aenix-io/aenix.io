@@ -3,12 +3,18 @@ title: "Cozystack Applies for CNCF Incubation"
 description: "Cozystack has submitted its application to move from CNCF Sandbox to the Incubating level. Follow the application and support it on GitHub."
 date: "2025-10-08"
 author: "Timur Tukaev"
-hreflang_de: "/de/blog/2025/10/cozystack-bewerbung-cncf-incubation/"
 type: "news"
 topics: ["Cozystack", "CNCF"]
 language: "en"
 cover_image: "/img/blog/medium/cozystack-applied-to-cncf-incubated/cover.jpg"
+hide_body_cover: true
 source_url: "https://medium.com/@tym83/cozystack-applied-to-cncf-incubated-7c22faa134a3"
+primary_topic: "open-source-research"
+blog_topics: ["open-source-research"]
+cover_title: "Cozystack Applies for CNCF Incubation"
+# dateModified as before the 2026 redesign (front-matter-only edits on
+# 2026-12-03 are not content changes).
+lastmod: "2026-10-09T11:45:35+05:00"
 ---
 
 

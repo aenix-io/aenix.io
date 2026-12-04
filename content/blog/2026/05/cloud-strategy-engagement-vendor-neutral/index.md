@@ -8,9 +8,8 @@ author: "Timur Tukaev"
 type: "article"
 topics: ["Cloud", "Platform Engineering", "Sovereignty", "Compliance"]
 language: "en"
-hreflang_de: "/de/blog/2026/05/herstellerneutrale-cloud-strategie-beratung/"
-companion_landing: "/services/cloud-strategy-consultancy/"
-companion_label: "See cloud strategy consultancy →"
+companion_landing: "/pricing/"
+companion_label: "See Enterprise Support →"
 quiz:
   title: "Test yourself: vendor-neutral cloud strategy"
   questions:
@@ -44,13 +43,19 @@ quiz:
         - { text: "They are the same product under different names", correct: false }
         - { text: "PRA is tactical; Strategy defines target and substrate", correct: true }
       explanation: "PRA = tactical, used when strategic direction is settled, runs 14 or 28 days and produces a remediation plan. Cloud Strategy = strategic, used when the direction is still in question, defines target architecture and substrate position. Most customers engage strategy first, then assessment, then implementation."
+primary_topic: "platform-operations"
+blog_topics: ["platform-operations", "compliance-sovereignty"]
+cover_title: "Vendor-neutral cloud strategy"
+# dateModified as before the 2026 redesign (front-matter-only edits on
+# 2026-12-03 are not content changes).
+lastmod: "2026-10-09T07:27:00+05:00"
 ---
 
 
 "Cloud strategy" is a saturated term. Hyperscalers offer it (Azure
 Cloud Adoption Framework, AWS Migration Acceleration Programme, Google
 Cloud Adoption Framework). The Big-4 offer it (Deloitte, KPMG, EY,
-PwC each have cloud advisory practices in the thousands of consultants).
+PwC each have cloud advisory practices numbering thousands of consultants).
 Hyperscaler partners offer it (system integrators with thousands of
 certified cloud consultants). Boutique firms offer it. In-house
 strategy teams generate it.
@@ -60,8 +65,8 @@ outside. The difference shows up in what the strategy actually
 recommends, who's incentivised to recommend what, and whether the
 recommendation survives 18 months in practice.
 
-This article is the honest version. What does an *Ænix-style*
-vendor-neutral cloud strategy engagement deliver, why it's different
+This article is the honest version: what an *Ænix-style*
+vendor-neutral cloud strategy engagement delivers, why it's different
 from hyperscaler-aligned or Big-4 alternatives, and when each is the
 right fit.
 
@@ -73,7 +78,7 @@ Five strategic questions dominate the 2026 conversation:
 
 The 2018 default — "everything to public cloud" — has broken down.
 DORA-aligned workloads run differently than SaaS workloads. Sustained
-AI inference runs differently than spike-y customer-facing apps.
+AI inference runs differently than spiky customer-facing apps.
 Regulated data classes run differently than open data. The strategy
 has to take a position per workload class, not blanket all of them.
 
@@ -93,16 +98,17 @@ capacity, vendor lock-in switching cost — not the marketing version.
 
 ### 4. What's the operational model that scales?
 
-DevOps-only? Platform engineering? SRE-embedded? Centralized SRE?
+DevOps-only? Platform engineering? SRE-embedded? Centralised SRE?
 The model has to fit the engineering organisation's headcount profile
 and growth trajectory; mismatches cost more than they save.
 
 ### 5. How does the regulatory landscape evolve?
 
-DORA applies since Jan 2025. NIS2 transposition deadline Oct 2024. EUCS
-adoption still pending. Sectoral overlays expanding. Sovereign-cloud frameworks
-sharpening. The strategy can't be locked to today's regulatory
-state; it has to incorporate likely 24-36 month evolution.
+DORA has applied since January 2025. The NIS2 transposition deadline was
+October 2024. EUCS adoption is still pending. Sectoral overlays are
+expanding. Sovereign-cloud frameworks are sharpening. The strategy can't be locked to today's regulatory
+state; it has to anticipate how that state is likely to evolve over
+the next 24-36 months.
 
 A "cloud strategy" engagement that doesn't have positions on all
 five questions is not a strategy. It's a tooling roadmap.
@@ -113,14 +119,14 @@ Hyperscaler-aligned and most Big-4 advisory practices have implicit
 commercial alignment that shapes recommendations:
 
 - **Hyperscaler-led advisory** — AWS, Azure, GCP, IBM Cloud each
-  fund their own and partner-led advisory practices. The advisory
+  fund in-house and partner-led advisory practices. The advisory
   is structurally aligned to recommend that hyperscaler. Honest
   practitioners try to mitigate this, but the commercial incentive
   is clear.
 - **Big-4 cloud advisory** — Deloitte, KPMG, EY, PwC each have
   partnership programmes with hyperscalers that influence
   recommendations. Most engagements end with a hyperscaler-aligned
-  modernization plan because that's where the integration revenue
+  modernisation plan because that's where the integration revenue
   follows.
 - **Hyperscaler-partner SIs** — Capgemini, Accenture, Infosys,
   Wipro have certified-partner status with hyperscalers and revenue
@@ -146,7 +152,7 @@ A typical Ænix cloud strategy engagement covers:
 ### Workstream 1 — Workload portfolio strategy
 
 Workload-class taxonomy: regulated / non-regulated, sustained /
-spike-y, sensitive data class / non-sensitive, latency-critical /
+spiky, sensitive data class / non-sensitive, latency-critical /
 elastic. For each class, the substrate fit (public cloud /
 hyperscaler-managed / private cloud / sovereign / hybrid / edge).
 
@@ -159,12 +165,12 @@ sovereignty requirements per workload class. Vendor evaluation
 criteria from a sovereignty perspective.
 
 Output: written sovereignty position with named jurisdictions, named
-substrate constraints, residual risk acceptance documented.
+substrate constraints and documented residual-risk acceptance.
 
 ### Workstream 3 — Cost trajectory
 
 Three-to-five-year cost projection across substrate options. Honest
-TCO including hidden costs (egress, reservation under-utilization,
+TCO including hidden costs (egress, reservation under-utilisation,
 platform-engineering capacity, vendor lock-in switching cost,
 hardware refresh cycles). Sensitivity analysis for key assumptions.
 
@@ -196,15 +202,15 @@ document. Executive summary (3-5 pages). Workstream detail (5-8 pages
 per workstream). Roadmap with milestones (2-3 pages). Implementation
 sequencing recommendations.
 
-Total: 30-50 page deliverable with executive deck for board /
+Total: a 30-50 page deliverable with an executive deck for board /
 sponsor distribution.
 
 ## Engagement variants
 
 - **28-day strategic assessment** — narrower scope, fixed-price,
   single workload portfolio segment
-- **8-week strategy engagement** — full five-workstream scope, fixed-
-  price
+- **8-week strategy engagement** — full five-workstream scope,
+  fixed-price
 - **Quarterly strategic advisory** — ongoing engagement for strategic
   decisions as they emerge (typically for tier-1 customers)
 
@@ -212,7 +218,7 @@ sponsor distribution.
 
 Strategic engagements often face a "shelfware" problem — the
 deliverable lands, gets distributed, and 18 months later nobody
-remembers what it said. Ænix engagement model addresses this:
+remembers what it said. The Ænix engagement model addresses this:
 
 - **Engineer-written, not consultant-written** — our deliverables are
   written by the same engineers who'd implement them; technical
@@ -230,8 +236,8 @@ remembers what it said. Ænix engagement model addresses this:
 
 Strong fit:
 
-- CIO / CTO / Head of Cloud at €100M+ revenue organisation
-- Pre-decision on a multi-year cloud direction (modernization,
+- CIO / CTO / Head of Cloud at an organisation with €100M+ revenue
+- Pre-decision on a multi-year cloud direction (modernisation,
   repatriation, sovereign cloud, AI infrastructure)
 - Existing strategy work has produced vendor-aligned options that
   feel uncomfortable
@@ -240,11 +246,11 @@ Strong fit:
 
 Marginal fit:
 
-- Mid-size organisations with simpler decision space — may fit
-  Platform Readiness Assessment (more tactical) rather than full
+- Mid-size organisations with simpler decision space — may fit a
+  Platform Readiness Assessment (more tactical) rather than a full
   strategy engagement
 - Single workload class decision (e.g., AI infrastructure only) —
-  may fit AI-specific Sovereign AI Architecture Review
+  may fit an AI-specific Sovereign AI Architecture Review
 
 Poor fit:
 
@@ -257,7 +263,7 @@ Poor fit:
 
 ## How this differs from a Platform Readiness Assessment
 
-The two engagements have overlapping scope but different purpose:
+The two engagements have overlapping scope but different purposes:
 
 - **Platform Readiness Assessment** is *tactical* — assesses current
   state against a target architecture in 14 or 28 days and produces
@@ -271,11 +277,9 @@ engagement first, then assessment, then implementation.
 
 ## Where to dig deeper
 
-- **[Cloud strategy consultancy services](/services/cloud-strategy-consultancy/)** —
+- **[Enterprise Support](/pricing/)** —
   the commercial landing
 - **[Platform Readiness Assessment](/services/platform-readiness-assessment/)** —
   the tactical assessment engagement
 - **[Cloud Readiness Assessment — 14-day methodology](/blog/2026/05/cloud-readiness-assessment-14-day-methodology/)** —
   methodology detail for the tactical engagement
-- **[Cloud engineering disciplines in 2026](/services/cloud-engineering/)** —
-  the seven cloud-engineering disciplines

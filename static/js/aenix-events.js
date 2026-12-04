@@ -9,9 +9,6 @@
  *                       message), or a thank-you page reached
  *   cta_click           a primary call to action clicked
  *   outbound_click      a link to cozystack.io or GitHub clicked
- *   calculator_use      first input in a calculator
- *   calculator_result   a calculator export / download / share, or sustained
- *                       use (5 changes)
  */
 (function () {
   'use strict';
@@ -74,37 +71,4 @@
       });
     }
   }, true);
-
-  // ── Calculators ────────────────────────────────────────────────────────
-  // Embedded apps are same-origin iframes; inline calculators are page forms.
-  function watchCalculator(doc, name) {
-    var changes = 0, used = false, result = false;
-    function onChange() {
-      changes++;
-      if (!used) { used = true; send('calculator_use', { calculator: name }); }
-      if (!result && changes >= 5) { result = true; send('calculator_result', { calculator: name, trigger: 'engaged' }); }
-    }
-    doc.addEventListener('input', onChange, true);
-    doc.addEventListener('change', onChange, true);
-    doc.addEventListener('click', function (e) {
-      var b = e.target && e.target.closest ? e.target.closest('button, a') : null;
-      if (!b || result) return;
-      if (/pdf|export|download|share|copy link|herunterladen/i.test(b.textContent || '')) {
-        result = true;
-        send('calculator_result', { calculator: name, trigger: 'export' });
-      }
-    }, true);
-  }
-  document.querySelectorAll('iframe[data-calculator], iframe[src*="-calculator-app/"]').forEach(function (f) {
-    var name = (f.getAttribute('data-calculator') || f.getAttribute('src') || '').replace(/^\/|\/$/g, '');
-    function hook() { try { if (f.contentDocument) watchCalculator(f.contentDocument, name); } catch (e) { /* cross-origin */ } }
-    f.addEventListener('load', hook);
-    if (f.contentDocument && f.contentDocument.readyState === 'complete') hook();
-  });
-  if (/-calculator-app\/$/.test(location.pathname) && window.top === window.self) {
-    watchCalculator(document, location.pathname.replace(/^\/|\/$/g, ''));
-  }
-  document.querySelectorAll('.roicalc, .roicalc-grid, [data-inline-calculator]').forEach(function (el, i) {
-    watchCalculator(el, el.getAttribute('data-inline-calculator') || ('inline-' + location.pathname.replace(/\//g, '') + '-' + i));
-  });
 })();

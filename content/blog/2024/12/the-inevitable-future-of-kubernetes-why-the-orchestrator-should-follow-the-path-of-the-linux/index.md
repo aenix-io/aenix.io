@@ -7,8 +7,8 @@ author: "Timur Tukaev"
 type: "article"
 topics: ["Kubernetes", "Talos"]
 language: "en"
-hreflang_de: "/de/blog/2024/12/zukunft-kubernetes-linux-kernel/"
 cover_image: "/img/blog/medium/the-inevitable-future-of-kubernetes-why-the-orchestrator-should-follow-the-path-of-the-linux/cover.jpg"
+hide_body_cover: true
 source_url: "https://medium.com/@tym83/the-inevitable-future-of-kubernetes-why-the-orchestrator-should-follow-the-path-of-the-linux-367f49916712"
 quiz:
   title: "Test yourself: Kubernetes-as-the-Linux-kernel argument"
@@ -43,6 +43,12 @@ quiz:
         - { text: "Reliance on engineers who must specialise in Kubernetes itself", correct: true }
         - { text: "Storage costs across replicated cluster state", correct: false }
       explanation: "Under the current framing, infrastructure depends on engineers who fully understand Kubernetes — a scarce specialty. Few people understand the Linux kernel deeply, but the industry doesn't expect it because distributions abstract that away. The same shift is needed for Kubernetes."
+primary_topic: "platform-operations"
+blog_topics: ["platform-operations", "open-source-research"]
+cover_title: "The Inevitable Future of Kubernetes"
+# dateModified as before the 2026 redesign (front-matter-only edits on
+# 2026-12-03 are not content changes).
+lastmod: "2026-10-08T10:49:50+05:00"
 ---
 
 

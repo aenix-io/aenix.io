@@ -1,0 +1,165 @@
+# Pages withdrawn on 2026-12-04 (owner's go-ahead after the team decided in
+# the "Новый сайт" chat: remove the pages the 2026 design does not link to,
+# hide them and redirect, not to the home page). Each entry becomes a
+# redirect stub at `from` (content/_content.gotmpl): meta refresh + canonical
+# + noindex, out of the sitemap, since GitHub Pages has no HTTP 301.
+# The pages themselves are kept in _archive_retired/ to bring back later.
+# Rule: `to` must be a live page, never another redirect.
+
+
+# Old blog tag pages (taxonomies topics/types switched off) → /blog/
+- { from: "/topics/", to: "/blog/", kind: section }
+- { from: "/topics/ai-and-ml/", to: "/blog/", kind: page }
+- { from: "/topics/ai/", to: "/blog/", kind: section }
+- { from: "/topics/ai/ml/", to: "/blog/", kind: page }
+- { from: "/topics/ansible/", to: "/blog/", kind: page }
+- { from: "/topics/backstage/", to: "/blog/", kind: page }
+- { from: "/topics/backup-and-dr/", to: "/blog/", kind: page }
+- { from: "/topics/backup--dr/", to: "/blog/", kind: page }
+- { from: "/topics/billing/", to: "/blog/", kind: page }
+- { from: "/topics/cheri/", to: "/blog/", kind: page }
+- { from: "/topics/cilium/", to: "/blog/", kind: page }
+- { from: "/topics/cloud-repatriation/", to: "/blog/", kind: page }
+- { from: "/topics/cloud/", to: "/blog/", kind: page }
+- { from: "/topics/cloudstack/", to: "/blog/", kind: page }
+- { from: "/topics/cncf/", to: "/blog/", kind: page }
+- { from: "/topics/compliance/", to: "/blog/", kind: page }
+- { from: "/topics/cost-optimization/", to: "/blog/", kind: page }
+- { from: "/topics/cozystack/", to: "/blog/", kind: page }
+- { from: "/topics/developer-tools/", to: "/blog/", kind: page }
+- { from: "/topics/devops/", to: "/blog/", kind: page }
+- { from: "/topics/distributed-systems/", to: "/blog/", kind: page }
+- { from: "/topics/dora/", to: "/blog/", kind: page }
+- { from: "/topics/edge/", to: "/blog/", kind: page }
+- { from: "/topics/etcd/", to: "/blog/", kind: page }
+- { from: "/topics/financial-services/", to: "/blog/", kind: page }
+- { from: "/topics/freeipa/", to: "/blog/", kind: page }
+- { from: "/topics/game-servers/", to: "/blog/", kind: page }
+- { from: "/topics/gitops/", to: "/blog/", kind: page }
+- { from: "/topics/gpu/", to: "/blog/", kind: page }
+- { from: "/topics/helm/", to: "/blog/", kind: page }
+- { from: "/topics/hosting/", to: "/blog/", kind: page }
+- { from: "/topics/kubernetes/", to: "/blog/", kind: page }
+- { from: "/topics/kubevirt/", to: "/blog/", kind: page }
+- { from: "/topics/linstor/", to: "/blog/", kind: page }
+- { from: "/topics/migration/", to: "/blog/", kind: page }
+- { from: "/topics/multi-tenancy/", to: "/blog/", kind: page }
+- { from: "/topics/networking/", to: "/blog/", kind: page }
+- { from: "/topics/nis2/", to: "/blog/", kind: page }
+- { from: "/topics/nutanix/", to: "/blog/", kind: page }
+- { from: "/topics/observability/", to: "/blog/", kind: page }
+- { from: "/topics/open-source/", to: "/blog/", kind: page }
+- { from: "/topics/openshift/", to: "/blog/", kind: page }
+- { from: "/topics/openstack/", to: "/blog/", kind: page }
+- { from: "/topics/platform-engineering/", to: "/blog/", kind: page }
+- { from: "/topics/programming-languages/", to: "/blog/", kind: page }
+- { from: "/topics/proxmox/", to: "/blog/", kind: page }
+- { from: "/topics/public-sector/", to: "/blog/", kind: page }
+- { from: "/topics/retrocomputing/", to: "/blog/", kind: page }
+- { from: "/topics/sovereignty/", to: "/blog/", kind: page }
+- { from: "/topics/storage/", to: "/blog/", kind: page }
+- { from: "/topics/talos/", to: "/blog/", kind: page }
+- { from: "/topics/telco/", to: "/blog/", kind: page }
+- { from: "/topics/terraform/", to: "/blog/", kind: page }
+- { from: "/topics/vmware/", to: "/blog/", kind: page }
+- { from: "/types/", to: "/blog/", kind: page }
+
+# Sections "until decision" → URL-map Word addendum, Appendix B (targets updated to the /solutions/ URLs of 2026-12-04)
+- { from: "/alternatives/", to: "/products/cozystack/", kind: section }
+- { from: "/alternatives/backstage-alternative/", to: "/solutions/internal-developer-platform/", kind: page }
+- { from: "/alternatives/nutanix-alternative/", to: "/blog/2026/05/nutanix-vs-cozystack-vs-vmware/", kind: page }
+- { from: "/alternatives/openshift-alternative/", to: "/blog/2026/05/openshift-vs-cozystack-comparison/", kind: page }
+- { from: "/alternatives/openstack-alternative/", to: "/blog/2026/05/openstack-vs-cozystack-modernization/", kind: page }
+- { from: "/alternatives/proxmox-alternative/", to: "/blog/2026/05/proxmox-vs-vmware-vs-cozystack-comparison/", kind: page }
+- { from: "/alternatives/vmware-alternative/", to: "/blog/2026/05/cozystack-vs-vmware-deep-dive/", kind: page }
+- { from: "/alternatives/vmware-alternatives/", to: "/blog/2026/05/best-vmware-alternatives-2026-detailed-comparison/", kind: page }
+- { from: "/alternatives/vmware-cloud-director-alternative/", to: "/solutions/public-cloud-platform/", kind: page }
+- { from: "/compare/", to: "/products/cozystack/", kind: section }
+- { from: "/compare/cozystack-vs-harvester/", to: "/products/cozystack/", kind: page }
+- { from: "/compare/cozystack-vs-opennebula/", to: "/products/cozystack/", kind: page }
+- { from: "/compare/cozystack-vs-openshift/", to: "/blog/2026/05/openshift-vs-cozystack-comparison/", kind: page }
+- { from: "/compare/cozystack-vs-openstack/", to: "/blog/2026/05/openstack-vs-cozystack-modernization/", kind: page }
+- { from: "/compare/cozystack-vs-platform9/", to: "/products/cozystack/", kind: page }
+- { from: "/compare/cozystack-vs-proxmox/", to: "/blog/2026/05/proxmox-vs-vmware-vs-cozystack-comparison/", kind: page }
+- { from: "/compare/cozystack-vs-virtuozzo/", to: "/products/cozystack/", kind: page }
+- { from: "/compare/cozystack-vs-vmware/", to: "/blog/2026/05/cozystack-vs-vmware-deep-dive/", kind: page }
+- { from: "/for/", to: "/#solutions", kind: section }
+- { from: "/for/ciso/", to: "/solutions/enterprise-cloud-platform/", kind: page }
+- { from: "/for/cto/", to: "/#solutions", kind: page }
+- { from: "/for/head-of-ai-ml/", to: "/solutions/ai-cloud-platform/", kind: page }
+- { from: "/for/head-of-alliances/", to: "/partners/", kind: page }
+- { from: "/for/head-of-cloud/", to: "/solutions/public-cloud-platform/", kind: page }
+- { from: "/for/head-of-infrastructure/", to: "/solutions/enterprise-cloud-platform/", kind: page }
+- { from: "/for/head-of-platform-engineering/", to: "/solutions/internal-developer-platform/", kind: page }
+- { from: "/industries/", to: "/#solutions", kind: section }
+- { from: "/industries/education-k12/", to: "/#solutions", kind: page }
+- { from: "/industries/energy/", to: "/solutions/enterprise-cloud-platform/", kind: page }
+- { from: "/industries/financial-services/", to: "/solutions/enterprise-cloud-platform/", kind: page }
+- { from: "/industries/healthcare/", to: "/solutions/enterprise-cloud-platform/", kind: page }
+- { from: "/industries/hosting-providers/", to: "/solutions/public-cloud-platform/", kind: page }
+- { from: "/industries/insurance/", to: "/solutions/enterprise-cloud-platform/", kind: page }
+- { from: "/industries/manufacturing/", to: "/solutions/enterprise-cloud-platform/", kind: page }
+- { from: "/industries/msp/", to: "/solutions/public-cloud-platform/", kind: page }
+- { from: "/industries/public-sector/", to: "/solutions/enterprise-cloud-platform/", kind: page }
+- { from: "/industries/smb-mid-market/", to: "/#solutions", kind: page }
+- { from: "/industries/telco/", to: "/#solutions", kind: page }
+- { from: "/industries/transport-logistics/", to: "/solutions/enterprise-cloud-platform/", kind: page }
+- { from: "/industries/universities/", to: "/case-studies/multicloud-academic-gpu/", kind: page }
+- { from: "/migration/cloud/", to: "/blog/2026/05/reverse-cloud-migration-playbook/", kind: page }
+- { from: "/migration/cloudstack/", to: "/blog/2026/05/cloudstack-migration-cozystack-path/", kind: page }
+- { from: "/migration/ibm/", to: "/pricing/", kind: page }
+- { from: "/migration/nutanix/", to: "/blog/2026/05/nutanix-vs-cozystack-vs-vmware/", kind: page }
+- { from: "/migration/openstack/", to: "/blog/2026/05/openstack-migration-cozystack-cohort-playbook/", kind: page }
+- { from: "/migration/proxmox/", to: "/blog/2026/05/proxmox-migration-when-cozystack-fits/", kind: page }
+- { from: "/migration/virtuozzo/", to: "/pricing/", kind: page }
+- { from: "/services/ai-platform-build/", to: "/solutions/ai-cloud-platform/", kind: page }
+- { from: "/services/build-private-cloud/", to: "/solutions/enterprise-cloud-platform/", kind: page }
+- { from: "/services/cloud-engineering/", to: "/pricing/", kind: page }
+- { from: "/services/cloud-strategy-consultancy/", to: "/pricing/", kind: page }
+- { from: "/services/devops-consulting/", to: "/pricing/", kind: page }
+- { from: "/services/enterprise-platform-engineering/", to: "/solutions/internal-developer-platform/", kind: page }
+- { from: "/services/kubernetes-consulting/", to: "/pricing/", kind: page }
+- { from: "/services/platform-engineering/", to: "/solutions/internal-developer-platform/", kind: page }
+- { from: "/services/private-cloud-consulting/", to: "/solutions/enterprise-cloud-platform/", kind: page }
+- { from: "/services/public-cloud-builder/", to: "/solutions/public-cloud-platform/", kind: page }
+- { from: "/services/sovereign-cloud-builder/", to: "/solutions/public-cloud-platform/", kind: page }
+- { from: "/services/sre-consulting/", to: "/pricing/", kind: page }
+- { from: "/services/white-label-cloud/", to: "/solutions/public-cloud-platform/", kind: page }
+- { from: "/solutions/cloud-cost-optimization/", to: "/#solutions", kind: page }
+- { from: "/solutions/cloud-repatriation/", to: "/solutions/enterprise-cloud-platform/", kind: page }
+- { from: "/solutions/data-sovereignty/", to: "/solutions/enterprise-cloud-platform/", kind: page }
+- { from: "/solutions/developer-self-service/", to: "/solutions/internal-developer-platform/", kind: page }
+- { from: "/solutions/disaster-recovery/", to: "/solutions/enterprise-cloud-platform/", kind: page }
+- { from: "/solutions/dora-compliance/", to: "/solutions/enterprise-cloud-platform/", kind: page }
+- { from: "/solutions/gpu-as-a-service/", to: "/solutions/ai-cloud-platform/", kind: page }
+- { from: "/solutions/gpu-cloud-bursting/", to: "/solutions/ai-cloud-platform/", kind: page }
+- { from: "/solutions/hybrid-cloud-platform/", to: "/solutions/enterprise-cloud-platform/", kind: page }
+- { from: "/solutions/managed-services-billing/", to: "/solutions/public-cloud-platform/", kind: page }
+- { from: "/solutions/nis2-compliance/", to: "/solutions/enterprise-cloud-platform/", kind: page }
+- { from: "/solutions/private-cloud-platform/", to: "/solutions/enterprise-cloud-platform/", kind: page }
+- { from: "/solutions/private-llm/", to: "/solutions/ai-cloud-platform/", kind: page }
+- { from: "/solutions/sovereign-ai/", to: "/solutions/ai-cloud-platform/", kind: page }
+
+# Russian/French pages, old event pages, labs badge, quiz
+- { from: "/fr/", to: "/events/", kind: section }
+- { from: "/fr/atelier-migration-vmware-paris/", to: "/events/", kind: page }
+- { from: "/quiz-app/", to: "/", kind: section }
+- { from: "/quiz-app/modern-cloud/", to: "/", kind: page }
+- { from: "/quiz/", to: "/", kind: section }
+- { from: "/quiz/modern-cloud/", to: "/", kind: page }
+- { from: "/ru/workshops/", to: "/workshops/", kind: section }
+- { from: "/ru/workshops/vmware-to-cozystack-online/", to: "/workshops/vmware-to-cozystack/", kind: page }
+- { from: "/ru/workshops/vmware-to-cozystack/", to: "/workshops/vmware-to-cozystack/", kind: page }
+- { from: "/tour-2026/", to: "/events/", kind: page }
+- { from: "/web0826/", to: "/events/", kind: page }
+- { from: "/webinars/build-your-gpu-cloud/", to: "/events/", kind: page }
+- { from: "/webinars/distributed-cluster/", to: "/events/", kind: page }
+- { from: "/webinars/launch-public-cloud/", to: "/events/", kind: page }
+- { from: "/workshop/", to: "/ru/certification/", kind: section }
+- { from: "/workshop/labs/", to: "/ru/certification/", kind: page }
+
+# IDP demo (team decision 2026-12-04)
+- { from: "/idp-app/", to: "/solutions/internal-developer-platform/", kind: page }
+- { from: "/idp/", to: "/solutions/internal-developer-platform/", kind: page }
+
+# Aliases the withdrawn pages carried

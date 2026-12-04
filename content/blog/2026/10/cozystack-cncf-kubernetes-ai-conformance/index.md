@@ -6,12 +6,11 @@ slug: "cozystack-cncf-kubernetes-ai-conformance"
 date: "2026-10-09"
 cover_image: "/img/blog/covers/cozystack-cncf-kubernetes-ai-conformance.jpg"
 author: "Timur Tukaev"
-hreflang_de: "/de/blog/2026/10/cozystack-cncf-kubernetes-ai-conformance/"
 type: "announcement"
 topics: ["Cozystack", "CNCF", "AI and ML", "GPU", "Kubernetes"]
 language: "en"
-companion_landing: "/products/ai-platform/"
-companion_label: "See Ænix AI Platform →"
+companion_landing: "/solutions/ai-cloud-platform/"
+companion_label: "See Ænix AI Cloud Platform →"
 direct_answer: "**Cozystack was accepted into the CNCF Kubernetes AI Conformance program on 14 September 2026: version 1.6.1, on Kubernetes v1.35, with all 12 requirements of the program implemented.** It is listed alongside GKE, EKS, AKS, OpenShift, RKE2 and other platforms. The program checks that a Kubernetes platform provides what AI and ML workloads rely on — accelerator access, inference traffic management, gang scheduling, operators for training frameworks, and observability — and Cozystack's evidence, including two limitations, is published on cozystack.io."
 quick_facts:
   - label: "Program"
@@ -28,9 +27,15 @@ faq:
   - q: "Is this the same as being a Certified Kubernetes distribution?"
     a: "No, it builds on it. Certified Kubernetes checks that the API behaves like Kubernetes; AI Conformance checks that the platform offers the capabilities AI and ML workloads need on top of that. Cozystack holds both."
   - q: "Does it mean any GPU and any AI framework is supported?"
-    a: "No. It confirms a set of platform capabilities. In tenant Kubernetes clusters, the NVIDIA GPU Operator exposes MIG partitions on cards that support MIG, and HAMi provides time-sliced sharing; virtual machines get whole GPUs through passthrough or NVIDIA vGPU with your NVIDIA licence. The details are on the Ænix AI Platform page."
+    a: "No. It confirms a set of platform capabilities. In tenant Kubernetes clusters, the NVIDIA GPU Operator exposes MIG partitions on cards that support MIG, and HAMi provides time-sliced sharing; virtual machines get whole GPUs through passthrough or NVIDIA vGPU with your NVIDIA licence. The details are on the Ænix AI Cloud Platform page."
   - q: "Who made the submission?"
     a: "Ænix engineers prepared the submission for the Cozystack project, which Ænix created and co-maintains with maintainers from other companies."
+primary_topic: "ai-gpu"
+blog_topics: ["ai-gpu", "open-source-research"]
+cover_title: "Cozystack joins CNCF Kubernetes AI Conformance"
+# dateModified as before the 2026 redesign (front-matter-only edits on
+# 2026-12-03 are not content changes).
+lastmod: "2026-10-09T07:40:49+05:00"
 ---
 
 When a GPU cloud or an enterprise ML team shortlists platforms, one of the first filters is now a list kept by the CNCF: which Kubernetes platforms have shown that they provide what AI workloads actually depend on. Being missing from that list says "unverified", whatever the platform can do. **Since 14 September 2026, Cozystack is on it: version 1.6.1 was accepted into the CNCF Kubernetes AI Conformance program for Kubernetes v1.35, with all 12 requirements implemented.**
@@ -55,6 +60,6 @@ The full evidence, requirement by requirement, is on [cozystack.io](https://cozy
 
 ## What it means for Ænix customers
 
-Every tenant cluster on the [Ænix AI Platform](/products/ai-platform/) and the other Ænix platforms is created by the same Cozystack engine that passed the program, so the capabilities checked here are the ones you get. For a GPU cloud selling capacity to its own customers, this is the mark tenders increasingly ask for; how such a cloud is built on Cozystack is described on the [GPU as a service page](/solutions/gpu-as-a-service/).
+Every tenant cluster on the [Ænix AI Platform](/solutions/ai-cloud-platform/) and the other Ænix platforms is created by the same Cozystack engine that passed the program, so the capabilities checked here are the ones you get. For a GPU cloud selling capacity to its own customers, this is the mark tenders increasingly ask for; how such a cloud is built on Cozystack is described on the [AI Cloud Platform](/solutions/ai-cloud-platform/) page.
 
 The submission was prepared by Ænix engineers for the Cozystack project, which Ænix created and co-maintains with maintainers from other companies.

@@ -8,7 +8,7 @@ author: "Timur Tukaev"
 type: "article"
 topics: ["DORA", "NIS2", "Sovereignty", "Cloud Repatriation", "AI and ML", "GPU"]
 language: "en"
-companion_landing: "/solutions/cloud-repatriation/"
+companion_landing: "/solutions/enterprise-cloud-platform/"
 quiz:
   title: "Test yourself: Cloud repatriation playbook"
   questions:
@@ -45,7 +45,12 @@ quiz:
         - { text: "Failing to negotiate exit-fee terms", correct: false }
         - { text: "Choosing the wrong cutover season", correct: false }
       explanation: "A repatriation measured purely on cost reduction tends to under-invest in the platform work that makes the cost reduction sustainable. Two years in, the team has saved money but lost velocity — and that triggers a partial reverse-repatriation back into the hyperscaler."
-hreflang_de: /de/blog/2026/05/reverse-cloud-migration-leitfaden/
+primary_topic: "migration"
+blog_topics: ["migration"]
+cover_title: "Reverse cloud migration"
+# dateModified as before the 2026 redesign (front-matter-only edits on
+# 2026-12-03 are not content changes).
+lastmod: "2026-10-09T07:42:55+05:00"
 ---
 
 
@@ -57,7 +62,7 @@ Three independent pressures hit the same architectures at the same time:
 
 **Cost cliff after the renewal cycle.** Public-cloud spend that looked acceptable in 2020-2022 has compounded for several years. Renewal cycles are now meeting boards that did not approve the trajectory. Reservation under-utilization, egress costs, and "we'll right-size later" technical debt are all visible.
 
-**Regulatory pressure.** DORA in force since January 2025; NIS2 transposition across EU member states; sectoral rules sharpening in financial services, public sector, healthcare; and explicit sovereign-cloud mandates in Kazakhstan, France, Germany, and other markets. Many critical-function workloads can no longer comfortably run in a single hyperscaler region under a US-headquartered provider.
+**Regulatory pressure.** DORA, in force since January 2025; NIS2 transposition across EU member states; sectoral rules sharpening in financial services, public sector, healthcare; and explicit sovereign-cloud mandates in Kazakhstan, France, Germany, and other markets. Many critical-function workloads can no longer comfortably run in a single hyperscaler region under a US-headquartered provider.
 
 **AI and inference economics.** GenAI training and inference at scale have egress, GPU-pricing, and data-residency profiles that hyperscalers were not designed to optimize. Some workloads make sense in hyperscaler GPU; many do not.
 
@@ -87,10 +92,10 @@ Most organizations do not actually know their real public-cloud TCO. The bill is
 - Reservation / commitment under-utilization
 - Idle and over-sized resources never reclaimed
 - Hyperscaler-managed services priced at a premium over self-managed equivalents
-- Hidden cost of vendor-lock-in: switching cost when something fails
+- Hidden cost of vendor lock-in: switching cost when something fails
 - Cost of platform-engineering capacity dedicated to managing public-cloud-specific complexity
 
-A honest TCO model captures all of these and compares them to a realistic destination-cost model that includes:
+An honest TCO model captures all of these and compares them to a realistic destination-cost model that includes:
 
 - Hardware acquisition and refresh cost over 5 years
 - Datacenter or colocation cost
@@ -103,15 +108,15 @@ A honest TCO model captures all of these and compares them to a realistic destin
 
 An honest model usually shows on-prem economics ahead for steady-state workloads and behind for highly elastic ones. The interesting question is which workloads are which.
 
-**Deliverable:** TCO model in a spreadsheet your CFO can audit. Public-cloud-current-state vs. destination-target-state, sensitive to occupancy assumptions.
+**Deliverable:** TCO model in a spreadsheet your CFO can audit. Current public-cloud state vs. target destination state, sensitive to occupancy assumptions.
 
 ### Step 2 — workload classification
 
 Every workload gets one of four labels:
 
 - **Repatriate now** — clear cost or regulatory case, low migration friction, no hyperscaler-only dependencies.
-- **Repatriate later** — case is clear but commitments not yet expired, or destination architecture not ready.
-- **Stay in cloud** — workload is genuinely better-suited to hyperscaler economics or hyperscaler-only services.
+- **Repatriate later** — the case is clear, but commitments have not yet expired or the destination architecture is not ready.
+- **Stay in cloud** — the workload is genuinely better suited to hyperscaler economics or hyperscaler-only services.
 - **Reassess** — not enough data to decide; needs PoC or instrumentation.
 
 The classification considers:
@@ -149,13 +154,13 @@ A Kubernetes-native architecture (KubeVirt + Cilium + LINSTOR + Velero, or equiv
 
 The cutover plan respects three constraints:
 
-1. **Commitment expirations.** Workloads move when AWS RI / Azure RI / Savings Plan expirations open the economic case. Moving early into the lockup costs money.
+1. **Commitment expirations.** Workloads move when AWS RI / Azure RI / Savings Plan expirations open the economic case. Moving before the lockup ends costs money.
 2. **Data gravity.** Workloads that share data move together, or with explicit cross-cloud data flow during transition.
 3. **Risk concentration.** No single cohort moves more than your operational capacity to manage rollback.
 
 A typical 100-VM repatriation runs as 4-8 cohorts within a programme of about 8-12 months. Each cohort is parallel-run in cloud and on-prem until validated by the application owner.
 
-**Deliverable:** cutover plan with cohort definitions, dates, dependencies, rollback paths, and signoff criteria.
+**Deliverable:** cutover plan with cohort definitions, dates, dependencies, rollback paths, and sign-off criteria.
 
 ### Step 5 — operate the platform
 
@@ -190,7 +195,7 @@ Several vendors sell "private cloud in a box" as a repatriation answer. These wo
 
 ### Pitfall 4 — ignoring the human side
 
-Platform-team morale, product-team relationships, and internal communications all shift during a repatriation. Engineers who built deep AWS skills may not see private cloud as a career step. Product teams accustomed to AWS Console may push back against new self-service paths. A repatriation program that doesn't account for the human transition stalls in month 6.
+Platform-team morale, product-team relationships, and internal communications all shift during a repatriation. Engineers who built deep AWS skills may not see private cloud as a career step. Product teams accustomed to the AWS Console may push back against new self-service paths. A repatriation program that doesn't account for the human transition stalls in month 6.
 
 ## When NOT to repatriate
 
@@ -199,8 +204,8 @@ Repatriation is the wrong answer when:
 - You have a small IT team running a handful of services. Public cloud's operational simplicity is genuinely better than what you'd build.
 - Your workload portfolio is dominated by hyperscaler-proprietary services (e.g., heavy use of AWS Lambda + DynamoDB + Kinesis with no realistic alternatives).
 - Your business is fundamentally elastic — traffic patterns where 10× spike capacity is needed for hours per day. Hyperscaler economics are good for this.
-- Your platform-engineering capacity is already stretched beyond capacity. Adding repatriation to an under-resourced team makes both worse.
-- Your renewal cycle is at year 1 of a 5-year commitment with steep penalties. Wait for commitment expirations.
+- Your platform-engineering team is already stretched beyond capacity. Adding repatriation to an under-resourced team makes both worse.
+- You are in year 1 of a 5-year commitment with steep penalties. Wait for commitment expirations.
 
 A good repatriation engagement is honest about these cases. The Ænix engagement specifically does not push repatriation when staying in cloud is the right answer.
 
@@ -208,9 +213,9 @@ A good repatriation engagement is honest about these cases. The Ænix engagement
 
 Most repatriated estates end up hybrid — a useful term, often vague in practice. There are three coherent patterns:
 
-- **Steady-state on-prem, elastic in cloud.** Predictable workloads run on private platform; spike capacity overflows to cloud. Operationally complex; usually worth it for workloads with strong elastic patterns.
+- **Steady-state on-prem, elastic in cloud.** Predictable workloads run on a private platform; spike capacity overflows to cloud. Operationally complex; usually worth it for workloads with strong elastic patterns.
 - **Critical on-prem, non-critical in cloud.** Regulated and core workloads on private cloud; auxiliary workloads (analytics, internal tooling, dev/test) in public cloud. Operationally simpler; common for financial-services repatriations.
-- **Geographic split.** EU workloads on-prem in EU; non-EU workloads in regional public cloud. Driven by sovereignty rather than cost.
+- **Geographic split.** EU workloads on-prem in the EU; non-EU workloads in regional public cloud. Driven by sovereignty rather than cost.
 
 The hybrid pattern that fits depends on the trigger that drove repatriation — cost, regulator, or sovereignty.
 
@@ -218,9 +223,9 @@ The hybrid pattern that fits depends on the trigger that drove repatriation — 
 
 A typical repatriation, end-to-end:
 
-- **14 or 28 days:** assessment phase ([Platform Readiness Assessment](/services/platform-readiness-assessment/), fixed price, with cost-and-cloud-spend workstream emphasis).
+- **14 or 28 days:** assessment phase ([Platform Readiness Assessment](/services/platform-readiness-assessment/), fixed price, with the cost-and-cloud-spend workstream emphasized).
 - **3-12 months, overlapping with the first cohorts:** destination platform build — greenfield infrastructure, base services, observability, identity, IaC and GitOps tooling, runbooks. The platform is usable for the first cohort well before the build is complete.
-- **The bulk of the programme:** workload migration in cohorts. Earliest cohorts move quickly; later cohorts respect commitment ladders. For ~1,000 VMs, expect 18-24 months in total.
+- **The bulk of the programme:** workload migration in cohorts. The earliest cohorts move quickly; later cohorts respect commitment ladders. For ~1,000 VMs, expect 18-24 months in total.
 - **Ongoing:** platform operation and continuous optimization. The post-repatriation platform is a long-term asset that compounds value.
 
 For an organization with 100 VMs and a moderate cloud bill, total elapsed time from "we should look at this" to "we are running on the destination platform" is about 8-12 months.
@@ -229,13 +234,12 @@ For an organization with 100 VMs and a moderate cloud bill, total elapsed time f
 
 If repatriation is on the table for your organization, the structured next step is a focused assessment. The output is honest enough to support a board-level decision either way: repatriate (with a plan), don't repatriate (with the reasons), or selective repatriation (with the workload list).
 
-Ænix runs this as a 14- or 28-day **[Platform Readiness Assessment](/services/platform-readiness-assessment/)** with the cost-and-cloud-spend workstream emphasized. See the **[cloud repatriation services page](/solutions/cloud-repatriation/)** for the engagement details.
+Ænix runs this as a 14- or 28-day **[Platform Readiness Assessment](/services/platform-readiness-assessment/)** with the cost-and-cloud-spend workstream emphasized. See **[Enterprise Cloud Platform](/solutions/enterprise-cloud-platform/)** for the engagement details.
 
 ---
 
 ## Want to dig deeper?
 
-- **[Cloud repatriation services page](/solutions/cloud-repatriation/)** — the engagement details and pricing
-- **[Cloud cost optimization](/solutions/cloud-cost-optimization/)** — adjacent FinOps trigger
-- **[Data sovereignty](/solutions/data-sovereignty/)** — regulatory side of the same shift
-- **[Cozystack](/products/cozystack/)** — the platform we typically recommend as repatriation destination
+- **[Enterprise Cloud Platform](/solutions/enterprise-cloud-platform/)** — the engagement details and pricing
+- **[Ænix solutions](/#solutions)** — adjacent FinOps trigger
+- **[Cozystack](/products/cozystack/)** — the platform we typically recommend as a repatriation destination

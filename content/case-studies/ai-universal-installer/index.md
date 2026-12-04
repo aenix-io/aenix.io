@@ -7,13 +7,9 @@ date: 2026-06-15
 lastmod: 2026-06-15
 page_type: "case-study"
 language: "en"
-hreflang_de: "/de/case-studies/ai-universal-installer/"
 images: ["img/og/og-case-ai-universal-installer.jpg"]
 related_pages:
-  - /solutions/sovereign-ai/
-  - /products/ai-platform/
-  - /services/ai-platform-build/
-  - /industries/telco/
+  - /solutions/ai-cloud-platform/
 ---
 
 <div class="cs-tags">

@@ -8,8 +8,7 @@ author: "Timur Tukaev"
 type: "article"
 topics: ["DORA", "NIS2", "Sovereignty", "AI and ML", "Multi-tenancy", "Financial Services"]
 language: "en"
-hreflang_de: "/de/blog/2026/05/sovereign-ai-architektur-entscheidungen/"
-companion_landing: "/solutions/sovereign-ai/"
+companion_landing: "/solutions/ai-cloud-platform/"
 faq:
   - q: "What are the seven decisions behind a sovereign AI architecture?"
     a: "Trigger profile, regulatory scope, model selection, hardware sizing and GPU allocation, multi-tenancy model, sovereignty controls and operational model. They interlock: the trigger shapes the regulatory scope, the scope shapes the controls, the controls shape who can operate the platform, and the operating model limits which models are realistic."
@@ -55,11 +54,14 @@ quiz:
         - { text: "Vendor-held keys in a hardware module", correct: false }
         - { text: "Opt-in per storage class, with a passphrase you hold", correct: true }
       explanation: "The sovereignty-controls section: volume encryption is opt-in per storage class, with a passphrase the customer holds, and key handling is designed with the customer during the build."
+primary_topic: "ai-gpu"
+blog_topics: ["ai-gpu", "compliance-sovereignty"]
+cover_title: "Seven decisions when designing sovereign AI architecture"
 ---
 
 Most sovereign AI projects we see start in the wrong place. Someone picks a model, someone else orders GPUs, and only later does the compliance team ask where the prompts are logged and who can read them. By then the hardware is racked and the architecture has already decided half the answers by accident.
 
-The better order is to treat a sovereign AI platform as a chain of seven decisions, each of which narrows the next. This article walks through them in that order, shows where they pull against each other, and describes the combinations that keep coming up in practice. It is the long-form companion to our [sovereign AI](/solutions/sovereign-ai/) page and to the free [Sovereign AI Decision Guide](/resources/sovereign-ai-decision-guide/), which goes through the same seven steps with sizing tables.
+The better order is to treat a sovereign AI platform as a chain of seven decisions, each of which narrows the next. This article walks through them in that order, shows where they pull against each other, and describes the combinations that keep coming up in practice. It is the long-form companion to our [sovereign AI](/solutions/ai-cloud-platform/) page and to the free [Sovereign AI Decision Guide](/resources/sovereign-ai-decision-guide/), which goes through the same seven steps with sizing tables.
 
 ## 1. Trigger profile — what is actually pushing you
 
@@ -71,7 +73,7 @@ This matters because each trigger produces a different platform. A team pushed b
 
 Next, name the regulators. For a European bank that usually means DORA, with Article 28 on ICT third-party risk shaping how you depend on any supplier, including us. Operators of essential services look at NIS2. Anyone processing personal data looks at GDPR and its rules on cross-border transfers, and some jurisdictions add sovereign-cloud mandates on top.
 
-No platform discharges these obligations for you. What the platform can do is be built to support the obligations: run in your jurisdiction, on hardware you control, with an exit path you can rehearse rather than a clause promising cooperation. Our [DORA compliance](/solutions/dora-compliance/) and [data sovereignty](/solutions/data-sovereignty/) pages describe what that support looks like and where the platform's responsibility ends.
+No platform discharges these obligations for you. What the platform can do is be built to support the obligations: run in your jurisdiction, on hardware you control, with an exit path you can rehearse rather than a clause promising cooperation. The [Enterprise Cloud Platform](/solutions/enterprise-cloud-platform/) page describes what that support looks like and where the platform's responsibility ends.
 
 ## 3. Model selection — open weights, and which ones
 
@@ -107,7 +109,7 @@ This choice feeds back into model selection. A small team that will operate the 
 
 ## How the decisions interlock
 
-The seven are not a checklist you can fill in any order. The trigger profile decides which regulators matter; the regulators decide which sovereignty controls you need; the controls decide who is allowed to operate the platform; and the operating model limits which models and how many of them you can realistically run. When a decision late in the chain feels impossible, the cause is usually an earlier one that was left vague.
+The seven decisions are not a checklist you can complete in any order. The trigger profile decides which regulators matter; the regulators decide which sovereignty controls you need; the controls decide who is allowed to operate the platform; and the operating model limits which models and how many of them you can realistically run. When a decision late in the chain feels impossible, the cause is usually an earlier one that was left vague.
 
 ## Combinations that recur
 
@@ -125,4 +127,4 @@ If no regulator binds your AI processing, your data class allows a model API, an
 
 ## Where to start
 
-Answer the seven questions in order and write the answers down; the architecture options narrow quickly. The [Platform Readiness Assessment](/services/platform-readiness-assessment/) does this with you in 14 or 28 days at a fixed price and ends with a written architecture, GPU strategy and sovereignty controls. Delivery then runs as an [AI platform build](/services/ai-platform-build/) on the [Ænix AI Platform](/products/ai-platform/), typically 3–12 months depending on scope and quoted per RFP. For the serving side in more detail, read the [private LLM deployment guide](/blog/2026/05/private-llm-deployment-guide/); for the open-source project itself, see the [Cozystack documentation](https://cozystack.io/docs/).
+Answer the seven questions in order and write the answers down; the architecture options narrow quickly. The [Platform Readiness Assessment](/services/platform-readiness-assessment/) does this with you in 14 or 28 days at a fixed price and ends with a written architecture, GPU strategy and sovereignty controls. Delivery then runs as an [AI platform build](/solutions/ai-cloud-platform/) on the [Ænix AI Cloud Platform](/solutions/ai-cloud-platform/), typically 3–12 months depending on scope and quoted per RFP. For the serving side in more detail, read the [private LLM deployment guide](/blog/2026/05/private-llm-deployment-guide/); for the open-source project itself, see the [Cozystack documentation](https://cozystack.io/docs/).

@@ -1,0 +1,26 @@
+{{- /*
+  Redirect stubs for the pages withdrawn on 2026-12-04, generated from
+  data/redirects/retired.yaml (a list of {from, to, kind}). Same stub as the
+  withdrawn German site (content/de/_content.gotmpl): layout "redirect" with
+  `target`, page_type pinned to flag-page (no cascade turns a stub into a
+  landing page), build.list "never" (out of lists, feeds, related pages),
+  all three build options spelled out. `kind: section` where other stubs sit
+  under the path, so Hugo does not invent a list page for it.
+*/ -}}
+{{- range $i, $r := hugo.Data.redirects.retired -}}
+  {{- if or (not (hasPrefix $r.from "/")) (not (hasSuffix $r.from "/")) (eq $r.from "/") -}}
+    {{- errorf "data/redirects/retired.yaml entry %d: from %q must be a site path ending in /" $i $r.from -}}
+  {{- end -}}
+  {{- if not (hasPrefix $r.to "/") -}}
+    {{- errorf "data/redirects/retired.yaml entry %d: to %q must be a site path" $i $r.to -}}
+  {{- end -}}
+  {{- $.AddPage (dict
+      "path" (strings.Trim $r.from "/")
+      "kind" ($r.kind | default "page")
+      "title" "Redirecting…"
+      "layout" "redirect"
+      "params" (dict "target" $r.to "page_type" "flag-page" "language" "en")
+      "outputs" (slice "HTML")
+      "build" (dict "list" "never" "render" "always" "publishResources" true)
+  ) -}}
+{{- end -}}

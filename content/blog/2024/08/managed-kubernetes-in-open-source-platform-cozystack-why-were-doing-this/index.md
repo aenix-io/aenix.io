@@ -4,7 +4,6 @@ seo_title: "Managed Kubernetes in Cozystack: why we built it"
 description: "Why Cozystack ships a managed Kubernetes service: a Kubernetes API inside your own cloud that lets users request services and use resources on demand."
 date: "2024-08-23"
 author: "Timur Tukaev"
-hreflang_de: "/de/blog/2024/08/managed-kubernetes-cozystack-warum/"
 type: "article"
 topics: ["Kubernetes", "Cozystack", "Multi-tenancy", "Observability", "Terraform"]
 language: "en"
@@ -43,6 +42,15 @@ quiz:
         - { text: "Users buying more virtual machines per workload than before", correct: false }
         - { text: "A return to physical servers and bare-metal-only deployments", correct: false }
       explanation: "The article opens with: have you noticed a decrease in traditional virtual-machine sales? Users want smarter services to deploy applications, manage infrastructure as code with tools like Terraform, and consume managed services as building blocks rather than handling manual VM and database configuration."
+primary_topic: "cloud-providers"
+blog_topics: ["cloud-providers", "platform-operations"]
+cover_title: "Managed Kubernetes in Cozystack: why we’re doing this"
+# The cover_image is a screenshot/diagram/scan, kept in the body; until the
+# cover is redrawn the card shows the generated Figma-template cover.jpg.
+cover_placeholder: true
+# dateModified as before the 2026 redesign (front-matter-only edits on
+# 2026-12-03 are not content changes).
+lastmod: "2026-10-09T11:44:28+05:00"
 ---
 
 

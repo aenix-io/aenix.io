@@ -1,18 +1,17 @@
 ---
-title: "A sovereign public cloud on bare metal"
+title: "Swiss Sovereign Cloud with Three-Site Replication"
 description: "A provider replaced a hypervisor stack with a commercial public cloud on Cozystack across three data centres, with synchronous replication and encryption."
 hero_subtitle: "A commercial public cloud on bare metal, multi-region"
 date: 2026-06-15
 lastmod: 2026-06-15
 page_type: "case-study"
+layout: "v2-case"
+v2_data: "swiss"
 language: "en"
-hreflang_de: "/de/case-studies/sovereign-public-cloud/"
 images: ["img/og/og-case-sovereign-public-cloud.jpg"]
 related_pages:
-  - /products/public-cloud-platform/
-  - /solutions/data-sovereignty/
-  - /industries/hosting-providers/
-  - /services/sovereign-cloud-builder/
+  - /solutions/public-cloud-platform/
+  - /solutions/enterprise-cloud-platform/
 ---
 
 <div class="cs-tags">

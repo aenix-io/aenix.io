@@ -1,0 +1,32 @@
+# /products/ hub — Figma "Product lineup" 159:2575. Panel titles link to each page (not drawn in Figma).
+title: Ænix product lineup
+lead: "Cozystack is available on its own and powers Enterprise Cloud, Public Cloud and AI Platform."
+foundation:
+  icon: server
+  title: Cozystack
+  text: Deploy the open-source cloud platform on your own infrastructure.
+  url: /products/cozystack/
+  includes: [Cozystack]
+pair:
+  - icon: layers
+    title: Enterprise Cloud
+    text: Run an internal cloud on Cozystack with enterprise support.
+    url: /solutions/enterprise-cloud-platform/
+    configs:
+      - { title: With enterprise support, url: /solutions/enterprise-cloud-platform/, includes: [Cozystack, Enterprise support from Ænix] }
+      - { title: With IDP, url: /solutions/internal-developer-platform/, includes: [IDP, Cozystack, Enterprise support from Ænix] }
+  - icon: cloud
+    title: Public Cloud
+    text: Offer cloud services to your customers.
+    url: /solutions/public-cloud-platform/
+    configs:
+      - { title: With Ænix Platform, url: /solutions/public-cloud-platform/, includes: [Ænix Platform, Cozystack, Enterprise support from Ænix] }
+      - { title: With WHMCS, url: /solutions/whmcs-public-cloud/, includes: [WHMCS module, Cozystack, Enterprise support from Ænix] }
+ai:
+  icon: cpu
+  title: AI Platform
+  text: Run AI services and workloads on infrastructure you control.
+  url: /solutions/ai-cloud-platform/
+  components: { title: Platform components, includes: [Ænix Platform, Enterprise support from Ænix, Cozystack] }
+  workloads: { title: Workload types, items: [Inference-as-a-Service, AI workloads, Agent sandboxes, GPU Serverless] }
+support_url: /pricing/

@@ -1,0 +1,21 @@
+{{- $lang := .Site.LanguageCode | default "en" -}}
+{{- /* Cookie consent + tracker activator, shared with the legacy theme:
+       consent is denied until the visitor decides (Consent Mode v2). */}}
+<div id="aenix-consent-root"
+     data-lang="{{ $lang }}"
+     {{ with .Site.Params.googleAnalytics }}data-ga-id="{{ . }}"{{ end }}
+     {{ with .Site.Params.gtmContainer }}data-gtm-container="{{ . }}"{{ end }}
+     {{ with .Site.Params.ahrefsAnalytics }}data-ahrefs-key="{{ . }}"{{ end }}
+     {{ with .Site.Params.hotjarId }}data-hotjar-id="{{ . }}"{{ end }}
+     hidden></div>
+<script src="/js/consent.js" defer></script>
+<script src="/js/aenix-events.js" defer></script>
+
+{{- $js := resources.Get "v2/js/site.js" | js.Build (dict "minify" hugo.IsProduction "target" "es2019") | fingerprint }}
+<script src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}" defer></script>
+{{- /* Blog filters, "Load more" and the article contents: only on the blog
+       templates (v2-blog, v2-topic, v2-series, v2-article set .Store "v2-blog"). */}}
+{{- if .Store.Get "v2-blog" }}
+{{- $blog := resources.Get "v2/js/blog.js" | js.Build (dict "minify" hugo.IsProduction "target" "es2019") | fingerprint }}
+<script src="{{ $blog.RelPermalink }}" integrity="{{ $blog.Data.Integrity }}" defer onerror="document.documentElement.classList.remove('blog-js','blog-dialog')"></script>
+{{- end }}

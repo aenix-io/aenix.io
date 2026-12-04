@@ -1,0 +1,200 @@
+/* ==========================================================================
+   Ænix 2026 — design tokens
+   Source of truth: Figma "Ænix - Полный редизайн" (variables on the home
+   frames). Dark is the default theme; light is opt-in via the header toggle
+   and stored per visitor. Components read only the semantic tokens below,
+   never raw hex values.
+   ========================================================================== */
+
+@font-face {
+  font-family: "Nunito Sans";
+  font-style: normal;
+  font-weight: 200 1000;
+  font-display: swap;
+  src: url("/v2/fonts/nunito-sans-var-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Nunito Sans";
+  font-style: normal;
+  font-weight: 200 1000;
+  font-display: swap;
+  src: url("/v2/fonts/nunito-sans-var-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* Metric-matched fallback so the swap to Nunito Sans does not shift lines. */
+@font-face {
+  font-family: "Nunito Sans Fallback";
+  src: local("Arial");
+  size-adjust: 101%;
+  ascent-override: 101%;
+  descent-override: 35%;
+  line-gap-override: 0%;
+}
+
+:root {
+  /* ---- Brand (theme-independent) ---------------------------------- */
+  --brand-blue: #0971eb;
+  --brand-cyan: #01a5ff;
+  --brand-violet: #661be1;
+
+  /* ---- Type --------------------------------------------------------- */
+  --font-sans: "Nunito Sans", "Nunito Sans Fallback", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: ui-monospace, "SF Mono", "JetBrains Mono", Menlo, monospace;
+
+  /* Display 76/80 (desktop) → 46/47 (390). Tracking from Figma: −4.5px / −2.1px. */
+  --fs-display: clamp(2.875rem, 1.95rem + 3.9vw, 4.75rem);
+  --lh-display: 1.05;
+  --ls-display: -0.055em;
+  /* Section 54/57 → 37/41. */
+  --fs-section: clamp(2.3125rem, 1.85rem + 1.95vw, 3.375rem);
+  --lh-section: 1.07;
+  --ls-section: -0.037em;
+  /* Card heading 28/33, −0.6px. */
+  --fs-card: clamp(1.375rem, 1.2rem + 0.7vw, 1.75rem);
+  --lh-card: 1.18;
+  --ls-card: -0.021em;
+  --fs-lead: clamp(1.0625rem, 0.98rem + 0.4vw, 1.25rem);   /* 20/31 */
+  --lh-lead: 1.55;
+  --fs-body: 1rem;                                          /* 16/25 */
+  --lh-body: 1.5625;
+  --fs-small: 0.875rem;
+  --fs-caption: 0.8125rem;                                  /* 13/19 bold */
+  --lh-caption: 1.46;
+  --fs-label: 0.75rem;                                      /* 12/17 uppercase */
+  --ls-label: 0.1375em;
+  --fs-nav: 0.9375rem;                                      /* 15/20 bold */
+  --fs-button: 0.9375rem;                                   /* 15/20 extrabold */
+
+  /* ---- Space (Figma: 4/8/12/16/24 + layout steps) ------------------- */
+  --space-2xs: 4px;
+  --space-xs: 8px;
+  --space-s: 12px;
+  --space-m: 16px;
+  --space-l: 24px;
+  --space-xl: 32px;
+  --space-2xl: 48px;
+  --space-3xl: 64px;
+  --section-y: clamp(64px, 3rem + 3.4vw, 96px);
+  --gutter: clamp(24px, 5vw, 96px);
+  --container: 1248px;
+
+  /* ---- Radius ------------------------------------------------------- */
+  --radius-control: 10px;
+  --radius-card: 14px;
+  --radius-panel: 16px;
+  --radius-pill: 100px;
+
+  /* ---- Motion ------------------------------------------------------- */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);       /* quint */
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-press: 120ms;
+  --dur-fast: 180ms;
+  --dur-base: 260ms;
+  --dur-slow: 420ms;
+  --dur-enter: 720ms;
+
+  /* ---- Layers ------------------------------------------------------- */
+  --z-raised: 1;
+  --z-sticky: 50;
+  --z-dropdown: 60;
+  --z-overlay: 80;
+  --z-modal: 90;
+  --z-toast: 100;
+}
+
+/* ---- Dark (default) --------------------------------------------------- */
+:root,
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --surface-page: #0b1020;
+  --surface-subtle: #101729;
+  --surface-card: #151d30;
+  --surface-card-hover: #19233a;
+  --surface-accent: #18314e;
+  --surface-inset: #0d1426;
+  --surface-header: rgb(11 16 32 / 0.72);
+
+  --border-default: #2a3750;
+  --border-subtle: #1e2940;
+  --border-strong: #3a4a68;
+
+  --text-heading: #f1f5ff;
+  --text-body: #b7c4dc;
+  --text-muted: #8f9db8;
+  --text-link: #8fc8ff;
+  --text-link-hover: #c2e0ff;
+  --text-accent: #3b9bff;
+
+  --icon-default: #dee9fc;
+  --icon-muted: #a7b5cd;
+
+  --action-primary: #0971eb;
+  /* UI Kit Action/Hover is #2387f3, but white text on it is 3.6:1 (below
+     WCAG AA 4.5:1). Hover goes a step darker (5.1:1); the glow carries the lift. */
+  --action-primary-hover: #0969df;
+  --action-primary-press: #0862cc;
+  --on-primary: #ffffff;
+  --action-secondary-bg: var(--surface-card);   /* UI Kit Action/Secondary: card fill + 1px border */
+  --action-secondary-border: #34445f;
+  --action-secondary-hover: rgb(241 245 255 / 0.06);
+
+  --chip-bg: #18314e;
+  --chip-text: #8fc8ff;
+
+  --focus-ring: #75b4ff;   /* UI Kit Border/Focus */
+  --spotlight: rgb(70 150 255 / 0.12);
+  --spotlight-border: rgb(120 185 255 / 0.45);
+  --glow-blue: rgb(9 113 235 / 0.35);
+  --glow-violet: rgb(102 27 225 / 0.35);
+  --shadow-card: 0 1px 0 rgb(255 255 255 / 0.03) inset, 0 12px 32px -18px rgb(0 0 0 / 0.6);
+  --shadow-float: 0 24px 60px -20px rgb(0 0 0 / 0.7), 0 0 0 1px rgb(255 255 255 / 0.04);
+  --logo-filter: none;
+}
+
+/* ---- Light ------------------------------------------------------------ */
+:root[data-theme="light"] {
+  color-scheme: light;
+  --surface-page: #ffffff;
+  --surface-subtle: #f5f7fa;
+  --surface-card: #ffffff;
+  --surface-card-hover: #f8fbff;
+  --surface-accent: #eaf4ff;
+  --surface-inset: #eef3fa;
+  --surface-header: rgb(255 255 255 / 0.78);
+
+  --border-default: #dce5f1;
+  --border-subtle: #e9eef5;
+  --border-strong: #c6d2e3;
+
+  --text-heading: #111b31;
+  --text-body: #4b5972;
+  --text-muted: #5d6981;
+  --text-link: #075dbf;
+  --text-link-hover: #054a99;
+  --text-accent: #0971eb;
+
+  --icon-default: #243451;
+  --icon-muted: #66728a;
+
+  --action-primary: #0971eb;
+  --action-primary-hover: #095abb;   /* UI Kit Action/Hover */
+  --action-primary-press: #0754b0;
+  --on-primary: #ffffff;
+  --action-secondary-bg: #ffffff;
+  --action-secondary-border: #cfd9e8;
+  --action-secondary-hover: #f3f7fd;
+
+  --chip-bg: #eaf4ff;
+  --chip-text: #075dbf;
+
+  --focus-ring: #0870e5;   /* UI Kit Border/Focus */
+  --spotlight: rgb(9 113 235 / 0.06);
+  --spotlight-border: rgb(9 113 235 / 0.35);
+  --glow-blue: rgb(9 113 235 / 0.18);
+  --glow-violet: rgb(102 27 225 / 0.14);
+  --shadow-card: 0 1px 2px rgb(16 32 64 / 0.04), 0 10px 28px -18px rgb(16 32 64 / 0.22);
+  --shadow-float: 0 24px 60px -24px rgb(16 32 64 / 0.28), 0 0 0 1px rgb(16 32 64 / 0.05);
+  --logo-filter: none;
+}

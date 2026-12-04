@@ -5,13 +5,19 @@ description: "Ænix Billing brings AWS-style per-minute, usage-based billing to 
 slug: "aenix-billing-per-minute-managed-services-cozystack"
 date: "2026-05-13"
 cover_image: "/img/blog/covers/aenix-billing-per-minute-managed-services-cozystack.jpg"
+hide_body_cover: true
 author: "Timur Tukaev"
 type: "announcement"
 topics: ["Cozystack", "Kubernetes", "Multi-tenancy", "Platform Engineering", "Billing"]
 language: "en"
-companion_landing: "/products/public-cloud-platform/"
+companion_landing: "/solutions/public-cloud-platform/"
 companion_label: "See Public Cloud Platform →"
-hreflang_de: /de/blog/2026/05/aenix-billing-pay-per-minute-managed-services-cozystack/
+primary_topic: "cloud-providers"
+blog_topics: ["cloud-providers", "platform-operations"]
+cover_title: "Ænix Billing: per-minute billing for managed services"
+# dateModified as before the 2026 redesign (front-matter-only edits on
+# 2026-12-03 are not content changes).
+lastmod: "2026-10-08T10:54:20+05:00"
 ---
 
 
@@ -91,7 +97,7 @@ For hosting providers running on bare metal — Hetzner, OVH, regional data cent
 
 ## Distribution
 
-Ænix Billing is a proprietary Ænix module, delivered alongside Cozystack to customers with an Ænix subscription (for example [Ænix Public Cloud Platform](/products/public-cloud-platform/)). The Cozystack platform stays Apache-2.0 and CNCF-governed; the billing layer is not part of it.
+Ænix Billing is a proprietary Ænix module, delivered alongside Cozystack to customers with an Ænix subscription (for example [Ænix Public Cloud Platform](/solutions/public-cloud-platform/)). The Cozystack platform stays Apache-2.0 and CNCF-governed; the billing layer is not part of it.
 
 If you run a hosting business or a private cloud on Cozystack and want billing working out of the box, [book a discovery call](/contact/) — we'll talk scope, pricing, and rollout.
 

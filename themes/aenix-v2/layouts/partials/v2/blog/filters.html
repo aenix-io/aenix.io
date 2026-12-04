@@ -1,0 +1,43 @@
+{{- /* Blog filters (Figma "02 · Blog" §2.2, §2.3). Topic chips are links to the
+       topic pages, so they work without JavaScript; format chips filter the
+       list in place (assets/v2/js/blog.js) and only show when it runs. On
+       phones the topic chips fold into a "Topic: …" button and a <dialog>.
+       dict: topic (current topic slug, "" on /blog/). */ -}}
+{{- $current := .topic | default "" -}}
+{{- $topics := slice -}}
+{{- with site.GetPage "/blog_topics" }}{{ $topics = .Pages.ByWeight }}{{ end -}}
+{{- $currentLabel := "All" -}}
+{{- range $topics }}{{ if eq .Params.slug $current }}{{ $currentLabel = .Title }}{{ end }}{{ end -}}
+<div class="blog-filters">
+  <nav class="blog-filters__topics" aria-label="Blog topics">
+    <ul class="blog-chips" role="list">
+      <li><a class="blog-chip" href="/blog/"{{ if not $current }} aria-current="page"{{ end }}>All topics</a></li>
+      {{- range $topics }}
+      <li><a class="blog-chip" href="{{ .RelPermalink }}"{{ if eq .Params.slug $current }} aria-current="page"{{ end }}>{{ .Title }}</a></li>
+      {{- end }}
+    </ul>
+  </nav>
+  <button class="blog-topic-button" type="button" aria-haspopup="dialog" aria-controls="blog-topic-dialog" data-blog-topic-open>
+    <span>Topic: {{ $currentLabel }}</span>
+    {{ partial "v2/icon.html" (dict "name" "chevron-down" "size" 16) }}
+  </button>
+  <div class="blog-formats" role="group" aria-label="Format" data-blog-formats>
+    {{- range slice (slice "all" "All") (slice "articles" "Articles") (slice "tutorials" "Tutorials") (slice "news" "News") }}
+    <button class="blog-chip blog-chip--format" type="button" data-blog-format="{{ index . 0 }}" aria-pressed="{{ if eq (index . 0) "all" }}true{{ else }}false{{ end }}">{{ index . 1 }}</button>
+    {{- end }}
+  </div>
+</div>
+<dialog class="blog-topic-dialog" id="blog-topic-dialog" aria-labelledby="blog-topic-dialog-title" data-blog-topic-dialog>
+  <div class="blog-topic-dialog__panel">
+    <div class="blog-topic-dialog__head">
+      <h2 class="blog-topic-dialog__title" id="blog-topic-dialog-title">Topic</h2>
+      <button class="blog-topic-dialog__close" type="button" data-blog-topic-close>Close</button>
+    </div>
+    <ul class="blog-topic-dialog__list" role="list">
+      <li><a class="blog-topic-dialog__link" href="/blog/"{{ if not $current }} aria-current="page"{{ end }}><span>All topics</span>{{ partial "v2/icon.html" (dict "name" "arrow-right" "size" 16) }}</a></li>
+      {{- range $topics }}
+      <li><a class="blog-topic-dialog__link" href="{{ .RelPermalink }}"{{ if eq .Params.slug $current }} aria-current="page"{{ end }}><span>{{ .Title }}</span>{{ partial "v2/icon.html" (dict "name" "arrow-right" "size" 16) }}</a></li>
+      {{- end }}
+    </ul>
+  </div>
+</dialog>

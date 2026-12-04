@@ -1,0 +1,42 @@
+# /solutions/enterprise-cloud-platform/ — Figma 165:3561.
+kicker: Enterprise Cloud Platform
+title: Run your own
+accent: enterprise cloud.
+lead: Run a private cloud on infrastructure you control, with Cozystack, Ænix Enterprise modules and contracted engineering support.
+primary: { label: Discuss your deployment, url: /contact/ }
+secondary: { label: See what’s included, url: "#details" }
+visual:
+  type: arch
+  title: Enterprise Cloud Platform
+  services: [Virtual machines, Kubernetes, Databases]
+  main: { title: Cozystack + Ænix Enterprise, role: Private cloud on your infrastructure }
+  base: { title: Ænix engineering support, role: "Installation · upgrades · migration" }
+onpage:
+  - { label: Cloud capabilities, target: overview }
+  - { label: What’s included, target: details }
+  - { label: Case study, target: case-study }
+overview:
+  title: A private cloud on your infrastructure.
+  intro: For banks, insurers, public-sector organisations and enterprises that run infrastructure under their own controls.
+  cards:
+    - { label: "01", title: Run on your own hardware, text: "Run virtual machines, Kubernetes, databases and storage within your own environment." }
+    - { label: "02", title: Extend Cozystack, text: Add Ænix Enterprise modules to meet the needs of your infrastructure team. }
+    - { label: "03", title: Support with guarantees, text: "Agree response targets and engineering hours with Ænix. Get assistance with installation, upgrades and migration at your support tier." }
+details:
+  title: What’s included.
+  intro: "Cozystack, Ænix Enterprise modules and contracted support form the Enterprise Cloud Platform. Department self-service is available on request."
+  cards:
+    - { label: Included, title: Cozystack and Ænix Enterprise, text: Operate private-cloud services with additional Ænix Enterprise modules. }
+    - { label: Included, title: Ænix engineering support, text: "Get contracted response times and engineering help for installation, upgrades and migration." }
+    - { label: On request, title: Ænix Platform for departments, text: "Add a service catalogue with corporate sign-in, project quotas, cost attribution, tickets and audit." }
+case:
+  category: Case study · Public cloud
+  title: "Resilient Cloud Portal for 10,000+ Users"
+  text: "A financial group unified service requests across OpenNebula, VMware and Kubernetes in one self-service portal."
+  url: /case-studies/unified-cloud-portal-financial-group/
+  metric: "3"
+  context: infrastructures, one portal
+contact:
+  title: Already running Cozystack?
+  text: Explore contracted support and Ænix Enterprise extensions for the infrastructure your team already operates.
+  button: { label: Explore Enterprise Support, url: /pricing/ }

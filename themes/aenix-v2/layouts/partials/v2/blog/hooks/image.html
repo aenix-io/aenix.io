@@ -1,0 +1,17 @@
+{{- /* Image render hook for blog posts (see hooks/heading.html for why it
+       lives under layouts/<type>/_markup/). Same output as
+       layouts/_default/_markup/render-image.html: lazy, async-decoded, with
+       the real size so the page does not jump (CLS).
+
+       2026 article template only: a post with `hide_body_cover: true` drops
+       the body image that repeats its `cover_image` (a title or promo
+       banner), because that cover already heads the article. The flag is set
+       per post: where the first image is a real screenshot or diagram, the
+       cover shows a 1.9:1 crop and the body keeps the full image. */ -}}
+{{- $p := .Page -}}
+{{- $skip := and (eq $p.Layout "v2-article") $p.Params.hide_body_cover (eq .Destination (string ($p.Params.cover_image | default ""))) -}}
+{{- if not $skip -}}
+{{- $d := partial "img/dims.html" (dict "page" .Page "src" .Destination) -}}
+<img src="{{ .Destination | safeURL }}" alt="{{ .PlainText }}"{{ with .Title }} title="{{ . }}"{{ end }}{{ with $d }} width="{{ .w }}" height="{{ .h }}"{{ end }} loading="lazy" decoding="async">
+{{- end -}}
+{{- /**/ -}}

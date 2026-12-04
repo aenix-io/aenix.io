@@ -1,12 +1,13 @@
 ---
-title: "One portal over OpenNebula, VMware and Kubernetes"
+title: "Resilient Cloud Portal for 10,000+ Users"
 description: "A financial group in Asia put one self-service portal over OpenNebula, VMware and Kubernetes-as-a-Service: four months to production, tickets became automation."
 hero_subtitle: "One catalogue over three infrastructures, four months to production"
 date: 2026-08-21
 lastmod: 2026-08-21
 page_type: "case-study"
+layout: "v2-case"
+v2_data: "portal"
 language: "en"
-hreflang_de: "/de/case-studies/unified-cloud-portal-financial-group/"
 images: ["img/og/og-case-unified-cloud-portal-financial-group.jpg"]
 primary_keyword: "self-service cloud portal"
 secondary_keywords:
@@ -16,9 +17,8 @@ secondary_keywords:
   - "cloud service catalog"
   - "private cloud billing portal"
 related_pages:
-  - /products/public-cloud-platform/
-  - /industries/financial-services/
-  - /services/public-cloud-builder/
+  - /solutions/public-cloud-platform/
+  - /solutions/enterprise-cloud-platform/
 faq:
   - q: "Did the existing OpenNebula and VMware estates have to be replaced?"
     a: "No, and that was the point. Both stay where they are and keep running their workloads. The portal sits above them as a catalogue and an ordering path, talking to each through its own backend module. Replacing a hypervisor estate is a multi-year programme; putting a single ordering surface over it is a matter of months, and it is usually what the business actually asked for."

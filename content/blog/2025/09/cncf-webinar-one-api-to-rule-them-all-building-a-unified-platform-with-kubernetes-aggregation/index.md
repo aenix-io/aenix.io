@@ -4,12 +4,18 @@ seo_title: "CNCF webinar: one API with Kubernetes aggregation"
 description: "CNCF webinar with Andrei Kvapil, Ænix CEO and Cozystack maintainer: building a unified platform API with the Kubernetes API Aggregation Layer."
 date: "2025-09-03"
 author: "Timur Tukaev"
-hreflang_de: "/de/blog/2025/09/cncf-webinar-einheitliche-plattform-api-kubernetes-aggregation/"
 type: "news"
 topics: ["Kubernetes", "Cozystack", "CNCF", "Platform Engineering", "Observability", "etcd"]
 language: "en"
 cover_image: "/img/blog/medium/cncf-webinar-one-api-to-rule-them-all-building-a-unified-platform-with-kubernetes-aggregation/cover.jpg"
+hide_body_cover: true
 source_url: "https://medium.com/@tym83/cncf-webinar-one-api-to-rule-them-all-building-a-unified-platform-with-kubernetes-aggregation-4b03ec5ee222"
+primary_topic: "platform-operations"
+blog_topics: ["platform-operations", "open-source-research"]
+cover_title: "One API to Rule Them All"
+# dateModified as before the 2026 redesign (front-matter-only edits on
+# 2026-12-03 are not content changes).
+lastmod: "2026-10-09T11:46:05+05:00"
 ---
 
 

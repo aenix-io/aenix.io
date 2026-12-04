@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+{{- /* /oss-contribution/, 2026 theme (Figma "12 · Resources", 335:4899).
+       Copy and figures: data/v2/oss.yaml. Category bars are shares of
+       `total` and fill in when the chart scrolls into view. */ -}}
+{{- $d := site.Data.v2.oss -}}
+{{- $sum := 0 -}}{{ range $d.breakdown.categories }}{{ $sum = add $sum .count }}{{ end -}}
+{{- if ne $sum (int $d.total) }}{{ errorf "v2-oss: categories add up to %d, total is %d" $sum $d.total }}{{ end -}}
+<html lang="{{ site.LanguageCode | default "en" }}" data-theme="dark">
+<head>
+  {{ partial "v2/head.html" . }}
+</head>
+<body class="v2 v2-oss">
+  <a class="skip-link" href="#content">Skip to content</a>
+  {{ partial "v2/header.html" . }}
+  <main id="content" class="rs-main" data-pagefind-body data-pagefind-meta="title:{{ $d.title }} {{ $d.accent }}">
+    <section class="rs-hero" aria-labelledby="page-title">
+      <div class="container rs-hero__grid">
+        <div class="rs-hero__intro">
+          <p class="rs-eyebrow">{{ upper $d.period }}</p>
+          <h1 class="rs-hero__title" id="page-title">
+            <span class="rs-line">{{ partial "v2/nobr.html" $d.title }}</span>
+            <span class="rs-line rs-accent">{{ partial "v2/nobr.html" $d.accent }}</span>
+          </h1>
+          <p class="rs-hero__lead">{{ partial "v2/nobr.html" $d.lead }}</p>
+          <div class="rs-actions">
+            <a class="btn btn--secondary" href="{{ $d.button.url }}">{{ $d.button.label }}</a>
+          </div>
+        </div>
+        {{- with $d.summary }}
+        <aside class="card rs-panel rs-panel--report rs-report" aria-label="Report summary">
+          <p class="rs-report__value rs-accent">{{ lang.FormatNumber 0 $d.total }}</p>
+          <p class="rs-report__label">{{ .label }}</p>
+          <p>{{ .engineers }}</p>
+          <hr class="rs-divider">
+          <p class="rs-report__small">{{ .window }}</p>
+        </aside>
+        {{- end }}
+      </div>
+    </section>
+
+    {{- with $d.breakdown }}
+    <section class="rs-section" aria-labelledby="breakdown-title">
+      <div class="container">
+        <div class="rs-head">
+          <h2 class="rs-head__title" id="breakdown-title">{{ .title }}</h2>
+          <p class="rs-head__text">{{ partial "v2/nobr.html" .text }}</p>
+        </div>
+        <ul class="card rs-chart" role="list" data-sequence>
+          {{- range $i, $c := .categories }}
+          {{- $share := div (mul 100.0 $c.count) $d.total }}
+          <li class="rs-bar" style="--share: {{ printf "%.3f" $share }}%; --i: {{ $i }}">
+            <p class="rs-bar__row">
+              <span class="rs-bar__name">{{ $c.name }}</span>
+              <span class="rs-bar__count">{{ lang.FormatNumber 0 $c.count }}<span class="sr-only"> merged pull requests, {{ printf "%.0f" $share }}% of the total</span></span>
+            </p>
+            <span class="rs-bar__track" aria-hidden="true"><span class="rs-bar__fill"></span></span>
+            <p class="rs-bar__text">{{ partial "v2/nobr.html" $c.text }}</p>
+          </li>
+          {{- end }}
+        </ul>
+      </div>
+    </section>
+    {{- end }}
+
+    {{- with $d.projects }}
+    <section class="rs-section" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <div class="rs-head">
+          <h2 class="rs-head__title" id="projects-title">{{ .title }}</h2>
+          <p class="rs-head__text">{{ partial "v2/nobr.html" .text }}</p>
+        </div>
+        <ul class="rs-projects" role="list" data-reveal>
+          {{- range .rows }}
+          <li class="card rs-project" data-spotlight>
+            <div class="rs-project__id">
+              <h3 class="rs-project__name">{{ .name }}</h3>
+              <p class="rs-project__tag">{{ upper .tag }}</p>
+            </div>
+            <p class="rs-project__count">{{ .count }}<span class="sr-only"> merged pull requests</span></p>
+            <p class="rs-project__text">{{ partial "v2/nobr.html" .text }}</p>
+          </li>
+          {{- end }}
+        </ul>
+      </div>
+    </section>
+    {{- end }}
+
+    {{- with $d.activity }}
+    <section class="rs-section" aria-labelledby="activity-title">
+      <div class="container rs-activity">
+        <h2 class="rs-head__title" id="activity-title">{{ .title }}</h2>
+        <dl class="card rs-metrics">
+          {{- range .metrics }}
+          <div class="rs-metric"><dt class="rs-metric__label">{{ .label }}</dt><dd class="rs-metric__value">{{ .value }}</dd></div>
+          {{- end }}
+        </dl>
+        <div class="rs-method">
+          <h3 class="rs-method__title">{{ .method_title }}</h3>
+          {{- range .method }}<p>{{ partial "v2/nobr.html" . }}</p>{{ end }}
+        </div>
+        <div><a class="btn btn--secondary" href="{{ .button.url }}" rel="noopener">{{ .button.label }}{{ partial "v2/icon.html" (dict "name" "arrow-up-right" "size" 16) }}</a></div>
+      </div>
+    </section>
+    {{- end }}
+  </main>
+  {{ partial "v2/footer.html" . }}
+  {{ partial "v2/scripts.html" . }}
+</body>
+</html>

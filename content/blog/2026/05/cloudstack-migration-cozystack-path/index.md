@@ -8,9 +8,6 @@ author: "Timur Tukaev"
 type: "tutorial"
 topics: ["CloudStack", "Cozystack", "Migration", "Hosting", "Multi-tenancy"]
 language: "en"
-hreflang_de: "/de/blog/2026/05/cloudstack-migration-cozystack-modernisierung/"
-companion_landing: "/migration/cloudstack/"
-companion_label: "See CloudStack migration hub →"
 quiz:
   title: "Test yourself: CloudStack-to-Cozystack migration"
   questions:
@@ -44,17 +41,23 @@ quiz:
         - { text: "Drop those customers from the migration scope", correct: false }
         - { text: "Offer a compatibility shim or planned API migration", correct: true }
       explanation: "The article calls out customer self-service-API divergence as a stumble point and recommends either a CloudStack-API-compatible shim (for a subset of operations) or planned customer-facing API migration to Cozystack-native patterns."
+primary_topic: "migration"
+blog_topics: ["migration", "cloud-providers"]
+cover_title: "CloudStack migration to Cozystack"
+# dateModified as before the 2026 redesign (front-matter-only edits on
+# 2026-12-03 are not content changes).
+lastmod: "2026-10-09T07:27:00+05:00"
 ---
 
 
-Apache CloudStack remains established with service providers in
+Apache CloudStack remains well established among service providers in
 several EU, MENA, and APAC markets. It has a mature multi-tenancy
 model, broad community support, and well-understood operational
 patterns. So why are operators evaluating modernization in 2026?
 
 Three pressures stand out:
 
-1. **Engineer scarcity** — CloudStack expertise pool is smaller than
+1. **Engineer scarcity** — the CloudStack expertise pool is smaller than
    it was, and newer engineers are trained on Kubernetes, not on
    CloudStack's component model.
 2. **Service-catalog ceiling** — CloudStack's primary scope is VMs,
@@ -72,17 +75,17 @@ Before discussing modernization, let's be honest about where
 CloudStack remains the right answer:
 
 - **Established expertise + stable customer base** — operators with
-  deep CloudStack ops experience and stable customer count where
-  migration cost might exceed the value of modernisation
+  deep CloudStack ops experience and a stable customer count, where
+  migration cost might exceed the value of modernization
 - **VMware-on-CloudStack deployments** — where CloudStack is the
-  orchestration layer over an existing VMware estate, the modernisation
+  orchestration layer over an existing VMware estate, the modernization
   question is "do we leave VMware?" first, then "do we change the
   orchestrator?" second
 - **Specific CloudStack features without direct Kubernetes equivalents**
   — deep network configuration patterns, specific load-balancer
   integrations, regional procurement-tied features
 
-Where modernization fits is somewhere else: providers with growing
+Modernization fits elsewhere: providers with growing
 customer demand for Kubernetes-native services, providers facing
 operational complexity that compounds with team turnover, providers
 launching managed databases / S3 / GPU services that don't fit
@@ -94,21 +97,21 @@ CloudStack natively.
 |---|---|---|
 | **Management server** | Cozystack control plane (Kubernetes API + cozystack-controller) | Different operational model — declarative GitOps vs imperative CloudStack API |
 | **System VMs (SSVM, CPVM, VR)** | Built into Cozystack platform — no per-tenant system VMs needed | Substantial operational simplification |
-| **Hypervisor (KVM, XenServer, VMware)** | KubeVirt on Talos | KVM-only path is most common; VMware-on-CloudStack typically becomes VMware-to-Cozystack migration first |
-| **Primary storage** | LINSTOR (DRBD) | Different replication model; capacity sizing recalculation |
-| **Secondary storage** | SeaweedFS (S3-compatible) | Better for snapshots, backups, ISOs; native S3 API customers can consume |
-| **Networking (Advanced / Basic / Isolated)** | Cilium (eBPF) | Architectural rethink — Cilium is L4/L7 with eBPF; CloudStack network model is L2/L3-anchored |
-| **Virtual router (VR)** | Cilium + MetalLB or BGP | Different concept; routing happens at Cilium level |
+| **Hypervisor (KVM, XenServer, VMware)** | KubeVirt on Talos | KVM-only path is most common; VMware-on-CloudStack typically becomes a VMware-to-Cozystack migration first |
+| **Primary storage** | LINSTOR (DRBD) | Different replication model; capacity sizing needs recalculation |
+| **Secondary storage** | SeaweedFS (S3-compatible) | Better for snapshots, backups, ISOs; a native S3 API that customers can consume |
+| **Networking (Advanced / Basic / Isolated)** | Cilium (eBPF) | Architectural rethink — Cilium is L4/L7 with eBPF; the CloudStack network model is L2/L3-anchored |
+| **Virtual router (VR)** | Cilium + MetalLB or BGP | Different concept; routing happens at the Cilium level |
 | **Accounts and domains (multi-tenancy)** | Tenant CRD with nested tenants | Conceptually closer to CloudStack than other Kubernetes platforms |
 | **API and UI** | Kubernetes API + Cozystack Dashboard | Customer-facing surface differs |
-| **Volumes, snapshots, templates** | KubeVirt CDI + DataVolume + VirtualMachineImage | Image migration via image-conversion |
-| **Service offering / disk offering** | Cozystack package definitions | Different model; product team curates catalog |
+| **Volumes, snapshots, templates** | KubeVirt CDI + DataVolume + VirtualMachineImage | Image migration via image conversion |
+| **Service offering / disk offering** | Cozystack package definitions | Different model; the product team curates the catalog |
 | **Network offering** | Cilium NetworkPolicy + ingress | Different abstraction |
 | **VPC** | Cilium ClusterPool + tenant-scoped NetworkPolicy | Conceptually similar |
 
 Two areas need substantial redesign rather than 1:1 mapping:
 **networking** (Cilium's eBPF model is fundamentally different from
-CloudStack's L2/L3 virtual router) and **service catalog** (CloudStack
+CloudStack's L2/L3 virtual router) and the **service catalog** (CloudStack
 service offerings vs Cozystack package + ApplicationDefinition).
 
 ## Migration phases
@@ -130,11 +133,11 @@ migrate-later / stay / re-architect), risk flags, timing.
 
 ### Phase 1 — Cozystack foundation (weeks to 4 months)
 
-Hardware procurement (or repurpose) usually sets the pace: once
+Hardware procurement (or repurposing) usually sets the pace: once
 hardware is ready, the platform goes live in weeks with the
 productized installer. Cozystack platform deployed on
 new infrastructure alongside the existing CloudStack estate. Cilium
-networking validated. LINSTOR storage operationalised.
+networking validated. LINSTOR storage operationalized.
 Identity integration (Keycloak or whatever IdP the provider operates).
 
 Tenant CRD model designed to map cleanly from CloudStack's account /
@@ -146,7 +149,7 @@ not yet customer-facing.
 
 ### Phase 2 — Service catalog and customer-facing portal (2-4 months)
 
-Cozystack Dashboard customisation to match the provider's brand. WHMCS integration
+Cozystack Dashboard customization to match the provider's brand. WHMCS integration
 if the provider uses WHMCS (most CloudStack-on-WHMCS providers do).
 Service-catalog rollout — start with foundational services (VMs,
 volumes, S3 buckets, basic networking), layer in managed services
@@ -159,7 +162,7 @@ cohort:
 
 1. **Image conversion** — CloudStack templates and customer images
    converted to KubeVirt-compatible format. Most CloudStack KVM
-   images convert with qemu-img conversion + minor metadata
+   images convert with qemu-img plus minor metadata
    adjustment. Customer Windows VMs get virtio driver injection
    (standard pattern).
 2. **Network mapping** — VLAN-to-Cilium policy translation, security
@@ -174,9 +177,9 @@ cohort:
 
 ### Phase 4 — CloudStack decommission (2-6 months)
 
-Hardware repurposed into Cozystack cluster as migration cohorts
+Hardware repurposed into the Cozystack cluster as migration cohorts
 complete. CloudStack management server retired. Operational tooling
-(monitoring, ticketing integrations) consolidated to the Cozystack
+(monitoring, ticketing integrations) consolidated onto the Cozystack
 stack.
 
 ## Where CloudStack-to-Cozystack migrations stumble
@@ -188,7 +191,7 @@ than most cloud-orchestration platforms — Advanced networking, Basic
 networking, Isolated networks, VPC, public IPs, hairpin routing,
 elaborate security group configurations. Translating all of this to
 Cilium + MetalLB + standard Kubernetes NetworkPolicies requires
-careful architecture work. Skipping this in Phase 0-1 produces
+careful architecture work. Skipping this in Phases 0-1 produces
 production incidents in Phase 3.
 
 ### 2. Customer billing integration
@@ -196,14 +199,14 @@ production incidents in Phase 3.
 CloudStack's billing hooks differ from Cozystack's. Providers running
 WHMCS-integrated CloudStack billing usually need WHMCS-integration
 work on the Cozystack side — Ænix provides this as part of the
-engagement but it's specific per provider.
+engagement, but it is specific to each provider.
 
 ### 3. Customer self-service-API divergence
 
 CloudStack offers a comprehensive customer-facing API (cmdkit / SDK).
 Customers who built tooling against the CloudStack API need a
-migration path: either CloudStack-API-compatible shim on Cozystack
-(possible for a subset of operations), or customer-facing API
+migration path: either a CloudStack-API-compatible shim on Cozystack
+(possible for a subset of operations), or a customer-facing API
 migration to Cozystack-native patterns. Plan for this.
 
 ## When CloudStack-to-Cozystack migration is the right answer
@@ -214,18 +217,18 @@ Strong fit:
   demand for managed databases, S3, container-native, or GPU services
 - Engineer scarcity is starting to hurt operational quality
 - Customer base is growing or stable; not declining
-- Operator has budget for a 9-24 month modernisation programme
+- Operator has budget for a 9-24 month modernization programme
 
 Marginal fit:
 
 - VMware-on-CloudStack providers — solve VMware migration first
 - Stable, slow-growing operators with deep CloudStack expertise who
-  aren't feeling the operational pain — modernisation is a deferrable
+  aren't feeling the operational pain — modernization is a deferrable
   capital project
 
 Poor fit:
 
-- Operators in declining-customer-count territory — modernisation
+- Operators in declining-customer-count territory — modernization
   cost is hard to justify
 - Very small operators (<200 customers) — a full migration programme
   costs more than it saves; a greenfield service line on Ænix Public
@@ -249,11 +252,7 @@ fully retired.
 
 ## Where to dig deeper
 
-- **[CloudStack migration hub](/migration/cloudstack/)** — high-level
-  migration entry point
-- **[Public Cloud Platform product page](/products/public-cloud-platform/)** —
+- **[Public Cloud Platform product page](/solutions/public-cloud-platform/)** —
   the most common target product for CloudStack migrations
-- **[Hosting providers industry page](/industries/hosting-providers/)** —
-  hosting-provider-specific positioning
 - **[Hosting provider platform modernization](/blog/2026/05/hosting-provider-platform-modernization/)** —
   related modernization pattern article

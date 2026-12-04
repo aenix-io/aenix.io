@@ -10,7 +10,6 @@ author: "Timur Tukaev"
 type: "article"
 topics: ["Kubernetes", "Cozystack", "Open Source", "Retrocomputing", "Distributed Systems", "Programming Languages"]
 language: "en"
-hreflang_de: "/de/blog/2026/11/paleocomputing-teil-4-zwei-weitere-adas-blau-gelb/"
 related_posts: ["/blog/2026/10/two-adas-red-and-green/", "/blog/2026/10/kubernetes-over-wirths-radio/", "/blog/2026/09/nine-days-of-paleocomputing/"]
 direct_answer: "**BLUE (SofTech) and YELLOW (SRI International) were two of the four preliminary designs submitted in February 1978 to the US Department of Defense competition that produced Ada; in April 1978 the Pittsburgh panel recommended rejecting Blue, and the second round went to Green and Red.** From the 4,575-page DTIC volume ADB950587, saved in the Wayback Machine, both languages were rebuilt: a compiler written in each language that reproduces itself byte for byte, the programs printed in the 1978 documents, Dijkstra's THE and Kubernetes on top of it. Blue's parallel block reports a failed branch to whoever started it, and its REGION semaphore is released automatically when the branch holding it ends abnormally; Yellow is Pascal with Hoare monitors and a SIMULATED_TIME block with artificial time. Everything runs in a browser tab, on any machine with a C compiler, and in Cozystack."
 quick_facts:
@@ -69,6 +68,12 @@ quiz:
         - { text: "One tick of the clock", correct: false }
         - { text: "As long as on real hardware", correct: false }
       explanation: "Only DELAY(n) takes time, exactly n units, and the clock moves only when every process inside the block is waiting."
+primary_topic: "open-source-research"
+blog_topics: ["open-source-research"]
+cover_title: "Paleocomputing 4 · Blue and Yellow"
+# The cover_image is a screenshot/diagram/scan, kept in the body; until the
+# cover is redrawn the card shows the generated Figma-template cover.jpg.
+cover_placeholder: true
 ---
 
 In February 1978, four teams handed the US Department of Defense their preliminary designs for the language that, a year later, would be named Ada. The designs were anonymized, and instead of company names they carried colours. Green came from Jean Ichbiah's French-American team, Red from Intermetrics in Boston, Blue from SofTech, and Yellow from SRI International, a research institute in California. That spring, Green and Red went through to the second round, Blue and Yellow went into the archive, and a year after that Green won and became Ada.

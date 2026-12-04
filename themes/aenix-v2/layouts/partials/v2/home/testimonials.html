@@ -1,0 +1,31 @@
+<section class="section section--subtle quotes" aria-labelledby="quotes-title">
+  <div class="container">
+    {{ partial "v2/section-head.html" (dict "id" "quotes-title" "kicker" .kicker "title" .title) }}
+    <div class="carousel" data-carousel aria-roledescription="carousel" aria-label="Customer quotes">
+      <ul class="carousel__track" role="list" data-carousel-track tabindex="0">
+        {{- range $i, $q := .items }}
+        <li class="quote-card card" aria-roledescription="slide" aria-label="{{ add $i 1 }} of {{ len $.items }}">
+          <div class="quote-card__top">
+            <img class="quote-card__photo" src="{{ $q.photo }}" width="56" height="56" alt="" loading="lazy" decoding="async">
+            <span class="quote-card__mark" aria-hidden="true">“</span>
+          </div>
+          <blockquote class="quote-card__text"><p>{{ $q.quote }}</p></blockquote>
+          <div class="quote-card__by">
+            <p class="quote-card__name">{{ $q.name }}</p>
+            <p class="quote-card__role">{{ $q.role }}</p>
+            <img class="quote-card__logo" src="{{ $q.logo }}" width="{{ $q.logo_w }}" height="{{ $q.logo_h }}" alt="{{ $q.company }}" loading="lazy" decoding="async">
+          </div>
+        </li>
+        {{- end }}
+      </ul>
+      <div class="carousel__controls">
+        <div class="carousel__dots" data-carousel-dots></div>
+        <div class="carousel__arrows">
+          <button class="carousel__arrow" type="button" data-carousel-prev aria-label="Previous quote">{{ partial "v2/icon.html" (dict "name" "arrow-left") }}</button>
+          <button class="carousel__arrow" type="button" data-carousel-next aria-label="Next quote">{{ partial "v2/icon.html" (dict "name" "arrow-right") }}</button>
+        </div>
+      </div>
+    </div>
+    <a class="link-arrow section-more" href="{{ .more.url }}">{{ .more.label }}{{ partial "v2/icon.html" (dict "name" "arrow-up-right" "size" 16) }}</a>
+  </div>
+</section>

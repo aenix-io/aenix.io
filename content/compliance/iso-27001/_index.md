@@ -7,9 +7,8 @@ quick_facts_style: "rows"
 faq_style: "rows"
 primary_keyword: "aenix iso 27001"
 secondary_keywords: ["iso/iec 27001:2022 certificate", "aenix information security management system", "cozystack vendor iso 27001", "iso 27001 cloud platform vendor"]
-hreflang_de: /de/compliance/iso-27001/
 related_pages:
-  - /compliance/
+  - /certification/
   - /compliance/gdpr/
   - /compliance/dora/
   - /about/
@@ -50,7 +49,7 @@ faq:
 
 <div class="cta-row">
   <a class="cta-primary" href="/contact/">Request the signed certificate</a>
-  <a class="cta-secondary" href="/compliance/">All compliance evidence →</a>
+  <a class="cta-secondary" href="/certification/#security-compliance">All compliance evidence →</a>
 </div>
 
 ---

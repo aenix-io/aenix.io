@@ -1,11 +1,12 @@
 ---
 title: "Webinars"
-seo_title: "Ænix webinars with the Cozystack maintainers"
-description: "Past Ænix webinars with the Cozystack maintainers: public cloud, GPU clouds, and distributed clusters that survive a datacenter outage."
-hero_subtitle: "Sessions with the Cozystack maintainers"
+description: "The Ænix webinar hub has moved to the Events page."
+# The webinar hub moved into /events/ (2026 design). Production is GitHub
+# Pages, which has no HTTP redirects, so this section page renders the
+# site's redirect stub (meta refresh + canonical + noindex, out of the
+# sitemap) instead of a 301. The webinar pages under /webinars/<slug>/ stay
+# where they are.
+layout: "redirect"
+target: "/events/"
 language: "en"
-# The German version was withdrawn; its URL redirects here.
-aliases: ["/de/webinare/"]
 ---
-
-**Ænix webinars are practical, vendor-honest sessions led by the people who build Cozystack. The 2026 series with Andrei Kvapil has taken place: adding Kubernetes, databases and GPU to a provider's price list (19 August, recording available), building a GPU cloud on hardware you already own (10 September), and building a distributed cluster that survives losing a whole datacenter (30 September). No new webinar is scheduled yet; for hands-on sessions coming up, see the [workshops](/workshops/).**

@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+{{- /* Blog article, 2026 theme (Figma "02 · Blog", Article 113:41338 / 113:41488).
+       Every English post (cascade in content/blog/_index.md). Intro with the
+       generated cover, then the text (758) beside "On this page" (290, body
+       H2s), the GEO blocks the posts already carry (direct_answer and
+       quick_facts above the text, faq below it, quiz), the companion link,
+       the end CTA and "Keep reading". Prose styles: assets/v2/css/blog.css.
+       Body headings, images and tables come through the blog render hooks
+       (layouts/<type>/_markup/ -> partials/v2/blog/hooks/). */ -}}
+{{- $p := . -}}
+{{- $f := partial "v2/blog/format.html" .Params.type -}}
+{{- $type := lower (string (.Params.type | default "article")) -}}
+{{- $author := .Params.author | default "" -}}
+{{- $a := index hugo.Data.authors $author -}}
+
+{{- /* "On this page": the H2s of the text, plus the FAQ block, an H2
+       after it. No box when the text has no H2, nor when it would list a
+       single row. */ -}}
+{{- $h2 := slice -}}
+{{- range .Fragments.Headings -}}
+  {{- if eq .Level 2 }}{{ $h2 = $h2 | append (dict "id" .ID "title" (.Title | plainify | htmlUnescape)) }}{{ end -}}
+  {{- range .Headings -}}
+    {{- if eq .Level 2 }}{{ $h2 = $h2 | append (dict "id" .ID "title" (.Title | plainify | htmlUnescape)) }}{{ end -}}
+  {{- end -}}
+{{- end -}}
+{{- $toc := slice -}}
+{{- if $h2 -}}
+  {{- $toc = $toc | append $h2 -}}
+  {{- with .Params.faq }}{{ $toc = $toc | append (dict "id" "faq" "title" "Frequently asked questions") }}{{ end -}}
+{{- end -}}
+{{- if lt (len $toc) 2 }}{{ $toc = slice }}{{ end -}}
+<html lang="{{ site.LanguageCode | default "en" }}" data-theme="dark">
+<head>
+  {{ partial "v2/head.html" . }}
+</head>
+<body class="v2 v2-blog v2-blog-article">
+  <a class="skip-link" href="#content">Skip to content</a>
+  {{ partial "v2/header.html" . }}
+  <main id="content" class="blog-main" data-pagefind-body>
+    <article class="blog-article" aria-labelledby="article-title">
+      <header class="blog-article__intro">
+        <div class="container blog-article__intro-inner">
+          <a class="blog-back blog-back--article" href="{{ "blog/" | relURL }}" data-pagefind-ignore>{{ partial "v2/icon.html" (dict "name" "arrow-left" "size" 17) }}<span>Back to blog</span></a>
+          <div class="blog-article__headline">
+            <p class="blog-article__eyebrow">{{ $f.eyebrow }}</p>
+            <h1 class="blog-article__title" id="article-title" data-pagefind-meta="title">{{ partial "v2/blog/title.html" (dict "title" .Title "accent" .Params.title_accent) }}</h1>
+            {{- /* Lede: an optional `lede`, else the post description (the design's
+                   sample lede differs from the description; designer to confirm). */}}
+            {{ with .Params.lede | default .Description }}<p class="blog-article__lede">{{ partial "v2/nobr.html" . }}</p>{{ end }}
+            {{- /* id="author": BlogPosting JSON-LD points author.url at <permalink>#author. */}}
+            <div class="blog-byline" id="author">
+              {{- with $a }}{{ with .photo }}
+              {{- $av := partialCached "v2/blog/avatar.html" . . }}
+              <img class="blog-byline__photo" src="{{ $av.src }}" width="40" height="40" alt="" decoding="async">
+              {{- end }}{{ end }}
+              <div class="blog-byline__text">
+                <p class="blog-byline__name">{{ $author | default "Ænix" }}</p>
+                <p class="blog-byline__meta">{{ with $a }}{{ with .role }}{{ . }} · {{ end }}{{ end }}<time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "Jan 2, 2006" }}</time></p>
+              </div>
+            </div>
+            {{- with first 4 (.Params.topics | default slice) }}
+            <ul class="blog-pills" role="list" aria-label="Topics">
+              {{- range . }}<li class="blog-pill">{{ . }}</li>{{ end }}
+            </ul>
+            {{- end }}
+          </div>
+          <div class="blog-article__cover">
+            {{- partial "v2/blog/cover.html" (dict "page" . "sizes" "(min-width: 1176px) 1080px, calc(100vw - 48px)" "eager" true) -}}
+          </div>
+        </div>
+      </header>
+
+      <div class="blog-article__reading">
+        <div class="container blog-article__layout{{ if not $toc }} blog-article__layout--single{{ end }}">
+          {{- with $toc }}
+          <nav class="blog-toc" aria-labelledby="toc-title" data-blog-toc data-pagefind-ignore>
+            <h2 class="blog-toc__title" id="toc-title">On this page</h2>
+            <ol class="blog-toc__list" role="list">
+              {{- range . }}
+              <li><a class="blog-toc__link" href="#{{ .id }}"><span>{{ partial "v2/nobr.html" .title }}</span>{{ partial "v2/icon.html" (dict "name" "arrow-right" "size" 17) }}</a></li>
+              {{- end }}
+            </ol>
+          </nav>
+          {{- end }}
+          <div class="blog-article__body">
+            <div class="blog-prose">
+              {{- /* No direct_answer box and no Quick facts on articles (team
+                     decision of 2026-12-04): they read as generated. The fields
+                     stay in front matter; direct_answer still feeds the
+                     BlogPosting "abstract" in JSON-LD. */}}
+              {{ .Content }}
+            </div>
+
+            {{- /* The FAQ must stay visible: seo/head.html emits FAQPage JSON-LD for it. */}}
+            {{ partial "v2/blog/faq.html" . }}
+            {{ partial "v2/blog/quiz.html" . }}
+
+            {{- with .Params.companion_landing }}
+            <aside class="blog-companion" aria-label="Related service" data-pagefind-ignore>
+              <p class="blog-companion__label">Looking for the service?</p>
+              <a class="blog-companion__link" href="{{ . }}">{{ $p.Params.companion_label | default "See the related Ænix engagement →" }}</a>
+            </aside>
+            {{- end }}
+
+            {{- /* End CTA by format, as before: tutorials to the readiness
+                   assessment, articles to a call; releases and news without a
+                   companion link get the quieter support block. */}}
+            {{- if not (in (slice "announcement" "news") $type) }}
+            {{- $tut := eq $type "tutorial" }}
+            <aside class="blog-end-cta" aria-labelledby="end-cta-title" data-pagefind-ignore>
+              <h2 class="blog-end-cta__title" id="end-cta-title">{{ cond $tut "Want this built with you?" "Talk to Ænix?" }}</h2>
+              <div class="blog-end-cta__actions">
+                <a class="btn btn--primary" href="{{ cond $tut "/services/platform-readiness-assessment/" "/contact/" }}">{{ cond $tut "Get readiness assessment" "Book a call" }}</a>
+              </div>
+            </aside>
+            {{- else if not .Params.companion_landing }}
+            <aside class="blog-end-cta blog-end-cta--support" aria-labelledby="end-cta-title" data-pagefind-ignore>
+              <h2 class="blog-end-cta__title" id="end-cta-title">Running Cozystack yourself?</h2>
+              <p class="blog-end-cta__text">Ænix offers enterprise support for self-run Cozystack clusters: upgrades, incident help and architecture questions with defined response times.</p>
+              <div class="blog-end-cta__actions">
+                <a class="btn btn--primary" href="/pricing/">See support options</a>
+                <a class="btn btn--secondary" href="/contact/">Talk to us</a>
+              </div>
+            </aside>
+            {{- end }}
+          </div>
+        </div>
+      </div>
+    </article>
+
+    {{- with partial "v2/blog/related.html" . }}
+    <section class="blog-related" aria-labelledby="related-title" data-pagefind-ignore>
+      <div class="container blog-related__inner">
+        <h2 class="blog-related__title" id="related-title">Keep reading</h2>
+        <div class="blog-grid blog-grid--related" data-reveal>
+          {{- range . }}
+          {{ partial "v2/blog/card.html" (dict "page" . "label" (partialCached "v2/blog/topic-label.html" .Params.primary_topic (string .Params.primary_topic)) "level" 3) }}
+          {{- end }}
+        </div>
+        <a class="blog-forward" href="{{ "blog/" | relURL }}"><span>All blog posts</span>{{ partial "v2/icon.html" (dict "name" "arrow-right" "size" 16) }}</a>
+      </div>
+    </section>
+    {{- end }}
+  </main>
+  {{ partial "v2/footer.html" . }}
+  {{ .Store.Set "v2-blog" true }}
+  {{- /* blog.js runs the quiz too (initQuiz); /js/blog-quiz.js stays with the German blog. */}}
+  {{ partial "v2/scripts.html" . }}
+</body>
+</html>

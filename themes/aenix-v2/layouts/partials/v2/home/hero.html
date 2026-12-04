@@ -1,0 +1,70 @@
+{{- /* Hero: proposition + the platform architecture diagram.
+       The diagram is HTML + one small SVG so it follows the theme, scales
+       with its container (cqi units) and carries the page's signature
+       motion: layers assemble bottom-up, then signals travel from each
+       platform into Cozystack. Hovering a platform lights its wire. */ -}}
+<section class="hero" aria-labelledby="hero-title">
+  <div class="container hero__grid">
+    <div class="hero__copy">
+      <p class="t-label hero__kicker">{{ .kicker }}</p>
+      <h1 id="hero-title" class="t-display hero__title">
+        <span class="hero__line">{{ .title }}</span>
+        <span class="hero__line hero__line--accent">{{ .accent }}</span>
+      </h1>
+      <p class="t-lead hero__lead">{{ .lead }}</p>
+      <div class="hero__actions">
+        <a class="btn btn--primary btn--signal" href="{{ .primary.url }}">{{ .primary.label }}</a>
+        <a class="btn btn--secondary" href="{{ .secondary.url }}">{{ .secondary.label }}</a>
+      </div>
+    </div>
+
+    <figure class="arch" aria-labelledby="arch-title">
+      <div class="arch__atmosphere" aria-hidden="true"></div>
+      <figcaption id="arch-title" class="arch__title">{{ .diagram.title }}</figcaption>
+
+      <ul class="arch__products" role="list">
+        {{- range $i, $p := .diagram.products }}
+        <li style="--i: {{ $i }}">
+          <a class="arch__product" href="{{ $p.url }}" data-wire="{{ add $i 1 }}">
+            <span class="arch__icon">{{ partial "v2/icon.html" (dict "name" $p.icon "size" 17) }}</span>
+            {{ partial "v2/icon.html" (dict "name" "arrow-up-right" "size" 16 "class" "arch__open") }}
+            <span class="arch__name">{{ $p.name }}</span>
+            <span class="arch__sub">{{ $p.sub }}</span>
+          </a>
+        </li>
+        {{- end }}
+      </ul>
+
+      <svg class="arch__wires" viewBox="0 0 490 45" aria-hidden="true" focusable="false">
+        <path class="arch__wire arch__wire--1" pathLength="100" d="M76 0 C76 30 171 15 171 45"/>
+        <path class="arch__wire arch__wire--2" pathLength="100" d="M245 0 V45"/>
+        <path class="arch__wire arch__wire--3" pathLength="100" d="M414 0 C414 30 319 15 319 45"/>
+        <path class="arch__flow arch__flow--1" pathLength="100" d="M76 0 C76 30 171 15 171 45"/>
+        <path class="arch__flow arch__flow--2" pathLength="100" d="M245 0 V45"/>
+        <path class="arch__flow arch__flow--3" pathLength="100" d="M414 0 C414 30 319 15 319 45"/>
+        <circle class="arch__port" cx="76" cy="2" r="2.6"/>
+        <circle class="arch__port" cx="245" cy="2" r="2.6"/>
+        <circle class="arch__port" cx="414" cy="2" r="2.6"/>
+      </svg>
+
+      <div class="arch__foundation">
+        <span class="arch__f-icon">{{ partial "v2/icon.html" (dict "name" "layers" "size" 26 "stroke" 1.6) }}</span>
+        <span class="arch__f-text">
+          <span class="arch__f-name">{{ .diagram.foundation.name }}</span>
+          <span class="arch__f-sub">{{ .diagram.foundation.sub }}</span>
+        </span>
+        {{ with .diagram.foundation.badge }}<span class="arch__badge">{{ . }}</span>{{ end }}
+      </div>
+
+      <div class="arch__link" aria-hidden="true"><span></span></div>
+
+      <div class="arch__hardware">
+        <span class="arch__h-icon">{{ partial "v2/icon.html" (dict "name" "server" "size" 19 "stroke" 1.6) }}</span>
+        <span>
+          <span class="arch__h-name">{{ .diagram.hardware.name }}</span>
+          <span class="arch__h-sub">{{ .diagram.hardware.sub }}</span>
+        </span>
+      </div>
+    </figure>
+  </div>
+</section>

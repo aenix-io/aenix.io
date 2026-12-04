@@ -6,7 +6,6 @@ date: 2026-06-20
 lastmod: 2026-06-20
 page_type: "case-study"
 language: "en"
-hreflang_de: "/de/case-studies/bare-metal-kubernetes-messaging-saas/"
 images: ["img/og/og-case-bare-metal-kubernetes-messaging-saas.jpg"]
 primary_keyword: "proxmox to kubernetes migration"
 secondary_keywords:
@@ -16,10 +15,9 @@ secondary_keywords:
   - "proxmox alternative"
   - "GitOps kubernetes"
 related_pages:
-  - /alternatives/proxmox-alternative/
-  - /products/public-cloud-platform/
-  - /solutions/data-sovereignty/
-  - /services/build-private-cloud/
+  - /blog/2026/05/proxmox-vs-vmware-vs-cozystack-comparison/
+  - /solutions/public-cloud-platform/
+  - /solutions/enterprise-cloud-platform/
 faq:
   - q: "How do you migrate ~25,000 workloads off Proxmox with negligible downtime?"
     a: "The migration ran host-by-host, not big-bang. Each per-customer instance keeps its authentication state as a small file in S3, so a container is drained on one Proxmox host and recreated on the Cozystack platform, reattaching to the same state with only seconds of interruption. As instances moved, each hypervisor host was emptied and retired in turn, so the fleet shrank gradually without a maintenance window."

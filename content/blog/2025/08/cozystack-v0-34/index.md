@@ -4,14 +4,22 @@ seo_title: "Cozystack v0.34: Kubernetes versions and snapshots"
 description: "Cozystack v0.34: tenants choose their Kubernetes version and take PVC snapshots, VMs run Windows and RouterOS, and VPA now autoscales itself."
 date: "2025-08-04"
 author: "Timur Tukaev"
-hreflang_de: "/de/blog/2025/08/cozystack-v0-34-kubernetes-versionen-pvc-snapshots-windows-routeros/"
 type: "announcement"
 topics: ["Kubernetes", "Cozystack", "KubeVirt", "Cilium", "Talos", "LINSTOR"]
 language: "en"
 cover_image: "/img/blog/medium/cozystack-v0-34/cover.png"
 source_url: "https://medium.com/@tym83/cozystack-v0-34-d66557a0deeb"
-companion_landing: "/products/cozystack-enterprise-support/"
+companion_landing: "/pricing/"
 companion_label: "Need SLA-backed support for Cozystack? See enterprise support →"
+primary_topic: "platform-operations"
+blog_topics: ["platform-operations", "virtual-machines", "networking-storage"]
+cover_title: "Cozystack v0.34"
+# The cover_image is a screenshot/diagram/scan, kept in the body; until the
+# cover is redrawn the card shows the generated Figma-template cover.jpg.
+cover_placeholder: true
+# dateModified as before the 2026 redesign (front-matter-only edits on
+# 2026-12-03 are not content changes).
+lastmod: "2026-10-09T11:42:43+05:00"
 ---
 
 

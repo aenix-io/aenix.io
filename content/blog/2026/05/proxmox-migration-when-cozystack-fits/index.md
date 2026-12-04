@@ -8,9 +8,6 @@ author: "Timur Tukaev"
 type: "tutorial"
 topics: ["Proxmox", "Cozystack", "Migration", "Multi-tenancy", "Hosting"]
 language: "en"
-hreflang_de: "/de/blog/2026/05/proxmox-migration-cozystack-single-tenant-grenzen/"
-companion_landing: "/migration/proxmox/"
-companion_label: "See Proxmox migration hub →"
 quiz:
   title: "Test yourself: Proxmox-to-Cozystack migration"
   questions:
@@ -44,12 +41,18 @@ quiz:
         - { text: "When customers demand managed PostgreSQL as a service", correct: false }
         - { text: "When the operator needs multi-DC active/active topology", correct: false }
       explanation: "For sub-200-customer providers, SMB IT under 100 internal VMs, lab/dev environments, and mostly-VM workloads, Proxmox stays the better answer — a full migration programme is over-engineered for that scope; a greenfield service line on Ænix Public Cloud Platform at provider scale is the alternative if new services are the goal. Managed services and multi-DC active/active are pressures that justify migration."
+primary_topic: "migration"
+blog_topics: ["migration", "cloud-providers"]
+cover_title: "Proxmox to Cozystack"
+# dateModified as before the 2026 redesign (front-matter-only edits on
+# 2026-12-03 are not content changes).
+lastmod: "2026-10-09T07:27:00+05:00"
 ---
 
 
 Proxmox VE is one of the most successful open-source virtualisation
 platforms of the last decade. Mature, easy to install, strong
-community, AGPLv3 with commercial subscription. We talk to a lot of
+community, AGPLv3 with a commercial subscription. We talk to a lot of
 operators who started on Proxmox, grew, and are evaluating what comes
 next.
 
@@ -61,15 +64,15 @@ covers when migration is warranted and when it's premature.
 Proxmox VE remains the right answer for:
 
 - **SMB IT departments** — small-to-mid businesses running 10-50
-  virtualised workloads on premises, no customer-facing multi-
-  tenancy needs
+  virtualised workloads on premises, no customer-facing
+  multi-tenancy needs
 - **Single-tenant labs and dev environments** — Proxmox's
   operational simplicity beats any heavier alternative
-- **Mature operators with stable customer base under ~200 customers** —
+- **Mature operators with a stable customer base under ~200 customers** —
   Proxmox's commercial economics still work; migration cost would
   exceed the value
 - **Mostly-VM workloads** — Proxmox's KVM + LXC scope fits cleanly
-- **Existing operators with deep Proxmox expertise and stable team** —
+- **Existing operators with deep Proxmox expertise and a stable team** —
   switching cost includes team retraining
 
 If your situation matches these, *don't migrate*. The Ænix Public Cloud
@@ -105,8 +108,9 @@ Cozystack) that covers the full service catalog.
 ### 4. Multi-DC active/active
 
 Proxmox clustering is single-DC. Geographic distribution requires
-manual cross-cluster replication patterns. Cozystack handles multi-
-DC active/active as a first-class deployment mode.
+manual cross-cluster replication patterns. Cozystack supports
+stretched multi-DC designs with synchronous replication; failover
+between sites is a runbook procedure, not an automatic one.
 
 ### 5. Container-native customer demand
 
@@ -116,8 +120,8 @@ right operational model for tenant-facing Kubernetes-as-a-service.
 
 ### 6. Recurring licence / subscription pressure on commercial Proxmox
 
-Proxmox's commercial subscription is competitive but real cost.
-Operators with growing infrastructure footprint sometimes find the
+Proxmox's commercial subscription is competitive but a real cost.
+Operators with a growing infrastructure footprint sometimes find the
 total subscription cost approaching what Ænix charges for Public Cloud
 Platform support — at which point the service-catalog and operational
 upside of Cozystack tips the decision.
@@ -140,13 +144,13 @@ upside of Cozystack tips the decision.
 
 Two areas need redesign rather than 1:1 mapping:
 
-- **LXC vs Kubernetes containers** — Proxmox LXC is system-container
-  (full OS image), Kubernetes container is application-container
-  (single process or small set). Workloads using LXC for system-
-  container patterns either migrate to KubeVirt VMs or get
+- **LXC vs Kubernetes containers** — Proxmox LXC provides system
+  containers (full OS image); Kubernetes runs application containers
+  (a single process or small set). Workloads using LXC for
+  system-container patterns either migrate to KubeVirt VMs or get
   refactored.
-- **Multi-tenancy model** — Proxmox tenant model (pools, realms
-  and permissions) versus Cozystack Tenant CRD (Kubernetes-native).
+- **Multi-tenancy model** — the Proxmox tenant model (pools, realms
+  and permissions) versus the Cozystack Tenant CRD (Kubernetes-native).
   Customer-facing isolation is stronger in Cozystack; operational
   abstraction is different.
 
@@ -164,12 +168,12 @@ operational team versus Ænix Public Cloud Platform + hardware refresh +
 shows Proxmox staying competitive; above ~500, Cozystack typically
 wins on service-catalog and operational depth.
 
-Output: go/no-go decision with quantified justification.
+Output: a go/no-go decision with quantified justification.
 
 ### Phase 1 — Cozystack foundation (live in weeks)
 
 The platform goes live in weeks once hardware is ready, using the
-productized installer; catalogue and brand work continue alongside
+productized installer; catalog and brand work continue alongside
 the pilot. Cozystack platform deployed on new hardware or repurposed Proxmox
 hardware (commodity x86 servers move easily). Cilium networking
 configured. LINSTOR storage operationalised. Identity integration
@@ -177,8 +181,8 @@ configured. LINSTOR storage operationalised. Identity integration
 matching the operator's existing brand.
 
 WHMCS integration validated end-to-end. Service catalog populated
-with the operator's chosen services (VMs first, managed databases
-next, S3 then, expanding from there).
+with the operator's chosen services (VMs first, then managed
+databases, then S3, expanding from there).
 
 ### Phase 2 — Pilot customer migration
 
@@ -194,18 +198,18 @@ Pattern per customer:
 4. Customer-side validation window (7-14 days)
 5. DNS / load balancer cutover
 
-During the pilot, customer support team builds operational
+During the pilot, the customer support team builds operational
 familiarity with Cozystack. Documentation patterns shake out.
 
 ### Phase 3 — Production migration cohorts
 
 Cohorts of 30-100 customers at a time. Same per-customer pattern as
-pilot, with operational efficiency improvements as the team
+the pilot, with operational efficiency improvements as the team
 internalises the workflow.
 
-LXC-using customers receive special handling: either system-style
-KubeVirt VM (1:1 replacement) or refactor to Kubernetes-native
-application container (depending on customer's preference and
+LXC-using customers receive special handling: either a system-style
+KubeVirt VM (1:1 replacement) or a refactor to a Kubernetes-native
+application container (depending on the customer's preference and
 support).
 
 ### Phase 4 — Proxmox decommission
@@ -216,7 +220,7 @@ cycle. Proxmox Backup Server data archived per customer agreements.
 
 ## Timeline realities
 
-For typical mid-size hosting provider (300-1,000 customers):
+For a typical mid-size hosting provider (300-1,000 customers):
 
 - Phase 0: 14 or 28 days
 - Phase 1: platform live in weeks once hardware is ready
@@ -234,7 +238,7 @@ for sustainable cohort pacing; the assessment sets the schedule.
 ### 1. LXC workloads
 
 If a substantial fraction of customer workloads use LXC for
-system-container patterns (e.g., per-customer LAMP stack as a single
+system-container patterns (e.g., a per-customer LAMP stack as a single
 LXC), the migration to Kubernetes-native containers requires
 refactoring. The alternative is running them as KubeVirt VMs (1:1
 mapping but heavier resource footprint). Plan time for this in
@@ -243,16 +247,16 @@ Phase 0.
 ### 2. Customer-facing API divergence
 
 Some customers built tooling against the Proxmox API. Cozystack
-exposes Kubernetes API + Cozystack Dashboard API; the contracts differ.
-Customer-facing migration support (documentation, sometimes API
+exposes the Kubernetes API + Cozystack Dashboard API; the contracts differ.
+Customer-facing migration support (documentation, sometimes an API
 compatibility shim) is engagement work.
 
 ### 3. Operations team training
 
 Proxmox operators are comfortable with the Proxmox web UI and the
 imperative `qm` / `pct` / `pvesh` CLI tools. Cozystack expects GitOps for production
-changes. Operations team needs 4-8 weeks of focused training plus
-3-6 months of practice. Ænix engagement includes training; customer
+changes. The operations team needs 4-8 weeks of focused training plus
+3-6 months of practice. An Ænix engagement includes training; customer
 investment in the transition is also required.
 
 ### 4. ZFS-specific workloads
@@ -268,21 +272,21 @@ dialogue about feature equivalence is part of Phase 0.
 Same trade-offs as for any open-source-build option. Cozystack
 gets a multi-tenant platform to production in weeks to a few months;
 raw builds take 12-24 months to reach the same level. For operators with
-strong platform engineering capacity, the raw-build is a credible
+strong platform engineering capacity, the raw build is a credible
 alternative.
 
 **Versus VMware (post-Broadcom):** Proxmox-to-VMware migration is
 rare in 2026 — reverse migration usually doesn't make economic sense
 post-Broadcom.
 
-**Versus Nutanix:** Nutanix AHV is closed-source proprietary KVM.
-For operators valuing open-source substrate, Cozystack wins on that
+**Versus Nutanix:** Nutanix AHV is a closed-source, proprietary KVM-based hypervisor.
+For operators valuing an open-source substrate, Cozystack wins on that
 property alone. For operators valuing integrated commercial support
 without open-source overhead, Nutanix wins.
 
 **Versus OpenShift Virtualization:** Both are KubeVirt-based. OpenShift
 fits existing Red Hat / OpenShift customers; Cozystack fits operators
-preferring open-source-first procurement and lighter operational
+preferring open-source-first procurement and a lighter operational
 footprint.
 
 ## When this engagement model fits
@@ -325,12 +329,9 @@ Poor fit:
 
 ## Where to dig deeper
 
-- **[Proxmox migration hub](/migration/proxmox/)** — commercial landing
 - **[Proxmox vs VMware vs Cozystack comparison](/blog/2026/05/proxmox-vs-vmware-vs-cozystack-comparison/)** —
   decision matrix
-- **[Proxmox alternative](/alternatives/proxmox-alternative/)** —
-  alternative-focused commercial landing
-- **[Hosting providers industry page](/industries/hosting-providers/)** —
+- **[Public Cloud Platform](/solutions/public-cloud-platform/)** —
   industry-specific positioning
 - **[Public Cloud Platform economics for hosting providers](/blog/2026/05/isp-edition-economics-hosting-providers/)** —
   unit-economics walkthrough

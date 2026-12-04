@@ -7,13 +7,11 @@ quick_facts_style: "rows"
 faq_style: "rows"
 primary_keyword: "cis kubernetes benchmark results"
 secondary_keywords: ["kube-bench talos linux", "cis benchmark kubernetes 1.12", "kubernetes hardening evidence", "cis kubernetes benchmark failures explained"]
-hreflang_de: /de/compliance/cis-benchmark/
 related_pages:
   - /compliance/pci-dss/
   - /compliance/kubernetes-conformance/
-  - /solutions/dora-compliance/
-  - /products/private-cloud-platform/
-  - /products/cozystack-enterprise-support/
+  - /solutions/enterprise-cloud-platform/
+  - /pricing/
 direct_answer: |
   **The Ænix platforms start from a hardened position, and the published CIS Kubernetes Benchmark run says so: 54 controls pass on a management cluster nobody tuned for the test. The run is CIS Kubernetes Benchmark v1.12, executed with kube-bench v0.12.0 against Cozystack v1.6 on Kubernetes v1.34.3 — Cozystack being the open-source engine the Ænix Public Cloud, Private Cloud and AI platforms are built from, so the result carries directly. Totals: 54 pass, 24 fail, 53 warn. Most failures are architectural rather than security gaps: about fifteen are file-permission checks with no subject on an immutable Talos node, three test an `--authorization-mode` flag that structured authorization replaced, one wants a kubelet unit file Talos does not use, and one wants a kube-proxy that Cilium replaced. Four deviations are genuinely open — 1.2.5, 1.3.7, 1.4.2 and 1.2.30 — and each is discussed below.**
 quick_facts:
@@ -52,7 +50,7 @@ This page publishes the full run rather than the flattering part of it. A raw ku
 
 <div class="cta-row">
   <a class="cta-primary" href="/contact/">Talk to an engineer</a>
-  <a class="cta-secondary" href="/compliance/">All compliance evidence →</a>
+  <a class="cta-secondary" href="/certification/#security-compliance">All compliance evidence →</a>
 </div>
 
 ---
@@ -252,7 +250,7 @@ The exception this job needs from admission is deliberate and temporary — it c
 
 ## Where this fits
 
-A CIS run is one test of one cluster at one moment. It says nothing about whether the cluster behaves as Kubernetes should — that is [Kubernetes conformance](/compliance/kubernetes-conformance/) — and nothing about the organisational half of a compliance programme, which is where [DORA](/compliance/dora/) and the [DORA readiness engagement](/solutions/dora-compliance/) pick up. For financial entities and for essential and important entities under NIS2, the regulator-facing work sits on the [DORA](/solutions/dora-compliance/) and [NIS2](/solutions/nis2-compliance/) solution pages; this page is one of the artefacts those engagements produce.
+A CIS run is one test of one cluster at one moment. It says nothing about whether the cluster behaves as Kubernetes should — that is [Kubernetes conformance](/compliance/kubernetes-conformance/) — and nothing about the organisational half of a compliance programme, which is where [DORA](/compliance/dora/) and [Enterprise Cloud Platform](/solutions/enterprise-cloud-platform/) pick up. For financial entities and for essential and important entities under NIS2, the regulator-facing work is part of [Enterprise Cloud Platform](/solutions/enterprise-cloud-platform/); this page is one of the artefacts that work produces.
 
 <div class="cta-row">
   <a class="cta-primary" href="/contact/">Ask for the raw report</a>

@@ -1,0 +1,54 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+{{- $pageNo := "" }}{{ with .Store.Get "v2_pager" }}{{ if gt .PageNumber 1 }}{{ $pageNo = printf " — page %d" .PageNumber }}{{ end }}{{ end }}
+<title>{{ if .IsHome }}{{ .Site.Title }}{{ else }}{{ .Params.seo_title | default .Title }}{{ $pageNo }} – Ænix{{ end }}</title>
+<meta name="description" content="{{ partial "seo/description.html" . }}">
+
+{{- /* Theme before first paint: dark is the default, a stored choice wins.
+       Runs before the stylesheet so a light visitor never sees a dark flash. */}}
+<script>
+  (function () {
+    var t = "dark";
+    try { t = localStorage.getItem("aenix-theme") || "dark"; } catch (e) {}
+    if (t !== "light") t = "dark";
+    document.documentElement.setAttribute("data-theme", t);
+  })();
+</script>
+<meta name="theme-color" content="#0b1020">
+<meta name="color-scheme" content="dark light">
+
+{{ partial "utm-capture.html" . }}
+
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="dns-prefetch" href="https://webforms.pipedrive.com">
+<link rel="preload" href="/v2/fonts/nunito-sans-var-latin.woff2" as="font" type="font/woff2" crossorigin>
+
+{{- $css := slice
+  (resources.Get "v2/css/tokens.css")
+  (resources.Get "v2/css/base.css")
+  (resources.Get "v2/css/header.css")
+  (resources.Get "v2/css/footer.css")
+  (resources.Get "v2/css/home.css")
+  (resources.Get "v2/css/product.css")
+  (resources.Get "v2/css/pricing.css")
+  (resources.Get "v2/css/contact.css")
+  (resources.Get "v2/css/cases.css")
+  (resources.Get "v2/css/events.css")
+  (resources.Get "v2/css/resources.css")
+  (resources.Get "v2/css/demo.css")
+  (resources.Get "v2/css/about.css")
+  (resources.Get "v2/css/partners.css")
+  (resources.Get "v2/css/certification.css")
+  (resources.Get "v2/css/notfound.css")
+  (resources.Get "v2/css/blog.css")
+  (resources.Get "v2/css/search.css")
+  (resources.Get "v2/css/consent.css")
+  | resources.Concat "v2/css/site.css" | minify | fingerprint }}
+<link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
+
+{{- /* Shared SEO/GEO emission (Rule 2). The "v2" flag makes it skip the
+       legacy stylesheets; canonical, OG and JSON-LD stay identical. */}}
+{{ .Store.Set "v2" true }}
+{{ partial "seo/head.html" . }}

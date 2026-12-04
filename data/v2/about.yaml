@@ -1,0 +1,84 @@
+# /about/ — Figma page "09 · About, Partners, Company, Demo & Certification",
+# About Ænix frames: dark 1440 271:5247, light 1440 271:5043, dark 390 271:5643,
+# light 390 271:5452. Team and Community Champions (names, roles, social
+# handles, portraits) stay in the front matter of content/about/_index.md.
+
+hero:
+  eyebrow: About Ænix          # shown uppercase ("ABOUT ÆNIX") by CSS
+  # Figma has "The team behind / Cozystack."; docs/CANONICAL_FACTS.md rules that
+  # wording out (rule team-behind-cozystack). Owner's choice 2026-12-03:
+  # "The team that created / Cozystack." (same shape, factually right).
+  title: The team that created
+  accent: Cozystack.
+  lead: We build and maintain Cozystack with an open-source community. At Ænix, the engineers behind the project help teams run cloud infrastructure they control.
+  primary:
+    label: Explore Cozystack
+    url: "https://cozystack.io/"
+    new_tab: true
+  secondary:
+    label: Talk to us          # Figma: "Talk to our team" (button labels max 3 words)
+    url: /contact/
+  visual:
+    caption: Built in the open
+    link:
+      label: Explore the Cozystack community
+      url: "https://github.com/cozystack/community"
+      new_tab: true
+
+work:
+  title: Open infrastructure. Direct engineering support.
+  intro: Cozystack provides the open foundation. Ænix helps teams launch, operate and support the cloud they build on it.
+  cards:
+    - icon: layers
+      title: Open-source foundation
+      text: The Cozystack source code and documentation are available to operators and contributors.
+      link: Read the documentation
+      url: "https://cozystack.io/docs/"
+      new_tab: true
+    - icon: server
+      title: Cloud delivery
+      text: We work with cloud providers and enterprises on platform design, deployment and day-to-day operations.
+      link: Read customer cases
+      url: /case-studies/
+    - icon: shield-check
+      title: Security and assurance
+      text: Find the published certificate scope, conformance results and control-level evidence.
+      link: Review compliance evidence
+      # No href in Figma; the design's evidence library on /certification/.
+      url: /certification/#security-compliance
+
+team:
+  id: team
+  title: The Ænix team
+
+champions:
+  id: community-champions      # kept from the old page (inbound anchor links)
+  title: Community Champions
+
+cta:
+  title: Work with Ænix.
+  text: Tell us about the cloud you want to run, or discuss how we can serve customers together.
+  button:
+    label: Get in touch
+    url: /contact/
+
+# Social profile buttons, in the order Figma draws them. "url" takes the
+# handle from the front matter (a leading "@" is dropped).
+social:
+  - key: github
+    label: GitHub
+    url: "https://github.com/%s"
+  - key: linkedin
+    label: LinkedIn
+    url: "https://linkedin.com/in/%s"
+  - key: telegram
+    label: Telegram
+    url: "https://t.me/%s"
+  - key: dribbble
+    label: Dribbble
+    url: "https://dribbble.com/%s"
+  - key: youtube
+    label: YouTube
+    url: "https://youtube.com/%s"
+
+new_tab: "(opens in a new tab)"   # screen-reader note on links that open a new tab

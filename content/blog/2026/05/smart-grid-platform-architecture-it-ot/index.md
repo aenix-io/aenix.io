@@ -8,7 +8,7 @@ author: "Timur Tukaev"
 type: "article"
 topics: ["NIS2", "AI and ML", "GPU", "Compliance"]
 language: "en"
-companion_landing: "/industries/energy/"
+companion_landing: "/solutions/enterprise-cloud-platform/"
 quiz:
   title: "Test yourself: smart-grid platform architecture"
   questions:
@@ -42,7 +42,12 @@ quiz:
         - { text: "Cheaper per-CPU licensing terms", correct: false }
         - { text: "Vendor-roadmap risk dominates decade horizons", correct: true }
       explanation: "The long horizon argument: Apache 2.0 licence + CNCF Project community governance fits decade-plus operational planning. Grid hardware refresh cycles are decade-scale, so vendor roadmap risk — the dominant failure mode over 10–20 years — is minimised because the community can outlive any single vendor."
-hreflang_de: /de/blog/2026/05/smart-grid-plattform-architektur-it-ot/
+primary_topic: "compliance-sovereignty"
+blog_topics: ["compliance-sovereignty", "ai-gpu"]
+cover_title: "Smart grid platform architecture"
+# dateModified as before the 2026 redesign (front-matter-only edits on
+# 2026-12-03 are not content changes).
+lastmod: "2026-10-09T07:27:00+05:00"
 ---
 
 
@@ -58,10 +63,10 @@ For energy operators with legacy SCADA + DCS + GIS + energy-management systems i
 ### Pressure 2: AI for grid operations
 Grid forecasting (load, generation, weather impact), demand response automation, predictive maintenance (transformer / line / substation health), market-price optimization — all increasingly use ML.
 
-The economics drive sustained workloads (24/7 model serving) where dedicated GPU infrastructure usually wins over hyperscaler GPU. Combined with grid-operational data sensitivity (often legally protected), sovereign AI is the natural answer.
+These are sustained workloads (24/7 model serving), where dedicated GPU infrastructure usually wins over hyperscaler GPU on economics. Combined with grid-operational data sensitivity (often legally protected), sovereign AI is the natural answer.
 
 ### Pressure 3: Edge compute at substation density
-Modern grid operations distribute compute toward generation, distribution, and storage edges. Substations (10s-100s per operator), distributed generation sites, microgrids, EV charging clusters — each may host workload that needs local compute with intermittent central connectivity.
+Modern grid operations distribute compute toward generation, distribution, and storage edges. Substations (10s-100s per operator), distributed generation sites, microgrids, EV charging clusters — each may host workloads that need local compute with intermittent central connectivity.
 
 Traditional centralized SCADA architecture doesn't scale to this density. Modern smart-grid architecture distributes the platform.
 
@@ -91,31 +96,31 @@ Substation edge (Cozystack)
    └── Air-gapped OT boundary
 ```
 
-Cozystack runs at all three layers under one operational model, with policy and identity federated, but the OT/IT boundary at substation tier is intentionally restricted.
+Cozystack runs at all three layers under one operational model, with policy and identity federated, but the OT/IT boundary at the substation tier is intentionally restricted.
 
 ## IT/OT convergence — boundaries that work
 
 The naive "merge IT and OT" pattern is dangerous. The working pattern in 2026 is **convergence with boundaries**:
 
 ### Strict boundary: OT zone
-- Substation OT systems (SCADA, RTU, IEDs) live in OT zone
-- Air-gapped or strictly restricted-egress to IT zone
+- Substation OT systems (SCADA, RTU, IEDs) live in the OT zone
+- Air-gapped or strictly restricted egress to the IT zone
 - Updates via controlled channels (Harbor mirror, manual approval)
 - Cybersecurity tooling is OT-aware (not generic IT EDR)
 - Identity model separate from workforce IT
 
 ### Permeable boundary: IT zone
-- Grid analytics, AI inference, forecasting, customer-facing apps live in IT zone
+- Grid analytics, AI inference, forecasting, customer-facing apps live in the IT zone
 - Standard cloud-native operational model
 - IT cybersecurity tools and identity federation
 - Cloud-native observability + compliance tooling
 
 ### Bridge: data fabric
-- Carefully-controlled data flows from OT to IT (typically read-only or one-way)
-- Data validation + sanitization at boundary
-- Audit-trail completeness at boundary
+- Carefully controlled data flows from OT to IT (typically read-only or one-way)
+- Data validation + sanitization at the boundary
+- Audit-trail completeness at the boundary
 
-The architectural pattern: Cozystack runs the IT zone and the bridge layer. OT zone is its own dedicated infrastructure with controlled egress. Both can be deployed on Cozystack but with strict policy boundaries.
+The architectural pattern: Cozystack runs the IT zone and the bridge layer. The OT zone is its own dedicated infrastructure with controlled egress. Both can be deployed on Cozystack but with strict policy boundaries.
 
 ## Cozystack architectural advantages for energy
 
@@ -129,22 +134,22 @@ Documented air-gap install workflow. Suitable for OT zones that cannot have inte
 KubeVirt for legacy AI workloads, native Kubernetes for modern ML pipelines. Passthrough of whole GPUs or NVIDIA vGPU (requires your NVIDIA vGPU licence) for VM-bound workloads, and HAMi fractional sharing (GPU memory and compute cores) for containers sharing GPUs across forecasting models. NVIDIA data-centre GPUs are supported through the NVIDIA GPU Operator, which on MIG-capable cards can also hand containers hardware-separated MIG partitions.
 
 ### 4. Multi-tenant for cross-BU
-Tenant CRD model accommodates generation / transmission / distribution / retail BUs with separate isolation. For unbundled markets, this is non-optional.
+The Tenant CRD model accommodates generation / transmission / distribution / retail BUs with separate isolation. For unbundled markets, this is non-optional.
 
 ### 5. Sovereign by architecture
 Open-source platform on customer-controlled hardware. Opt-in volume encryption at rest (LINSTOR and LUKS) with a passphrase you hold. Audit-trail completeness in regulator-consumable formats. NIS2-aligned without bolt-on workarounds.
 
 ### 6. Long operational horizon
-Apache 2.0 licence + CNCF Project community governance fits decade-plus grid operational planning. Vendor roadmap risk is minimized.
+Apache 2.0 licence + CNCF Sandbox project community governance fits decade-plus grid operational planning. Vendor roadmap risk is minimized.
 
 ## NIS2-specific architecture controls
 
 For each Article 21 sub-requirement that touches infrastructure:
 
 - **Risk register per critical function** — workload-level mapping, including OT-zone boundaries
-- **Incident detection at 24-hour timeline** — telemetry tuned for security, not just performance
+- **Incident detection within the 24-hour timeline** — telemetry tuned for security, not just performance
 - **Business continuity tested** — annual exercises with documented results, including substation-tier failover
-- **Supply-chain transparency to second hop** — every ICT vendor + sub-contractor mapped
+- **Supply-chain transparency to the second hop** — every ICT vendor + sub-contractor mapped
 - **MFA for privileged accounts** — universal in IT zone; appropriate substitutes in OT zone (smart-card, dedicated KVM)
 - **Cryptography with customer-controlled keys** — HSM-based for sensitive grid-operational data
 - **Vulnerability management with CVE response SLA** — challenging in OT zone (long maintenance windows); architecture must support staged remediation
@@ -163,7 +168,7 @@ Common AI use cases at energy operators:
 
 The data feeding these models is often legally protected (customer data, grid-operational data, market-sensitive data). Sovereign AI infrastructure on customer hardware is the natural deployment pattern.
 
-Typical hardware sizing for mid-size energy operator (5-10 GW generation portfolio): 16-64 GPUs across H100/L40S, with elastic burst capacity for re-training cycles.
+Typical hardware sizing for a mid-size energy operator (5-10 GW generation portfolio): 16-64 GPUs across H100/L40S, with elastic burst capacity for re-training cycles.
 
 ## Migration patterns from legacy
 
@@ -181,7 +186,7 @@ Migration sequencing:
 5. **Edge tier rollout** — substation-by-substation, slowest tier due to operational risk
 6. **Legacy decommission** — staged as cohorts complete
 
-For a mid-size operator, the multi-site platform follows the operator-scale pattern: a 3-6 month pilot on the central tier, then 9-18 months to full multi-site operation. The substation roll-out can run longer, paced by maintenance windows.
+For a mid-size operator, the multi-site platform follows the operator-scale pattern: a 3-6 month pilot on the central tier, then 9-18 months to full multi-site operation. The substation rollout can run longer, paced by maintenance windows.
 
 ## Common pitfalls
 
@@ -189,29 +194,28 @@ For a mid-size operator, the multi-site platform follows the operator-scale patt
 "We'll converge OT and IT" without strict boundary controls produces operational risk. The cybersecurity model in OT is different; the boundary must be deliberate.
 
 ### Pitfall 2: hyperscaler-only AI
-Putting grid-operational AI in hyperscaler region. Often incompatible with NIS2 supplier-concentration requirements; sometimes legally problematic for customer-data-driven workloads.
+Putting grid-operational AI in a hyperscaler region. Often incompatible with NIS2 supplier-concentration requirements; sometimes legally problematic for customer-data-driven workloads.
 
 ### Pitfall 3: substation-tier underspecified
-Treating substation tier as "just SCADA" misses that modern smart-grid architecture distributes compute to substations. Needs platform-engineering treatment.
+Treating the substation tier as "just SCADA" misses that modern smart-grid architecture distributes compute to substations. It needs platform-engineering treatment.
 
 ### Pitfall 4: skipping NIS2 architecture during platform build
-"We'll add NIS2 controls in v2" produces retrofit cost that exceeds doing it from start.
+"We'll add NIS2 controls in v2" produces retrofit costs that exceed doing it from the start.
 
 ### Pitfall 5: under-engineered DR for grid criticality
-Grid operations have public-safety implications. DR posture must be tested and proven, not documented only.
+Grid operations have public-safety implications. DR posture must be tested and proven, not just documented.
 
 ## Where Ænix engages
 
-The standard **[Platform Readiness Assessment](/services/platform-readiness-assessment/)** with energy-specific workstream emphasis covers the full picture. For details and engagement structure see **[energy industry page](/industries/energy/)**.
+The standard **[Platform Readiness Assessment](/services/platform-readiness-assessment/)** with energy-specific workstream emphasis covers the full picture. For details and engagement structure, see **[Enterprise Cloud Platform](/solutions/enterprise-cloud-platform/)**.
 
-For specific triggers see **[NIS2 compliance](/solutions/nis2-compliance/)**, **[Sovereign AI](/solutions/sovereign-ai/)**, **[Data sovereignty](/solutions/data-sovereignty/)**.
+For AI on grid data, see **[AI Cloud Platform](/solutions/ai-cloud-platform/)**.
 
 ---
 
 ## Want to dig deeper?
 
-- **[Energy industry page](/industries/energy/)** — engagement details
-- **[NIS2 compliance](/solutions/nis2-compliance/)** — essential-entity regulatory
-- **[Sovereign AI](/solutions/sovereign-ai/)** — AI on grid data
+- **[Enterprise Cloud Platform](/solutions/enterprise-cloud-platform/)** — engagement details
+- **[AI Cloud Platform](/solutions/ai-cloud-platform/)** — AI on grid data
 - **[Platform Readiness Assessment](/services/platform-readiness-assessment/)** — methodology
 - **[Cozystack](/products/cozystack/)** — open-source platform foundation

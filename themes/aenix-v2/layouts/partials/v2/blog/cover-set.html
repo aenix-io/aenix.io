@@ -1,0 +1,35 @@
+{{- /* Renditions of a post's cover, cut to the card ratio 1200:630 (1.905:1)
+       as 400/800/1200 px WebP. Source, in order:
+       1. the post's existing cover (`cover_image`, a file under static/img/blog,
+          mounted into assets as img/blog — see module.mounts in hugo.yaml):
+          the site's own covers and the Medium imports, as the owner chose;
+       2. a generated cover.jpg in the page bundle (scripts/generate-blog-
+          covers-v2.py, Figma template) for posts and series without one.
+       Returns a dict {src, srcset, w, h}, or an empty dict when there is no
+       cover. Use partialCached "v2/blog/cover-set.html" $page $page.RelPermalink. */ -}}
+{{- $out := dict -}}
+{{- $img := false -}}
+{{- /* cover_placeholder: the existing cover is a screenshot/diagram/scan, so the
+       generated Figma-template cover stands in until the owner redraws it. */ -}}
+{{- if .Params.cover_placeholder }}{{ with .Resources.Get "cover.jpg" }}{{ $img = . }}{{ end }}{{ end -}}
+{{- with and (not $img) .Params.cover_image -}}
+  {{- $path := strings.TrimPrefix "/" (string .) -}}
+  {{- if hasPrefix $path "img/blog/" }}{{ with resources.Get $path }}{{ $img = . }}{{ end }}{{ end -}}
+{{- end -}}
+{{- if not $img }}{{ with .Resources.Get "cover.jpg" }}{{ $img = . }}{{ end }}{{ end -}}
+{{- with $img -}}
+  {{- $set := slice -}}
+  {{- $src := "" -}}
+  {{- $last := dict -}}
+  {{- range $w := slice 400 800 1200 -}}
+    {{- if or (le $w $img.Width) (eq $w 400) -}}
+      {{- $h := int (math.Round (mul $w 0.525)) -}}
+      {{- $r := $img.Fill (printf "%dx%d webp q82 Center" $w $h) -}}
+      {{- $set = $set | append (printf "%s %dw" $r.RelPermalink $r.Width) -}}
+      {{- if or (eq $w 800) (not $src) }}{{ $src = $r.RelPermalink }}{{ end -}}
+      {{- $last = dict "w" $r.Width "h" $r.Height -}}
+    {{- end -}}
+  {{- end -}}
+  {{- $out = dict "src" $src "srcset" (delimit $set ", ") "w" $last.w "h" $last.h -}}
+{{- end -}}
+{{- return $out -}}

@@ -1,0 +1,24 @@
+{{- /* AI platform map (Figma §3.1): five service types on one shared
+       infrastructure layer. Glass cards over a blue/violet atmosphere. */ -}}
+<div class="ai-map">
+  <div class="ai-map__atmosphere" aria-hidden="true"></div>
+  <p class="ai-map__label" id="ai-products">{{ .products_label }}</p>
+  <ul class="ai-map__row ai-map__row--2" role="list" aria-labelledby="ai-products" data-reveal>
+    {{- range .products }}
+    <li class="ai-card"><span class="offer-card__label">{{ .label }}</span><h3 class="ai-card__title">{{ .title }}</h3><p>{{ .text }}</p></li>
+    {{- end }}
+  </ul>
+  <p class="ai-map__label" id="ai-compute">{{ .compute_label }}</p>
+  <ul class="ai-map__row ai-map__row--3" role="list" aria-labelledby="ai-compute" data-reveal>
+    {{- range .compute }}
+    <li class="ai-card"><span class="offer-card__label">{{ .label }}</span><h3 class="ai-card__title">{{ .title }}</h3><p>{{ .text }}</p></li>
+    {{- end }}
+  </ul>
+  <div class="ai-map__connector" aria-hidden="true"><span></span></div>
+  <div class="ai-map__foundation">
+    <span class="ai-map__rim" aria-hidden="true"></span>
+    <span class="offer-case__cat">{{ .foundation.label }}</span>
+    <h3 class="ai-map__foundation-title">{{ .foundation.title }}</h3>
+    <p>{{ .foundation.text }}</p>
+  </div>
+</div>

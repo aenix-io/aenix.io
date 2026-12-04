@@ -1,0 +1,23 @@
+# /404.html — Figma page "01 · Homepage & prototype", section
+# "13 · 404 — Route not found" (392:3639): desktop light 392:3640 / dark
+# 392:3830, mobile light 392:4020 / dark 392:4190, and the "Backup route"
+# state of each (392:3734, 392:3924, 392:4104, 392:4274). The scene keeps
+# its own dark colours in both themes, as in the design.
+kicker: "404"
+title: Route not found
+lead: The page you’re looking for may have moved or no longer exists.
+home: { label: Back to home, url: / }
+search: Search
+scene:
+  label: "The Ænix fox sips coffee next to a server rack whose cable is on fire."
+  label_backup: "The fox has plugged in a backup cable; the rack is back online."
+  bubble: This is fine.
+  bubble_backup: Still fine.
+  status: "404"
+  status_backup: BACKUP
+  reroute: Find another route
+  routes_label: Other routes
+  routes:
+    - { label: Solutions, url: "/#solutions" }
+    - { label: Docs, url: "https://cozystack.io/docs/", external: true }
+    - { label: Live Demo, url: /demo/ }

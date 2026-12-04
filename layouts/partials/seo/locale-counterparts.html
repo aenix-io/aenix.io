@@ -4,13 +4,17 @@
     lang: "en" | "de" | "ru" | "fr"
     en, de, ru: RelPermalink of the verified counterpart, or ""
   Shared by seo/hreflang.html and the header language switch so both agree.
+
+  German is no longer resolved: the German site was withdrawn on 2026-12-03
+  and every /de/ URL is a redirect stub (data/redirects/de.yaml), so `de` is
+  always "" and no page emits an hreflang or a language link to /de/.
 */ -}}
 {{- $lang := .Params.language | default "en" -}}
 {{- if hasPrefix .RelPermalink "/de/" }}{{ $lang = "de" }}{{ end -}}
 {{- $pairs := partialCached "seo/locale-pairs.html" "pairs" -}}
 {{- $self := .RelPermalink -}}
 {{- $out := dict "lang" $lang "en" "" "de" "" "ru" "" -}}
-{{- range $target := slice "en" "de" "ru" -}}
+{{- range $target := slice "en" "ru" -}}
   {{- if ne $target $lang -}}
     {{- $url := index $.Params (printf "hreflang_%s" $target) | default "" -}}
     {{- if $url -}}

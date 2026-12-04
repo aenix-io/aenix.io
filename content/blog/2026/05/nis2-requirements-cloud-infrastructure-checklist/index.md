@@ -8,7 +8,7 @@ author: "Timur Tukaev"
 type: "article"
 topics: ["NIS2", "Financial Services", "Compliance"]
 language: "en"
-companion_landing: "/solutions/nis2-compliance/"
+companion_landing: "/solutions/enterprise-cloud-platform/"
 quiz:
   title: "Test yourself: NIS2 for cloud infrastructure"
   questions:
@@ -44,11 +44,16 @@ quiz:
       explanation: "Entity classification depends on size thresholds AND sector-specific criteria. Some entities are in scope regardless of size — explicitly DNS service providers, TLD registries, MSPs."
 aliases:
   - /blog/2026/05/nis2-compliance-checklist-essential-entities/
-hreflang_de: /de/blog/2026/05/nis2-checkliste-cloud-architektur/
+primary_topic: "compliance-sovereignty"
+blog_topics: ["compliance-sovereignty"]
+cover_title: "NIS2 requirements for cloud infrastructure"
+# dateModified as before the 2026 redesign (front-matter-only edits on
+# 2026-12-03 are not content changes).
+lastmod: "2026-10-09T07:27:00+05:00"
 ---
 
 
-The Network and Information Security Directive 2 (Directive (EU) 2022/2555 — NIS2) replaced the original NIS Directive in 2023. Transposition into national law was due by 17 October 2024. Some EU member states completed transposition on time; others ran late. Either way, by mid-2025 NIS2 is operational across the EU, with competent authorities in each member state and the European Cybersecurity Agency (ENISA) playing a coordination role.
+The Network and Information Security Directive 2 (Directive (EU) 2022/2555 — NIS2) replaced the original NIS Directive in 2023. Transposition into national law was due by 17 October 2024. Some EU member states completed transposition on time; others ran late. Either way, by mid-2025 NIS2 was operational across the EU, with competent authorities in each member state and the EU Agency for Cybersecurity (ENISA) playing a coordination role.
 
 For in-scope entities — and the ICT third parties serving them — the architectural work is concrete, even if the regulatory text is broad.
 
@@ -66,7 +71,7 @@ NIS2 applies to two categories of entities, with sectoral scoping:
 - Wastewater
 - **Digital infrastructure** — IXPs, DNS service providers, TLD name registries, cloud providers, datacenter providers, CDN providers, public electronic communications networks/services
 - ICT service management (B2B) — MSPs, MSSPs
-- Public administration (central + at member state's discretion regional)
+- Public administration (central; regional at the member state's discretion)
 - Space
 
 ### Annex II — other critical sectors
@@ -82,14 +87,14 @@ Whether an entity is essential or important is decided by Article 3, not by the 
 
 ## Article 21 — risk management measures
 
-The substantive heart of NIS2 cybersecurity requirements. Member states must ensure essential and important entities take appropriate technical, operational, and organisational measures across:
+This is the substantive heart of NIS2's cybersecurity requirements. Member states must ensure essential and important entities take appropriate technical, operational, and organisational measures across:
 
 1. Policies on risk analysis and information system security
 2. Incident handling
 3. Business continuity (backup management, disaster recovery, crisis management)
 4. Supply chain security (including security-related aspects in relationships with direct suppliers and service providers)
 5. Security in network and information systems acquisition, development, and maintenance (incl. vulnerability handling and disclosure)
-6. Policies and procedures to assess effectiveness of cybersecurity risk-management measures
+6. Policies and procedures to assess the effectiveness of cybersecurity risk-management measures
 7. Basic cyber hygiene practices and cybersecurity training
 8. Policies and procedures regarding the use of cryptography and, where appropriate, encryption
 9. Human resources security, access control policies, asset management
@@ -101,7 +106,7 @@ For cloud architecture, that maps to specific controls.
 
 ### Risk analysis and information system security
 - Risk register documented per critical workload
-- Threat model annual review
+- Annual threat-model review
 - Network segmentation (zero-trust by default)
 - Pod Security Standards / Kubernetes Network Policies enforced
 
@@ -112,13 +117,13 @@ For cloud architecture, that maps to specific controls.
 
 ### Business continuity
 - Backup with tested recovery (Velero + per-app PITR for databases)
-- DR site in separate region or jurisdiction
+- DR site in a separate region or jurisdiction
 - BCP exercises at least annually with documented results
 - RTO/RPO documented and tested per critical workload
 
 ### Supply chain security
 - ICT third-party inventory complete
-- Critical-function dependencies mapped to second hop
+- Critical-function dependencies mapped to the second hop
 - Contractual security clauses in critical-function agreements
 - Continuous monitoring of supplier security posture
 - Concentration-risk position documented
@@ -166,7 +171,7 @@ NIS2 mandates a three-stage incident reporting process for significant incidents
 - **Final report** within one month, with detailed description, type of threat or root cause, applied/ongoing mitigation, and (where applicable) cross-border impact
 
 For cloud architecture this requires:
-- Detection telemetry capable of recognizing significant incidents at a 24-hour timeline (often the bottleneck — alert fatigue masks signal)
+- Detection telemetry capable of recognizing significant incidents within a 24-hour timeline (often the bottleneck — alert fatigue masks signal)
 - Incident classification process (what counts as significant?)
 - Incident response procedures with clear escalation triggers
 - Communication channels with national CSIRT / competent authority pre-established
@@ -178,7 +183,7 @@ Many essential and important entities must register with their national competen
 
 ## Article 12 — coordinated vulnerability disclosure
 
-Member states must designate a CSIRT to coordinate vulnerability disclosures. Entities should publish a vulnerability disclosure policy. Architecture: a structured CSAF feed or Hugo-equivalent for security advisories, with named contact points.
+Member states must designate a CSIRT to coordinate vulnerability disclosures. Entities should publish a vulnerability disclosure policy. Architecture: a structured CSAF feed (or equivalent) for security advisories, with named contact points.
 
 ## A working NIS2 cloud architecture checklist
 
@@ -202,13 +207,13 @@ Use this during architecture review or production-readiness assessment.
 ### Business continuity
 - [ ] BCP plan documented per critical workload
 - [ ] RTO/RPO documented per critical workload
-- [ ] Backup tested with recovery in past 12 months
+- [ ] Backup tested with recovery in the past 12 months
 - [ ] DR site operational and tested
-- [ ] BCP exercise within past 12 months
+- [ ] BCP exercise within the past 12 months
 
 ### Supply chain
 - [ ] ICT third-party inventory complete
-- [ ] Critical-function dependencies mapped to second hop
+- [ ] Critical-function dependencies mapped to the second hop
 - [ ] Contractual security clauses in critical-function agreements
 - [ ] Continuous supplier monitoring documented
 - [ ] Concentration-risk position documented
@@ -244,31 +249,29 @@ Use this during architecture review or production-readiness assessment.
 ## Common architectural failures
 
 ### Failure 1: detection telemetry tuned for performance, not security
-Observability built for SLO compliance; not tuned to alert on security-significant events. NIS2 requires the latter.
+Observability is built for SLO compliance, not tuned to alert on security-significant events. NIS2 requires the latter.
 
 ### Failure 2: BCP plan never tested
-NIS2 requires BCP. Most plans have never been exercised under realistic failure.
+NIS2 requires business continuity planning. Most plans have never been exercised under realistic failure.
 
-### Failure 3: supply chain visible only to first hop
-Article 21(2)(d) requires supply-chain security including direct suppliers and service providers. Most entities cannot enumerate beyond first hop.
+### Failure 3: supply chain visible only to the first hop
+Article 21(2)(d) requires supply-chain security including direct suppliers and service providers. Most entities cannot enumerate beyond the first hop.
 
 ### Failure 4: incident-reporting process undocumented
-24/72-hour/one-month timeline is tight. Without pre-established process and templates, the first real incident becomes a scramble.
+The 24-hour/72-hour/one-month timeline is tight. Without a pre-established process and templates, the first real incident becomes a scramble.
 
 ### Failure 5: management body untrained
-Article 20 requires management body to follow cybersecurity training. Many compliance programs treat NIS2 as IT-only.
+Article 20 requires members of the management body to follow cybersecurity training. Many compliance programmes treat NIS2 as IT-only.
 
 ## How to assess where you stand
 
-A structured NIS2 readiness assessment is the cheapest insurance before regulator dialog. Ænix runs this as part of **[Platform Readiness Assessment](/services/platform-readiness-assessment/)** with sovereignty/regulator workstream emphasized.
+A structured NIS2 readiness assessment is the cheapest insurance before a regulator dialogue. Ænix runs this as part of the **[Platform Readiness Assessment](/services/platform-readiness-assessment/)** with the sovereignty/regulator workstream emphasized.
 
-For details see the **[NIS2 compliance services page](/solutions/nis2-compliance/)**.
+For details, see **[Enterprise Cloud Platform](/solutions/enterprise-cloud-platform/)**.
 
 ---
 
 ## Want to dig deeper?
 
-- **[NIS2 compliance services](/solutions/nis2-compliance/)** — engagement details
-- **[DORA compliance](/solutions/dora-compliance/)** — financial-services regulator
-- **[Data sovereignty](/solutions/data-sovereignty/)** — adjacent trigger
+- **[Enterprise Cloud Platform](/solutions/enterprise-cloud-platform/)** — engagement details
 - **[Cozystack](/products/cozystack/)** — sovereign-by-architecture platform

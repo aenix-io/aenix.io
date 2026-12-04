@@ -7,7 +7,7 @@ author: "Timur Tukaev"
 type: "article"
 topics: ["VMware", "OpenStack", "Proxmox", "OpenShift", "Kubernetes", "Cozystack"]
 language: "en"
-companion_landing: "/products/private-cloud-platform/"
+companion_landing: "/solutions/enterprise-cloud-platform/"
 quiz:
   title: "Test yourself: private cloud providers and platforms"
   questions:
@@ -41,7 +41,12 @@ quiz:
         - { text: "Open-source code (Apache-licensed core distribution)", correct: false }
         - { text: "Operationally simple, integrated stack (HCI appliance)", correct: true }
       explanation: "Nutanix (AHV proprietary KVM-based + Files + Volumes + Era for databases): operationally simple, integrated stack. Limits: closed source, appliance lock-in, less flexibility than open alternatives."
-hreflang_de: /de/blog/2026/05/private-cloud-anbieter-vergleich/
+primary_topic: "platform-operations"
+blog_topics: ["platform-operations", "migration"]
+cover_title: "Private cloud providers and platforms"
+# dateModified as before the 2026 redesign (front-matter-only edits on
+# 2026-12-03 are not content changes).
+lastmod: "2026-10-09T07:27:00+05:00"
 ---
 
 
@@ -59,76 +64,76 @@ Both are valid; they answer different questions. This article focuses primarily 
 ## Open-source platforms
 
 ### Cozystack
-**Licence:** Apache 2.0, CNCF Project.
-**Architecture:** Kubernetes-native virtualization (KubeVirt) + Cilium and Kube-OVN networking + LINSTOR (DRBD) block storage + SeaweedFS object storage + Tenant CRD multi-tenancy + Cozystack Dashboard self-service.
-**Maintainer:** Ænix (open-source, community-governed).
-**Best for:** Service providers, sovereign-cloud builders, regulated multi-tenant, AI/GPU operators with sustained workloads.
-**Strengths:** Single platform for VMs + containers + databases + S3 + GPU. Multi-tenancy structural. Light operational footprint relative to OpenStack. Open-source, no vendor lock-in.
+**Licence:** Apache 2.0, CNCF Sandbox project.\
+**Architecture:** Kubernetes-native virtualization (KubeVirt) + Cilium and Kube-OVN networking + LINSTOR (DRBD) block storage + SeaweedFS object storage + Tenant CRD multi-tenancy + Cozystack Dashboard self-service.\
+**Maintainer:** Ænix created and co-maintains it, with maintainers from other companies (open source, community-governed).\
+**Best for:** Service providers, sovereign-cloud builders, regulated multi-tenant clouds, AI/GPU operators with sustained workloads.\
+**Strengths:** Single platform for VMs + containers + databases + S3 + GPU. Structural multi-tenancy. Light operational footprint relative to OpenStack. Open source, no vendor lock-in.\
 **Limits:** Newer than OpenStack; smaller community.
 
 ### OpenStack
-**Licence:** Apache 2.0, OpenInfra Foundation.
-**Architecture:** Nova compute + Neutron network + Cinder block + Swift object + Keystone identity + Horizon UI + many other components.
-**Maintainer:** OpenInfra Foundation; commercial distros from Red Hat, Canonical, Mirantis.
-**Best for:** Large telecom operators, government clouds, OpenStack-fluent teams.
-**Strengths:** Mature, broad community, many vendor options.
+**Licence:** Apache 2.0, OpenInfra Foundation.\
+**Architecture:** Nova compute + Neutron network + Cinder block + Swift object + Keystone identity + Horizon UI + many other components.\
+**Maintainer:** OpenInfra Foundation; commercial distros from Red Hat, Canonical, Mirantis.\
+**Best for:** Large telecom operators, government clouds, OpenStack-fluent teams.\
+**Strengths:** Mature, broad community, many vendor options.\
 **Limits:** Operationally complex; harder to find OpenStack engineers in 2026; less Kubernetes-native.
 
 ### OpenShift Virtualization (Red Hat)
-**Licence:** Red Hat commercial subscription.
-**Architecture:** OpenShift Kubernetes + KubeVirt + Red Hat ecosystem.
-**Maintainer:** Red Hat / IBM.
-**Best for:** Existing Red Hat customers, enterprises with Red Hat procurement.
-**Strengths:** Strong commercial support, mature.
-**Limits:** Subscription pricing; tied to Red Hat / IBM relationship.
+**Licence:** Red Hat commercial subscription.\
+**Architecture:** OpenShift Kubernetes + KubeVirt + Red Hat ecosystem.\
+**Maintainer:** Red Hat / IBM.\
+**Best for:** Existing Red Hat customers, enterprises with Red Hat procurement.\
+**Strengths:** Strong commercial support, mature.\
+**Limits:** Subscription pricing; tied to the Red Hat / IBM relationship.
 
 ### Proxmox VE
-**Licence:** AGPLv3 + commercial subscription.
-**Architecture:** KVM + LXC + ZFS + Ceph (community).
-**Maintainer:** Proxmox Server Solutions GmbH.
-**Best for:** SMB virtualization, single-tenant, labs.
-**Strengths:** Mature, easy to install, strong community.
+**Licence:** AGPLv3 + commercial subscription.\
+**Architecture:** KVM + LXC + ZFS + Ceph (community).\
+**Maintainer:** Proxmox Server Solutions GmbH.\
+**Best for:** SMB virtualization, single-tenant, labs.\
+**Strengths:** Mature, easy to install, strong community.\
 **Limits:** Limited multi-tenancy; service catalog beyond VMs requires manual integration.
 
 ### Apache CloudStack
-**Licence:** Apache 2.0.
-**Architecture:** Hypervisor-agnostic (XenServer / KVM / VMware), service-provider-oriented.
-**Best for:** Service providers in markets where CloudStack remains established (some EU, MENA, APAC).
-**Strengths:** Service-provider features mature; multi-tenancy native.
+**Licence:** Apache 2.0.\
+**Architecture:** Hypervisor-agnostic (XenServer / KVM / VMware), service-provider-oriented.\
+**Best for:** Service providers in markets where CloudStack remains established (some EU, MENA, APAC).\
+**Strengths:** Mature service-provider features; native multi-tenancy.\
 **Limits:** Smaller community than alternatives; less Kubernetes-native.
 
 ## Commercial / closed-source platforms
 
 ### VMware (VMware Cloud Foundation)
-**Licence:** Subscription-only post-Broadcom.
-**Architecture:** vSphere + vSAN + NSX + vCD + vRealize.
-**Best for:** Existing VMware estates that haven't yet been triggered out by economics.
-**Strengths:** Mature, well-known, extensive ecosystem.
+**Licence:** Subscription-only post-Broadcom.\
+**Architecture:** vSphere + vSAN + NSX + vCD + vRealize.\
+**Best for:** Existing VMware estates where economics haven't yet triggered an exit.\
+**Strengths:** Mature, well-known, extensive ecosystem.\
 **Limits:** Subscription pricing increases (2-5× observed); vendor lock-in; sovereignty concerns.
 
 ### Nutanix
-**Licence:** Subscription, multiple tiers.
-**Architecture:** AHV (proprietary KVM-based) + Files + Volumes + Era (databases).
-**Best for:** Existing Nutanix HCI customers, enterprises preferring appliance model.
-**Strengths:** Operationally simple, integrated stack.
+**Licence:** Subscription, multiple tiers.\
+**Architecture:** AHV (proprietary KVM-based) + Files + Volumes + Era (databases).\
+**Best for:** Existing Nutanix HCI customers, enterprises preferring an appliance model.\
+**Strengths:** Operationally simple, integrated stack.\
 **Limits:** Closed source; appliance lock-in; less flexible than open alternatives.
 
 ### Scale Computing HC3
-**Licence:** Subscription.
-**Architecture:** KVM-based hyperconverged appliance.
-**Best for:** ROBO / edge / SMB.
-**Strengths:** Operationally simple.
+**Licence:** Subscription.\
+**Architecture:** KVM-based hyperconverged appliance.\
+**Best for:** ROBO / edge / SMB.\
+**Strengths:** Operationally simple.\
 **Limits:** Smaller scale ceiling; appliance lock-in.
 
 ### Microsoft Azure Stack HCI
-**Licence:** Microsoft subscription + per-core fee.
-**Architecture:** Hyper-V + Storage Spaces Direct + Azure Arc.
-**Best for:** Microsoft-aligned shops with Azure relationship.
-**Strengths:** Strong Microsoft ecosystem integration.
+**Licence:** Microsoft subscription + per-core fee.\
+**Architecture:** Hyper-V + Storage Spaces Direct + Azure Arc.\
+**Best for:** Microsoft-aligned shops with an Azure relationship.\
+**Strengths:** Strong Microsoft ecosystem integration.\
 **Limits:** Locks into Microsoft licensing economics.
 
 ### Oracle Cloud Native Environment / Oracle Linux Virtualization Manager
-**Licence:** Subscription / commercial.
+**Licence:** Subscription / commercial.\
 **Best for:** Oracle-aligned organizations.
 
 ## Sovereign hyperscaler regions
@@ -142,7 +147,7 @@ Similar pattern.
 ### GCP Sovereign Cloud
 GCP's sovereign offerings, Workspace partnerships in some EU markets.
 
-**Trade-off:** these provide cloud-managed convenience but leave the service plane under hyperscaler control. For substantive sovereignty (encryption keys customer-controlled, supplier transparency, exit-readiness), customer-owned infrastructure typically wins.
+**Trade-off:** these provide cloud-managed convenience but leave the service plane under hyperscaler control. For substantive sovereignty (customer-controlled encryption keys, supplier transparency, exit-readiness), customer-owned infrastructure typically wins.
 
 ## Regional cloud providers (private cloud as-a-service)
 
@@ -160,7 +165,7 @@ These offer private-cloud-style isolation without you operating the platform. Tr
 Decision tree:
 
 1. **Need multi-tenant + open-source + Kubernetes-native + sovereignty?** → Cozystack.
-2. **Existing VMware estate, financial-services renewal pressure?** → Plan VMware exit. Destination: typically Cozystack or OpenShift.
+2. **Existing VMware estate, financial-services renewal pressure?** → Plan a VMware exit. Destination: typically Cozystack or OpenShift.
 3. **OpenStack expertise + large telco / government scale?** → OpenStack remains valid.
 4. **Existing Red Hat / OpenShift commitments?** → OpenShift Virtualization.
 5. **SMB / single-tenant?** → Proxmox VE.
@@ -173,14 +178,12 @@ Decision tree:
 Most modern private-cloud deployments are migrations from existing infrastructure:
 
 - **VMware → Cozystack/OpenStack/OpenShift** — KubeVirt-based migration, image conversion, multi-tenancy redesign
-- **Public cloud → private cloud** (repatriation) — workload classification, cost honesty, destination architecture; see **[Cloud repatriation](/solutions/cloud-repatriation/)**
-- **OpenStack → Cozystack** — for teams seeking Kubernetes-native foundation; image migration is straightforward
-- **Hyperscaler region → sovereign region** — for sovereignty-driven migrations within hyperscaler model
+- **Public cloud → private cloud** (repatriation) — workload classification, cost honesty, destination architecture; see **[Cloud repatriation](/solutions/enterprise-cloud-platform/)**
+- **OpenStack → Cozystack** — for teams seeking a Kubernetes-native foundation; image migration is straightforward
+- **Hyperscaler region → sovereign region** — for sovereignty-driven migrations within the hyperscaler model
 
 ## Want to dig deeper?
 
-- **[Private cloud platform — Cozystack](/products/private-cloud-platform/)**
-- **[Private cloud consulting](/services/private-cloud-consulting/)** — engineering services
-- **[VMware alternative](/alternatives/vmware-alternative/)** — VMware exit
-- **[Cloud repatriation](/solutions/cloud-repatriation/)** — public cloud exit
+- **[Enterprise Cloud Platform — private cloud on Cozystack](/solutions/enterprise-cloud-platform/)**
+- **[VMware migration](/migration/vmware/)** — VMware exit
 - **[cozystack.io](https://cozystack.io)** — open-source project

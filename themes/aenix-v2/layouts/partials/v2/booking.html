@@ -1,0 +1,71 @@
+{{- /* Own scheduler UI (Figma "zcal · Embedded booking" drawing, now real).
+       Slots and booking come from the Worker (workers/contact/src/booking.js). */ -}}
+{{- $d := .details -}}
+<div class="bk" data-bk data-endpoint="{{ .endpoint }}"
+     data-msg-load="{{ .load_error }}" data-msg-taken="{{ $d.taken }}" data-msg-error="{{ $d.error }}" data-msg-sending="{{ $d.sending }}" data-msg-none="{{ .no_times }}">
+  <div class="bk__top">
+    <span class="bk__who"><span class="bk__host">{{ .host }}</span><strong class="bk__meeting">{{ .meeting }}</strong></span>
+    <span class="bk__dur">{{ partial "v2/icon.html" (dict "name" "calendar" "size" 15) }}{{ .duration }}</span>
+  </div>
+
+  <div class="bk__pick" data-bk-pick>
+    <div class="bk__cal">
+      <div class="bk__month">
+        <h4 class="bk__month-label" data-bk-month aria-live="polite"></h4>
+        <div class="bk__nav">
+          <button class="bk__navbtn" type="button" data-bk-prev aria-label="Previous month">{{ partial "v2/icon.html" (dict "name" "arrow-left" "size" 16) }}</button>
+          <button class="bk__navbtn" type="button" data-bk-next aria-label="Next month">{{ partial "v2/icon.html" (dict "name" "arrow-right" "size" 16) }}</button>
+        </div>
+      </div>
+      <div class="bk__week" aria-hidden="true"><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span><span>Sun</span></div>
+      <div class="bk__days" data-bk-days role="group" aria-label="{{ .pick_day }}"></div>
+      <label class="bk__tz">{{ partial "v2/icon.html" (dict "name" "globe" "size" 16) }}<span class="sr-only">Time zone</span><select data-bk-tz></select></label>
+    </div>
+    <div class="bk__times">
+      <p class="bk__day" data-bk-day></p>
+      <ul class="bk__slots" role="list" data-bk-slots></ul>
+      <p class="bk__note" data-bk-note hidden></p>
+    </div>
+  </div>
+
+  <form class="bk__details lead-form" data-bk-form hidden novalidate>
+    <div class="bk__chosen">
+      <p><strong data-bk-chosen></strong><span data-bk-chosen-tz></span></p>
+      <button class="bk__change" type="button" data-bk-back>{{ partial "v2/icon.html" (dict "name" "arrow-left" "size" 15) }}{{ $d.change }}</button>
+    </div>
+    <div class="lead-form__grid">
+      {{- range slice (slice "name" "text" "name" $d.name) (slice "email" "email" "email" $d.email) (slice "company" "text" "organization" $d.company) }}
+      {{- $k := index . 0 }}
+      <div class="lead-field{{ if eq $k "company" }} lead-field--full{{ end }}" data-field="{{ $k }}">
+        <label class="lead-field__label" for="bk-{{ $k }}">{{ index . 3 }} <span aria-hidden="true">*</span></label>
+        <input class="lead-field__control" id="bk-{{ $k }}" name="{{ $k }}" type="{{ index . 1 }}" autocomplete="{{ index . 2 }}" required maxlength="200" aria-describedby="bk-{{ $k }}-err">
+        <p class="lead-field__error" id="bk-{{ $k }}-err"></p>
+      </div>
+      {{- end }}
+    </div>
+    <div class="lead-field" data-field="notes">
+      <label class="lead-field__label" for="bk-notes">{{ $d.notes }}</label>
+      <textarea class="lead-field__control lead-field__control--area" id="bk-notes" name="notes" rows="3" maxlength="2000" placeholder="{{ $d.notes_placeholder }}"></textarea>
+    </div>
+    <div class="lead-field" data-field="consent">
+      <label class="lead-check"><input type="checkbox" name="consent" value="yes" aria-describedby="bk-consent-err"><span>{{ $d.consent }} <span aria-hidden="true">*</span></span></label>
+      <p class="lead-field__error" id="bk-consent-err"></p>
+    </div>
+    <div class="lead-form__trap" aria-hidden="true"><label>Website <input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+    <div class="lead-form__turnstile" data-bk-ts></div>
+    <div class="lead-form__send">
+      <button class="btn btn--primary lead-form__submit" type="submit"><span class="lead-form__spinner" aria-hidden="true"></span><span data-bk-submit>{{ $d.submit }}</span></button>
+      <a class="lead-form__privacy" href="/privacy-policy/">Privacy policy</a>
+    </div>
+    <p class="lead-form__status" role="alert" data-bk-status></p>
+  </form>
+
+  <div class="lead-done bk__done" data-bk-done hidden tabindex="-1">
+    <span class="lead-done__icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>
+    <h4 class="lead-done__title">{{ .done.title }}</h4>
+    <p><strong data-bk-done-when></strong></p>
+    <p>{{ .done.invite }} <span data-bk-done-email></span>.</p>
+    <a class="link-arrow" data-bk-meet href="#" target="_blank" rel="noopener" hidden>{{ .done.meet }}{{ partial "v2/icon.html" (dict "name" "external" "size" 16) }}</a>
+    <p class="lead-done__preview" data-bk-preview-note hidden>{{ .done.preview }}</p>
+  </div>
+</div>

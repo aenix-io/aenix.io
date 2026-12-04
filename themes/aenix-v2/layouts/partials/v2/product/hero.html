@@ -1,0 +1,27 @@
+{{- /* Offering hero: name, two-line headline, lead, actions + a visual:
+       "window" (a real product screen) or "arch" (layered diagram). */ -}}
+<section class="offer-hero" aria-labelledby="offer-title">
+  <div class="container">
+    <p class="offer-hero__kicker">{{ .kicker }}</p>
+    <div class="offer-hero__grid">
+      <div class="offer-hero__copy">
+        <h1 class="offer-hero__title" id="offer-title">
+          <span class="offer-hero__line">{{ .title }}</span>
+          <span class="offer-hero__line offer-hero__line--accent">{{ .accent }}</span>
+        </h1>
+        <p class="offer-hero__lead">{{ .lead }}</p>
+        <div class="offer-hero__actions">
+          <a class="btn btn--primary btn--signal" href="{{ .primary.url }}"{{ if .primary.external }} rel="noopener"{{ end }}>{{ .primary.label }}</a>
+          {{- with .secondary }}
+          <a class="btn btn--secondary" href="{{ .url }}"{{ if .external }} rel="noopener"{{ end }}>{{ .label }}</a>
+          {{- end }}
+        </div>
+      </div>
+      {{- if eq .visual.type "window" }}
+        {{ partial "v2/product/visual-window.html" .visual }}
+      {{- else }}
+        {{ partial "v2/product/visual-arch.html" .visual }}
+      {{- end }}
+    </div>
+  </div>
+</section>

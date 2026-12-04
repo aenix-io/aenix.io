@@ -1,0 +1,10 @@
+{{- /* Cover image of a post or series: the generated card from its bundle.
+       The cover repeats the title in artwork, so it is decorative (alt="").
+       dict: page, sizes, class, eager (bool). Without a cover.jpg it draws
+       the empty brand panel instead, so the card keeps its shape. */ -}}
+{{- $c := partialCached "v2/blog/cover-set.html" .page .page.RelPermalink -}}
+{{- with $c.src -}}
+<img class="blog-cover{{ with $.class }} {{ . }}{{ end }}" src="{{ $c.src }}" srcset="{{ $c.srcset }}" sizes="{{ $.sizes }}" width="{{ $c.w }}" height="{{ $c.h }}" alt=""{{ if $.eager }} fetchpriority="high"{{ else }} loading="lazy"{{ end }} decoding="async">
+{{- else -}}
+<span class="blog-cover blog-cover--empty{{ with $.class }} {{ . }}{{ end }}" aria-hidden="true"></span>
+{{- end -}}

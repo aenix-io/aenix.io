@@ -7,13 +7,10 @@ quick_facts_style: "rows"
 faq_style: "rows"
 primary_keyword: "gdpr kubernetes platform"
 secondary_keywords: ["article 32 technical measures kubernetes", "gdpr data residency self-hosted cloud", "right to erasure backups kubernetes", "gdpr chapter v third country transfer cloud"]
-hreflang_de: /de/compliance/dsgvo/
 related_pages:
   - /compliance/pci-dss/
   - /compliance/dora/
-  - /solutions/data-sovereignty/
-  - /products/private-cloud-platform/
-  - /industries/healthcare/
+  - /solutions/enterprise-cloud-platform/
 direct_answer: |
   **Personal data on an Ænix platform stays where you put it. The platforms run on your own hardware in a facility you choose: no control plane in someone else's cloud, no vendor account, no telemetry channel required for the software to work. On top of that they supply the measures GDPR Article 32 asks about — encryption in transit and for backups, centralized identity through Keycloak, tenant isolation enforced by Cilium network policy, audit logging, backup and restore. Some measures are available but off until you enable them, notably volume encryption at rest, and this page marks each one. Compliance itself belongs to the organisation holding the data: why it holds it, on what legal basis, for how long. A platform supplies measures and makes them demonstrable — Ænix makes no claim that any configuration satisfies a supervisory authority.**
 quick_facts:
@@ -52,7 +49,7 @@ That is a strong starting position, and this page walks through it measure by me
 
 <div class="cta-row">
   <a class="cta-primary" href="/contact/">Talk to an engineer</a>
-  <a class="cta-secondary" href="/compliance/">All compliance evidence →</a>
+  <a class="cta-secondary" href="/certification/#security-compliance">All compliance evidence →</a>
 </div>
 
 ---
@@ -73,7 +70,7 @@ The platform installs on your own hardware, in a facility you choose. There is n
 
 It does not close it. Under the EDPB's reading, remote access from a third country is itself a transfer, so support engineers, an integrator's staff, out-of-hours administrators and anything you connect for observability all still count. The outbound paths the cluster does use — container registries, certificate authorities, time sources and update channels — are worth listing once, because they say where the environment reaches even when the personal data does not. If you operate in several jurisdictions, tenants and node placement let you keep processing in one of them rather than spreading it across all of them.
 
-For the architectural version of this discussion — key custody, jurisdictional residency, supervisory access — see [data sovereignty](/solutions/data-sovereignty/).
+For the architectural version of this discussion — key custody, jurisdictional residency, supervisory access — see [Data residency requirements in 2026](/blog/2026/05/data-residency-requirements-2026/).
 
 ---
 
@@ -156,11 +153,11 @@ The platform is a tool. The obligations sit with whoever determines the purposes
 
 ## Where this sits next to the other frameworks
 
-Financial entities will be reading this alongside [DORA](/compliance/dora/); anyone handling card data alongside [PCI DSS](/compliance/pci-dss/), where the same audit-policy decision appears with the opposite pressure. Essential and important entities under NIS2 will find the regulator-facing programme on the [NIS2 solution page](/solutions/nis2-compliance/). The overlap is real and deliberate: one architecture, several regimes reading it differently.
+Financial entities will be reading this alongside [DORA](/compliance/dora/); anyone handling card data alongside [PCI DSS](/compliance/pci-dss/), where the same audit-policy decision appears with the opposite pressure. Essential and important entities under NIS2 will read it alongside [NIS2](/compliance/nis2/). The overlap is real and deliberate: one architecture, several regimes reading it differently.
 
 <div class="cta-row">
   <a class="cta-primary" href="/contact/">Talk to an engineer</a>
-  <a class="cta-secondary" href="/solutions/data-sovereignty/">Data sovereignty →</a>
+  <a class="cta-secondary" href="/solutions/enterprise-cloud-platform/">Enterprise Cloud Platform →</a>
 </div>
 
 ---

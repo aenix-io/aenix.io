@@ -1,6 +1,6 @@
 ---
+layout: "v2-contact"   # 2026 design: data/v2/contact.yaml (Figma 03 · Contact); offices + faq stay here
 title: "Talk to us"
-seo_title: "Contact Ænix — book a discovery call"
 description: "Book a 30-minute discovery call with Ænix or write to us. AENIX s.r.o., České Budějovice, Czech Republic; AENIX INC, Delaware, USA."
 hero_subtitle: "Book a discovery call, ask a question, or explore a partnership"
 language: "en"
@@ -16,7 +16,7 @@ faq:
   - q: "What about public-sector procurement?"
     a: "Ænix responds to RFIs and RFPs through standard procurement channels in EU member states and Kazakhstan. AENIX s.r.o. handles EU procurement; AENIX INC handles US procurement."
   - q: "I am already a customer. How do I get support?"
-    a: "Use the support channel set up during onboarding. Response times depend on your support tier and are listed in the [pricing table](/pricing/#support)."
+    a: "Use the support channel set up during onboarding. Response times depend on your support tier and are listed in the [pricing table](/pricing/#support-plans)."
 
 offices:
   - name: "EU Office"
@@ -35,7 +35,6 @@ offices:
       - "Handles US contracts and US procurement"
 aliases:
   - /contact-us/
-hreflang_de: /de/kontakt/
 ---
 
 ## Book a call or send a message {#schedule-a-discovery-call}
@@ -130,4 +129,4 @@ About 20 people work in the EU and Central Asia, with customers across the EU, t
 
 ---
 
-*Ænix is the open-core company that created [Cozystack](https://cozystack.io) (CNCF project) and builds the [three Ænix platforms](/products/) on it.*
+*Ænix is the open-core company that created [Cozystack](https://cozystack.io) (CNCF project) and builds the [three Ænix platforms](/#solutions) on it.*

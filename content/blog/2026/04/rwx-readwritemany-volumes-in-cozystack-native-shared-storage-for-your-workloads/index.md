@@ -7,8 +7,8 @@ author: "Timur Tukaev"
 type: "article"
 topics: ["Platform Engineering", "CNCF", "Storage", "DevOps", "Kubernetes", "Cozystack"]
 language: "en"
-hreflang_de: "/de/blog/2026/04/rwx-readwritemany-volumes-cozystack-shared-storage/"
 cover_image: "/img/blog/medium/rwx-readwritemany-volumes-in-cozystack-native-shared-storage-for-your-workloads/cover.jpg"
+hide_body_cover: true
 source_url: "https://blog.aenix.io/rwx-readwritemany-volumes-in-cozystack-native-shared-storage-for-your-workloads-485de0775faa"
 quiz:
   title: "Test yourself: RWX volumes in Cozystack"
@@ -44,6 +44,12 @@ quiz:
         - { text: "A managed AWS frontend with hosted control plane", correct: false }
         - { text: "A free and open-source PaaS framework for building clouds", correct: true }
       explanation: "The boilerplate: Cozystack is a free and open-source PaaS platform and framework for building clouds. Runs full-featured cloud on bare metal with managed Kubernetes, VMs, databases, and storage — powered by proven CNCF technologies (Talos, KubeVirt, Flux CD, LINSTOR)."
+primary_topic: "networking-storage"
+blog_topics: ["networking-storage"]
+cover_title: "RWX (ReadWriteMany) volumes in Cozystack"
+# dateModified as before the 2026 redesign (front-matter-only edits on
+# 2026-12-03 are not content changes).
+lastmod: "2026-10-08T10:49:50+05:00"
 ---
 
 Starting with Cozystack v1.0, you can use ReadWriteMany (RWX) persistent volumes out of the box. This means multiple pods and VMs can mount the same volume simultaneously — a capability essential for shared filesystems, multi-replica applications, and cross-VM data sharing.

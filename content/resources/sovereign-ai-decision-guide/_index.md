@@ -8,8 +8,7 @@ secondary_keywords:
   - "GPU sizing for private AI"
 description: "A free 10-page decision guide for organizations evaluating sovereign AI infrastructure: seven decisions, four reference architectures, GPU sizing tables."
 type: "page"
-related_pages: ["/solutions/sovereign-ai/", "/services/ai-platform-build/", "/products/ai-platform/"]
-hreflang_de: /de/ressourcen/sovereign-ai-architektur-leitfaden/
+related_pages: ["/solutions/ai-cloud-platform/"]
 language: "en"
 quick_facts_style: "rows"
 faq_style: "rows"
@@ -43,7 +42,7 @@ faq:
 
 **A 10-page decision guide for organizations evaluating sovereign AI infrastructure. A master decision tree leads through 7 key decisions: trigger profile, regulatory scope, model selection, hardware sizing, multi-tenancy model, sovereignty controls, operational model. Used by Ænix during sovereign AI engagement scoping.**
 
-> **Pairs with:** **[Ænix AI Platform](/products/ai-platform/)** — turnkey AI infrastructure with multi-tenant GPU scheduling, ready blueprints for inference + fine-tuning + RAG, sovereignty controls. The decision guide outputs an architecture pattern that maps directly to AI Platform deployment scope.
+> **Pairs with:** **[Ænix AI Platform](/solutions/ai-cloud-platform/)** — turnkey AI infrastructure with multi-tenant GPU scheduling, ready blueprints for inference + fine-tuning + RAG, sovereignty controls. The decision guide outputs an architecture pattern that maps directly to AI Platform deployment scope.
 
 <div class="lead-magnet-form">
 {{< pipedrive-form type="lead-magnet" resource="sovereign-ai-decision-guide" >}}
@@ -101,15 +100,14 @@ Practical sizing tables for common workload profiles.
 
 ## After downloading
 
-The guide gives you the architectural framework to make decisions. For specific engagement see **[Sovereign AI services](/solutions/sovereign-ai/)** or **[AI platform build](/services/ai-platform-build/)**.
+The guide gives you the architectural framework to make decisions. For specific engagement see **[AI Cloud Platform](/solutions/ai-cloud-platform/)**.
 
 ---
 
 ## Related resources
 
-- **[Sovereign AI services](/solutions/sovereign-ai/)** — engagement details
-- **[AI platform build](/services/ai-platform-build/)** — broader scope
-- **[Data sovereignty](/solutions/data-sovereignty/)** — regulator-side trigger
+- **[AI Cloud Platform](/solutions/ai-cloud-platform/)** — engagement details
+- **[Enterprise Cloud Platform](/solutions/enterprise-cloud-platform/)** — regulator-side trigger
 
 ---
 

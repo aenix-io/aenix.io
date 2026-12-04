@@ -1,0 +1,30 @@
+{{- /* "Which service fits whom" table + "For GPU providers" panel. On
+       phones the table rows become cards (CSS only). */ -}}
+<div class="ai-fit">
+  <table class="fit-table">
+    <thead>
+      <tr>{{ range .fit.head }}<th scope="col">{{ . }}</th>{{ end }}</tr>
+    </thead>
+    <tbody>
+      {{- range .fit.rows }}
+      <tr>
+        <th scope="row">{{ index . 0 }}</th>
+        <td>{{ index . 1 }}</td>
+        <td class="fit-table__services">{{ index . 2 }}</td>
+      </tr>
+      {{- end }}
+    </tbody>
+  </table>
+  {{- with .providers }}
+  <div class="providers">
+    <span class="offer-card__label">{{ .label }}</span>
+    <h3 class="providers__title">{{ .title }}</h3>
+    <p>{{ .text }}</p>
+    <ol class="providers__paths" role="list" data-reveal>
+      {{- range .paths }}
+      <li class="providers__path"><span class="offer-card__label">{{ .label }}</span><h4 class="providers__path-title">{{ .title }}</h4><p>{{ .text }}</p></li>
+      {{- end }}
+    </ol>
+  </div>
+  {{- end }}
+</div>

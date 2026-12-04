@@ -3,12 +3,18 @@ title: "The CozySummit 2025 Virtual Lineup Is Out"
 description: "The schedule for CozySummit 2025 Virtual is published: an online conference for Cozystack developers and users, hosted together with the CNCF."
 date: "2025-10-14"
 author: "Timur Tukaev"
-hreflang_de: "/de/blog/2025/10/cozysummit-2025-virtual-programm/"
 type: "news"
 topics: ["Proxmox", "Cozystack", "CNCF", "Storage"]
 language: "en"
 cover_image: "/img/blog/medium/cozysummit-lineup-is-out/cover.png"
+hide_body_cover: true
 source_url: "https://medium.com/@tym83/cozysummit-lineup-is-out-dd34315ff33f"
+primary_topic: "open-source-research"
+blog_topics: ["open-source-research"]
+cover_title: "The CozySummit 2025 Virtual Lineup Is Out"
+# dateModified as before the 2026 redesign (front-matter-only edits on
+# 2026-12-03 are not content changes).
+lastmod: "2026-10-09T11:45:30+05:00"
 ---
 
 

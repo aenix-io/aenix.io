@@ -5,7 +5,6 @@ description: "kubepkg, an open-source Kubernetes package manager: unmodified Hel
 date: "2026-10-25"
 cover_image: "/img/blog/covers/kubepkg-debian-style-kubernetes-package-manager-phoenix.jpg"
 author: "Timur Tukaev"
-hreflang_de: "/de/blog/2026/10/kubepkg-paketmanager-kubernetes-debian/"
 type: "article"
 topics: ["Kubernetes", "Open Source", "Platform Engineering", "Helm", "KubeVirt"]
 language: "en"
@@ -24,6 +23,12 @@ quick_facts:
     value: "Signed index, a TUF-style root of trust with threshold root keys, an admission webhook that pins image digests"
   - label: "Air-gapped installs"
     value: "One bundle with index, charts and images, verified on import against keys brought in separately"
+primary_topic: "platform-operations"
+blog_topics: ["platform-operations", "open-source-research"]
+cover_title: "kubepkg, a Debian-style package manager for any cluster"
+# dateModified as before the 2026 redesign (front-matter-only edits on
+# 2026-12-03 are not content changes).
+lastmod: "2026-11-30T08:31:01-06:00"
 ---
 
 Linux has apt, dnf and pacman, and nobody remembers what life was like before them. Kubernetes, ten years in, still has nothing that does that job across components. Helm installs a single chart beautifully, and Argo CD and Flux are very good at keeping a cluster in sync with Git. What none of them knows is that half your other components need cert-manager, that KubeVirt cannot be downgraded once it has been upgraded, or that the CRDs one release installed must not quietly disappear along with it. Everyone who builds a platform on Kubernetes ends up writing that layer themselves, from scratch, every time.

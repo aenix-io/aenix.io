@@ -1,0 +1,21 @@
+{{- /* Heading render hook for blog posts (both blogs: every post sets `type:`
+       article / tutorial / news / announcement, so Hugo takes the hook from
+       layouts/<type>/_markup/ before layouts/_default/_markup/). Called by
+       those four render-heading.html files with the hook context.
+
+       Same output as layouts/_default/_markup/render-heading.html for posts
+       (posts never get its landing-page CTAs): an H1 in the body drops to H2.
+       On the 2026 article template (layout v2-article) hyphenated words in the
+       heading text are kept whole at line ends (partial v2/nobr.html); tags in
+       the heading (links, code) pass through untouched. Ends in a newline, as
+       the default hook does (word counts and text extraction rely on it). */ -}}
+{{- $lvl := cond (eq .Level 1) 2 .Level -}}
+{{- $text := .Text | safeHTML -}}
+{{- if eq .Page.Layout "v2-article" -}}
+  {{- $out := "" -}}
+  {{- range findRE `<[^>]*>|[^<]+` (string .Text) -}}
+    {{- if hasPrefix . "<" }}{{ $out = printf "%s%s" $out . }}{{ else }}{{ $out = printf "%s%s" $out (partial "v2/nobr.html" (htmlUnescape .)) }}{{ end -}}
+  {{- end -}}
+  {{- $text = $out | safeHTML -}}
+{{- end -}}
+<h{{ $lvl }} id="{{ .Anchor }}"{{ with .Attributes.class }} class="{{ . }}"{{ end }}>{{ $text }}</h{{ $lvl }}>
