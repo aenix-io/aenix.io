@@ -8,7 +8,7 @@ author: "Timur Tukaev"
 type: "tutorial"
 topics: ["DORA", "NIS2", "Sovereignty", "Financial Services", "Backup and DR", "Observability"]
 language: "en"
-companion_landing: "/services/sovereign-cloud-builder/"
+companion_landing: "/solutions/public-cloud-platform/"
 quiz:
   title: "Test yourself: building a sovereign cloud"
   questions:
@@ -130,4 +130,4 @@ A sovereign cloud product takes longer to build than a non-sovereign one:
 
 Ænix builds sovereign cloud products end-to-end, with a team of about 20 people in the EU and Central Asia. Open-source foundation. Procurement-ready documentation.
 
-For details, see the **[sovereign cloud builder service](/services/sovereign-cloud-builder/)** and **[Ænix Public Cloud Platform](/solutions/public-cloud-platform/)**.
+For details, see **[Ænix Public Cloud Platform](/solutions/public-cloud-platform/)**.

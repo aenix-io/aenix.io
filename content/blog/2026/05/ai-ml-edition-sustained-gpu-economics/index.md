@@ -306,10 +306,6 @@ Engagement size: project plus support subscription, quoted per RFP.
 
 - **[AI Cloud Platform landing](/solutions/ai-cloud-platform/)** —
   feature list, GPU sizing tables, product-specific FAQ
-- **[Sovereign AI services](/solutions/sovereign-ai/)** — buyer-trigger
-  landing for sovereign AI
-- **[AI platform build services](/services/ai-platform-build/)** —
-  engagement details
 - **[Private LLM deployment — practical guide](/blog/2026/05/private-llm-deployment-guide/)** —
   six-layer stack walkthrough with hardware tables
 - **[Sovereign AI architecture decisions](/blog/2026/05/sovereign-ai-architecture-decisions/)** —

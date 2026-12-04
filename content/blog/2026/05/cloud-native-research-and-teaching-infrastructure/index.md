@@ -8,7 +8,7 @@ author: "Timur Tukaev"
 type: "article"
 topics: ["Kubernetes", "AI and ML", "GPU", "Multi-tenancy"]
 language: "en"
-companion_landing: "/industries/universities/"
+companion_landing: "/case-studies/multicloud-academic-gpu/"
 quiz:
   title: "Test yourself: cloud-native infra for universities"
   questions:
@@ -55,9 +55,9 @@ lastmod: "2026-10-09T07:27:00+05:00"
 
 University and research-institute IT in 2026 sits at a difficult intersection: rising research computing demand (especially AI/ML), reproducibility mandates (Plan S, FAIR, Horizon Europe), curriculum needs for cloud-native technologies, multi-stakeholder governance, and budgets that don't grow at the rate of compute demand. Cloud-native platforms — open-source, Kubernetes-native, multi-tenant — increasingly answer all of these simultaneously, where pre-cloud infrastructure had to be specialized per use case.
 
-## The three missions revisited
+## The three missions
 
-On the [industry page](/industries/universities/) we identified three university missions. Here we go deeper on each.
+University infrastructure serves three missions at once. Here we go deeper on each.
 
 ### Mission 1 — research computing for the AI era
 
@@ -177,4 +177,4 @@ Building research infrastructure without reproducibility patterns from day 1 mea
 - **Phased engagement** aligned with grant cycles where applicable
 - **Multi-institution consortia** supported
 
-For details, see the **[universities industry page](/industries/universities/)**.
+For a real deployment, see the **[Hybrid AI Cloud for Large-Scale Research](/case-studies/multicloud-academic-gpu/)** case study.

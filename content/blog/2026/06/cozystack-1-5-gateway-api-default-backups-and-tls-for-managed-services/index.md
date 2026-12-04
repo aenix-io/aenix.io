@@ -10,7 +10,7 @@ author: "Timur Tukaev"
 type: "announcement"
 topics: ["Cozystack", "Kubernetes", "Cilium", "KubeVirt", "GPU", "Platform Engineering"]
 language: "en"
-companion_landing: "/products/cozystack-enterprise-support/"
+companion_landing: "/pricing/"
 companion_label: "See enterprise support for Cozystack →"
 primary_topic: "platform-operations"
 blog_topics: ["platform-operations", "networking-storage"]
@@ -144,7 +144,7 @@ The annotations are required, not optional — without them, removing or upgradi
 
 ## Where Ænix fits
 
-Cozystack is a CNCF Sandbox project under Apache 2.0, and the upgrade paths above are the same for everyone running it. Ænix created Cozystack and is one of its maintainers; it sells [enterprise support for Cozystack](/products/cozystack-enterprise-support/) — including upgrade planning for the sharp edges in this release — for teams that would rather not carry the platform alone.
+Cozystack is a CNCF Sandbox project under Apache 2.0, and the upgrade paths above are the same for everyone running it. Ænix created Cozystack and is one of its maintainers; it sells [enterprise support for Cozystack](/pricing/) — including upgrade planning for the sharp edges in this release — for teams that would rather not carry the platform alone.
 
 ## Release links
 

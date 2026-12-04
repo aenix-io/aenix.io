@@ -8,8 +8,6 @@ author: "Timur Tukaev"
 type: "tutorial"
 topics: ["CloudStack", "Cozystack", "Migration", "Hosting", "Multi-tenancy"]
 language: "en"
-companion_landing: "/migration/cloudstack/"
-companion_label: "See CloudStack migration hub →"
 quiz:
   title: "Test yourself: CloudStack-to-Cozystack migration"
   questions:
@@ -254,11 +252,7 @@ fully retired.
 
 ## Where to dig deeper
 
-- **[CloudStack migration hub](/migration/cloudstack/)** — high-level
-  migration entry point
 - **[Public Cloud Platform product page](/solutions/public-cloud-platform/)** —
   the most common target product for CloudStack migrations
-- **[Hosting providers industry page](/industries/hosting-providers/)** —
-  hosting-provider-specific positioning
 - **[Hosting provider platform modernization](/blog/2026/05/hosting-provider-platform-modernization/)** —
   related modernization pattern article

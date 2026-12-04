@@ -8,7 +8,7 @@ author: "Andrei Kvapil"
 type: "article"
 topics: ["OpenShift", "Kubernetes", "Cozystack", "KubeVirt", "Talos", "Sovereignty"]
 language: "en"
-companion_landing: "/services/kubernetes-consulting/"
+companion_landing: "/pricing/"
 quiz:
   title: "Test yourself: production Kubernetes setup"
   questions:
@@ -219,7 +219,7 @@ Before building or scaling, an architecture review is the cheapest insurance. Th
 
 ## Want to dig deeper?
 
-- **[Kubernetes consulting services](/services/kubernetes-consulting/)** — engagement details
-- **[Platform engineering services](/services/platform-engineering/)** — broader scope
+- **[Enterprise Support](/pricing/)** — engagement details
+- **[Internal Developer Platform](/solutions/internal-developer-platform/)** — broader scope
 - **[Internal Developer Platform](/solutions/internal-developer-platform/)** — IDP layer
 - **[Cozystack](/products/cozystack/)** — open-source platform foundation

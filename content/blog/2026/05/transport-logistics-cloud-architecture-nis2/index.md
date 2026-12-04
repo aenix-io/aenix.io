@@ -9,7 +9,7 @@ author: "Timur Tukaev"
 type: "article"
 topics: ["NIS2", "Cozystack", "Sovereignty", "AI and ML", "GPU"]
 language: "en"
-companion_landing: "/industries/transport-logistics/"
+companion_landing: "/solutions/enterprise-cloud-platform/"
 quiz:
   title: "Test yourself: transport / logistics cloud"
   questions:
@@ -71,7 +71,7 @@ It helps to start with the builder, because the same architecture looks very dif
 
 **Large operators and state transport groups** — rail infrastructure managers, port authorities, national postal and freight groups — build a private cloud for their own business units. Freight, passenger and infrastructure divisions share hardware but not trust, and joint ventures add partners who must see their own workloads and nothing else. This is the [Ænix Enterprise Cloud Platform](/solutions/enterprise-cloud-platform/) case: one platform, a tenant per business unit, and the evidence a NIS2 supervisor asks for.
 
-**Public-sector IT and shared-service centres** run infrastructure for several agencies at once: a transport ministry, a municipal transit operator, a road authority. For them, nested tenants matter. A top-level tenant per agency, with its own quotas and administrators, and sub-tenants underneath for projects or contractors, maps the organisation chart onto the platform without a separate cluster per department. The [public sector](/industries/public-sector/) page covers the procurement side.
+**Public-sector IT and shared-service centres** run infrastructure for several agencies at once: a transport ministry, a municipal transit operator, a road authority. For them, nested tenants matter. A top-level tenant per agency, with its own quotas and administrators, and sub-tenants underneath for projects or contractors, maps the organisation chart onto the platform without a separate cluster per department. The [public-sector sovereign cloud guide](/blog/2026/05/public-sector-sovereign-cloud-procurement/) covers the procurement side.
 
 **Regional cloud providers and system integrators** serve the long tail. A mid-size forwarder or a regional bus company will never run its own Kubernetes platform, but it still needs a sovereign home for its TMS, its customer portal and its telematics data. A provider with data centres in the right jurisdiction can sell that as a service on the [Ænix Public Cloud Platform](/solutions/public-cloud-platform/), under its own brand: white-labelling of the portal is an open-source Cozystack feature, and the billing and WHMCS integration come with the subscription. An integrator delivering a terminal project can install the same platform into the customer's site, air-gapped if needed, and hand it over.
 
@@ -131,8 +131,8 @@ If your whole estate is a handful of SaaS applications and a TMS hosted by its v
 
 ## How Ænix engages
 
-For operators and public-sector IT, the path is a free 30-minute discovery call, then the [Platform Readiness Assessment](/services/platform-readiness-assessment/) — fixed price, 14 days focused or 28 days full — with a transport workstream covering site topology, the OT boundary and NIS2 gaps. A [private cloud build](/services/build-private-cloud/) follows in 3 to 12 months depending on scope, often starting with one site or one business unit. Enterprise Cloud Platform and AI Cloud Platform are quoted per RFP.
+For operators and public-sector IT, the path is a free 30-minute discovery call, then the [Platform Readiness Assessment](/services/platform-readiness-assessment/) — fixed price, 14 days focused or 28 days full — with a transport workstream covering site topology, the OT boundary and NIS2 gaps. A [private cloud build](/solutions/enterprise-cloud-platform/) follows in 3 to 12 months depending on scope, often starting with one site or one business unit. Enterprise Cloud Platform and AI Cloud Platform are quoted per RFP.
 
-For regional providers, Public Cloud Platform is live in weeks once the hardware is ready, through the productized installer; subscriptions start at $1,250 per 10 nodes per month on the [published tiers](/pricing/). National multi-region programmes run a 3 to 6 month pilot, then 9 to 18 months to full multi-region. The [sovereign cloud builder](/services/sovereign-cloud-builder/) service covers that route.
+For regional providers, Public Cloud Platform is live in weeks once the hardware is ready, through the productized installer; subscriptions start at $1,250 per 10 nodes per month on the [published tiers](/pricing/). National multi-region programmes run a 3 to 6 month pilot, then 9 to 18 months to full multi-region. [Public Cloud Platform](/solutions/public-cloud-platform/) covers that route.
 
-The [transport and logistics](/industries/transport-logistics/) page summarises the platform side. Cozystack's own documentation is at [cozystack.io](https://cozystack.io/docs/).
+The [Enterprise Cloud Platform](/solutions/enterprise-cloud-platform/) page summarises the platform side. Cozystack's own documentation is at [cozystack.io](https://cozystack.io/docs/).

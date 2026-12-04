@@ -10,7 +10,7 @@ language: "en"
 cover_image: "/img/blog/medium/cozystack-v1-0/cover.jpg"
 hide_body_cover: true
 source_url: "https://medium.com/@tym83/cozystack-v1-0-b3f70879b250"
-companion_landing: "/products/cozystack-enterprise-support/"
+companion_landing: "/pricing/"
 companion_label: "Need SLA-backed support for Cozystack? See enterprise support →"
 primary_topic: "platform-operations"
 blog_topics: ["platform-operations", "networking-storage"]

@@ -9,7 +9,7 @@ language: "en"
 cover_image: "/img/blog/medium/cozystack-v0-41-0-managed-mongodb/cover.jpg"
 hide_body_cover: true
 source_url: "https://medium.com/@tym83/cozystack-v0-41-0-managed-mongodb-d93ce116eb88"
-companion_landing: "/products/cozystack-enterprise-support/"
+companion_landing: "/pricing/"
 companion_label: "Need SLA-backed support for Cozystack? See enterprise support →"
 primary_topic: "platform-operations"
 blog_topics: ["platform-operations"]

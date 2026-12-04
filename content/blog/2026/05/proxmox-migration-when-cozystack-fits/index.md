@@ -8,8 +8,6 @@ author: "Timur Tukaev"
 type: "tutorial"
 topics: ["Proxmox", "Cozystack", "Migration", "Multi-tenancy", "Hosting"]
 language: "en"
-companion_landing: "/migration/proxmox/"
-companion_label: "See Proxmox migration hub →"
 quiz:
   title: "Test yourself: Proxmox-to-Cozystack migration"
   questions:
@@ -331,12 +329,9 @@ Poor fit:
 
 ## Where to dig deeper
 
-- **[Proxmox migration hub](/migration/proxmox/)** — commercial landing
 - **[Proxmox vs VMware vs Cozystack comparison](/blog/2026/05/proxmox-vs-vmware-vs-cozystack-comparison/)** —
   decision matrix
-- **[Proxmox alternative](/alternatives/proxmox-alternative/)** —
-  alternative-focused commercial landing
-- **[Hosting providers industry page](/industries/hosting-providers/)** —
+- **[Public Cloud Platform](/solutions/public-cloud-platform/)** —
   industry-specific positioning
 - **[Public Cloud Platform economics for hosting providers](/blog/2026/05/isp-edition-economics-hosting-providers/)** —
   unit-economics walkthrough

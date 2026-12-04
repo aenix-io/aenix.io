@@ -9,7 +9,7 @@ author: "Timur Tukaev"
 type: "article"
 topics: ["Kubernetes", "Cozystack", "Sovereignty", "AI and ML", "Multi-tenancy", "Compliance"]
 language: "en"
-companion_landing: "/industries/education-k12/"
+companion_landing: "/#solutions"
 quiz:
   title: "Test yourself: K-12 cloud infrastructure"
   questions:
@@ -93,7 +93,7 @@ Municipal IT departments, county or regional education authorities, ministries o
 
 ### Regional cloud and hosting providers
 
-A regional provider can offer an education cloud to many districts at once, in the country and under the jurisdiction those districts need. Here the districts are customers, so the provider needs what a commercial cloud needs: a branded self-service portal, billing, and a catalogue of services it can actually support. That is [Ænix Public Cloud Platform](/solutions/public-cloud-platform/), and the branded-portal model is described in [white-label cloud](/services/white-label-cloud/). White-labelling itself is an open-source Cozystack feature; the subscription decides how much of it Ænix supports.
+A regional provider can offer an education cloud to many districts at once, in the country and under the jurisdiction those districts need. Here the districts are customers, so the provider needs what a commercial cloud needs: a branded self-service portal, billing, and a catalogue of services it can actually support. That is [Ænix Public Cloud Platform](/solutions/public-cloud-platform/), and the branded-portal model is described in [white-label cloud](/solutions/public-cloud-platform/). White-labelling itself is an open-source Cozystack feature; the subscription decides how much of it Ænix supports.
 
 ### System integrators
 
@@ -155,9 +155,8 @@ A single district with no residency mandate, no in-house development and nobody 
 
 ## Where to go next
 
-- [Cloud platform for K-12 education](/industries/education-k12/) — when the platform fits school districts, in brief
-- [Public sector](/industries/public-sector/) — procurement, NIS2 and air-gapped deployments
-- [Data sovereignty](/solutions/data-sovereignty/) — residency and key custody in detail
+- [Ænix solutions](/#solutions) — when the platform fits school districts, in brief
+- [Enterprise Cloud Platform](/solutions/enterprise-cloud-platform/) — procurement, NIS2 and air-gapped deployments
 - [Case studies](/case-studies/) — nine anonymised deployments with architecture and figures
 
 ---

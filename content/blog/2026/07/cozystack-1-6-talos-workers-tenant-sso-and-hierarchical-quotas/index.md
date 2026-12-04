@@ -10,7 +10,7 @@ author: "Timur Tukaev"
 type: "announcement"
 topics: ["Cozystack", "Kubernetes", "Talos", "Multi-tenancy", "KubeVirt", "Platform Engineering"]
 language: "en"
-companion_landing: "/products/cozystack-enterprise-support/"
+companion_landing: "/pricing/"
 companion_label: "See enterprise support for Cozystack →"
 primary_topic: "platform-operations"
 blog_topics: ["platform-operations", "cloud-providers"]
@@ -206,7 +206,7 @@ The annotations are required — without them, removing or upgrading the install
 
 ## Where Ænix fits
 
-Cozystack is a CNCF Sandbox project under Apache 2.0. v1.6 is a good release and a demanding upgrade — the Talos worker rollover, the etcd adoption and the deletion-semantics change all deserve a rehearsal on a non-production cluster first. Ænix created Cozystack and is one of its maintainers; it sells [enterprise support for Cozystack](/products/cozystack-enterprise-support/), including upgrade planning and hands-on migration for teams running it at scale.
+Cozystack is a CNCF Sandbox project under Apache 2.0. v1.6 is a good release and a demanding upgrade — the Talos worker rollover, the etcd adoption and the deletion-semantics change all deserve a rehearsal on a non-production cluster first. Ænix created Cozystack and is one of its maintainers; it sells [enterprise support for Cozystack](/pricing/), including upgrade planning and hands-on migration for teams running it at scale.
 
 ## Release links
 

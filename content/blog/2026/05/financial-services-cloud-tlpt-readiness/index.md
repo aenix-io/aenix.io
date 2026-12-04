@@ -8,8 +8,8 @@ author: "Timur Tukaev"
 type: "article"
 topics: ["Financial Services", "DORA", "Compliance", "Sovereignty", "Cozystack"]
 language: "en"
-companion_landing: "/industries/financial-services/"
-companion_label: "See financial-services industry page →"
+companion_landing: "/solutions/enterprise-cloud-platform/"
+companion_label: "See Enterprise Cloud Platform →"
 quiz:
   title: "Test yourself: TLPT readiness for financial services"
   questions:
@@ -299,10 +299,8 @@ Poor fit:
 
 ## Where to dig deeper
 
-- **[Financial-services industry page](/industries/financial-services/)** —
+- **[Enterprise Cloud Platform](/solutions/enterprise-cloud-platform/)** —
   the trigger-led commercial landing
-- **[DORA compliance services](/solutions/dora-compliance/)** —
-  buyer-trigger DORA landing
 - **[Enterprise Cloud Platform product page](/solutions/enterprise-cloud-platform/)** —
   the product for regulated enterprises
 - **[A DORA compliance checklist for cloud infrastructure](/blog/2026/05/dora-compliance-checklist-cloud-architecture/)** —

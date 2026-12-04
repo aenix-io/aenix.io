@@ -8,8 +8,8 @@ author: "Timur Tukaev"
 type: "article"
 topics: ["Cloud", "Platform Engineering", "Sovereignty", "Compliance"]
 language: "en"
-companion_landing: "/services/cloud-strategy-consultancy/"
-companion_label: "See cloud strategy consultancy →"
+companion_landing: "/pricing/"
+companion_label: "See Enterprise Support →"
 quiz:
   title: "Test yourself: vendor-neutral cloud strategy"
   questions:
@@ -277,11 +277,9 @@ engagement first, then assessment, then implementation.
 
 ## Where to dig deeper
 
-- **[Cloud strategy consultancy services](/services/cloud-strategy-consultancy/)** —
+- **[Enterprise Support](/pricing/)** —
   the commercial landing
 - **[Platform Readiness Assessment](/services/platform-readiness-assessment/)** —
   the tactical assessment engagement
 - **[Cloud Readiness Assessment — 14-day methodology](/blog/2026/05/cloud-readiness-assessment-14-day-methodology/)** —
   methodology detail for the tactical engagement
-- **[Cloud engineering disciplines in 2026](/services/cloud-engineering/)** —
-  the seven cloud-engineering disciplines

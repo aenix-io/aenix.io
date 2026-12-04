@@ -9,7 +9,7 @@ author: "Timur Tukaev"
 type: "article"
 topics: ["Cozystack", "Multi-tenancy", "Hosting", "Observability"]
 language: "en"
-companion_landing: "/services/white-label-cloud/"
+companion_landing: "/solutions/public-cloud-platform/"
 faq:
   - q: "Is white-labeling a paid Ænix feature?"
     a: "No. White-labeling is an open-source Cozystack feature: logo, page title, footer, favicon and the name on the login pages are set in the platform configuration. What the Ænix subscription adds is support for configuring it, included from the Standard tier ($3,000 per 10 nodes per month on annual billing)."
@@ -137,4 +137,4 @@ And if every sub-reseller needs a visually distinct portal on day one, check tha
 
 It starts with a free 30-minute discovery call to check fit. Then comes the fixed-price [Platform Readiness Assessment](/services/platform-readiness-assessment/), 14 days focused or 28 days full, which covers the product, the reseller model and the architecture. Once your hardware is ready, the platform is live in weeks through the productized installer; branding, catalogue curation, billing integration and the operations workflow are set up in parallel. Optional managed services can carry you through the ramp-up.
 
-You can see what your customers would see in the [live demo](/demo/), which runs the customer portal and the operator back-office on demo data in your browser. The [white-label cloud service page](/services/white-label-cloud/) summarises the engagement, and the [MSP industry page](/industries/msp/) explains why the tenancy model carries the whole argument.
+You can see what your customers would see in the [live demo](/demo/), which runs the customer portal and the operator back-office on demo data in your browser. The [Public Cloud Platform](/solutions/public-cloud-platform/) page summarises the engagement.

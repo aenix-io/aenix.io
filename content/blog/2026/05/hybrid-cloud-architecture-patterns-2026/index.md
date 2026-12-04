@@ -8,7 +8,7 @@ author: "Andrei Kvapil"
 type: "tutorial"
 topics: ["AI and ML", "Observability"]
 language: "en"
-companion_landing: "/solutions/hybrid-cloud-platform/"
+companion_landing: "/solutions/enterprise-cloud-platform/"
 quiz:
   title: "Test yourself: hybrid cloud architecture"
   questions:
@@ -165,7 +165,5 @@ Total elapsed: typically about 8-12 months for ~100 VMs and 18-24 months for ~1,
 
 ## Want to dig deeper?
 
-- **[Hybrid cloud platform services](/solutions/hybrid-cloud-platform/)** — engagement details
-- **[Cloud repatriation](/solutions/cloud-repatriation/)** — when leaving public cloud
-- **[Private cloud consulting](/services/private-cloud-consulting/)** — private side
+- **[Enterprise Cloud Platform](/solutions/enterprise-cloud-platform/)** — engagement details
 - **[Cozystack](/products/cozystack/)** — the platform

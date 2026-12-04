@@ -8,8 +8,6 @@ author: "Timur Tukaev"
 type: "tutorial"
 topics: ["OpenStack", "Cozystack", "Migration", "Multi-tenancy", "Kubernetes"]
 language: "en"
-companion_landing: "/migration/openstack/"
-companion_label: "See OpenStack migration hub →"
 quiz:
   title: "Test yourself: OpenStack-to-Cozystack migration"
   questions:
@@ -345,11 +343,7 @@ Poor fit:
 
 ## Where to dig deeper
 
-- **[OpenStack migration hub](/migration/openstack/)** — commercial
-  landing
 - **[OpenStack vs Cozystack modernization](/blog/2026/05/openstack-vs-cozystack-modernization/)** —
   the modernization path analysis
-- **[OpenStack alternative](/alternatives/openstack-alternative/)** —
-  alternative-focused commercial landing
 - **[Public Cloud Platform product page](/solutions/public-cloud-platform/)** —
   common target product for hosting-provider OpenStack migrations

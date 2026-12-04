@@ -8,7 +8,7 @@ author: "Andrei Kvapil"
 type: "article"
 topics: ["OpenStack", "Kubernetes", "KubeVirt", "Sovereignty", "Multi-tenancy", "Financial Services"]
 language: "en"
-companion_landing: "/services/private-cloud-consulting/"
+companion_landing: "/solutions/enterprise-cloud-platform/"
 quiz:
   title: "Test yourself: private cloud architecture in 2026"
   questions:
@@ -147,7 +147,7 @@ A modern private cloud has six functional layers:
 
 **Cons:** Subscription-only post-Broadcom, 2-5× price increases observed, lock-in to a single vendor's roadmap.
 
-(For VMware exit guidance see **[VMware alternative](/alternatives/vmware-alternative/)**.)
+(For VMware exit guidance see **[VMware migration](/migration/vmware/)**.)
 
 ## Architectural decisions that matter most
 
@@ -207,8 +207,6 @@ Year 4 hardware refresh ignored in initial economics. The refresh cliff arrives 
 
 ## Want to dig deeper?
 
-- **[Private cloud consulting services](/services/private-cloud-consulting/)** — engagement details
-- **[Data sovereignty](/solutions/data-sovereignty/)** — sovereignty trigger
-- **[Cloud repatriation](/solutions/cloud-repatriation/)** — when coming from public cloud
-- **[VMware alternative](/alternatives/vmware-alternative/)** — when coming from VMware
+- **[Enterprise Cloud Platform](/solutions/enterprise-cloud-platform/)** — engagement details
+- **[VMware migration](/migration/vmware/)** — when coming from VMware
 - **[Cozystack](/products/cozystack/)** — open-source platform foundation

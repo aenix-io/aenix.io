@@ -290,10 +290,6 @@ Engagement size: project plus support subscription, quoted per RFP.
   feature list, product-specific FAQ
 - **[Internal Developer Platform services](/solutions/internal-developer-platform/)** —
   engagement details
-- **[Platform Engineering services](/services/platform-engineering/)** —
-  broader scope
-- **[Developer self-service solutions](/solutions/developer-self-service/)** —
-  buyer-trigger landing
 - **[Internal developer platform examples — 6 patterns](/blog/2026/05/internal-developer-platform-examples-without-backstage/)** —
   the six production IDP patterns
 - **[Internal developer portal vs platform](/blog/2026/05/internal-developer-portal-vs-platform/)** —

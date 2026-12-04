@@ -8,7 +8,7 @@ author: "Timur Tukaev"
 type: "tutorial"
 topics: ["Kubernetes", "Cloud Repatriation", "Financial Services", "Cost Optimization"]
 language: "en"
-companion_landing: "/solutions/cloud-cost-optimization/"
+companion_landing: "/#solutions"
 quiz:
   title: "Test yourself: cloud cost optimisation in 2026"
   questions:
@@ -228,7 +228,7 @@ After 6–12 months of disciplined configurational work, the savings curve flatt
 - Managed-service premiums are accepted because the alternative requires platform investment.
 - Kubernetes is well-tuned within current architecture; remaining gain requires multi-cluster consolidation.
 
-At this point, the question shifts from "how do I optimize within this architecture" to "is this architecture the right one." The candidates are workload repatriation (covered in our **[cloud repatriation page](/solutions/cloud-repatriation/)**), managed-service replacement, hyperscaler diversification, or platform replacement.
+At this point, the question shifts from "how do I optimize within this architecture" to "is this architecture the right one." The candidates are workload repatriation (covered in our **[reverse cloud migration playbook](/blog/2026/05/reverse-cloud-migration-playbook/)**), managed-service replacement, hyperscaler diversification, or platform replacement.
 
 ## What about FinOps tools?
 
@@ -259,7 +259,7 @@ It's the wrong fit when:
 
 ## Want to dig deeper?
 
-- **[Cloud cost optimization services page](/solutions/cloud-cost-optimization/)** — engagement details
-- **[Cloud repatriation](/solutions/cloud-repatriation/)** — when the configurational ceiling has been hit
+- **[Ænix solutions](/#solutions)** — engagement details
+- **[Enterprise Cloud Platform](/solutions/enterprise-cloud-platform/)** — when the configurational ceiling has been hit
 - **[Reverse cloud migration playbook](/blog/2026/05/reverse-cloud-migration-playbook/)** — repatriation details
 - **[Cozystack](/products/cozystack/)** — destination platform we recommend

@@ -8,8 +8,8 @@ author: "Timur Tukaev"
 type: "article"
 topics: ["Platform Engineering", "Cozystack", "Multi-tenancy", "DevOps"]
 language: "en"
-companion_landing: "/services/enterprise-platform-engineering/"
-companion_label: "See enterprise platform engineering services →"
+companion_landing: "/solutions/internal-developer-platform/"
+companion_label: "See Internal Developer Platform →"
 quiz:
   title: "Test yourself: enterprise platform engineering"
   questions:
@@ -329,14 +329,10 @@ Poor fit:
 
 ## Where to dig deeper
 
-- **[Enterprise platform engineering services](/services/enterprise-platform-engineering/)** —
+- **[Internal Developer Platform](/solutions/internal-developer-platform/)** —
   the commercial landing
-- **[Platform engineering services](/services/platform-engineering/)** —
-  the smaller-scope engagement
 - **[Internal Developer Platform services](/solutions/internal-developer-platform/)** —
   the IDP-layer engagement
-- **[Developer self-service solution page](/solutions/developer-self-service/)** —
-  for product-engineering-focused organisations
 - **[Enterprise Cloud Platform product page](/solutions/enterprise-cloud-platform/)** —
   for regulated organisations
 - **[Internal developer platform — 6 patterns without Backstage lock-in](/blog/2026/05/internal-developer-platform-examples-without-backstage/)** —

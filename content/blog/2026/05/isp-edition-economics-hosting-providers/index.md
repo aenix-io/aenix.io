@@ -304,7 +304,3 @@ full multi-region operation.
 
 - **[Public Cloud Platform landing page](/solutions/public-cloud-platform/)** —
   feature list, pricing block, FAQ
-- **[Hosting providers industry page](/industries/hosting-providers/)** —
-  hosting-provider-specific positioning
-- **[White-label cloud services](/services/white-label-cloud/)** —
-  for MSP / channel-partner extensions of the model

@@ -8,7 +8,7 @@ author: "Timur Tukaev"
 type: "article"
 topics: ["DORA", "Financial Services", "Compliance"]
 language: "en"
-companion_landing: "/solutions/dora-compliance/"
+companion_landing: "/solutions/enterprise-cloud-platform/"
 quiz:
   title: "Test yourself: DORA for cloud architects"
   questions:
@@ -260,5 +260,5 @@ For an infrastructure leader in 2026, the practical answer is to treat DORA-alig
 ## Want to dig deeper?
 
 - **[Platform Readiness Assessment — the engagement that includes a DORA workstream](/services/platform-readiness-assessment/)**
-- **[Data sovereignty in 2026 — what European and APAC enterprises actually need](/solutions/data-sovereignty/)**
+- **[Enterprise Cloud Platform](/solutions/enterprise-cloud-platform/)**
 - **[Cozystack — the open-source platform we typically recommend for sovereign architectures](/products/cozystack/)**

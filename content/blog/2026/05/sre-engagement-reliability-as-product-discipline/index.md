@@ -8,8 +8,8 @@ author: "Timur Tukaev"
 type: "article"
 topics: ["DevOps", "Platform Engineering", "Observability", "Cozystack"]
 language: "en"
-companion_landing: "/services/sre-consulting/"
-companion_label: "See SRE consulting services →"
+companion_landing: "/pricing/"
+companion_label: "See Enterprise Support →"
 quiz:
   title: "Test yourself: SRE as a discipline"
   questions:
@@ -318,11 +318,9 @@ Poor fit:
 
 ## Where to dig deeper
 
-- **[SRE consulting services](/services/sre-consulting/)** — the
+- **[Enterprise Support](/pricing/)** — the
   commercial landing
 - **[DevOps best practices for 2026](/blog/2026/05/devops-best-practices-2026/)** —
   the eight DevOps practices including SRE
 - **[Platform engineering vs DevOps vs SRE](/blog/2026/05/platform-engineering-vs-devops-vs-sre/)** —
   terminology and function design
-- **[Cloud engineering disciplines](/services/cloud-engineering/)** —
-  the seven disciplines that compound

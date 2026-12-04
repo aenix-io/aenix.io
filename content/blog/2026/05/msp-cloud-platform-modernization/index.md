@@ -9,7 +9,7 @@ author: "Timur Tukaev"
 type: "article"
 topics: ["Cozystack", "Multi-tenancy", "Hosting", "Observability"]
 language: "en"
-companion_landing: "/industries/msp/"
+companion_landing: "/solutions/public-cloud-platform/"
 quiz:
   title: "Test yourself: MSP cloud platform modernization"
   questions:
@@ -126,4 +126,4 @@ People matter as well. A shared platform means a shared outage, so someone has t
 
 Finally, two expectations to correct early. The platform is built to support customers' DORA and NIS2 obligations, but it does not take those obligations off the MSP or its customers. And while stretched multi-site designs exist, disaster recovery between sites is backup, restore and rehearsed runbooks, not automated failover.
 
-If the fit looks right, the [MSP industry page](/industries/msp/) and the [white-label cloud service](/services/white-label-cloud/) describe the engagement, and a discovery call is the quickest way to test it against your own customer base.
+If the fit looks right, the [Public Cloud Platform](/solutions/public-cloud-platform/) page describes the engagement, and a discovery call is the quickest way to test it against your own customer base.

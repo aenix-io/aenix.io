@@ -60,6 +60,6 @@ The full evidence, requirement by requirement, is on [cozystack.io](https://cozy
 
 ## What it means for Ænix customers
 
-Every tenant cluster on the [Ænix AI Platform](/solutions/ai-cloud-platform/) and the other Ænix platforms is created by the same Cozystack engine that passed the program, so the capabilities checked here are the ones you get. For a GPU cloud selling capacity to its own customers, this is the mark tenders increasingly ask for; how such a cloud is built on Cozystack is described on the [GPU as a service page](/solutions/gpu-as-a-service/).
+Every tenant cluster on the [Ænix AI Platform](/solutions/ai-cloud-platform/) and the other Ænix platforms is created by the same Cozystack engine that passed the program, so the capabilities checked here are the ones you get. For a GPU cloud selling capacity to its own customers, this is the mark tenders increasingly ask for; how such a cloud is built on Cozystack is described on the [AI Cloud Platform](/solutions/ai-cloud-platform/) page.
 
 The submission was prepared by Ænix engineers for the Cozystack project, which Ænix created and co-maintains with maintainers from other companies.

@@ -8,7 +8,7 @@ author: "Timur Tukaev"
 type: "article"
 topics: ["Backstage", "Kubernetes", "Platform Engineering", "Compliance", "Observability"]
 language: "en"
-companion_landing: "/alternatives/backstage-alternative/"
+companion_landing: "/solutions/internal-developer-platform/"
 quiz:
   title: "Test yourself: portal vs platform (and Backstage)"
   questions:

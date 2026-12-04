@@ -8,7 +8,7 @@ author: "Timur Tukaev"
 type: "tutorial"
 topics: ["DORA", "NIS2", "Sovereignty", "Financial Services", "Compliance", "Backup and DR"]
 language: "en"
-companion_landing: "/solutions/data-sovereignty/"
+companion_landing: "/solutions/enterprise-cloud-platform/"
 quiz:
   title: "Test yourself: data residency in 2026"
   questions:
@@ -226,7 +226,5 @@ A residency-focused engagement covers:
 
 ## Want to dig deeper?
 
-- **[Data sovereignty services page](/solutions/data-sovereignty/)** — engagement details
-- **[DORA compliance for cloud infrastructure](/solutions/dora-compliance/)** — regulatory-adjacent trigger
-- **[Cloud repatriation](/solutions/cloud-repatriation/)** — when sovereignty + cost align
+- **[Enterprise Cloud Platform](/solutions/enterprise-cloud-platform/)** — engagement details
 - **[Cozystack](/products/cozystack/)** — sovereign-by-architecture platform we typically recommend

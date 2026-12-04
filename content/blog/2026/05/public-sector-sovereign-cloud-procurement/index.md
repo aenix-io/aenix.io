@@ -8,8 +8,8 @@ author: "Timur Tukaev"
 type: "article"
 topics: ["Public Sector", "Sovereignty", "Compliance", "NIS2", "Cozystack"]
 language: "en"
-companion_landing: "/industries/public-sector/"
-companion_label: "See public-sector industry page →"
+companion_landing: "/solutions/enterprise-cloud-platform/"
+companion_label: "See Enterprise Cloud Platform →"
 quiz:
   title: "Test yourself: public-sector sovereign cloud"
   questions:
@@ -295,13 +295,9 @@ Poor fit:
 
 ## Where to dig deeper
 
-- **[Public-sector industry page](/industries/public-sector/)** — the
+- **[Enterprise Cloud Platform](/solutions/enterprise-cloud-platform/)** — the
   commercial landing
-- **[Data sovereignty services](/solutions/data-sovereignty/)** —
-  buyer-trigger sovereignty landing
-- **[NIS2 compliance services](/solutions/nis2-compliance/)** —
-  for the NIS2 overlay (public administration is Annex I)
-- **[Sovereign Cloud Builder services](/services/sovereign-cloud-builder/)** —
+- **[Public Cloud Platform](/solutions/public-cloud-platform/)** —
   the engagement type
 - **[Build sovereign cloud — playbook for EU and Central Asia](/blog/2026/05/build-sovereign-cloud-eu-and-central-asia/)** —
   EU and Central Asia sovereign cloud playbook

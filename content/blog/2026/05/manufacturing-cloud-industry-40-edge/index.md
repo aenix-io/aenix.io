@@ -9,7 +9,7 @@ author: "Timur Tukaev"
 type: "article"
 topics: ["NIS2", "Cozystack", "Sovereignty", "AI and ML", "Compliance"]
 language: "en"
-companion_landing: "/industries/manufacturing/"
+companion_landing: "/solutions/enterprise-cloud-platform/"
 faq:
   - q: "Who usually builds and runs a manufacturing cloud?"
     a: "Three kinds of operator: the group IT of a multi-site manufacturer running a private cloud for its own plants, a regional cloud or hosting provider selling capacity to industrial mid-market customers, and a system integrator delivering plant IT to many manufacturers. The same Cozystack engine serves all three; what changes is whether the commercial layer (billing, branded portal) is switched on."
@@ -77,7 +77,7 @@ A single plant rarely builds a cloud. In practice, three kinds of operator do, a
 
 **A regional cloud or hosting provider.** Industrial mid-market companies often do not want to run infrastructure at all, but they also do not want their design data in a hyperscaler region. A regional provider can sell them a sovereign cloud with VMs, Kubernetes and managed databases, and place an edge cluster at the customer's plant. That is the [Ænix Public Cloud Platform](/solutions/public-cloud-platform/) case: the same engine plus billing, a branded customer portal and the WHMCS integration.
 
-**A system integrator.** Integrators who already deliver MES and plant IT to many manufacturers can turn that delivery into a managed platform under their own brand. Nested tenants give each customer its own isolated space, and white-labeling — an open-source Cozystack feature — puts the integrator's identity on the portal. The [white-label cloud](/services/white-label-cloud/) service describes how that is set up.
+**A system integrator.** Integrators who already deliver MES and plant IT to many manufacturers can turn that delivery into a managed platform under their own brand. Nested tenants give each customer its own isolated space, and white-labeling — an open-source Cozystack feature — puts the integrator's identity on the portal. The [white-label cloud](/solutions/public-cloud-platform/) service describes how that is set up.
 
 The three share one engine because the technical problem is the same. What differs is whether the commercial layer is switched on and who holds the operational pager.
 

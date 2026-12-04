@@ -8,7 +8,7 @@ author: "Timur Tukaev"
 type: "article"
 topics: ["NIS2", "AI and ML", "GPU", "Compliance"]
 language: "en"
-companion_landing: "/industries/energy/"
+companion_landing: "/solutions/enterprise-cloud-platform/"
 quiz:
   title: "Test yourself: smart-grid platform architecture"
   questions:
@@ -207,16 +207,15 @@ Grid operations have public-safety implications. DR posture must be tested and p
 
 ## Where Ænix engages
 
-The standard **[Platform Readiness Assessment](/services/platform-readiness-assessment/)** with energy-specific workstream emphasis covers the full picture. For details and engagement structure, see the **[energy industry page](/industries/energy/)**.
+The standard **[Platform Readiness Assessment](/services/platform-readiness-assessment/)** with energy-specific workstream emphasis covers the full picture. For details and engagement structure, see **[Enterprise Cloud Platform](/solutions/enterprise-cloud-platform/)**.
 
-For specific triggers, see **[NIS2 compliance](/solutions/nis2-compliance/)**, **[Sovereign AI](/solutions/sovereign-ai/)**, **[Data sovereignty](/solutions/data-sovereignty/)**.
+For AI on grid data, see **[AI Cloud Platform](/solutions/ai-cloud-platform/)**.
 
 ---
 
 ## Want to dig deeper?
 
-- **[Energy industry page](/industries/energy/)** — engagement details
-- **[NIS2 compliance](/solutions/nis2-compliance/)** — essential-entity regulation
-- **[Sovereign AI](/solutions/sovereign-ai/)** — AI on grid data
+- **[Enterprise Cloud Platform](/solutions/enterprise-cloud-platform/)** — engagement details
+- **[AI Cloud Platform](/solutions/ai-cloud-platform/)** — AI on grid data
 - **[Platform Readiness Assessment](/services/platform-readiness-assessment/)** — methodology
 - **[Cozystack](/products/cozystack/)** — open-source platform foundation

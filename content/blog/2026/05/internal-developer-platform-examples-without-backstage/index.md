@@ -220,6 +220,5 @@ The platform team's customers are product teams. Architecture optimized for engi
 ## Want to dig deeper?
 
 - **[Internal developer platform services](/solutions/internal-developer-platform/)** — engagement details
-- **[Platform engineering services](/services/platform-engineering/)** — broader scope
 - **[Platform engineering vs DevOps vs SRE](/blog/2026/05/platform-engineering-vs-devops-vs-sre/)** — terminology
 - **[Cozystack](/products/cozystack/)** — multi-tenant Kubernetes-native foundation

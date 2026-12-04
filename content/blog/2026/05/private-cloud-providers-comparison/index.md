@@ -178,14 +178,12 @@ Decision tree:
 Most modern private-cloud deployments are migrations from existing infrastructure:
 
 - **VMware → Cozystack/OpenStack/OpenShift** — KubeVirt-based migration, image conversion, multi-tenancy redesign
-- **Public cloud → private cloud** (repatriation) — workload classification, cost honesty, destination architecture; see **[Cloud repatriation](/solutions/cloud-repatriation/)**
+- **Public cloud → private cloud** (repatriation) — workload classification, cost honesty, destination architecture; see **[Cloud repatriation](/solutions/enterprise-cloud-platform/)**
 - **OpenStack → Cozystack** — for teams seeking a Kubernetes-native foundation; image migration is straightforward
 - **Hyperscaler region → sovereign region** — for sovereignty-driven migrations within the hyperscaler model
 
 ## Want to dig deeper?
 
 - **[Enterprise Cloud Platform — private cloud on Cozystack](/solutions/enterprise-cloud-platform/)**
-- **[Private cloud consulting](/services/private-cloud-consulting/)** — engineering services
-- **[VMware alternative](/alternatives/vmware-alternative/)** — VMware exit
-- **[Cloud repatriation](/solutions/cloud-repatriation/)** — public cloud exit
+- **[VMware migration](/migration/vmware/)** — VMware exit
 - **[cozystack.io](https://cozystack.io)** — open-source project

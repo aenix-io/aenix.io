@@ -8,7 +8,7 @@ author: "Timur Tukaev"
 type: "tutorial"
 topics: ["DevOps", "Platform Engineering", "Observability"]
 language: "en"
-companion_landing: "/services/platform-engineering/"
+companion_landing: "/solutions/internal-developer-platform/"
 quiz:
   title: "Test yourself: PE vs DevOps vs SRE"
   questions:
@@ -241,7 +241,7 @@ It's the wrong call when:
 
 ## Want to dig deeper?
 
-- **[Platform engineering services page](/services/platform-engineering/)** — engagement details
+- **[Internal Developer Platform](/solutions/internal-developer-platform/)** — engagement details
 - **[Internal developer platform](/solutions/internal-developer-platform/)** — IDP-specific engagement
 - **[Platform Readiness Assessment](/services/platform-readiness-assessment/)** — assessment methodology
 - **[Cozystack](/products/cozystack/)** — the platform we typically build on

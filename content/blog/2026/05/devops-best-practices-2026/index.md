@@ -7,7 +7,7 @@ author: "Timur Tukaev"
 type: "article"
 topics: ["Kubernetes", "GitOps", "AI and ML", "DevOps", "Observability"]
 language: "en"
-companion_landing: "/services/devops-consulting/"
+companion_landing: "/pricing/"
 quiz:
   title: "Test yourself: DevOps practices in 2026"
   questions:
@@ -241,7 +241,7 @@ An annual external assessment is worth doing if your organization has more than 
 
 ## Want to dig deeper?
 
-- **[DevOps consulting services](/services/devops-consulting/)** — engagement details
-- **[Platform engineering services](/services/platform-engineering/)** — when DevOps reaches platform stage
+- **[Enterprise Support](/pricing/)** — engagement details
+- **[Internal Developer Platform](/solutions/internal-developer-platform/)** — when DevOps reaches platform stage
 - **[Platform engineering vs DevOps vs SRE](/blog/2026/05/platform-engineering-vs-devops-vs-sre/)** — terminology
 - **[Cozystack](/products/cozystack/)** — open-source platform foundation

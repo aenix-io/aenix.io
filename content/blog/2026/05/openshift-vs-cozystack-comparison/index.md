@@ -8,7 +8,6 @@ author: "Timur Tukaev"
 type: "article"
 topics: ["OpenShift", "Kubernetes", "Cozystack", "KubeVirt", "Cilium", "LINSTOR"]
 language: "en"
-companion_landing: "/alternatives/openshift-alternative/"
 quiz:
   title: "Test yourself: OpenShift Virtualization vs Cozystack"
   questions:

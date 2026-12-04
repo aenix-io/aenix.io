@@ -8,8 +8,8 @@ author: "Timur Tukaev"
 type: "article"
 topics: ["Telco", "Sovereignty", "Multi-tenancy", "Cozystack", "Cloud", "AI and ML"]
 language: "en"
-companion_landing: "/industries/telco/"
-companion_label: "See telco industry page →"
+companion_landing: "/#solutions"
+companion_label: "See Ænix solutions →"
 quiz:
   title: "Test yourself: telco cloud modernization"
   questions:
@@ -279,12 +279,10 @@ Marginal fit:
 
 ## Where to dig deeper
 
-- **[Telco industry page](/industries/telco/)** — commercial landing
+- **[Ænix solutions](/#solutions)** — commercial landing
 - **[Public Cloud Platform product page](/solutions/public-cloud-platform/)** —
   the product for telcos that sell cloud services
-- **[Sovereign cloud builder services](/services/sovereign-cloud-builder/)** —
-  for sovereign cloud product line builds
-- **[Sovereign AI services](/solutions/sovereign-ai/)** — for AI
+- **[AI Cloud Platform](/solutions/ai-cloud-platform/)** — for AI
   workload patterns
 - **[Public Cloud Platform build phasing](/blog/2026/05/public-cloud-edition-multi-tenant-cloud-builder/)** —
   operator-scale build phasing

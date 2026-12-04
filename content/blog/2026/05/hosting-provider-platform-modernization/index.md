@@ -9,7 +9,7 @@ author: "Timur Tukaev"
 type: "article"
 topics: ["Kubernetes", "Cozystack", "Sovereignty", "AI and ML", "GPU", "Multi-tenancy"]
 language: "en"
-companion_landing: "/industries/hosting-providers/"
+companion_landing: "/solutions/public-cloud-platform/"
 companion_label: "See Ænix for hosting providers →"
 faq:
   - q: "What actually changes when a hosting provider moves from VPS to a cloud product?"
@@ -81,11 +81,11 @@ None of those four changes works without the others. A catalogue without meterin
 
 The [Ænix Public Cloud Platform](/solutions/public-cloud-platform/) is built on [Cozystack](https://cozystack.io), the open-source CNCF Sandbox project Ænix created and co-maintains. Its design choice that matters most to a hosting provider is that virtual machines and everything else live on the same Kubernetes API. VMs run through KubeVirt, so the existing VPS business does not need a second platform next to the new services: a Windows VM, a managed database and a tenant Kubernetes cluster are all objects in the same tenant, created and billed the same way.
 
-Tenants nest. A provider can give a customer a tenant, and the customer can split it into production, development and test sub-tenants, or a reseller can host its own customers underneath. That hierarchy is what lets the same platform serve a direct customer, an MSP partner and a [white-label reseller](/services/white-label-cloud/) without separate installations.
+Tenants nest. A provider can give a customer a tenant, and the customer can split it into production, development and test sub-tenants, or a reseller can host its own customers underneath. That hierarchy is what lets the same platform serve a direct customer, an MSP partner and a [white-label reseller](/solutions/public-cloud-platform/) without separate installations.
 
 Storage is replicated block storage on LINSTOR and DRBD, with optional volume encryption that the customer opts into with a passphrase they hold. Object storage is S3-compatible on SeaweedFS. Multi-region is a switch rather than a replatforming: a provider that grows from one site to several keeps its portal, its billing and its tenants.
 
-The existing estate does not have to disappear on day one. The platform runs alongside VMware, OpenStack, OpenNebula and OpenShift during migration, and the built-in tooling moves VMs off VMware, OpenStack, Virtuozzo and OpenNebula in cohorts. If you run Virtuozzo, read the [Virtuozzo migration guide](/migration/virtuozzo/) first: its three products have three very different exits.
+The existing estate does not have to disappear on day one. The platform runs alongside VMware, OpenStack, OpenNebula and OpenShift during migration, and the built-in tooling moves VMs off VMware, OpenStack, Virtuozzo and OpenNebula in cohorts. If you run Virtuozzo, plan each product separately: its three products have three very different exits.
 
 ## The catalogue: start narrow, grow on demand
 
@@ -93,7 +93,7 @@ Cozystack ships a broad catalogue: managed PostgreSQL, MariaDB, Valkey, Kafka, C
 
 The temptation is to switch everything on at launch. Resist it. Every service you list is a service your support team has to answer questions about at 3 am, and a customer who orders Kafka and finds that nobody on your side understands Kafka does not come back. A sensible first catalogue is VMs, managed PostgreSQL and S3, because those are what existing VPS customers already build by hand. Kubernetes and the next databases follow once the team has run the first ones under real load.
 
-GPU is the expansion most providers ask about, and the details matter for what you can promise. In tenant Kubernetes clusters, the NVIDIA GPU Operator exposes MIG partitions on MIG-capable cards and HAMi provides time-sliced sharing. Virtual machines get whole GPUs through PCI passthrough, or NVIDIA vGPU with your own NVIDIA vGPU licence. GPU usage is measured per tenant and charged in your billing system. For the commercial side of selling GPU capacity, see [GPU as a service](/solutions/gpu-as-a-service/).
+GPU is the expansion most providers ask about, and the details matter for what you can promise. In tenant Kubernetes clusters, the NVIDIA GPU Operator exposes MIG partitions on MIG-capable cards and HAMi provides time-sliced sharing. Virtual machines get whole GPUs through PCI passthrough, or NVIDIA vGPU with your own NVIDIA vGPU licence. GPU usage is measured per tenant and charged in your billing system. For the commercial side of selling GPU capacity, see [GPU as a service](/solutions/ai-cloud-platform/).
 
 ## Billing: accurate from the first invoice
 
@@ -101,7 +101,7 @@ Billing is where modernization projects most often lose trust with their first c
 
 The platform's usage source is Ænix Billing, which exposes a `UsageReport` API with per-workload line items: CPU and memory hours, persistent storage per storage class, IP addresses, S3 storage and lifetime. Pricing is a policy applied to that report, so replicas can cost less than primaries and NVMe more than HDD without rewriting anything. The [Ænix Billing announcement](/blog/2026/05/aenix-billing-per-minute-managed-services-cozystack/) has the details.
 
-Invoices then come out of one of three places. WHMCS can be the storefront, with customers ordering Cozystack services as WHMCS products. The branded Cozystack Dashboard can be the storefront, with WHMCS as the billing back-end. Or the platform's own billing front-end handles pre-paid balance, post-paid invoicing and payment providers. Ænix Billing and the [WHMCS integration](/solutions/whmcs-public-cloud/) are proprietary Ænix modules included in every subscription tier; the rest of the platform is open-source Cozystack. The [managed services billing](/solutions/managed-services-billing/) page lays out which part is which.
+Invoices then come out of one of three places. WHMCS can be the storefront, with customers ordering Cozystack services as WHMCS products. The branded Cozystack Dashboard can be the storefront, with WHMCS as the billing back-end. Or the platform's own billing front-end handles pre-paid balance, post-paid invoicing and payment providers. Ænix Billing and the [WHMCS integration](/solutions/whmcs-public-cloud/) are proprietary Ænix modules included in every subscription tier; the rest of the platform is open-source Cozystack. The [managed services billing](/solutions/public-cloud-platform/) page lays out which part is which.
 
 The last piece is tenant lock and suspension. Overdue accounts are suspended automatically and resources can be blocked or locked for a security review, so stopping service to a non-paying customer is a billing event, not an engineering ticket.
 
@@ -135,6 +135,6 @@ If VPS resale is your whole business and its margin satisfies you, a VPS panel w
 
 ## Where to go next
 
-Start with the [hosting providers page](/industries/hosting-providers/) and the [live demo](/demo/), which shows the customer portal and the operator back-office on demo data. Check the subscription tiers on [pricing](/pricing/), and if you want help with the build itself, see the [public cloud builder](/services/public-cloud-builder/) service.
+Start with [Public Cloud Platform](/solutions/public-cloud-platform/) and the [live demo](/demo/), which shows the customer portal and the operator back-office on demo data. Check the subscription tiers on [pricing](/pricing/), and if you want help with the build itself, [talk to us](/contact/).
 
 *Ænix created Cozystack (a CNCF Sandbox project; its Incubation application is in due diligence) and co-maintains it with maintainers from other companies.*

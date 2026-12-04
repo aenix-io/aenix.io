@@ -8,7 +8,6 @@ author: "Timur Tukaev"
 type: "article"
 topics: ["OpenStack", "Kubernetes", "Cozystack", "Sovereignty", "Migration"]
 language: "en"
-companion_landing: "/alternatives/openstack-alternative/"
 quiz:
   title: "Test yourself: OpenStack modernization"
   questions:

@@ -8,7 +8,7 @@ author: "Timur Tukaev"
 type: "article"
 topics: ["VMware", "Kubernetes", "Cozystack", "KubeVirt", "Cilium", "LINSTOR"]
 language: "en"
-companion_landing: "/compare/cozystack-vs-vmware/"
+companion_landing: "/migration/vmware/"
 quiz:
   title: "Test yourself: Cozystack vs VMware deep-dive"
   questions:
@@ -51,7 +51,7 @@ lastmod: "2026-10-09T07:27:00+05:00"
 ---
 
 
-This article assumes familiarity with both platforms. For broader VMware exit guidance, see **[VMware alternative](/alternatives/vmware-alternative/)** or **[VMware migration](/migration/vmware/)**.
+This article assumes familiarity with both platforms. For broader VMware exit guidance, see **[VMware migration](/migration/vmware/)**.
 
 ## Compute layer
 
@@ -134,4 +134,4 @@ This level of detail is useful when:
 - Specific operational concerns come up (storage performance, network latency, etc.)
 - Team training is being planned
 
-For higher-level evaluation, **[VMware alternative](/alternatives/vmware-alternative/)** is a more appropriate starting point.
+For higher-level evaluation, **[Best VMware alternatives in 2026](/blog/2026/05/best-vmware-alternatives-2026-detailed-comparison/)** is a more appropriate starting point.

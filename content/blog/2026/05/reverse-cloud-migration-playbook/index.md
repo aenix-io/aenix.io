@@ -8,7 +8,7 @@ author: "Timur Tukaev"
 type: "article"
 topics: ["DORA", "NIS2", "Sovereignty", "Cloud Repatriation", "AI and ML", "GPU"]
 language: "en"
-companion_landing: "/solutions/cloud-repatriation/"
+companion_landing: "/solutions/enterprise-cloud-platform/"
 quiz:
   title: "Test yourself: Cloud repatriation playbook"
   questions:
@@ -234,13 +234,12 @@ For an organization with 100 VMs and a moderate cloud bill, total elapsed time f
 
 If repatriation is on the table for your organization, the structured next step is a focused assessment. The output is honest enough to support a board-level decision either way: repatriate (with a plan), don't repatriate (with the reasons), or selective repatriation (with the workload list).
 
-Ænix runs this as a 14- or 28-day **[Platform Readiness Assessment](/services/platform-readiness-assessment/)** with the cost-and-cloud-spend workstream emphasized. See the **[cloud repatriation services page](/solutions/cloud-repatriation/)** for the engagement details.
+Ænix runs this as a 14- or 28-day **[Platform Readiness Assessment](/services/platform-readiness-assessment/)** with the cost-and-cloud-spend workstream emphasized. See **[Enterprise Cloud Platform](/solutions/enterprise-cloud-platform/)** for the engagement details.
 
 ---
 
 ## Want to dig deeper?
 
-- **[Cloud repatriation services page](/solutions/cloud-repatriation/)** — the engagement details and pricing
-- **[Cloud cost optimization](/solutions/cloud-cost-optimization/)** — adjacent FinOps trigger
-- **[Data sovereignty](/solutions/data-sovereignty/)** — regulatory side of the same shift
+- **[Enterprise Cloud Platform](/solutions/enterprise-cloud-platform/)** — the engagement details and pricing
+- **[Ænix solutions](/#solutions)** — adjacent FinOps trigger
 - **[Cozystack](/products/cozystack/)** — the platform we typically recommend as a repatriation destination

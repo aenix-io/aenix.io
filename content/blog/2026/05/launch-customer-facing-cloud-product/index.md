@@ -8,8 +8,8 @@ author: "Timur Tukaev"
 type: "article"
 topics: ["VMware", "Kubernetes", "Sovereignty", "AI and ML", "Multi-tenancy", "Hosting"]
 language: "en"
-companion_landing: "/services/public-cloud-builder/"
-companion_label: "See the public cloud builder service →"
+companion_landing: "/solutions/public-cloud-platform/"
+companion_label: "See Public Cloud Platform →"
 primary_topic: "cloud-providers"
 blog_topics: ["cloud-providers"]
 cover_title: "Launch a customer-facing cloud product"
@@ -103,4 +103,4 @@ Generic cloud product with no differentiation from the hyperscalers. Customers d
 - **Platform build** — platform live in weeks once hardware is ready; portal, billing, operations workflows and first-cohort onboarding follow. Multi-region programmes: 3-6 month pilot, then 9-18 months to full multi-region
 - **Ongoing (optional)** — support subscription from the [published tiers](/pricing/), plus managed services during ramp
 
-For details, see the **[public cloud builder service](/services/public-cloud-builder/)** and **[Ænix Public Cloud Platform](/solutions/public-cloud-platform/)**.
+For details, see **[Ænix Public Cloud Platform](/solutions/public-cloud-platform/)**.

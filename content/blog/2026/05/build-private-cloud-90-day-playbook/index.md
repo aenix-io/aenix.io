@@ -8,7 +8,7 @@ author: "Andrei Kvapil"
 type: "article"
 topics: ["DORA", "NIS2", "VMware", "Cozystack", "Cilium", "Talos"]
 language: "en"
-companion_landing: "/services/build-private-cloud/"
+companion_landing: "/solutions/enterprise-cloud-platform/"
 quiz:
   title: "Test yourself: 90-day private cloud playbook"
   questions:

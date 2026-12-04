@@ -279,9 +279,5 @@ Engagement size: multi-year programme, quoted per RFP.
 
 - **[Public Cloud Platform landing](/solutions/public-cloud-platform/)** —
   feature list, product-specific FAQ
-- **[Public Cloud Builder services](/services/public-cloud-builder/)** —
-  engagement details
-- **[Sovereign Cloud Builder services](/services/sovereign-cloud-builder/)** —
-  for the sovereignty-specific variant
 - **[Build sovereign cloud — playbook for EU and Central Asia](/blog/2026/05/build-sovereign-cloud-eu-and-central-asia/)** —
   sovereign cloud architectural patterns

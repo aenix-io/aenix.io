@@ -8,7 +8,7 @@ author: "Timur Tukaev"
 type: "article"
 topics: ["NIS2", "Financial Services", "Compliance"]
 language: "en"
-companion_landing: "/solutions/nis2-compliance/"
+companion_landing: "/solutions/enterprise-cloud-platform/"
 quiz:
   title: "Test yourself: NIS2 for cloud infrastructure"
   questions:
@@ -267,13 +267,11 @@ Article 20 requires members of the management body to follow cybersecurity train
 
 A structured NIS2 readiness assessment is the cheapest insurance before a regulator dialogue. Ænix runs this as part of the **[Platform Readiness Assessment](/services/platform-readiness-assessment/)** with the sovereignty/regulator workstream emphasized.
 
-For details, see the **[NIS2 compliance services page](/solutions/nis2-compliance/)**.
+For details, see **[Enterprise Cloud Platform](/solutions/enterprise-cloud-platform/)**.
 
 ---
 
 ## Want to dig deeper?
 
-- **[NIS2 compliance services](/solutions/nis2-compliance/)** — engagement details
-- **[DORA compliance](/solutions/dora-compliance/)** — financial-services regulator
-- **[Data sovereignty](/solutions/data-sovereignty/)** — adjacent trigger
+- **[Enterprise Cloud Platform](/solutions/enterprise-cloud-platform/)** — engagement details
 - **[Cozystack](/products/cozystack/)** — sovereign-by-architecture platform

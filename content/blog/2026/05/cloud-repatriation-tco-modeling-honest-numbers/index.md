@@ -9,7 +9,7 @@ author: "Timur Tukaev"
 type: "article"
 topics: ["Cloud Repatriation", "Financial Services", "Platform Engineering", "Backup and DR", "Observability"]
 language: "en"
-companion_landing: "/solutions/cloud-repatriation/"
+companion_landing: "/solutions/enterprise-cloud-platform/"
 faq:
   - q: "Why is comparing the cloud bill with a hardware quote not a valid TCO?"
     a: "Because the two numbers cover different things. The cloud bill bundles hardware, facilities, managed services and part of the operations work, while a hardware quote covers only servers. An honest model prices the same workload twice, with every cost line present on both sides: egress, commitments, idle capacity and managed-service premiums on the cloud side; hardware refresh, facilities, network, storage replication, backup and DR, people, platform subscription and migration on the destination side."
@@ -73,7 +73,7 @@ The invoice is the easiest number to get and the easiest to misread. Four lines 
 
 **Commitments.** Reserved instances and savings plans lower the unit price only for capacity you actually use. Model the discount you realise, not the one in the contract. Record the expiry dates too: they do not change the total, but they decide when a workload can move without paying for capacity twice. The repatriation [playbook](/blog/2026/05/reverse-cloud-migration-playbook/) covers sequencing around them.
 
-**Idle and over-sized resources.** Instances that are larger than the load, or that run when nobody uses them, are real spend. They are also spend that [cost optimisation](/solutions/cloud-cost-optimization/) can remove without moving anything. Count them honestly: if right-sizing in place closes most of the gap, that is a result, not a failure of the model.
+**Idle and over-sized resources.** Instances that are larger than the load, or that run when nobody uses them, are real spend. They are also spend that cost optimisation can remove without moving anything. Count them honestly: if right-sizing in place closes most of the gap, that is a result, not a failure of the model.
 
 **Managed-service premium and the people around it.** A managed database or Kubernetes service costs more than the compute under it, but it also removes operations work. Price what replaces it on the destination side — a managed service from the platform catalogue or a database your team runs itself — instead of dropping the line. The same goes for engineering time spent on cloud-specific plumbing: IAM policies, account structure, provider tooling. Some of that time is freed after a move; some is replaced by platform work.
 
@@ -123,4 +123,4 @@ Be ready for the model to say "stay". That is the likely answer when workloads a
 
 ## Running the model
 
-Start with the [Cloud Repatriation TCO Worksheet](/resources/cloud-repatriation-tco-worksheet/). It walks through current cloud state, destination architecture, per-workload classification, a five-year trajectory with the break-even point, and a stay / partial / full decision. Fill it in together with finance and platform engineering — each side catches the other's blind spots. If you want a second opinion with a destination architecture attached, the [Platform Readiness Assessment](/services/platform-readiness-assessment/) runs the cost workstream at a fixed price over 14 or 28 days and ends with a per-workload ranking. Engagement details are on the [cloud repatriation page](/solutions/cloud-repatriation/); the open-source platform itself is documented at [cozystack.io](https://cozystack.io), the CNCF Sandbox project Ænix created and co-maintains.
+Start with the [Cloud Repatriation TCO Worksheet](/resources/cloud-repatriation-tco-worksheet/). It walks through current cloud state, destination architecture, per-workload classification, a five-year trajectory with the break-even point, and a stay / partial / full decision. Fill it in together with finance and platform engineering — each side catches the other's blind spots. If you want a second opinion with a destination architecture attached, the [Platform Readiness Assessment](/services/platform-readiness-assessment/) runs the cost workstream at a fixed price over 14 or 28 days and ends with a per-workload ranking. Engagement details are on the [Enterprise Cloud Platform](/solutions/enterprise-cloud-platform/) page; the open-source platform itself is documented at [cozystack.io](https://cozystack.io), the CNCF Sandbox project Ænix created and co-maintains.

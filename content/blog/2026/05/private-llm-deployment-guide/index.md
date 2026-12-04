@@ -8,7 +8,7 @@ author: "Andrei Kvapil"
 type: "tutorial"
 topics: ["DORA", "Kubernetes", "Sovereignty", "AI and ML", "GPU", "Multi-tenancy"]
 language: "en"
-companion_landing: "/solutions/sovereign-ai/"
+companion_landing: "/solutions/ai-cloud-platform/"
 quiz:
   title: "Test yourself: private LLM deployment"
   questions:
@@ -226,7 +226,6 @@ A good engagement is honest about these cases. The Ænix engagement specifically
 
 ## Want to dig deeper?
 
-- **[Sovereign AI services page](/solutions/sovereign-ai/)** — engagement details
-- **[Data sovereignty](/solutions/data-sovereignty/)** — regulator-side trigger
-- **[DORA compliance](/solutions/dora-compliance/)** — financial-services trigger
+- **[AI Cloud Platform](/solutions/ai-cloud-platform/)** — engagement details
+- **[Enterprise Cloud Platform](/solutions/enterprise-cloud-platform/)** — regulator-side trigger
 - **[Cozystack](/products/cozystack/)** — the platform we run AI workloads on

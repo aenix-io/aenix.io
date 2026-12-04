@@ -271,7 +271,7 @@ Marginal fit:
 Poor fit:
 
 - Organisations without regulatory pressure. Use self-run Cozystack
-  with [Ænix enterprise support](/products/cozystack-enterprise-support/) — Enterprise Cloud Platform's
+  with [Ænix enterprise support](/pricing/) — Enterprise Cloud Platform's
   compliance overhead doesn't pay back without the regulator driver.
 
 ## Engagement structure
@@ -295,10 +295,6 @@ track rather than as part of the build.
 
 - **[Enterprise Cloud Platform landing](/solutions/enterprise-cloud-platform/)** —
   feature list, product-specific FAQ, customer evidence
-- **[DORA compliance services](/solutions/dora-compliance/)** —
-  DORA-aligned engagement details
-- **[NIS2 compliance services](/solutions/nis2-compliance/)** —
-  NIS2-aligned engagement details
 - **[DORA compliance checklist resource](/resources/dora-compliance-checklist/)** —
   free downloadable controls checklist
 - **[A DORA compliance checklist for cloud infrastructure](/blog/2026/05/dora-compliance-checklist-cloud-architecture/)** —

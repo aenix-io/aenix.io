@@ -8,7 +8,7 @@ author: "Timur Tukaev"
 type: "article"
 topics: ["Backstage", "Kubernetes"]
 language: "en"
-companion_landing: "/solutions/developer-self-service/"
+companion_landing: "/solutions/internal-developer-platform/"
 quiz:
   title: "Test yourself: self-service paths that get used"
   questions:
@@ -145,4 +145,4 @@ Building paths that the platform team thinks are needed, only to find that the a
 
 If self-service is on the table, the structured assessment names the top requests, where current paths fail, and what the priority build sequence looks like. Ænix runs this as part of the **[Platform Readiness Assessment](/services/platform-readiness-assessment/)**.
 
-For details, see **[developer self-service](/solutions/developer-self-service/)** and **[Internal Developer Platform services](/solutions/internal-developer-platform/)**.
+For details, see **[Internal Developer Platform](/solutions/internal-developer-platform/)**.

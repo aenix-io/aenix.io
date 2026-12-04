@@ -9,7 +9,7 @@ author: "Timur Tukaev"
 type: "article"
 topics: ["DORA", "VMware", "Proxmox", "Kubernetes", "Cozystack", "Sovereignty"]
 language: "en"
-companion_landing: "/industries/smb-mid-market/"
+companion_landing: "/#solutions"
 quiz:
   title: "Test yourself: when Cozystack fits SMB / mid-market"
   questions:
@@ -138,7 +138,7 @@ We keep the first steps cheap on purpose, because for most small companies the r
 
 - **A [30-minute discovery call](/contact/)** — free and without sales pressure. We tell you whether Cozystack fits, and if it does not, what we would use in your place.
 - **A [Platform Readiness Assessment](/services/platform-readiness-assessment/)** — optional, fixed price, 14 days focused or 28 days full, for organisations that want a written, structured answer before committing budget. The report names the recommended stack, and says so when that is not Cozystack.
-- **Implementation** — only if the assessment confirms the fit. At mid-market scale, self-run Cozystack with [Ænix enterprise support](/products/cozystack-enterprise-support/) is often enough; the same subscription covers the [Public Cloud Platform](/solutions/public-cloud-platform/) if you are building a product for customers.
+- **Implementation** — only if the assessment confirms the fit. At mid-market scale, self-run Cozystack with [Ænix enterprise support](/pricing/) is often enough; the same subscription covers the [Public Cloud Platform](/solutions/public-cloud-platform/) if you are building a product for customers.
 
 The open-source project and its documentation are on [cozystack.io](https://cozystack.io/) if you want to try it in a lab first.
 

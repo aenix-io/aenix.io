@@ -235,8 +235,6 @@ If you're evaluating an Ænix Platform Readiness Assessment specifically, the **
 
 If your trigger is a specific regulator or cost pressure, the dedicated solutions pages go deeper:
 
-- **[Data sovereignty](/solutions/data-sovereignty/)** — DORA, NIS2, GDPR, sectoral
-- **[DORA compliance](/solutions/dora-compliance/)** — financial services
-- **[Cloud repatriation](/solutions/cloud-repatriation/)** — exit strategy from public cloud
-- **[Sovereign AI](/solutions/sovereign-ai/)** — GenAI on sensitive data
-- **[Cloud cost optimization](/solutions/cloud-cost-optimization/)** — predictable spend
+- **[Enterprise Cloud Platform](/solutions/enterprise-cloud-platform/)** — DORA, NIS2, GDPR, sectoral
+- **[AI Cloud Platform](/solutions/ai-cloud-platform/)** — GenAI on sensitive data
+- **[Ænix solutions](/#solutions)** — predictable spend

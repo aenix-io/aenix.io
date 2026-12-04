@@ -9,7 +9,6 @@ author: "Timur Tukaev"
 type: "article"
 topics: ["VMware", "Nutanix", "Kubernetes", "Cozystack", "KubeVirt", "Cilium"]
 language: "en"
-companion_landing: "/alternatives/nutanix-alternative/"
 faq:
   - q: "Is Cozystack a drop-in replacement for Nutanix or VMware?"
     a: "No. Cozystack runs virtual machines on KubeVirt, which uses the same KVM technology as Nutanix AHV, so guest operating systems and disks carry over. But storage, networking and tenancy are redesigned as Kubernetes-native constructs, and the day-2 model changes: upgrades are declarative Kubernetes upgrades that your team sequences, and the hardware qualification is yours."
@@ -99,7 +98,7 @@ Storage is the second advantage. Deduplication, compression, erasure coding and 
 
 Then there is accountability: one support number covers hardware, hypervisor, storage and management. On Cozystack, the hardware is yours and the platform support is a separate contract. Add the adjacent products — Nutanix Database Service, Files, Objects, and Nutanix DR with Metro availability — and the time it takes a generalist to stand up a first cluster, and the case is strong.
 
-Choose Nutanix, or stay on it, if your workloads are mostly VMs inside one organisation, your team is small, Nutanix runs well and the renewal is affordable. The **[Nutanix alternative](/alternatives/nutanix-alternative/)** page sets out the same trade-off from the other side.
+Choose Nutanix, or stay on it, if your workloads are mostly VMs inside one organisation, your team is small, Nutanix runs well and the renewal is affordable.
 
 ## Where VMware is still the better choice
 
@@ -107,7 +106,7 @@ VMware's advantage is depth. DRS, Storage DRS, Fault Tolerance and storage migra
 
 The ecosystem is the second reason. VMware publishes a hardware compatibility list covering servers, HBAs, NICs and firmware combinations, and a vendor supports you on a listed configuration; with Cozystack, that qualification is yours. Backup and DR products such as Veeam, Commvault, Rubrik, Zerto and Site Recovery Manager integrate natively with vSphere. Some application vendors support their software only on ESXi and will not take a call about a workload on KubeVirt, whatever the technical merits.
 
-Finally, there is the investment around vCenter: ServiceNow workflows, Ansible playbooks and internal tooling built over a decade. If your team is deep on vSphere, the renewal is tolerable and nothing else is pushing, staying and tuning is the right answer. The **[Cozystack vs VMware comparison](/compare/cozystack-vs-vmware/)** goes through these gaps one by one.
+Finally, there is the investment around vCenter: ServiceNow workflows, Ansible playbooks and internal tooling built over a decade. If your team is deep on vSphere, the renewal is tolerable and nothing else is pushing, staying and tuning is the right answer. The **[Cozystack vs VMware comparison](/blog/2026/05/cozystack-vs-vmware-deep-dive/)** goes through these gaps one by one.
 
 ## Where Cozystack fits best
 
@@ -115,7 +114,7 @@ Cozystack is strongest where the organisation runs cloud for someone else, or mu
 
 **Service providers and multi-tenant cloud builders.** The Tenant CRD gives each customer an isolated tenant with its own quotas, RBAC and audit scope, and tenants can nest — a customer can split its tenant into production, development and test. The service catalogue offers VMs, tenant Kubernetes clusters and managed databases from the same dashboard, which can be white-labelled. Nutanix projects delegate well inside one company; a customer-facing model with untrusted tenants needs more. This is the ground of the **[Ænix Public Cloud Platform](/solutions/public-cloud-platform/)**, and one anonymised example is a provider that moved off its previous hypervisor stack to a **[sovereign public cloud on Cozystack](/case-studies/sovereign-public-cloud/)** across three data centres.
 
-**Sovereignty and open-source-first procurement.** The code is public, the licence is Apache 2.0, and the platform runs on hardware you own, including air-gapped installs. That makes it easier to show where data lives and who can change the stack; see **[data sovereignty](/solutions/data-sovereignty/)**. For regulated organisations running cloud for themselves, the **[Ænix Enterprise Cloud Platform](/solutions/enterprise-cloud-platform/)** is built to support DORA and NIS2 work and runs alongside existing VMware estates while workloads move.
+**Sovereignty and open-source-first procurement.** The code is public, the licence is Apache 2.0, and the platform runs on hardware you own, including air-gapped installs. That makes it easier to show where data lives and who can change the stack; see **[data sovereignty](/solutions/enterprise-cloud-platform/)**. For regulated organisations running cloud for themselves, the **[Ænix Enterprise Cloud Platform](/solutions/enterprise-cloud-platform/)** is built to support DORA and NIS2 work and runs alongside existing VMware estates while workloads move.
 
 **Mixed VM and container workloads.** If you already run Kubernetes next to your hypervisor, consolidating both onto one platform removes a parallel stack and a parallel operations model.
 
@@ -135,7 +134,7 @@ Moving between these platforms is a project, not a weekend. The durations below 
 
 **VMware to Cozystack** typically takes about 8-12 months for an estate of roughly 100 VMs and 18-24 months for roughly 1,000 VMs, including planning and migration waves. Cohorts are aligned with VCF subscription expiry dates so you do not pay twice for capacity you have already moved. In the engagements we have modelled, the cumulative position is typically positive by the end of the second year; your renewal quote, hardware age and staffing decide it, which is why the number is computed for your estate rather than claimed here. The plan is on the **[VMware migration hub](/migration/vmware/)**.
 
-**Nutanix to Cozystack** typically takes 9-18 months for a full estate, depending on scope. KubeVirt uses the same KVM technology as AHV, so guest operating systems and disks carry over; the redesign is in storage, networking and tenancy. Details are on the **[Nutanix migration hub](/migration/nutanix/)**.
+**Nutanix to Cozystack** typically takes 9-18 months for a full estate, depending on scope. KubeVirt uses the same KVM technology as AHV, so guest operating systems and disks carry over; the redesign is in storage, networking and tenancy.
 
 **VMware to Nutanix** is a well-trodden path with Nutanix's own migration tooling, Nutanix Move. It is outside the scope of this article, and we do not quote a duration for it.
 

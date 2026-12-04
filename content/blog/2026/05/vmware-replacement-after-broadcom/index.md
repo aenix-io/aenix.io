@@ -9,7 +9,7 @@ type: "tutorial"
 topics: ["VMware", "Kubernetes", "Cozystack", "Sovereignty", "AI and ML", "GPU"]
 language: "en"
 images: ["img/og/og-vmware-replacement-broadcom.jpg"]
-companion_landing: "/alternatives/vmware-alternative/"
+companion_landing: "/migration/vmware/"
 quiz:
   title: "Test yourself: VMware replacement essentials"
   questions:
@@ -72,7 +72,7 @@ If you're scoping the market, here is how Cozystack compares to the most-cited a
 - **Microsoft Azure Stack HCI** — Hyper-V on validated hardware. Locks into Microsoft licensing.
 - **Verge.io / Spectro Cloud / Platform9** — vendor-led KubeVirt or hyperconverged stacks; comparable to Cozystack on architecture, different commercial models.
 
-The rest of this page goes deep on Cozystack as a VMware replacement. For a head-to-head comparison of VMware alternatives, see [VMware alternatives](/alternatives/vmware-alternatives/).
+The rest of this page goes deep on Cozystack as a VMware replacement. For a head-to-head comparison of VMware alternatives, see [Best VMware alternatives in 2026](/blog/2026/05/best-vmware-alternatives-2026-detailed-comparison/).
 
 ---
 

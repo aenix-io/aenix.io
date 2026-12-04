@@ -9,7 +9,7 @@ topics: ["Cozystack", "Talos", "Multi-tenancy", "Observability", "Storage"]
 language: "en"
 cover_image: "/img/blog/medium/cozystack-v0-36/cover.png"
 source_url: "https://medium.com/@tym83/cozystack-v0-36-dfa5a10bd86a"
-companion_landing: "/products/cozystack-enterprise-support/"
+companion_landing: "/pricing/"
 companion_label: "Need SLA-backed support for Cozystack? See enterprise support →"
 primary_topic: "platform-operations"
 blog_topics: ["platform-operations", "networking-storage"]
