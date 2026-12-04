@@ -9,12 +9,11 @@ faq_style: "rows"
 primary_keyword: "nis2 kubernetes platform"
 secondary_keywords: ["nis2 article 21 technical measures", "nis2 article 23 incident reporting evidence", "nis2 supply chain security open source", "nis2 implementing regulation 2024/2690 cloud"]
 related_pages:
-  - /solutions/nis2-compliance/
+  - /solutions/enterprise-cloud-platform/
   - /resources/nis2-compliance-checklist/
   - /compliance/dora/
   - /compliance/cis-benchmark/
   - /compliance/iso-27001/
-  - /solutions/enterprise-cloud-platform/
 direct_answer: |
   **This page is the platform-side half of a NIS2 conversation: for each of the ten measures in Article 21(2) of Directive (EU) 2022/2555, what the Ænix platforms supply, what ships but stays off until you enable it, and what remains the entity's own work. The platform supports incident handling, business continuity, access control, encryption and vulnerability management with concrete mechanisms — tenant network isolation, an immutable node OS, replicated storage, encrypted backups, Keycloak single sign-on with multi-factor authentication, audit logs and alerting. It also feeds the Article 23 reporting clock with the records an early warning and a final report draw on. It cannot hold the obligation: NIS2 binds essential and important entities and their management bodies (Article 20), not software. The platforms are built to support NIS2-aligned architectures; Ænix makes no claim that a platform is "NIS2 compliant".**
 quick_facts:
@@ -53,7 +52,7 @@ faq:
 
 ## What this page is, and what it is not
 
-This is the **platform-side** half. The organisational half is a fixed-price engagement described on the **[NIS2 compliance](/solutions/nis2-compliance/)** page: classifying your entity, mapping your current controls, a gap analysis, and a remediation plan. The free **[NIS2 compliance checklist](/resources/nis2-compliance-checklist/)** is the short version.
+This is the **platform-side** half. The organisational half is a fixed-price engagement that is part of **[Enterprise Cloud Platform](/solutions/enterprise-cloud-platform/)**: classifying your entity, mapping your current controls, a gap analysis, and a remediation plan. The free **[NIS2 compliance checklist](/resources/nis2-compliance-checklist/)** is the short version.
 
 **On provenance.** The mechanisms below are those of **Cozystack v1.6**, the open-source, Apache 2.0, CNCF engine that Ænix created and co-maintains with maintainers from other companies, and that the Ænix Public Cloud Platform, Private Cloud Platform and AI Platform are built on. They are the same mechanisms measured on the [PCI DSS](/compliance/pci-dss/), [GDPR](/compliance/gdpr/), [DORA](/compliance/dora/) and [CIS Benchmark](/compliance/cis-benchmark/) pages, which carry the verification commands and test runs. The proprietary Ænix modules (WHMCS integration, billing and portal components) run on top of the engine and do not change these controls.
 
@@ -86,7 +85,7 @@ Article 21(2) lists ten measures that the Article 21(1) measures "shall include 
 
 Two points in that table deserve more than a cell.
 
-**Point (c) and failover.** The platform keeps data available through replication and moves workloads without downtime during maintenance. It does not fail virtual machines over between sites automatically after an unplanned outage. Within a site, after an unplanned node loss, virtual machines do not restart on their own either, because the platform ships no fencing: once an operator marks the failed node out of service (or an external fencing mechanism does), KubeVirt restarts them on healthy nodes, with their data if their disks sit on replicated storage. Worker nodes of tenant Kubernetes clusters are replaced automatically. Building the fencing step and cross-site failover into a procedure is configuration and rehearsal work. See [disaster recovery](/solutions/disaster-recovery/). The second gap is backup location. Platform-managed backups default to a shared bucket inside the cluster they protect. Point the BackupClass at storage outside the cluster, with its own credentials, and write that into the backup policy.
+**Point (c) and failover.** The platform keeps data available through replication and moves workloads without downtime during maintenance. It does not fail virtual machines over between sites automatically after an unplanned outage. Within a site, after an unplanned node loss, virtual machines do not restart on their own either, because the platform ships no fencing: once an operator marks the failed node out of service (or an external fencing mechanism does), KubeVirt restarts them on healthy nodes, with their data if their disks sit on replicated storage. Worker nodes of tenant Kubernetes clusters are replaced automatically. Building the fencing step and cross-site failover into a procedure is configuration and rehearsal work. See [Enterprise Cloud Platform](/solutions/enterprise-cloud-platform/). The second gap is backup location. Platform-managed backups default to a shared bucket inside the cluster they protect. Point the BackupClass at storage outside the cluster, with its own credentials, and write that into the backup policy.
 
 **Point (j) and the default install.** Single sign-on and MFA are available but not active by default. Enable the Keycloak OIDC integration before the platform carries production workloads; MFA and password policy are then Keycloak settings. The [PCI DSS page](/compliance/pci-dss/) gives the commands to verify it.
 
@@ -140,10 +139,10 @@ Article 21(2)(d) and Article 21(3) ask you to consider "the vulnerabilities spec
 
 Article 20(1) requires the management bodies of essential and important entities to **approve** the cybersecurity risk-management measures, **oversee** their implementation, and makes them **liable** for infringements. Article 20(2) requires their members to follow training.
 
-No platform feature fills that role. A platform can make the measures cheaper to implement and easier to evidence. Approving them, overseeing them and answering for them stay with your board. If you want help preparing the material a management body approves, that is part of the [NIS2 readiness engagement](/solutions/nis2-compliance/).
+No platform feature fills that role. A platform can make the measures cheaper to implement and easier to evidence. Approving them, overseeing them and answering for them stay with your board. If you want help preparing the material a management body approves, that is part of [Enterprise Cloud Platform](/solutions/enterprise-cloud-platform/).
 
 <div class="cta-row">
-  <a class="cta-primary" href="/solutions/nis2-compliance/">NIS2 readiness engagement</a>
+  <a class="cta-primary" href="/solutions/enterprise-cloud-platform/">Enterprise Cloud Platform</a>
   <a class="cta-secondary" href="/certification/#security-compliance">All compliance evidence →</a>
 </div>
 

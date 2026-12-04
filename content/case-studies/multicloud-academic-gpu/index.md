@@ -10,10 +10,8 @@ v2_data: "hybrid"
 language: "en"
 images: ["img/og/og-case-multicloud-academic-gpu.jpg"]
 related_pages:
-  - /solutions/gpu-cloud-bursting/
-  - /industries/universities/
-  - /solutions/cloud-repatriation/
   - /solutions/ai-cloud-platform/
+  - /solutions/enterprise-cloud-platform/
 ---
 
 <div class="cs-tags">

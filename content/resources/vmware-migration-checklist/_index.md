@@ -8,7 +8,7 @@ secondary_keywords:
 type: "page"
 related_pages:
   - /migration/vmware/
-  - /alternatives/vmware-alternative/
+  - /blog/2026/05/cozystack-vs-vmware-deep-dive/
   - /services/platform-readiness-assessment/
   - /solutions/public-cloud-platform/
   - /solutions/enterprise-cloud-platform/
@@ -97,10 +97,9 @@ The checklist gives you the structured discovery your organization can do intern
 ## Related resources
 
 - **[VMware migration](/migration/vmware/)** — how the migration itself runs
-- **[VMware alternative](/alternatives/vmware-alternative/)** — our recommendation
-- **[Cozystack vs VMware](/compare/cozystack-vs-vmware/)** — head-to-head comparison
-- **[Best VMware alternatives 2026](/alternatives/vmware-alternatives/)** — market comparison
-- **[Cloud repatriation](/solutions/cloud-repatriation/)** — when VMware exit aligns with hyperscaler exit
+- **[Cozystack vs VMware deep dive](/blog/2026/05/cozystack-vs-vmware-deep-dive/)** — head-to-head comparison
+- **[Best VMware alternatives in 2026](/blog/2026/05/best-vmware-alternatives-2026-detailed-comparison/)** — market comparison
+- **[Enterprise Cloud Platform](/solutions/enterprise-cloud-platform/)** — when VMware exit aligns with hyperscaler exit
 
 ---
 

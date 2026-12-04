@@ -11,9 +11,7 @@ language: "en"
 images: ["img/og/og-case-sovereign-public-cloud.jpg"]
 related_pages:
   - /solutions/public-cloud-platform/
-  - /solutions/data-sovereignty/
-  - /industries/hosting-providers/
-  - /services/sovereign-cloud-builder/
+  - /solutions/enterprise-cloud-platform/
 ---
 
 <div class="cs-tags">

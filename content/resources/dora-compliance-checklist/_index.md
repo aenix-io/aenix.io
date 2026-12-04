@@ -9,10 +9,9 @@ secondary_keywords:
 description: "A free 35-point checklist for financial entities and ICT third-party providers evaluating the DORA compliance posture of their cloud infrastructure."
 type: "page"
 related_pages:
-  - /solutions/dora-compliance/
+  - /solutions/enterprise-cloud-platform/
   - /compliance/dora/
   - /resources/nis2-compliance-checklist/
-  - /solutions/enterprise-cloud-platform/
 language: "en"
 quick_facts_style: "rows"
 faq_style: "rows"
@@ -95,15 +94,13 @@ The PDF closes with architecture-level recommendations and a generic reference p
 
 ## After downloading
 
-The checklist gives you the working surface to assess your current cloud architecture against DORA. For full DORA-aligned engagement see **[DORA compliance services page](/solutions/dora-compliance/)**.
+The checklist gives you the working surface to assess your current cloud architecture against DORA. For full DORA-aligned engagement see **[Enterprise Cloud Platform](/solutions/enterprise-cloud-platform/)**.
 
 ---
 
 ## Related resources
 
-- **[DORA compliance services](/solutions/dora-compliance/)** — full engagement
-- **[NIS2 compliance services](/solutions/nis2-compliance/)** — adjacent regulatory
-- **[Data sovereignty services](/solutions/data-sovereignty/)** — adjacent
+- **[Enterprise Cloud Platform](/solutions/enterprise-cloud-platform/)** — full engagement
 - **[DORA evidence page](/compliance/dora/)** — what the platform does and does not provide, control by control
 - **[ISO/IEC 27001 certificate](/compliance/iso-27001/)** — AENIX s.r.o. holds ISO/IEC 27001:2022 for its own ISMS
 - **[Bank case study](/case-studies/private-cloud-in-a-bank/)** — a private cloud with developer self-service at a bank

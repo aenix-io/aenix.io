@@ -18,8 +18,7 @@ secondary_keywords:
   - "private cloud billing portal"
 related_pages:
   - /solutions/public-cloud-platform/
-  - /industries/financial-services/
-  - /services/public-cloud-builder/
+  - /solutions/enterprise-cloud-platform/
 faq:
   - q: "Did the existing OpenNebula and VMware estates have to be replaced?"
     a: "No, and that was the point. Both stay where they are and keep running their workloads. The portal sits above them as a catalogue and an ordering path, talking to each through its own backend module. Replacing a hypervisor estate is a multi-year programme; putting a single ordering surface over it is a matter of months, and it is usually what the business actually asked for."

@@ -8,7 +8,7 @@ secondary_keywords:
   - "Forklift VMware migration"
   - "VCF exit"
 description: "VMware migration end to end: Forklift cold and warm transfer, VDDK and virt-v2v realities, cohort cutover with parallel-run validation, VCF decommission."
-related_pages: ["/alternatives/vmware-alternative/", "/compare/cozystack-vs-vmware/", "/alternatives/vmware-alternatives/", "/solutions/cloud-repatriation/", "/services/platform-readiness-assessment/", "/products/cozystack/", "/partners/", "/for/head-of-infrastructure/"]
+related_pages: ["/blog/2026/05/cozystack-vs-vmware-deep-dive/", "/blog/2026/05/best-vmware-alternatives-2026-detailed-comparison/", "/solutions/enterprise-cloud-platform/", "/services/platform-readiness-assessment/", "/products/cozystack/", "/partners/"]
 language: "en"
 quick_facts_style: "rows"
 faq_style: "rows"
@@ -212,7 +212,7 @@ The engagement structure mirrors our **[Platform Readiness Assessment](/services
 - **Phase 2 implementation** — Ænix engineers integrated with your team for migration cohorts. Parallel-run validation. Knowledge transfer throughout. A 100-VM estate typically completes in 8-12 months, a 1,000-VM estate in 18-24 months.
 - **Phase 3 (optional)** — managed Cozystack operations after migration completes.
 
-For destination guidance, see **[VMware alternative](/alternatives/vmware-alternative/)** (our recommendation), **[Cozystack vs VMware](/compare/cozystack-vs-vmware/)** (head-to-head comparison) or **[Best VMware alternatives 2026](/alternatives/vmware-alternatives/)** (market comparison). Running the decision for infrastructure? See the **[guide for heads of infrastructure](/for/head-of-infrastructure/)**.
+For destination guidance, see **[Cozystack vs VMware](/blog/2026/05/cozystack-vs-vmware-deep-dive/)** (head-to-head comparison) or **[Best VMware alternatives 2026](/blog/2026/05/best-vmware-alternatives-2026-detailed-comparison/)** (market comparison). Running the decision for infrastructure? See **[Enterprise Cloud Platform](/solutions/enterprise-cloud-platform/)**.
 
 <!-- /BLOCK 5 -->
 
@@ -286,9 +286,8 @@ The Platform Readiness Assessment is fixed-price (14 or 28 days). Implementation
 </div>
 
 - **[VMware migration tools & strategy](/blog/2026/05/vmware-migration-tools-and-strategy/)**
-- **[VMware alternative](/alternatives/vmware-alternative/)** — our recommendation
-- **[Cozystack vs VMware](/compare/cozystack-vs-vmware/)** — head-to-head comparison
-- **[Best VMware alternatives 2026](/alternatives/vmware-alternatives/)** — market comparison
+- **[Cozystack vs VMware deep dive](/blog/2026/05/cozystack-vs-vmware-deep-dive/)** — head-to-head comparison
+- **[Best VMware alternatives in 2026](/blog/2026/05/best-vmware-alternatives-2026-detailed-comparison/)** — market comparison
 - **[Platform Readiness Assessment](/services/platform-readiness-assessment/)**
 - **[Cozystack](/products/cozystack/)**
 

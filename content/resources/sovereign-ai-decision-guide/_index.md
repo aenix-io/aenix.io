@@ -8,7 +8,7 @@ secondary_keywords:
   - "GPU sizing for private AI"
 description: "A free 10-page decision guide for organizations evaluating sovereign AI infrastructure: seven decisions, four reference architectures, GPU sizing tables."
 type: "page"
-related_pages: ["/solutions/sovereign-ai/", "/services/ai-platform-build/", "/solutions/ai-cloud-platform/"]
+related_pages: ["/solutions/ai-cloud-platform/"]
 language: "en"
 quick_facts_style: "rows"
 faq_style: "rows"
@@ -100,15 +100,14 @@ Practical sizing tables for common workload profiles.
 
 ## After downloading
 
-The guide gives you the architectural framework to make decisions. For specific engagement see **[Sovereign AI services](/solutions/sovereign-ai/)** or **[AI platform build](/services/ai-platform-build/)**.
+The guide gives you the architectural framework to make decisions. For specific engagement see **[AI Cloud Platform](/solutions/ai-cloud-platform/)**.
 
 ---
 
 ## Related resources
 
-- **[Sovereign AI services](/solutions/sovereign-ai/)** — engagement details
-- **[AI platform build](/services/ai-platform-build/)** — broader scope
-- **[Data sovereignty](/solutions/data-sovereignty/)** — regulator-side trigger
+- **[AI Cloud Platform](/solutions/ai-cloud-platform/)** — engagement details
+- **[Enterprise Cloud Platform](/solutions/enterprise-cloud-platform/)** — regulator-side trigger
 
 ---
 

@@ -8,11 +8,9 @@ faq_style: "rows"
 primary_keyword: "dora ict third-party risk platform"
 secondary_keywords: ["dora article 12 backup restore", "dora exit strategy kubernetes", "dora register of information open source", "dora resilience testing tenant"]
 related_pages:
-  - /solutions/dora-compliance/
+  - /solutions/enterprise-cloud-platform/
   - /compliance/cis-benchmark/
   - /compliance/gdpr/
-  - /industries/financial-services/
-  - /solutions/enterprise-cloud-platform/
 direct_answer: |
   **This page is the platform-side half of a DORA conversation: what the Ænix platforms actually provide against Regulation (EU) 2022/2554, and what no infrastructure can hold for you. For the chapter that decides most platform discussions — dependence on a single ICT provider — the answer is unusually strong. The engine is open-source software under Apache 2.0, it runs on your own hardware, and leaving it means moving standard Kubernetes objects and virtual machines rather than unwinding a proprietary format, so the Article 28(8) exit strategy is something you can rehearse rather than a clause promising cooperation. On resilience the platform brings replicated storage, live migration, continuously reconciled declared state, multi-datacenter topologies and encrypted backups. DORA itself binds financial entities, not platforms; Ænix makes no claim to be DORA compliant or DORA certified. For the assessment programme, see the DORA compliance engagement.**
 quick_facts:
@@ -48,7 +46,7 @@ faq:
 **For the chapter of DORA that decides most platform conversations — dependence on a single ICT provider — the Ænix platforms are about as good an answer as infrastructure gets.** The engine is open-source software under Apache 2.0, it runs on your own hardware, and leaving it means moving standard Kubernetes objects and virtual machines rather than unwinding a proprietary format. An exit strategy you can rehearse beats a clause promising cooperation.
 
 <div class="cta-row">
-  <a class="cta-primary" href="/solutions/dora-compliance/">DORA readiness engagement</a>
+  <a class="cta-primary" href="/solutions/enterprise-cloud-platform/">Enterprise Cloud Platform</a>
   <a class="cta-secondary" href="/certification/#security-compliance">All compliance evidence →</a>
 </div>
 
@@ -56,7 +54,7 @@ faq:
 
 ## What this page is, and what it is not
 
-This is the **platform-side** half. It describes what the infrastructure provides against DORA and how that was observed. The organisational half — the gap analysis, the control-level map of what your entity can demonstrate today, concentration risk mapped to the second supplier hop, exit-feasibility with time-to-exit estimates, a remediation plan — is a fixed-price engagement described on the **[DORA compliance](/solutions/dora-compliance/)** page. Start there if what you need is the programme; stay here if what you need is the evidence underneath it.
+This is the **platform-side** half. It describes what the infrastructure provides against DORA and how that was observed. The organisational half — the gap analysis, the control-level map of what your entity can demonstrate today, concentration risk mapped to the second supplier hop, exit-feasibility with time-to-exit estimates, a remediation plan — is a fixed-price engagement that is part of **[Enterprise Cloud Platform](/solutions/enterprise-cloud-platform/)**. Start there if what you need is the programme; stay here if what you need is the evidence underneath it.
 
 **On provenance.** The observations below were made against **Cozystack v1.6** on a reference cluster. Cozystack is the open-source, Apache 2.0, CNCF-hosted engine that Ænix created and co-maintains with maintainers from other companies, and the Ænix Public Cloud Platform, Private Cloud Platform and AI Platform are built on it. The proprietary Ænix modules (WHMCS integration, billing and portal components) sit on top and do not change the infrastructure controls described here. That matters twice over here: it is why the evidence transfers, and it is the substance of the Chapter V argument below.
 
@@ -100,7 +98,7 @@ DORA expects ICT systems to withstand and recover from disruption, and to be tes
 
 **Stretched clusters across locations.** Multi-datacenter topologies are a normal deployment shape rather than an exotic one, which matters when your resilience requirements name geographic separation.
 
-Be precise about what is **not** provided. There is no automatic virtual machine restart after unplanned node loss of the kind a dedicated HA product gives you, because the platform ships no fencing. Virtual machines are set to keep running, but while the old instance is stuck on the dead node, KubeVirt will not start a second copy. One fencing step unblocks them: an operator marks the failed node out of service or removes it, or an external fencing mechanism does it. KubeVirt then restarts the virtual machines on healthy nodes, and those with disks on replicated LINSTOR/DRBD storage come back with their data. Planned maintenance is different: draining a node live-migrates its virtual machines without downtime. Worker nodes of tenant Kubernetes clusters are replaced automatically: a health check is on by default, and unhealthy workers are deleted and recreated while at least half of a node group stays healthy. Turning the fencing step into an automated procedure is configuration and rehearsal work, not a switch. See [disaster recovery](/solutions/disaster-recovery/) for how that is usually built out.
+Be precise about what is **not** provided. There is no automatic virtual machine restart after unplanned node loss of the kind a dedicated HA product gives you, because the platform ships no fencing. Virtual machines are set to keep running, but while the old instance is stuck on the dead node, KubeVirt will not start a second copy. One fencing step unblocks them: an operator marks the failed node out of service or removes it, or an external fencing mechanism does it. KubeVirt then restarts the virtual machines on healthy nodes, and those with disks on replicated LINSTOR/DRBD storage come back with their data. Planned maintenance is different: draining a node live-migrates its virtual machines without downtime. Worker nodes of tenant Kubernetes clusters are replaced automatically: a health check is on by default, and unhealthy workers are deleted and recreated while at least half of a node group stays healthy. Turning the fencing step into an automated procedure is configuration and rehearsal work, not a switch. See [Enterprise Cloud Platform](/solutions/enterprise-cloud-platform/) for how that is usually built out.
 
 ---
 
@@ -150,10 +148,10 @@ Two anonymised write-ups show the platform inside regulated finance: a [private 
 
 Governance sits with the management body and cannot be delegated to a supplier: the ICT risk framework, the register of information, incident classification and reporting within the regulation's deadlines, the digital operational resilience testing programme, contractual arrangements with providers, and the exit strategy itself.
 
-A platform can make each of those cheaper to satisfy. It cannot hold them. Where you want help producing them, that is the [DORA readiness engagement](/solutions/dora-compliance/), and the free [DORA compliance checklist](/resources/dora-compliance-checklist/) is the short version of what it looks at.
+A platform can make each of those cheaper to satisfy. It cannot hold them. Where you want help producing them, that is part of [Enterprise Cloud Platform](/solutions/enterprise-cloud-platform/), and the free [DORA compliance checklist](/resources/dora-compliance-checklist/) is the short version of what it looks at.
 
 <div class="cta-row">
-  <a class="cta-primary" href="/solutions/dora-compliance/">DORA readiness engagement</a>
+  <a class="cta-primary" href="/solutions/enterprise-cloud-platform/">Enterprise Cloud Platform</a>
   <a class="cta-secondary" href="/contact/">Talk to an engineer</a>
 </div>
 

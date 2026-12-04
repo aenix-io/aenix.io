@@ -2,7 +2,7 @@
 title: "Platform Readiness Assessment — for cloud sovereignty, migration, and cost posture in 14 or 28 days"
 seo_title: "Platform Readiness Assessment: 14 or 28 days, fixed price"
 description: "Fixed-price 14 or 28-day assessment: time-to-environment metric, compliance-by-design map across DORA, NIS2 and GDPR, and a 12-month cost trajectory."
-related_pages: ["/solutions/data-sovereignty/", "/solutions/dora-compliance/", "/solutions/cloud-repatriation/", "/solutions/sovereign-ai/", "/services/platform-engineering/", "/products/cozystack/", "/pricing"]
+related_pages: ["/solutions/enterprise-cloud-platform/", "/solutions/ai-cloud-platform/", "/solutions/internal-developer-platform/", "/products/cozystack/", "/pricing/"]
 language: "en"
 quick_facts_style: "rows"
 faq_style: "rows"
@@ -276,7 +276,7 @@ Free. No prep needed. We confirm fit, agree on a focused scope, and tell you whe
 
 Or read more:
 - **[Cloud readiness assessment — 14-day methodology in detail](/blog/2026/05/cloud-readiness-assessment-14-day-methodology/)**
-- **[Solutions overview — by trigger](/solutions/)**
+- **[Ænix solutions](/#solutions)**
 - **[Cozystack — the platform we typically recommend](/products/cozystack/)**
 
 <!-- /BLOCK 11 -->

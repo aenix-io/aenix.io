@@ -9,10 +9,7 @@ page_type: "case-study"
 language: "en"
 images: ["img/og/og-case-ai-universal-installer.jpg"]
 related_pages:
-  - /solutions/sovereign-ai/
   - /solutions/ai-cloud-platform/
-  - /services/ai-platform-build/
-  - /industries/telco/
 ---
 
 <div class="cs-tags">
