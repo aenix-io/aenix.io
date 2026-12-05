@@ -55,6 +55,11 @@
 - path: "content/oss-contribution.md"
   reason: "Preserved page maintained by hand (CLAUDE.md, Preserved pages)."
 
+# --- English-only pages -------------------------------------------------------
+
+- path: "content/blog/2026/12/kep-4080-kubernetes-without-containers/index.md"
+  reason: "owner decision 2026-12-05: English only"
+
 # --- German-only pages -------------------------------------------------------
 
 - path: "content/de/impressum/_index.md"

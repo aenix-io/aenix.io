@@ -596,21 +596,17 @@ MOTIF_TOPIC_DE = {
 
 
 def eyebrow_for(fm, title, motif, lang="en"):
+    if lang == "de":
+        kind = KIND_DE.get(str(fm.get("type") or "article"), "Artikel")
+        return f"{kind} · {MOTIF_TOPIC_DE.get(motif, 'Cozystack')}"
+    kind = str(fm.get("type") or "article").replace("-", " ").capitalize()
+    if motif in ("release", "oberon"):
+        return f"{kind} · {MOTIF_TOPIC[motif]}"
     words = re.findall(r"[a-z0-9/]+", title.lower())
 
     def in_title(topic):  # "Sovereignty" matches "sovereign", "NIS2" matches "nis2"
         stem = topic.lower()[:max(4, len(topic) - 3)]
         return any(w.startswith(stem) for w in words) or topic.lower() in title.lower()
-
-    if lang == "de":
-        kind = KIND_DE.get(str(fm.get("type") or "article"), "Artikel")
-        # Topics stay English in German posts; a product name such as "Kubernetes"
-        # in the German title is the same word, so it can head the pill too.
-        hits = [t for t in (fm.get("topics") or []) if t in ("Kubernetes",) and in_title(t)]
-        return f"{kind} · {hits[0] if hits else MOTIF_TOPIC_DE.get(motif, 'Cozystack')}"
-    kind = str(fm.get("type") or "article").replace("-", " ").capitalize()
-    if motif in ("release", "oberon"):
-        return f"{kind} · {MOTIF_TOPIC[motif]}"
 
     hits = [t for t in (fm.get("topics") or []) if isinstance(t, str) and t.lower() != "cozystack" and in_title(t)]
     return f"{kind} · {hits[0] if hits else MOTIF_TOPIC.get(motif, 'Cozystack')}"

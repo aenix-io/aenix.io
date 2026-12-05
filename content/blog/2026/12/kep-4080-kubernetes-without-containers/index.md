@@ -5,7 +5,6 @@ description: "KEP-4080 splits the Kubernetes API server from its container code.
 date: "2026-12-05"
 cover_image: "/img/blog/covers/kep-4080-kubernetes-without-containers.jpg"
 author: "Timur Tukaev"
-hreflang_de: "/de/blog/2026/12/kep-4080-kubernetes-ohne-container/"
 type: "article"
 topics: ["Kubernetes", "Open Source", "CNCF", "Platform Engineering", "Distributed Systems"]
 language: "en"
