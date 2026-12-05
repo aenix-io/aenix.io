@@ -5,8 +5,9 @@ Enforces the rules from CLAUDE.md "Content rules (enforced by CI)" and
 docs/CANONICAL_FACTS.md. Standard library only; runs in about a second.
 
 ERRORS (exit 1):
-  locale-parity   every English page/post has a German counterpart via
-                  `hreflang_de`, and the pair points at each other
+  locale-parity   when an English page has a German counterpart via
+                  `hreflang_de`, the pair points at each other; English-only
+                  pages are allowed
                   (`hreflang_en` back to the same URL). Exceptions live in
                   data/locale-parity-exceptions.yaml.
   author          blog posts name an author from data/authors.yaml (never
@@ -391,11 +392,8 @@ def check_locale_parity(pages: list, by_url: dict, exceptions: list, rep: Report
             used.add(id(exc))
             continue
         if p.locale == "en":
-            rep.error(p.path, 2, "locale-parity",
-                      "English page without a German counterpart (`hreflang_de` missing).",
-                      "Ship the German page in the same PR (see docs/GERMAN_TRANSLATION.md) and set "
-                      "`hreflang_de` here and `hreflang_en` there. If this page must stay English-only, "
-                      "add it to data/locale-parity-exceptions.yaml with a reason.")
+            # English-only pages are allowed: new pages and posts no longer need a German twin.
+            continue
         else:
             rep.error(p.path, 2, "locale-parity",
                       "German page without `hreflang_en` pointing to its English original.",
