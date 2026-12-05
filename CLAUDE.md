@@ -126,7 +126,7 @@ python3 scripts/check-content-rules.py                  # whole site + warnings 
 python3 scripts/check-content-rules.py --base origin/x  # compare against another branch
 ```
 
-1. **EN + DE in the same PR.** Every new page or blog post ships in English and German together, linked both ways: `hreflang_de` on the English page, `hreflang_en` on the German one, each pointing at the other's URL. Single-language kinds (events, certification EN↔RU, ru/fr pages, flag/redirect/thank-you/noindex pages, app shells, quizzes) and the pages that were not translated yet are listed with a reason in `data/locale-parity-exceptions.yaml`; do not add new pages there to skip translation. When you translate a "legacy" page, delete its entry. German style, slugs and front matter: **`docs/GERMAN_TRANSLATION.md`**. Changing one side of a pair without the other triggers a "EN changed, DE not — sync?" warning.
+1. **English first; German optional.** New pages and blog posts may ship in English only. When a page does have a German version, the pair links both ways (`hreflang_de` on the English page, `hreflang_en` on the German one), and German style, slugs and front matter follow **`docs/GERMAN_TRANSLATION.md`**. Changing one side of an existing pair without the other triggers a "EN changed, DE not — sync?" warning.
 2. **Authors.** Every blog post has `author:` from `data/authors.yaml`, the same in EN and DE; "Aenix Team" is not allowed.
    - **Timur Tukaev** — the paleocomputing series, "the inevitable future of Kubernetes", all news, business and SEO materials, release announcements.
    - **Andrei Kvapil** — deep technical articles.
