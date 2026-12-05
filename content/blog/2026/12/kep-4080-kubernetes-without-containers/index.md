@@ -301,4 +301,4 @@ You can reproduce everything in this article yourself. The [tym83/uncontained](h
 
 The Linux kernel knows nothing about Debian, systemd or Docker, and that's exactly why phones, supercomputers and routers all run on it. Kubernetes can take the same path: a core with an API and a reconciliation loop, workload modules for each operating system, and a package layer that knows what depends on what. KEP-4080 took the first step, and our bench shows the remaining ones are doable too.
 
-I've shared what we found on the bench, including the four API changes that are still missing, with the KEP-4080 authors in [a comment on the proposal](https://github.com/kubernetes/enhancements/issues/4080#issuecomment-7438128573). If they need any scenario checked, the bench from this article is at their service.
+I've shared what we found on the bench, including the four API changes that are still missing, with the KEP-4080 authors in [a comment on the proposal](https://github.com/kubernetes/enhancements/issues/4080#issuecomment-7438128573).
