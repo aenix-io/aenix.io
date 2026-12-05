@@ -5,9 +5,9 @@ layout: "v2-product"
 # not change this page's JSON-LD and checks.
 page_type: "product"
 v2_data: "ai-platform"   # copy for the 2026 design: data/v2/products/ai-platform.yaml
-title: "Ænix AI Platform — sovereign AI and GPU infrastructure"
+title: "Ænix AI Cloud Platform — sovereign AI and GPU infrastructure"
 seo_title: "Turn GPUs into AI services"   # = the Figma H1 (owner, 2026-12-04)
-description: "Ænix AI Platform: self-hosted AI infrastructure on your own NVIDIA GPUs — multi-tenant GPU scheduling, HAMi sharing, model serving, vector databases."
+description: "Ænix AI Cloud Platform: self-hosted AI infrastructure on your own NVIDIA GPUs — multi-tenant GPU scheduling, HAMi sharing, model serving, vector databases."
 type: "page"
 language: "en"
 hero_cta: {secondary_text: "GPU as a Service for providers", secondary_url: "/solutions/gpu-as-a-service/"}
