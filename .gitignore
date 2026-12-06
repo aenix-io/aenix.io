@@ -19,3 +19,6 @@ tools/lead-magnets/*.full
 
 # Virtualenv for scripts/build-ccf-pdf.py
 .venv-pdf/
+
+# Exam service: credentials handed to candidates never go into git
+exam-service/issued-credentials.txt

@@ -27,8 +27,40 @@ function shuffle(arr, rnd) {
 export function buildForm(bank, seenIds, seed) {
   const rnd = rng(seed);
   const seen = new Set(seenIds || []);
-  const form = [];
+  const live = bank.filter((q) => !q.retired_at);
+  // Quota-aware pass: domains per WEIGHTS, difficulty per DIFFICULTY and exactly
+  // MULTI_SELECT multi-answer items. Unseen items are tried first; a greedy pass can
+  // dead-end, so it is retried with a new shuffle before falling back to domains only.
+  for (let attempt = 0; attempt < 200; attempt++) {
+    const form = pickWithQuotas(live, seen, rnd);
+    if (form) return shuffle(form, rnd);
+  }
+  return byDomainOnly(live, seen, rnd);
+}
 
+const isMulti = (q) => (q.answer || "").length > 1;
+const total = Object.values(WEIGHTS).reduce((a, b) => a + b, 0);
+
+function pickWithQuotas(pool, seen, rnd) {
+  const dom = { ...WEIGHTS }, diff = { ...DIFFICULTY };
+  let multi = MULTI_SELECT, single = total - MULTI_SELECT;
+  const order = [...shuffle(pool.filter((q) => !seen.has(q.id)), rnd),
+                 ...shuffle(pool.filter((q) => seen.has(q.id)), rnd)];
+  const form = [];
+  for (const q of order) {
+    if (!(dom[q.domain] > 0) || !(diff[q.difficulty] > 0)) continue;
+    if (isMulti(q) ? multi <= 0 : single <= 0) continue;
+    form.push(q); dom[q.domain]--; diff[q.difficulty]--;
+    if (isMulti(q)) multi--; else single--;
+    if (form.length === total) return form;
+  }
+  return null;
+}
+
+// Fallback for a bank that cannot meet the difficulty or multi-select quotas:
+// the domain weights are still honoured.
+function byDomainOnly(bank, seen, rnd) {
+  const form = [];
   for (const [domain, need] of Object.entries(WEIGHTS)) {
     const pool = bank.filter((q) => q.domain === domain && !q.retired_at);
     const fresh = shuffle(pool.filter((q) => !seen.has(q.id)), rnd);

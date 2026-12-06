@@ -42,8 +42,9 @@ To accept your exam and issue a certificate if you pass.
 Not to use up your attempt if something broke on our side. You don't need to prove anything:
 the log shows what happened.
 
-Not to publish your results or pass them on to anyone. The certificate contains your name — but
-you publish it yourself, when you choose to.
+Not to publish your results or pass them on to anyone. The certificate contains your name, and
+the certificate itself can be found on the [verification page](/certification/verify/) by the holder's
+full name or by its number.
 
 To notify you if anything in the program changes that affects certificates already issued.
 
