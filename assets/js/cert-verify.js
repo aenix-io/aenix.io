@@ -87,31 +87,140 @@
       setTimeout(function () { URL.revokeObjectURL(u); }, 1500);
     }, 'image/png');
   }
-  function addDownload(c) {
-    var b = document.createElement('button');
-    b.textContent = L('Скачать сертификат (PNG)', 'Download certificate (PNG)');
-    b.style.cssText = 'margin-top:18px;padding:12px 20px;font-weight:600;color:#fff;background:#2f6fed;border:0;border-radius:9px;cursor:pointer;font-size:15px';
-    b.addEventListener('click', function () { downloadCert(c); });
-    var q = out.querySelector('.q') || out; q.appendChild(b);
+  var EXAM = 'https://exam.cert.workshop.aenix.io';
+  var LINKEDIN_ORG_ID = '99012557';           // linkedin.com/company/aenix-io
+  var BTN = 'padding:11px 18px;font-weight:600;border-radius:9px;cursor:pointer;font-size:15px;text-decoration:none;display:inline-block;line-height:1.3;';
+  var BTN_MAIN = BTN + 'color:#fff;background:#0971EB;border:1px solid #0971EB;';
+  var BTN_ALT = BTN + 'color:var(--ink);background:var(--card);border:1px solid var(--line);';
+
+  function saveBlob(blob, name) {
+    var u = URL.createObjectURL(blob), a = document.createElement('a');
+    a.href = u; a.download = name; document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(function () { URL.revokeObjectURL(u); }, 1500);
   }
 
-  // Поиск по номеру: резолвим serial -> token в exam-службе (CORS разрешён для aenix.io,
-  // exam-хост добавлен в connect-src), затем показываем как обычную проверку по токену.
-  function setupSerial() {
-    var EXAM = "https://exam.cert.workshop.aenix.io";
+  // Минимальный PDF без библиотек: одна страница A4 альбомная, на всю страницу —
+  // JPEG того же canvas (DCTDecode кладёт JPEG в PDF как есть, перекодировать не надо).
+  function pdfFromJpeg(jpeg, imgW, imgH) {
+    var enc = new TextEncoder(), parts = [], offsets = [], size = 0;
+    function put(x) { var b = typeof x === 'string' ? enc.encode(x) : x; parts.push(b); size += b.length; }
+    function obj(n, body) { offsets[n] = size; put(n + ' 0 obj\n'); body(); put('\nendobj\n'); }
+    var PW = 842, PH = 595;                    // A4 landscape, points
+    var content = 'q ' + PW + ' 0 0 ' + PH + ' 0 0 cm /Im0 Do Q';
+    put('%PDF-1.4\n%\xE2\xE3\xCF\xD3\n');
+    obj(1, function () { put('<< /Type /Catalog /Pages 2 0 R >>'); });
+    obj(2, function () { put('<< /Type /Pages /Kids [3 0 R] /Count 1 >>'); });
+    obj(3, function () { put('<< /Type /Page /Parent 2 0 R /MediaBox [0 0 ' + PW + ' ' + PH + '] ' +
+      '/Resources << /XObject << /Im0 5 0 R >> >> /Contents 4 0 R >>'); });
+    obj(4, function () { put('<< /Length ' + content.length + ' >>\nstream\n' + content + '\nendstream'); });
+    obj(5, function () {
+      put('<< /Type /XObject /Subtype /Image /Width ' + imgW + ' /Height ' + imgH +
+        ' /ColorSpace /DeviceRGB /BitsPerComponent 8 /Filter /DCTDecode /Length ' + jpeg.length + ' >>\nstream\n');
+      put(jpeg); put('\nendstream');
+    });
+    var xref = size, x = 'xref\n0 6\n0000000000 65535 f \n';
+    for (var i = 1; i <= 5; i++) x += String(offsets[i]).padStart(10, '0') + ' 00000 n \n';
+    put(x + 'trailer\n<< /Size 6 /Root 1 0 R >>\nstartxref\n' + xref + '\n%%EOF\n');
+    return new Blob(parts, { type: 'application/pdf' });
+  }
+  function downloadPdf(c) {
+    var cv = certCanvas(c);
+    var bin = atob(cv.toDataURL('image/jpeg', 0.92).split(',')[1]);
+    var jpeg = new Uint8Array(bin.length);
+    for (var i = 0; i < bin.length; i++) jpeg[i] = bin.charCodeAt(i);
+    saveBlob(pdfFromJpeg(jpeg, cv.width, cv.height), 'Aenix-' + c.serial + '.pdf');
+  }
+
+  function linkedInAddUrl(c, shortUrl) {
+    var p = {
+      startTask: 'CERTIFICATION_NAME',
+      name: 'Ænix Certification for Cozystack (Fundamentals)',
+      organizationId: LINKEDIN_ORG_ID,
+      issueYear: c.issued.slice(0, 4), issueMonth: String(+c.issued.slice(5, 7)),
+      expirationYear: c.expires.slice(0, 4), expirationMonth: String(+c.expires.slice(5, 7)),
+      certUrl: shortUrl, certId: c.serial
+    };
+    return 'https://www.linkedin.com/profile/add?' + Object.keys(p).map(function (k) {
+      return k + '=' + encodeURIComponent(p[k]);
+    }).join('&');
+  }
+
+  // Действия под действительным сертификатом: LinkedIn, PDF, PNG, Open Badges и короткая
+  // ссылка для резюме. Страница при этом никуда не обращается: всё строится из данных ссылки.
+  function addActions(c) {
+    var shortUrl = EXAM + '/c/' + c.serial;
+    var q = out.querySelector('.q') || out;
+    var box = document.createElement('div');
+    box.className = 'cert-actions';
+    box.innerHTML =
+      '<p class="cert-actions__label">' + L('Короткая ссылка для резюме', 'Short link for your CV') + '</p>' +
+      '<div class="cert-actions__link"><input type="text" readonly value="' + esc(shortUrl) + '" aria-label="' +
+        esc(L('Короткая ссылка', 'Short link')) + '"><button type="button" data-act="copy" style="' + BTN_ALT + '">' +
+        L('Скопировать', 'Copy') + '</button></div>' +
+      '<div class="cert-actions__row">' +
+        '<a style="' + BTN_MAIN + '" target="_blank" rel="noopener noreferrer" href="' + esc(linkedInAddUrl(c, shortUrl)) + '">' +
+          L('Добавить в профиль LinkedIn', 'Add to LinkedIn profile') + '</a>' +
+        '<a style="' + BTN_ALT + '" target="_blank" rel="noopener noreferrer" href="' +
+          esc('https://www.linkedin.com/sharing/share-offsite/?url=' + encodeURIComponent(shortUrl)) + '">' +
+          L('Поделиться в LinkedIn', 'Share on LinkedIn') + '</a>' +
+      '</div>' +
+      '<div class="cert-actions__row">' +
+        '<button type="button" data-act="pdf" style="' + BTN_ALT + '">' + L('Скачать PDF', 'Download PDF') + '</button>' +
+        '<button type="button" data-act="png" style="' + BTN_ALT + '">' + L('Скачать PNG', 'Download PNG') + '</button>' +
+        '<a style="' + BTN_ALT + '" href="' + esc(shortUrl + '/badge.png') + '" download>' +
+          L('Open Badge 2.0 (PNG)', 'Open Badge 2.0 (PNG)') + '</a>' +
+        '<a style="' + BTN_ALT + '" href="' + esc(shortUrl + '/ob3.jwt') + '" download>' +
+          L('Open Badge 3.0 (JWT)', 'Open Badge 3.0 (JWT)') + '</a>' +
+      '</div>' +
+      '<p class="cert-actions__hint">' + L(
+        'Open Badge — тот же сертификат в открытом формате 1EdTech: файл можно загрузить в Badgr, Canvas Credentials и другие хранилища значков.',
+        'Open Badge is the same certificate in the open 1EdTech format: upload the file to Badgr, Canvas Credentials or another badge backpack.') + '</p>';
+    q.appendChild(box);
+    box.querySelector('[data-act="pdf"]').addEventListener('click', function () { downloadPdf(c); });
+    box.querySelector('[data-act="png"]').addEventListener('click', function () { downloadCert(c); });
+    var copy = box.querySelector('[data-act="copy"]'), field = box.querySelector('input');
+    field.addEventListener('focus', function () { field.select(); });
+    copy.addEventListener('click', function () {
+      function done() { copy.textContent = L('Скопировано', 'Copied'); setTimeout(function () { copy.textContent = L('Скопировать', 'Copy'); }, 1800); }
+      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(shortUrl).then(done, function () { field.select(); });
+      else { field.select(); try { document.execCommand('copy'); done(); } catch (e) {} }
+    });
+  }
+
+  // Поиск в реестре по полному имени или номеру. Реестр отвечает только на точное имя
+  // (регистр, пробелы и диакритика не важны) или номер: общего списка держателей нет.
+  function setupSearch() {
     var inp = document.getElementById('serial-in'), btn = document.getElementById('serial-go'), serr = document.getElementById('serial-err');
+    var list = document.getElementById('serial-results');
     if (!btn || !inp) return;
+    function localUrl(u) { return RU ? u.replace('/certification/verify/', '/ru/certification/verify/') : u; }
+    function openCert(u) {
+      var t = new URL(u, location.href);
+      if (t.pathname === location.pathname) { location.hash = t.hash; location.reload(); } else location.href = t.href;
+    }
+    var STATUS = { valid: L('действителен', 'valid'), expired: L('срок истёк', 'expired'), revoked: L('отозван', 'revoked') };
     async function go() {
-      serr.textContent = '';
-      var s = (inp.value || '').trim().toUpperCase();
-      if (!s) { serr.textContent = L('Введите номер сертификата.', 'Enter a certificate number.'); return; }
+      serr.textContent = ''; if (list) list.innerHTML = '';
+      var s = (inp.value || '').trim();
+      if (!s) { serr.textContent = L('Введите полное имя или номер сертификата.', 'Enter the full name or the certificate number.'); return; }
       btn.disabled = true;
       try {
-        var r = await fetch(EXAM + '/cert?serial=' + encodeURIComponent(s));
+        var r = await fetch(EXAM + '/registry?q=' + encodeURIComponent(s));
         var d = await r.json().catch(function () { return {}; });
-        if (!r.ok || !d.token) { serr.textContent = (d && d.error) || L('Сертификат с таким номером не найден.', 'No certificate with this number was found.'); btn.disabled = false; return; }
-        location.hash = d.token; location.reload();
-      } catch (e) { serr.textContent = L('Служба проверки недоступна. Попробуйте позже.', 'The verification service is unavailable. Please try again later.'); btn.disabled = false; }
+        btn.disabled = false;
+        if (r.status === 429) { serr.textContent = L('Слишком много запросов. Попробуйте через минуту.', 'Too many requests. Please try again in a minute.'); return; }
+        if (r.status === 400) { serr.textContent = L('Введите имя полностью, как в сертификате, или номер вида CCF-2026-XXXXX.', 'Enter the full name as it appears on the certificate, or a number like CCF-2026-XXXXX.'); return; }
+        var res = (d && d.results) || [];
+        if (!r.ok || !res.length) { serr.textContent = L('Сертификат не найден. Проверьте написание имени или номер.', 'No certificate found. Check the spelling of the name or the number.'); return; }
+        if (res.length === 1 && res[0].url) { openCert(localUrl(res[0].url)); return; }
+        list.innerHTML = '<ul>' + res.map(function (x) {
+          return '<li>' + (x.url ? '<a href="' + esc(localUrl(x.url)) + '">' + esc(x.serial) + '</a>' : esc(x.serial)) +
+            ' · ' + esc(x.name) + ' · ' + L('выдан ', 'issued ') + esc(x.issued) + ' · ' + esc(STATUS[x.status] || x.status) + '</li>';
+        }).join('') + '</ul>';
+        Array.prototype.forEach.call(list.querySelectorAll('a'), function (a) {
+          a.addEventListener('click', function (e) { e.preventDefault(); openCert(a.href); });
+        });
+      } catch (e) { serr.textContent = L('Реестр сейчас недоступен. Попробуйте позже.', 'The registry is unavailable right now. Please try again later.'); btn.disabled = false; }
     }
     btn.addEventListener('click', go);
     inp.addEventListener('keydown', function (e) { if (e.key === 'Enter') go(); });
@@ -208,11 +317,11 @@
         'список не загрузился или давно не обновлялся.',
         'The signature itself is fine. But we could not check right now whether the certificate has been revoked: ' +
         'the list did not load or has not been updated for a long time.'));
-      addDownload(c); return;
+      addActions(c); return;
     }
     say('', L('Сертификат действителен', 'Certificate valid'), rows, L('Подпись верна, в списке отозванных не значится.', 'The signature is valid and the certificate is not on the revocation list.'));
-    addDownload(c);
+    addActions(c);
   }
   run();
-  setupSerial();
+  setupSearch();
 })();

@@ -39,6 +39,15 @@ footer{color:var(--mut);font-size:.9rem;padding:32px 0 48px;border-top:1px solid
 .lookup__row button:hover{filter:brightness(1.06)}
 .lookup__row button:disabled{opacity:.6;cursor:default}
 .lookup__err{color:#dc2626;font-size:14px;margin-top:10px;min-height:18px}
+.lookup__results ul{margin:12px 0 0;padding-left:20px}
+.lookup__results li{margin:4px 0;word-break:break-word}
+.lookup__results a{color:var(--acc)}
+.cert-actions{margin-top:20px;padding-top:18px;border-top:1px solid var(--line)}
+.cert-actions__label{margin:0 0 8px;font-weight:600}
+.cert-actions__link{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+.cert-actions__link input{flex:1;min-width:220px;padding:10px 12px;border:1px solid var(--line);border-radius:9px;font-size:15px;background:var(--bg);color:var(--ink)}
+.cert-actions__row{display:flex;gap:10px;flex-wrap:wrap;margin:10px 0}
+.cert-actions__hint{color:var(--mut);font-size:.9rem;margin:10px 0 0}
 </style>
 </head>
 <body>
@@ -49,22 +58,24 @@ footer{color:var(--mut);font-size:.9rem;padding:32px 0 48px;border-top:1px solid
   <div id="verify"><div class="q"><h2 style="margin-top:0">{{ cond $ru "Проверяем…" "Checking…" }}</h2></div></div>
   {{- if $ru }}
   <p class="q__why">Проверка идёт прямо в этом браузере: данные сертификата и подпись под
-  ними лежат в самой ссылке. Ни к нам, ни к какой-либо базе страница не обращается — кроме
-  списка отозванных сертификатов.</p>
+  ними лежат в самой ссылке. Ни к нам, ни к какой-либо базе страница не обращается, кроме
+  списка отозванных сертификатов и, если вы пользуетесь поиском, реестра сертификатов.</p>
   {{- else }}
   <p class="q__why">The check runs right here in your browser: the certificate data and its
   signature are carried in the link itself. The page does not contact us or any database,
-  except to fetch the list of revoked certificates.</p>
+  except to fetch the list of revoked certificates and, when you use the search, our
+  certificate registry.</p>
   {{- end }}
 
   <section id="by-serial" class="lookup">
-    <h2 id="by-serial-h">{{ cond $ru "Проверить сертификат по номеру" "Check a certificate by number" }}</h2>
-    <p>{{ if $ru }}Введите номер вида <code>CCF-2026-XXXXX</code> — найдём сертификат и проверим его подпись.{{ else }}Enter a number like <code>CCF-2026-XXXXX</code> and we will find the certificate and check its signature.{{ end }}</p>
+    <h2 id="by-serial-h">{{ cond $ru "Найти сертификат" "Find a certificate" }}</h2>
+    <p>{{ if $ru }}Введите полное имя владельца так, как оно написано в сертификате, или номер вида <code>CCF-2026-XXXXX</code>. Мы найдём сертификат и проверим его подпись.{{ else }}Enter the holder's full name as it appears on the certificate, or a number like <code>CCF-2026-XXXXX</code>, and we will find the certificate and check its signature.{{ end }}</p>
     <div class="lookup__row">
-      <input id="serial-in" type="text" aria-labelledby="by-serial-h" placeholder="CCF-2026-XXXXX" autocomplete="off" spellcheck="false">
-      <button id="serial-go">{{ cond $ru "Проверить" "Check" }}</button>
+      <input id="serial-in" type="text" aria-labelledby="by-serial-h" placeholder="{{ cond $ru "Полное имя или CCF-2026-XXXXX" "Full name or CCF-2026-XXXXX" }}" autocomplete="off" spellcheck="false">
+      <button id="serial-go">{{ cond $ru "Найти" "Find" }}</button>
     </div>
-    <div id="serial-err" class="lookup__err"></div>
+    <div id="serial-err" class="lookup__err" role="status"></div>
+    <div id="serial-results" class="lookup__results"></div>
   </section>
 </main>
 <footer><div class="container">
