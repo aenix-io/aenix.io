@@ -107,6 +107,7 @@
       <p><strong>Сертификат.</strong> Сохраните ссылку — она и есть сертификат, проверяется по подписи:</p>
       <p><a id="r-cert-link" href="#" target="_blank" rel="noopener"></a></p>
       <p class="muted">Серийный номер: <code id="r-serial"></code></p>
+      <p class="muted">Короткая ссылка для резюме и LinkedIn: <a id="r-short" href="#" target="_blank" rel="noopener"></a></p>
     </div>
     <div id="r-fail" class="hidden">
       <p class="muted">Порог не пройден. Следующая попытка — через неделю. Перечитайте темы с оценкой «ниже ожидаемого».</p>
@@ -249,6 +250,7 @@ function renderResult(r, timeout) {
   if (r.passed && r.url) {
     $("r-cert-link").href = r.url; $("r-cert-link").textContent = r.url;
     $("r-serial").textContent = r.serial || "";
+    if (r.short_url) { $("r-short").href = r.short_url; $("r-short").textContent = r.short_url; }
   }
 }
 

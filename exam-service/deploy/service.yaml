@@ -1,56 +1,59 @@
-# Само приложение. Обычный Deployment в кластере тенанта.
+# CCF exam service on Kubernetes: stock node:22-alpine, code from a ConfigMap, secrets and
+# the question bank from Secrets, the store on a PVC. See ../README.md for the commands that
+# create the ConfigMaps and Secrets (their values never go into this file).
+#
+# Namespace: replace aenix-exam if you deploy elsewhere.
 ---
 apiVersion: v1
-kind: Secret
+kind: PersistentVolumeClaim
 metadata:
-  name: exam-secrets
-  namespace: tenant-aenix
-type: Opaque
-stringData:
-  # Закрытый ключ подписи. Здесь и только здесь: ни в репозитории, ни в образе.
-  # Потеря ключа = невозможность выдавать новые сертификаты, поэтому нужна
-  # офлайн-копия в двух местах.
-  SIGNING_KEY: ЗАМЕНИТЕ_БАЗА64_PKCS8
-  SIGNING_KID: ccf-2026a
-  ADMIN_TOKEN: ЗАМЕНИТЕ_СЛУЧАЙНОЙ_СТРОКОЙ
-  DATABASE_URL: postgres://exam:ЗАМЕНИТЕ_ПАРОЛЬ@postgres-exam-db-rw:5432/exam
----
-apiVersion: v1
-kind: Secret
-metadata:
-  name: exam-bank
-  namespace: tenant-aenix
-type: Opaque
-stringData:
-  # Банк вопросов. Отдельным секретом, а не в образе: образ попадает в реестр,
-  # а банк не должен попадать никуда.
-  bank.json: |
-    []
+  name: exam-data
+  namespace: aenix-exam
+spec:
+  accessModes: [ReadWriteOnce]
+  storageClassName: replicated
+  resources:
+    requests:
+      storage: 1Gi
 ---
 apiVersion: apps/v1
 kind: Deployment
 metadata:
   name: exam
-  namespace: tenant-aenix
+  namespace: aenix-exam
+  labels: { app: exam }
 spec:
-  replicas: 2
+  # One replica: the store is a single JSON file on a ReadWriteOnce volume, and
+  # Recreate makes sure two pods never write it at the same time.
+  replicas: 1
+  strategy: { type: Recreate }
   selector:
     matchLabels: { app: exam }
   template:
     metadata:
       labels: { app: exam }
     spec:
+      automountServiceAccountToken: false
       securityContext:
         runAsNonRoot: true
-        runAsUser: 10001
+        runAsUser: 1000          # the "node" user of the official image
+        runAsGroup: 1000
+        fsGroup: 1000
         seccompProfile: { type: RuntimeDefault }
       containers:
         - name: exam
-          image: ЗАМЕНИТЕ_НА_СВОЙ_РЕЕСТР/exam-service:v1
+          # node:22-alpine, pinned by digest (multi-arch index, 2026-12-06)
+          image: docker.io/library/node:22-alpine@sha256:4e5e4d771c83a7427bf92fa7706b43a3bb0e0374ff2583319a4af2e46e05e694
+          command: ["node", "/app/src/server.js"]
+          ports:
+            - name: http
+              containerPort: 8080
           securityContext:
             allowPrivilegeEscalation: false
+            readOnlyRootFilesystem: true
             capabilities: { drop: ["ALL"] }
           envFrom:
+            # SIGNING_KEY (PKCS#8, base64), SIGNING_KID (ccf-2026b), ADMIN_TOKEN
             - secretRef: { name: exam-secrets }
           env:
             - name: PLATFORM_VERSION
@@ -61,29 +64,70 @@ spec:
               value: "https://exam.cert.workshop.aenix.io"
             - name: BANK_PATH
               value: /bank/bank.json
+            - name: KEYS_PATH
+              value: /app/keys/cert_keys.json
+            - name: HTML_PATH
+              value: /app/src/index.html
+            - name: DATA_PATH
+              value: /data/store.json
+            - name: ISSUER_EMAIL
+              value: "info@aenix.io"
           volumeMounts:
-            - name: bank
-              mountPath: /bank
-              readOnly: true
+            - { name: src,  mountPath: /app/src,  readOnly: true }
+            - { name: keys, mountPath: /app/keys, readOnly: true }
+            - { name: bank, mountPath: /bank,     readOnly: true }
+            - { name: data, mountPath: /data }
           resources:
-            requests: { cpu: 50m, memory: 128Mi }
-            limits:   { cpu: 500m, memory: 512Mi }
+            requests: { cpu: 50m, memory: 96Mi }
+            limits:   { cpu: 500m, memory: 256Mi }
           readinessProbe:
-            httpGet: { path: /healthz, port: 8080 }
+            httpGet: { path: /healthz, port: http }
           livenessProbe:
-            httpGet: { path: /healthz, port: 8080 }
+            httpGet: { path: /healthz, port: http }
             initialDelaySeconds: 10
       volumes:
+        - name: src
+          configMap: { name: exam-src }
+        - name: keys
+          configMap: { name: exam-keys }
         - name: bank
           secret: { secretName: exam-bank }
+        - name: data
+          persistentVolumeClaim: { claimName: exam-data }
 ---
 apiVersion: v1
 kind: Service
 metadata:
   name: exam
-  namespace: tenant-aenix
+  namespace: aenix-exam
 spec:
   selector: { app: exam }
   ports:
-    - port: 80
-      targetPort: 8080
+    - name: http
+      port: 80
+      targetPort: http
+---
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: exam
+  namespace: aenix-exam
+  annotations:
+    cert-manager.io/cluster-issuer: letsencrypt
+    # /admin/import accepts batches of certificate links
+    nginx.ingress.kubernetes.io/proxy-body-size: 8m
+spec:
+  ingressClassName: nginx
+  tls:
+    - hosts: [exam.cert.workshop.aenix.io]
+      secretName: exam-tls
+  rules:
+    - host: exam.cert.workshop.aenix.io
+      http:
+        paths:
+          - path: /
+            pathType: Prefix
+            backend:
+              service:
+                name: exam
+                port: { name: http }

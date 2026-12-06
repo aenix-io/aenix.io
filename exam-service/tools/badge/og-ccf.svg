@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2B8AF7"/>
+      <stop offset="1" stop-color="#0757BE"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="#ffffff"/>
+  <rect x="0" y="0" width="1200" height="12" fill="#0971EB"/>
+  <g transform="translate(70,85) scale(0.766)">
+    <polygon points="300,22 541,161 541,439 300,578 59,439 59,161" fill="url(#g)"/>
+    <polygon points="300,52 515,176 515,424 300,548 85,424 85,176" fill="none" stroke="#ffffff" stroke-opacity="0.55" stroke-width="4"/>
+    <text x="300" y="232" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="92" fill="#ffffff">Ænix</text>
+    <line x1="190" y1="266" x2="410" y2="266" stroke="#ffffff" stroke-opacity="0.7" stroke-width="2"/>
+    <text x="300" y="312" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="600" font-size="27" letter-spacing="3" fill="#ffffff">CERTIFICATION</text>
+    <text x="300" y="350" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="600" font-size="27" letter-spacing="3" fill="#ffffff">FOR COZYSTACK</text>
+    <rect x="160" y="388" width="280" height="54" rx="27" fill="#ffffff"/>
+    <text x="300" y="424" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="700" font-size="24" letter-spacing="2" fill="#0971EB">FUNDAMENTALS</text>
+  </g>
+  <text x="590" y="250" font-family="Helvetica, Arial, sans-serif" font-size="30" fill="#64748b">Verified certificate</text>
+  <text x="590" y="320" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="54" fill="#0f172a">Ænix Certification</text>
+  <text x="590" y="384" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="54" fill="#0f172a">for Cozystack</text>
+  <text x="590" y="440" font-family="Helvetica, Arial, sans-serif" font-weight="600" font-size="30" fill="#0971EB">Fundamentals</text>
+  <text x="590" y="540" font-family="Helvetica, Arial, sans-serif" font-size="24" fill="#94a3b8">Signed with Ed25519 · aenix.io/certification/verify</text>
+</svg>
