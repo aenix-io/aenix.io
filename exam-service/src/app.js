@@ -33,7 +33,7 @@ export function rateLimiter({ capacity = 20, perSec = 0.2 } = {}, clock = () => 
 export function createApp(cfg) {
   const BANK = cfg.bank || [];
   const SITE = cfg.siteBase || "https://aenix.io";
-  const SERVICE = cfg.serviceBase || "https://exam.cert.workshop.aenix.io";
+  const SERVICE = cfg.serviceBase || "https://cert.aenix.io";
   const ob = { ...cfg, siteBase: SITE, serviceBase: SERVICE,
                issuerName: cfg.issuerName || "AENIX Inc.", issuerEmail: cfg.issuerEmail || "info@aenix.io" };
   const DATA_PATH = cfg.dataPath || null;

@@ -61,7 +61,7 @@ spec:
             - name: SITE_BASE
               value: "https://aenix.io"
             - name: SERVICE_BASE
-              value: "https://exam.cert.workshop.aenix.io"
+              value: "https://cert.aenix.io"
             - name: BANK_PATH
               value: /bank/bank.json
             - name: KEYS_PATH
@@ -119,10 +119,10 @@ metadata:
 spec:
   ingressClassName: nginx
   tls:
-    - hosts: [exam.cert.workshop.aenix.io]
+    - hosts: [cert.aenix.io]
       secretName: exam-tls
   rules:
-    - host: exam.cert.workshop.aenix.io
+    - host: cert.aenix.io
       http:
         paths:
           - path: /

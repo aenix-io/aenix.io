@@ -44,7 +44,7 @@ page_type: "flag-page"
 
 <script>
 (function () {
-  var EXAM = "https://exam.cert.workshop.aenix.io";
+  var EXAM = "https://cert.aenix.io";
   var $ = function (id) { return document.getElementById(id); };
   var modal = $("exam-modal");
   var openM = function () { modal.style.display = "flex"; setTimeout(function () { $("exam-login").focus(); }, 50); };

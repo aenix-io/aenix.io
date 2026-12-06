@@ -87,7 +87,7 @@
       setTimeout(function () { URL.revokeObjectURL(u); }, 1500);
     }, 'image/png');
   }
-  var EXAM = 'https://exam.cert.workshop.aenix.io';
+  var EXAM = 'https://cert.aenix.io';
   var LINKEDIN_ORG_ID = '99012557';           // linkedin.com/company/aenix-io
   var BTN = 'padding:11px 18px;font-weight:600;border-radius:9px;cursor:pointer;font-size:15px;text-decoration:none;display:inline-block;line-height:1.3;';
   var BTN_MAIN = BTN + 'color:#fff;background:#0971EB;border:1px solid #0971EB;';

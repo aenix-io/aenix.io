@@ -15,7 +15,7 @@ const app = createApp({
   kid: env.SIGNING_KID || null,
   platform: env.PLATFORM_VERSION || "v1.6",
   siteBase: env.SITE_BASE || "https://aenix.io",
-  serviceBase: env.SERVICE_BASE || "https://exam.cert.workshop.aenix.io",
+  serviceBase: env.SERVICE_BASE || "https://cert.aenix.io",
   admin: env.ADMIN_TOKEN || "",
   html: readOpt(env.HTML_PATH || "/app/src/index.html", "utf8"),
   dataPath: env.DATA_PATH || "/data/store.json",

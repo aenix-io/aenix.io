@@ -11,7 +11,7 @@ code mounted from a ConfigMap; there is nothing to build.
 `aenix.io` is Hugo on GitHub Pages. A static page cannot keep secrets: a bank shipped in
 JavaScript becomes public, and a password checked in the browser is not checked at all.
 
-The service lives on `exam.cert.workshop.aenix.io`, a subdomain of `aenix.io`, on purpose:
+The service lives on `cert.aenix.io`, a subdomain of `aenix.io`, on purpose:
 browsers treat it as the same site, so the session is not subject to third-party cookie
 restrictions that would break a 90-minute exam for some people.
 
@@ -127,7 +127,7 @@ programme README, the badge), so trust does not reduce to write access to the si
 
 Kubernetes, namespace `aenix-exam`, manifest `deploy/service.yaml`: one replica (the store
 is a single JSON file), `Recreate` strategy, PVC `exam-data` at `/data`, Service and an
-Ingress for `exam.cert.workshop.aenix.io` (ingress-nginx, cert-manager issuer
+Ingress for `cert.aenix.io` (ingress-nginx, cert-manager issuer
 `letsencrypt`).
 
 From the repository root:
@@ -159,7 +159,7 @@ kubectl apply -f exam-service/deploy/service.yaml
 | `KEYS_PATH` | verification keys, same format as `data/cert_keys.json` |
 | `BANK_PATH` | question bank JSON |
 | `DATA_PATH` | store snapshot, `/data/store.json` |
-| `SITE_BASE`, `SERVICE_BASE` | `https://aenix.io`, `https://exam.cert.workshop.aenix.io` |
+| `SITE_BASE`, `SERVICE_BASE` | `https://aenix.io`, `https://cert.aenix.io` |
 | `PLATFORM_VERSION` | Cozystack version the exam is pinned to |
 | `ISSUER_EMAIL` | contact address in the Open Badges issuer profile (required by OB 2.0) |
 | `BADGE_PNG_PATH` | optional local badge PNG; by default it is fetched from the site once |
@@ -173,7 +173,7 @@ most every 400 ms and on shutdown. For an off-cluster copy:
 
 ```bash
 curl -fsS -H "Authorization: Bearer $ADMIN_TOKEN" \
-  https://exam.cert.workshop.aenix.io/admin/export > exam-store-$(date +%F).json
+  https://cert.aenix.io/admin/export > exam-store-$(date +%F).json
 ```
 
 The export contains candidate credentials; store it like a secret.
@@ -189,7 +189,7 @@ token is skipped, not overwritten.
 
 ```bash
 curl -fsS -H "Authorization: Bearer $ADMIN_TOKEN" -H 'content-type: application/json' \
-  --data @links.json https://exam.cert.workshop.aenix.io/admin/import
+  --data @links.json https://cert.aenix.io/admin/import
 ```
 
 ## Question bank
