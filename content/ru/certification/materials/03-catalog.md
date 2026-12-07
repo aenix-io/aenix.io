@@ -3,7 +3,7 @@ title: "Каталог управляемых сервисов"
 description: "Что можно заказать у платформы, что происходит после нажатия кнопки и почему это всегда один и тот же механизм."
 lesson: 3
 weight: 3
-layout: "cert-lesson"
+layout: "v2-cert-lesson"
 language: "ru"
 url: "/ru/certification/materials/catalog/"
 hreflang_en: "/certification/materials/catalog/"

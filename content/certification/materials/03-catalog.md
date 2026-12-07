@@ -1,9 +1,12 @@
 ---
-title: "Managed applications catalog"
+# Figma 447:8310 / 447:8464 name the lesson; before the 2026 redesign it was
+# titled "Managed applications catalog".
+title: "Application catalog"
 description: "What you can order from the platform, what happens after you click the button, and why it is always the same mechanism."
 lesson: 3
 weight: 3
-layout: "cert-lesson"
+layout: "v2-cert-lesson"
+card_text: "Deploy managed applications from the catalog."
 language: "en"
 url: "/certification/materials/catalog/"
 hreflang_ru: "/ru/certification/materials/catalog/"

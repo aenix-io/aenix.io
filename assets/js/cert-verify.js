@@ -15,11 +15,13 @@
     for (var i = 0; i < bin.length; i++) a[i] = bin.charCodeAt(i);
     return a;
   }
-  function say(cls, title, rows, note) {
-    out.innerHTML = '<div class="q"><h2 style="margin-top:0">' + title + '</h2>' +
-      (rows ? '<table class="cert__facts">' + rows + '</table>' : '') +
-      (note ? '<p class="q__why">' + note + '</p>' : '') + '</div>';
-    out.className = cls;
+  // tone: 'ok' — подпись верна и сертификат действует, 'no' — недействителен,
+  // '' — проверить не получилось или проверять нечего. Тон красит только значок.
+  function say(tone, title, rows, note) {
+    out.innerHTML = '<div class="card cert-panel cert-verify__result"' + (tone ? ' data-tone="' + tone + '"' : '') + '>' +
+      '<h2 class="cert-panel__title cert-verify__title">' + title + '</h2>' +
+      (rows ? '<table class="cert-kv">' + rows + '</table>' : '') +
+      (note ? '<p class="cert-verify__note">' + note + '</p>' : '') + '</div>';
   }
   function esc(s) {
     return String(s).replace(/[<>&"]/g, function (c) {
@@ -89,10 +91,11 @@
   }
   function addDownload(c) {
     var b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'btn btn--primary cert-verify__download';
     b.textContent = L('Скачать сертификат (PNG)', 'Download certificate (PNG)');
-    b.style.cssText = 'margin-top:18px;padding:12px 20px;font-weight:600;color:#fff;background:#2f6fed;border:0;border-radius:9px;cursor:pointer;font-size:15px';
     b.addEventListener('click', function () { downloadCert(c); });
-    var q = out.querySelector('.q') || out; q.appendChild(b);
+    var q = out.querySelector('.cert-verify__result') || out; q.appendChild(b);
   }
 
   // Поиск по номеру: резолвим serial -> token в exam-службе (CORS разрешён для aenix.io,
@@ -128,7 +131,7 @@
     }
     // Токен есть — это проверка конкретного сертификата, а не посадочная.
     // Прячем общий подзаголовок и блок «поиск по номеру», чтобы не мозолили глаза.
-    var _lead = document.querySelector('.lead'); if (_lead) _lead.style.display = 'none';
+    var _lead = document.querySelector('[data-verify-lead]'); if (_lead) _lead.hidden = true;
     var dot = frag.lastIndexOf('.');
     if (dot < 1 || !/^[A-Za-z0-9_.\-]+$/.test(frag)) {
       return say('', L('Ссылка испорчена', 'Broken link'), '', L('Похоже, при копировании часть ссылки потерялась.', 'It looks like part of the link was lost when it was copied.'));
@@ -150,11 +153,11 @@
               expires: data[9], beta: !!data[10] };
 
     var key = KEYS.filter(function (k) { return k.kid === c.kid; })[0];
-    if (!key) return say('', L('Ключ неизвестен', 'Unknown key'), '', L('Сертификат подписан ключом, которого нет в нашем реестре.', 'The certificate is signed with a key that is not in our registry.'));
+    if (!key) return say('no', L('Ключ неизвестен', 'Unknown key'), '', L('Сертификат подписан ключом, которого нет в нашем реестре.', 'The certificate is signed with a key that is not in our registry.'));
     // Срок ключа сверяем с датой ВЫДАЧИ, а не с сегодняшним днём: иначе в день
     // истечения ключа разом стали бы недействительны все выданные им сертификаты.
     if (c.issued < key.not_before || c.issued > key.not_after) {
-      return say('', L('Сертификат не подтверждён', 'Certificate not confirmed'), '', L('Дата выдачи не попадает в срок действия ключа.', 'The issue date falls outside the validity period of the key.'));
+      return say('no', L('Сертификат не подтверждён', 'Certificate not confirmed'), '', L('Дата выдачи не попадает в срок действия ключа.', 'The issue date falls outside the validity period of the key.'));
     }
 
     var ok = false;
@@ -166,7 +169,7 @@
         'Your browser cannot verify this type of signature. That does not mean the certificate ' +
         'is bad: open the link in a recent Chrome, Safari or Firefox.'));
     }
-    if (!ok) return say('', L('Подпись неверна', 'Invalid signature'), '', L('Данные не соответствуют подписи. Сертификат недействителен.', 'The data does not match the signature. The certificate is not valid.'));
+    if (!ok) return say('no', L('Подпись неверна', 'Invalid signature'), '', L('Данные не соответствуют подписи. Сертификат недействителен.', 'The data does not match the signature. The certificate is not valid.'));
 
     var rows =
       '<tr><td>' + L('Имя', 'Name') + '</td><td><strong>' + esc(c.name) + '</strong></td></tr>' +
@@ -180,7 +183,7 @@
 
     var today = new Date().toISOString().slice(0, 10);
     if (c.expires < today) {
-      return say('', L('Срок действия истёк', 'Expired'), rows,
+      return say('no', L('Срок действия истёк', 'Expired'), rows,
         L('Подпись верна, но сертификат просрочен. Он продлевается сдачей следующей ступени.',
           'The signature is valid, but the certificate has expired. It is renewed by passing the next level.'));
     }
@@ -200,7 +203,7 @@
     } catch (e) { /* оставляем rev = null */ }
 
     if (rev && rev.indexOf(c.serial) !== -1) {
-      return say('', L('Сертификат отозван', 'Certificate revoked'), rows, L('Этот номер внесён в список отозванных.', 'This number is on the revocation list.'));
+      return say('no', L('Сертификат отозван', 'Certificate revoked'), rows, L('Этот номер внесён в список отозванных.', 'This number is on the revocation list.'));
     }
     if (rev === null || revAge > 60) {
       say('', L('Подпись верна, список отзывов недоступен', 'Signature valid, revocation list unavailable'), rows,
@@ -210,7 +213,7 @@
         'the list did not load or has not been updated for a long time.'));
       addDownload(c); return;
     }
-    say('', L('Сертификат действителен', 'Certificate valid'), rows, L('Подпись верна, в списке отозванных не значится.', 'The signature is valid and the certificate is not on the revocation list.'));
+    say('ok', L('Сертификат действителен', 'Certificate valid'), rows, L('Подпись верна, в списке отозванных не значится.', 'The signature is valid and the certificate is not on the revocation list.'));
     addDownload(c);
   }
   run();

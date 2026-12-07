@@ -3,7 +3,7 @@ title: "Как это вообще работает"
 description: "Желаемое состояние, операторы и GitOps — четыре идеи, на которых держится всё остальное."
 lesson: 7
 weight: 7
-layout: "cert-lesson"
+layout: "v2-cert-lesson"
 language: "ru"
 url: "/ru/certification/materials/cloud-native/"
 hreflang_en: "/certification/materials/cloud-native/"

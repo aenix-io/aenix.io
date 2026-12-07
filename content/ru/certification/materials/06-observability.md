@@ -3,7 +3,7 @@ title: "Наблюдаемость и резервные копии"
 description: "Кто собирает метрики и журналы, где их смотреть и чем резервная копия отличается от отказоустойчивости."
 lesson: 6
 weight: 6
-layout: "cert-lesson"
+layout: "v2-cert-lesson"
 language: "ru"
 url: "/ru/certification/materials/observability/"
 hreflang_en: "/certification/materials/observability/"

@@ -1,9 +1,12 @@
 ---
+# Figma 447:8310 / 447:8464 name the lesson; before the 2026 redesign it was
+# titled "Networking".
 title: "Networking"
 description: "Four components, each with its own job: who carries packets inside, who separates tenant networks, who hands out external addresses and who lets HTTP in."
 lesson: 5
 weight: 5
-layout: "cert-lesson"
+layout: "v2-cert-lesson"
+card_text: "Learn how workloads connect across a deployment."
 language: "en"
 url: "/certification/materials/networking/"
 hreflang_ru: "/ru/certification/materials/networking/"

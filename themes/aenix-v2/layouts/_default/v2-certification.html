@@ -2,26 +2,29 @@
 {{- /* /certification/, 2026 theme (Figma "09 · About, Partners, Company,
        Demo & Certification": dark 271:6787, light 271:6575, mobile
        271:7190 / 271:7000). Copy: data/v2/certification.yaml.
-       Only this landing is redesigned. The sub-pages (exam, materials,
-       practice, rules, agreement, verify) and /ru/certification/ keep the
-       legacy layouts set in their own front matter.
+       The Russian edition (/ru/certification/, no mockup of its own) uses
+       this layout too, with its copy in its front matter "hub" (the same
+       keys as the data file) instead of data/v2/certification.yaml.
+       The sub-pages have their own v2-cert-* layouts.
        #security-compliance is linked from the header's Resources menu.
        Card links: the visible "… →" label is the stretched link, so its
        accessible name starts with what voice-control users see (WCAG 2.5.3)
        and the card headings stay plain text. The seven identical evidence
        labels get the card title as hidden context. */ -}}
-{{- $d := site.Data.v2.certification -}}
-<html lang="{{ site.LanguageCode | default "en" }}" data-theme="dark">
+{{- $d := .Params.hub | default site.Data.v2.certification -}}
+{{- $ru := eq (.Params.language | default "en") "ru" -}}
+<html lang="{{ cond $ru "ru" (site.LanguageCode | default "en") }}" data-theme="dark">
 <head>
   {{ partial "v2/head.html" . }}
 </head>
 <body class="v2 v2-certification">
-  <a class="skip-link" href="#content">Skip to content</a>
+  <a class="skip-link" href="#content">{{ cond $ru "Перейти к содержанию" "Skip to content" }}</a>
   {{ partial "v2/header.html" . }}
   <main id="content" class="cert-main" data-pagefind-body data-pagefind-meta="title:{{ $d.title }} {{ $d.accent }}">
     <section class="cert-hero" aria-labelledby="page-title">
       <div class="container cert-hero__grid">
         <div class="cert-hero__intro">
+          {{ partial "lang-switch.html" . }}
           <p class="cert-eyebrow">{{ $d.eyebrow }}</p>
           <h1 class="cert-hero__title" id="page-title">
             <span class="rs-line">{{ partial "v2/nobr.html" $d.title }}</span>
@@ -63,7 +66,7 @@
             <span class="icon-tile icon-tile--lg" aria-hidden="true">{{ partial "v2/icon.html" (dict "name" .icon "size" 23 "stroke" 1.58) }}</span>
             <h3 class="cert-card__title">{{ partial "v2/nobr.html" .title }}</h3>
             <p class="cert-card__text">{{ partial "v2/nobr.html" .text }}</p>
-            <a class="cert-card__more card__stretch" href="{{ .url }}"{{ if .new_tab }} target="_blank" rel="noopener"{{ end }}>{{ .link }}{{ if .new_tab }}<span class="sr-only"> (opens in a new tab)</span>{{ end }}{{ partial "v2/icon.html" (dict "name" "arrow-right" "size" 16) }}</a>
+            <a class="cert-card__more card__stretch" href="{{ .url }}"{{ if .new_tab }} target="_blank" rel="noopener"{{ end }}>{{ .link }}{{ if .new_tab }}<span class="sr-only"> {{ cond $ru "(откроется в новой вкладке)" "(opens in a new tab)" }}</span>{{ end }}{{ partial "v2/icon.html" (dict "name" "arrow-right" "size" 16) }}</a>
           </li>
           {{- end }}
         </ul>

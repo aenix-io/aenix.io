@@ -1,8 +1,14 @@
 ---
-title: "CCF exam materials"
+title: "CCF study materials"
 description: "Seven lessons and a cheat sheet — exactly what the exam asks about, and nothing beyond it. One evening to read, reinforced by the labs."
 eyebrow: "Ænix Certification for Cozystack · preparation"
-layout: "cert-materials"
+layout: "v2-cert-materials"
+# 2026 design (Figma 447:8310): H1, introduction and buttons are the Figma's.
+# The lesson cards take their copy from each lesson's front matter.
+lead: "Seven lessons and a cheat sheet to prepare for the Cozystack Fundamentals exam."
+actions:
+  - { label: "Download PDF", url: "/certification/ccf-materials.pdf", download: true }
+  - { label: "Try practice questions", url: "/certification/practice/" }
 language: "en"
 url: "/certification/materials/"
 hreflang_ru: "/ru/certification/materials/"

@@ -3,7 +3,7 @@ title: "Тенанты и доступ"
 description: "Как платформа делит себя между тенантами, откуда берутся квоты и почему тенант — это не просто namespace."
 lesson: 2
 weight: 2
-layout: "cert-lesson"
+layout: "v2-cert-lesson"
 language: "ru"
 url: "/ru/certification/materials/tenants/"
 hreflang_en: "/certification/materials/tenants/"

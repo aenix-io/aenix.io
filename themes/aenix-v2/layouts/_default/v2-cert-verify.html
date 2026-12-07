@@ -1,0 +1,129 @@
+{{- /* /certification/verify/ and the Russian edition: certificate check,
+       2026 theme. No mockup: the page introduction and card of "CCF exam ·
+       Overview" (Figma 447:8949).
+
+       This page is deliberately built WITHOUT the shared site chrome. The URL
+       fragment carries the certificate holder's name, and the shared head and
+       footer load analytics and consent scripts — the name would leak to third
+       parties. Nothing here points outside aenix.io (CI checks this: .github/
+       workflows/hugo.yaml "Verify certification pages"), and the CSP allows
+       only same-origin scripts, styles and fonts plus the exam service for the
+       serial lookup. So: its own small header (logo, language, theme), its own
+       CSS bundle of the theme files it needs, an external theme script
+       (inline scripts do not run under this CSP), and the logic in
+       assets/js/cert-verify.js. noindex: front matter robots. */ -}}
+{{- $t := partial "v2/cert/t.html" . -}}
+{{- $ru := $t.ru -}}
+<!DOCTYPE html>
+<html lang="{{ $t.lang }}" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self' https://exam.cert.workshop.aenix.io; base-uri 'none'; form-action 'none'">
+<meta name="robots" content="{{ .Params.robots | default "noindex, nofollow" }}">
+<meta name="referrer" content="no-referrer">
+<title>{{ .Title }} – Ænix</title>
+<meta name="color-scheme" content="dark light">
+{{- /* Theme before first paint, and the header toggle (same storage key as the site). */}}
+{{- $theme := `(function(){var d=document.documentElement,t="dark";try{t=localStorage.getItem("aenix-theme")||"dark"}catch(e){}if(t!=="light")t="dark";d.setAttribute("data-theme",t);
+function set(x){d.setAttribute("data-theme",x);try{localStorage.setItem("aenix-theme",x)}catch(e){}
+document.querySelectorAll("[data-theme-toggle]").forEach(function(b){b.setAttribute("aria-pressed",String(x==="light"));b.setAttribute("aria-label",x==="light"?"Switch to dark theme":"Switch to light theme")})}
+document.addEventListener("DOMContentLoaded",function(){set(d.getAttribute("data-theme")==="light"?"light":"dark");
+document.querySelectorAll("[data-theme-toggle]").forEach(function(b){b.addEventListener("click",function(){set(d.getAttribute("data-theme")==="light"?"dark":"light")})})})})();` | resources.FromString "js/cert-verify-theme.js" | minify | fingerprint }}
+<script src="{{ $theme.RelPermalink }}"></script>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/v2/fonts/nunito-sans-var-latin.woff2" as="font" type="font/woff2" crossorigin>
+{{- $css := slice
+  (resources.Get "v2/css/tokens.css")
+  (resources.Get "v2/css/base.css")
+  (resources.Get "v2/css/header.css")
+  (resources.Get "v2/css/certification.css")
+  | resources.Concat "v2/css/cert-verify.css" | minify | fingerprint }}
+<link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
+</head>
+<body class="v2 v2-cert v2-cert-verify">
+  <a class="skip-link" href="#content">{{ $t.skip }}</a>
+  <header class="site-header cert-verify-header">
+    <div class="container site-header__bar">
+      <a class="site-header__brand" href="/" aria-label="Ænix home">{{ partial "v2/logo.html" . }}</a>
+      <div class="site-header__actions">
+        {{ partial "lang-switch.html" . }}
+        <button class="icon-btn icon-btn--round theme-toggle" type="button" data-theme-toggle aria-pressed="false" aria-label="Switch to light theme">
+          {{ partial "v2/icon.html" (dict "name" "sun" "size" 18 "class" "icon--sun") }}
+          {{ partial "v2/icon.html" (dict "name" "moon" "size" 18 "class" "icon--moon") }}
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="content" class="cert-main" data-tpl="cert-verify">
+    {{- /* The language switch sits in the header here, not above the H1. */}}
+    <section class="cert-intro-band" aria-labelledby="page-title">
+      <div class="container">
+        <div class="cert-intro">
+          <div class="cert-intro__top">
+            <a class="cert-back" href="{{ $t.base }}">{{ partial "v2/icon.html" (dict "name" "arrow-left" "size" 20) }}<span>{{ $t.certification }}</span></a>
+          </div>
+          <h1 class="cert-intro__title" id="page-title">{{ partial "v2/nobr.html" .Title }}</h1>
+          <p class="cert-intro__lead" data-verify-lead>{{ .Description }}</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="cert-band cert-band--subtle">
+      <div class="container cert-verify">
+        <div id="verify" aria-live="polite">
+          <div class="card cert-panel cert-verify__result">
+            <h2 class="cert-panel__title">{{ cond $ru "Проверяем…" "Checking…" }}</h2>
+          </div>
+        </div>
+        <p class="cert-verify__privacy">
+          {{- if $ru }}
+          Проверка идёт прямо в этом браузере: данные сертификата и подпись под
+          ними лежат в самой ссылке. Ни к нам, ни к какой-либо базе страница не обращается — кроме
+          списка отозванных сертификатов.
+          {{- else }}
+          The check runs right here in your browser: the certificate data and its
+          signature are carried in the link itself. The page does not contact us or any database,
+          except to fetch the list of revoked certificates.
+          {{- end }}
+        </p>
+
+        <section id="by-serial" class="card cert-panel cert-lookup" aria-labelledby="by-serial-h">
+          <h2 class="cert-panel__title cert-lookup__title" id="by-serial-h">{{ cond $ru "Проверить сертификат по номеру" "Check a certificate by number" }}</h2>
+          <p class="cert-panel__text">{{ if $ru }}Введите номер вида <code>CCF-2026-XXXXX</code> — найдём сертификат и проверим его подпись.{{ else }}Enter a number like <code>CCF-2026-XXXXX</code> and we will find the certificate and check its signature.{{ end }}</p>
+          <div class="cert-lookup__row">
+            <input class="cert-field__input" id="serial-in" type="text" aria-labelledby="by-serial-h" placeholder="CCF-2026-XXXXX" autocomplete="off" autocapitalize="characters" spellcheck="false">
+            <button class="btn btn--primary" id="serial-go" type="button">{{ cond $ru "Проверить" "Check" }}</button>
+          </div>
+          <p id="serial-err" class="cert-lookup__err" role="alert"></p>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <footer class="cert-verify-footer">
+    <div class="container">
+      <p>
+        {{- if $ru }}
+        Сертификаты выдаёт AENIX Inc. в рамках своей программы сертификации по Cozystack.
+        Cozystack — товарный знак The Linux Foundation. Сертификация проводится компанией
+        AENIX Inc. и не выдаётся ни проектом Cozystack, ни Linux Foundation.
+        {{- else }}
+        Certificates are issued by AENIX Inc. under its certification programme for Cozystack.
+        Cozystack is a trademark of The Linux Foundation. The certification is run by
+        AENIX Inc. and is not issued by the Cozystack project or by the Linux Foundation.
+        {{- end }}
+      </p>
+      <p>© {{ now.Year }} Ænix</p>
+    </div>
+  </footer>
+{{- /* The key registry is an EXTERNAL script: the CSP here is script-src 'self'
+       without 'unsafe-inline', so an inline script would silently not run and
+       the registry would stay empty (every certificate shown as "unknown key"). */}}
+{{ $certKeys := printf "window.__CERT_KEYS__=%s;" (site.Data.cert_keys | jsonify) | resources.FromString "js/cert-keys.js" | minify | fingerprint }}
+<script src="{{ $certKeys.RelPermalink }}"></script>
+{{ $js := resources.Get "js/cert-verify.js" | minify | fingerprint }}
+<script src="{{ $js.RelPermalink }}" type="module"></script>
+</body>
+</html>

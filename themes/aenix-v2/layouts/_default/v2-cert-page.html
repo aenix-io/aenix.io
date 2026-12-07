@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+{{- /* Text pages of the certification programme, 2026 theme: /certification/
+       rules/ and /agreement/ and their Russian editions. No mockup of their
+       own: the page introduction of "CCF exam · Overview" (Figma 447:8949)
+       with a back link to the exam, then the lesson reading layout (447:8511)
+       with the "On this page" panel. Front matter: back (label, url) to
+       point the back link elsewhere; doc_version for a versioned document. */ -}}
+{{- $t := partial "v2/cert/t.html" . -}}
+{{- $back := .Params.back | default (dict "label" $t.exam "url" (printf "%sexam/" $t.base)) -}}
+<html lang="{{ $t.lang }}" data-theme="dark">
+<head>
+  {{ partial "v2/head.html" . }}
+</head>
+<body class="v2 v2-cert v2-cert-page">
+  <a class="skip-link" href="#content">{{ $t.skip }}</a>
+  {{ partial "v2/header.html" . }}
+  <main id="content" class="cert-main" data-tpl="cert-page" data-pagefind-body data-pagefind-meta="title:{{ .Title }}">
+    {{ partial "v2/cert/hero.html" (dict
+        "page" .
+        "back" $back
+        "title" .Title
+        "lead" .Description
+        "meta" (cond (isset .Params "doc_version") (printf "%s %v" $t.version .Params.doc_version) "")) }}
+    {{ partial "v2/cert/prose.html" (dict "html" .Content "t" $t) }}
+  </main>
+  {{ partial "v2/footer.html" . }}
+  {{ partial "v2/scripts.html" . }}
+</body>
+</html>

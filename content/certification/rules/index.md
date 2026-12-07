@@ -2,7 +2,7 @@
 title: "Exam rules"
 description: "What is allowed, what is not, how many attempts you get and what to do if everything breaks mid-exam."
 eyebrow: "CCF exam"
-layout: "cert-page"
+layout: "v2-cert-page"
 language: "en"
 url: "/certification/rules/"
 hreflang_ru: "/ru/certification/rules/"

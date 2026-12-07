@@ -2,80 +2,57 @@
 title: "CCF exam"
 description: "Ænix Certification for Cozystack — Fundamentals — 60 questions, 90 minutes. Access required."
 eyebrow: "Ænix Certification for Cozystack — Fundamentals · beta"
-layout: "cert-page"
+layout: "v2-cert-exam"
+# 2026 design (Figma 447:8949 "CCF exam · Overview", sign-in card 447:9095).
+lead: "Ænix Certification for Cozystack · Fundamentals"
+actions:
+  - { label: "Start the exam", type: "button", id: "exam-open", attrs: "aria-haspopup=\"dialog\"" }
+  - { label: "Study materials", url: "/certification/materials/" }
+overview:
+  label: "Exam overview"
+  facts:
+    - { value: "60", label: "Questions" }
+    - { value: "90 min", label: "Exam time" }
+    - { value: "English", label: "Exam language" }
+  text: "An individual account is required. Request your login details from Timur Tukaev before starting."
+  links:
+    - { label: "Get exam access on Telegram", url: "https://t.me/tym83", external: true }
+    - { label: "Read exam rules", url: "/certification/rules/" }
+signin:
+  title: "Sign in to the exam"
+  text: "Use the login and password issued for your CCF exam."
+  login: "Login"
+  login_placeholder: "e.g. ccf-ab12cd"
+  password: "Password"
+  password_placeholder: "Enter your password"
+  submit: "Sign in and start"
+  close: "Back to exam"
+  request: { label: "Request access", url: "https://t.me/tym83" }
+  errors:
+    empty: "Enter your login and password."
+    wrong: "Incorrect login or password."
+    down: "The service is unavailable. Try again later or message @tym83."
 language: "en"
 url: "/certification/exam/"
 hreflang_ru: "/ru/certification/exam/"
 page_type: "flag-page"
 ---
 
-The exam is 60 questions, 90 minutes. You sign in with a login and password: we issue them personally, one person — one account.
-
-<div class="cert-note" style="background:#fff7ed;border:1px solid #fed7aa;color:#9a3412;border-radius:10px;padding:14px 16px;margin:18px 0">
-  <strong>Get your login and password first.</strong> Timur issues them personally — message
-  <a href="https://t.me/tym83" target="_blank" rel="noopener"><strong>@tym83 on Telegram</strong></a> or
-  <a href="https://www.linkedin.com/in/timur-tukaev/" target="_blank" rel="noopener"><strong>Timur Tukaev on LinkedIn</strong></a>.
-  You will need your name in Latin script — it goes on the certificate and cannot be changed afterwards.
-</div>
-
-Managers enrolling a team can also [contact us](/contact/) with the number of engineers and their names in Latin script.
-
-<button id="exam-open" style="width:100%;max-width:420px;display:block;padding:16px 20px;font-size:18px;font-weight:700;color:#fff;background:#2f6fed;border:0;border-radius:12px;cursor:pointer">Start the exam →</button>
-
-<div id="exam-modal" style="display:none;position:fixed;inset:0;background:rgba(15,23,42,.55);z-index:1000;align-items:center;justify-content:center;padding:16px">
-  <div style="background:#fff;max-width:460px;width:100%;border-radius:16px;padding:24px;box-shadow:0 20px 60px rgba(0,0,0,.25)">
-    <div style="display:flex;align-items:center;margin-bottom:6px">
-      <h3 style="margin:0;font-size:19px">Sign in to the exam</h3>
-      <button id="exam-close" style="margin-left:auto;background:#fff;border:0;font-size:22px;color:#64748b;cursor:pointer;padding:0 4px">×</button>
-    </div>
-    <div style="background:#fff7ed;border:1px solid #fed7aa;color:#9a3412;border-radius:10px;padding:12px 14px;font-size:14px;margin:10px 0 16px">
-      <strong>No login and password?</strong> Message
-      <a href="https://t.me/tym83" target="_blank" rel="noopener"><strong>@tym83 (Telegram)</strong></a> or
-      <a href="https://www.linkedin.com/in/timur-tukaev/" target="_blank" rel="noopener"><strong>Timur Tukaev (LinkedIn)</strong></a> — we issue them personally.
-    </div>
-    <label style="display:block;font-weight:600;font-size:14px;margin-bottom:6px">Login</label>
-    <input id="exam-login" type="text" autocomplete="username" placeholder="e.g. ccf-ab12cd" style="width:100%;padding:11px 12px;border:1px solid #e2e8f0;border-radius:9px;font-size:16px;box-sizing:border-box">
-    <label style="display:block;font-weight:600;font-size:14px;margin:14px 0 6px">Password</label>
-    <input id="exam-pass" type="password" autocomplete="current-password" style="width:100%;padding:11px 12px;border:1px solid #e2e8f0;border-radius:9px;font-size:16px;box-sizing:border-box">
-    <div id="exam-err" style="color:#dc2626;font-size:14px;min-height:20px;margin-top:10px"></div>
-    <button id="exam-go" style="width:100%;padding:13px;font-size:16px;font-weight:700;color:#fff;background:#2f6fed;border:0;border-radius:10px;cursor:pointer">Sign in and start</button>
-  </div>
-</div>
-
-<script>
-(function () {
-  var EXAM = "https://exam.cert.workshop.aenix.io";
-  var $ = function (id) { return document.getElementById(id); };
-  var modal = $("exam-modal");
-  var openM = function () { modal.style.display = "flex"; setTimeout(function () { $("exam-login").focus(); }, 50); };
-  var closeM = function () { modal.style.display = "none"; $("exam-err").textContent = ""; };
-  $("exam-open").addEventListener("click", openM);
-  $("exam-close").addEventListener("click", closeM);
-  modal.addEventListener("click", function (e) { if (e.target === modal) closeM(); });
-  async function go() {
-    $("exam-err").textContent = "";
-    var login = $("exam-login").value.trim(), password = $("exam-pass").value;
-    if (!login || !password) { $("exam-err").textContent = "Enter your login and password."; return; }
-    $("exam-go").disabled = true;
-    try {
-      var r = await fetch(EXAM + "/login", { method: "POST", headers: { "content-type": "application/json" },
-        body: JSON.stringify({ login: login, password: password }) });
-      var d = await r.json().catch(function () { return {}; });
-      if (!r.ok) { $("exam-err").textContent = d.error || "Incorrect login or password."; $("exam-go").disabled = false; return; }
-      // The service no longer needs the password: send the user to the exam with the account in the fragment.
-      var frag = "#a=" + encodeURIComponent(d.account) + (d.name ? "&n=" + encodeURIComponent(d.name) : "");
-      window.location.href = EXAM + "/" + frag;
-    } catch (e) {
-      $("exam-err").textContent = "The service is unavailable. Try again later or message @tym83.";
-      $("exam-go").disabled = false;
-    }
-  }
-  $("exam-go").addEventListener("click", go);
-  $("exam-pass").addEventListener("keydown", function (e) { if (e.key === "Enter") go(); });
-})();
-</script>
+<!-- 2026 design: the "Start the exam" button and the sign-in dialog live in the
+     layout (v2-cert-exam.html, partial v2/cert/exam-signin.html, copy in the
+     front matter above); the page introduction and overview card are the
+     Figma's (447:8949). The text below is the exam guide from before. -->
 
 ## Before you start
+
+The exam is 60 questions, 90 minutes. You sign in with a login and password: we issue them personally, one person — one account.
+
+<p class="cert-note"><strong>Get your login and password first.</strong> Timur issues them personally — message
+<a href="https://t.me/tym83" target="_blank" rel="noopener">@tym83 on Telegram</a> or
+<a href="https://www.linkedin.com/in/timur-tukaev/" target="_blank" rel="noopener">Timur Tukaev on LinkedIn</a>.
+You will need your name in Latin script — it goes on the certificate and cannot be changed afterwards.</p>
+
+Managers enrolling a team can also [contact us](/contact/) with the number of engineers and their names in Latin script.
 
 **Make sure you have an hour and a half in one sitting.** The clock runs on the server and does not
 stop while you are away. A dropped connection is not a problem — answers are saved immediately, and you

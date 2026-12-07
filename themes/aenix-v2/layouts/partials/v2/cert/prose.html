@@ -1,0 +1,54 @@
+{{- /* Lesson reading layout (Figma 447:8511 "Lesson reading layout"): the
+       text column (764) and the "On this page" panel (300) beside it; on
+       phones the panel follows the text, as in the 390 frames.
+       dict:
+         html   rendered content (string)
+         t      strings (partial "v2/cert/t.html")
+         next   dict label url — the link after the text (optional)
+         toc    false to leave the panel out (default true)
+         id     section id (optional)
+       The panel lists the H2s plus the closing "What the exam will ask" box
+       (the lesson's self-check, last in the Figma list). Hyphenated words in
+       the headings never break at a line end (partial "v2/nobr.html"). */ -}}
+{{- $html := .html -}}
+{{- $t := .t -}}
+{{- /* Hyphenated words in headings stay whole. Lesson headings are plain
+       text; a heading with markup inside is left as it is. */ -}}
+{{- range findRESubmatch `(<h[2-4][^>]*>)([^<]*)(</h[2-4]>)` $html -}}
+  {{- $new := printf "%s%s%s" (index . 1) (replaceRE `(\S+-\S+)` `<span class="nobr">$1</span>` (index . 2)) (index . 3) -}}
+  {{- $html = replace $html (index . 0) $new -}}
+{{- end -}}
+{{- /* Tables scroll sideways inside their own frame on narrow screens. */ -}}
+{{- $html = replace (replace $html "<table>" `<div class="cert-table"><table>`) "</table>" "</table></div>" -}}
+{{- /* The self-check box gets an anchor for the panel. */ -}}
+{{- $examBox := "" -}}
+{{- with findRESubmatch `<div class="exam-box">\s*<h4>([^<]+)</h4>` $html 1 -}}
+  {{- $examBox = index (index . 0) 1 -}}
+  {{- $html = replace $html `<div class="exam-box">` `<div class="exam-box" id="exam-questions">` -}}
+{{- end -}}
+{{- $items := slice -}}
+{{- range findRESubmatch `<h2 id="([^"]+)"[^>]*>(.*?)</h2>` $html -}}
+  {{- $items = $items | append (dict "id" (index . 1) "label" (index . 2 | plainify | htmlUnescape)) -}}
+{{- end -}}
+{{- with $examBox }}{{ $items = $items | append (dict "id" "exam-questions" "label" .) }}{{ end -}}
+{{- $toc := and (ne .toc false) (gt (len $items) 1) -}}
+<section class="cert-read"{{ with .id }} id="{{ . }}"{{ end }}>
+  <div class="container cert-read__grid{{ if not $toc }} cert-read__grid--single{{ end }}">
+    <div class="cert-read__main">
+      <div class="cert-prose">{{ $html | safeHTML }}</div>
+      {{- with .next }}
+      <a class="cert-linkrow cert-read__next" href="{{ .url }}"><span>{{ partial "v2/nobr.html" .label }}</span>{{ partial "v2/icon.html" (dict "name" "chevron-right" "size" 20) }}</a>
+      {{- end }}
+    </div>
+    {{- if $toc }}
+    <nav class="cert-toc" aria-labelledby="toc-title">
+      <h2 class="cert-toc__title" id="toc-title">{{ $t.on_this_page }}</h2>
+      <ul class="cert-toc__list" role="list">
+        {{- range $items }}
+        <li><a class="cert-linkrow" href="#{{ .id }}"><span>{{ partial "v2/nobr.html" .label }}</span>{{ partial "v2/icon.html" (dict "name" "chevron-right" "size" 20) }}</a></li>
+        {{- end }}
+      </ul>
+    </nav>
+    {{- end }}
+  </div>
+</section>

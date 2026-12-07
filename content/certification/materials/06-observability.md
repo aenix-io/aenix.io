@@ -1,9 +1,12 @@
 ---
+# Figma 447:8310 / 447:8464 name the lesson; before the 2026 redesign it was
+# titled "Observability and backups".
 title: "Observability and backups"
 description: "Who collects metrics and logs, where to look at them, and how a backup differs from fault tolerance."
 lesson: 6
 weight: 6
-layout: "cert-lesson"
+layout: "v2-cert-lesson"
+card_text: "Monitor workloads and plan recovery."
 language: "en"
 url: "/certification/materials/observability/"
 hreflang_ru: "/ru/certification/materials/observability/"
