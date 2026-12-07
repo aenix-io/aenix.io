@@ -34,9 +34,9 @@ CARDS = [
      "One day, two tracks, one community for people building open clouds.",
      "Build  /  Run  /  Scale  /  Open"),
     ("og-aenixcon-cfp",
-     "CFP open · Closes November 1, 2026",
-     ["Speak at", "AenixCon 2026."],
-     "Submit your talk by November 1.<br>Decisions by November 5.",
+     "CFP open · Closes January 25, 2027",
+     ["Speak at", "AenixCon 2027."],
+     "Submit your talk by January 25.<br>Decisions by January 28.",
      "Online · February 24 · Free"),
 ]
 
