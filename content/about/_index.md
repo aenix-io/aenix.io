@@ -69,7 +69,7 @@ team:
     links:
       github: "lllamnyp"
       telegram: "lllamnyp"
-  - name: "Julia Pavlova"
+  - name: "Julia Shorokhova"
     role: "Back Office Manager"
     photo: "/images/uploads/2026/04/julia-pavlova.png"
     portrait: "v2/img/about/portrait-julia-pavlova.png"   # 2026 design (256×256 crop)
