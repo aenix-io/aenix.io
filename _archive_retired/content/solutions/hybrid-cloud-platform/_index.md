@@ -7,6 +7,8 @@ type: "page"
 related_pages:
   - /solutions/cloud-repatriation/
   - /solutions/data-sovereignty/
+  - /services/private-cloud-consulting/
+  - /services/platform-readiness-assessment/
   - /solutions/enterprise-cloud-platform/
   - /solutions/public-cloud-platform/
   - /products/cozystack/
@@ -54,7 +56,7 @@ faq:
 
 Ænix builds and operates hybrid cloud platforms based on [Cozystack](/products/cozystack/) — Kubernetes-native, multi-tenant, with consistent operations across customer hardware, public cloud regions, and edge sites.
 
-> **Pairs with:** **[Ænix Private Cloud Platform](/solutions/enterprise-cloud-platform/)** — a single self-service portal and API over existing VMware or OpenNebula estates while workloads move (see the [financial-group portal case](/cases/unified-cloud-portal-financial-group/)). For large operators or telcos: combine with **[Public Cloud Platform](/solutions/public-cloud-platform/)** for multi-region public-cloud-class control plane.
+> **Pairs with:** **[Ænix Private Cloud Platform](/solutions/enterprise-cloud-platform/)** — a single self-service portal and API over existing VMware or OpenNebula estates while workloads move (see the [financial-group portal case](/case-studies/unified-cloud-portal-financial-group/)). For large operators or telcos: combine with **[Public Cloud Platform](/solutions/public-cloud-platform/)** for multi-region public-cloud-class control plane.
 
 <div class="cta-row">
   <a class="cta-primary" href="/contact/">Book a call</a>
@@ -82,6 +84,7 @@ The engagement fits when:
 
 If most workloads belong in one place — full public cloud or full private cloud — hybrid is over-engineering. If you're genuinely between, hybrid platform investment compounds.
 
+> **Running infrastructure?** The [infrastructure guide](/for/head-of-infrastructure/) covers the VMware exit and the operating model.
 
 <!-- /BLOCK 2 -->
 
@@ -152,7 +155,7 @@ Same workload runs differently on public cloud vs on-prem. Operational debt buil
 
 ## How Ænix helps
 
-The hybrid-platform engagement runs as part of our **[Platform Readiness Assessment](/contact/)**. Output:
+The hybrid-platform engagement runs as part of our **[Platform Readiness Assessment](/services/platform-readiness-assessment/)**. Output:
 
 - **Workload classification** — which workloads belong on which substrate
 - **Hybrid architecture target** — Cozystack-based or extension of existing platform
@@ -173,7 +176,7 @@ Build phase: Ænix engineers deliver the hybrid platform end-to-end — typicall
 
 ## Why Ænix specifically
 
-- **Hybrid experience from real deployments.** Published cases include [GPU capacity spanning owned hardware and public clouds](/cases/multicloud-academic-gpu/) and a [single portal over existing VMware and OpenNebula estates](/cases/unified-cloud-portal-financial-group/).
+- **Hybrid experience from real deployments.** Published cases include [GPU capacity spanning owned hardware and public clouds](/case-studies/multicloud-academic-gpu/) and a [single portal over existing VMware and OpenNebula estates](/case-studies/unified-cloud-portal-financial-group/).
 - **Open-source foundation.** [Cozystack](/products/cozystack/) is an open-source CNCF Sandbox project that Ænix created and co-maintains. Same platform, multiple substrates, no vendor lock-in.
 - **Workload classification with cost honesty.** We tell you when public cloud is right, when on-prem is right, when hybrid is right.
 - **Cross-cluster operations expertise.** Single platform team operating multiple substrates is its own discipline.
@@ -238,6 +241,7 @@ Hosting providers running Ænix Public Cloud Platform in production.
 
 - **[Hybrid cloud architecture patterns](/blog/2026/05/hybrid-cloud-architecture-patterns-2026/)**
 - **[Cloud repatriation](/solutions/cloud-repatriation/)**
+- **[Private cloud consulting](/services/private-cloud-consulting/)**
 - **[Cozystack](/products/cozystack/)**
 
 <!-- /BLOCK 11 -->

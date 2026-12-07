@@ -14,7 +14,8 @@ related_pages:
   - /solutions/data-sovereignty/
   - /solutions/dora-compliance/
   - /solutions/enterprise-cloud-platform/
-  - /cases/sovereign-public-cloud/
+  - /services/platform-readiness-assessment/
+  - /case-studies/sovereign-public-cloud/
 service:
   type: "Disaster Recovery as a Service"
   areaServed: ["EU", "DACH"]
@@ -36,7 +37,7 @@ quick_facts:
     value: "Cozystack is open source under Apache 2.0 — no per-CPU licensing, full audit of the control plane."
   - label: "Regulatory fit"
     value: "Built to support DORA operational-resilience work (incl. Art. 12 backup and segregated restore) and NIS2 business-continuity measures (Art. 21) with evidence you own."
-quick_facts_source: "[DORA Regulation (EU) 2022/2554, EUR-Lex](https://eur-lex.europa.eu/eli/reg/2022/2554/oj), [sovereign public cloud case study](/cases/sovereign-public-cloud/)"
+quick_facts_source: "[DORA Regulation (EU) 2022/2554, EUR-Lex](https://eur-lex.europa.eu/eli/reg/2022/2554/oj), [sovereign public cloud case study](/case-studies/sovereign-public-cloud/)"
 faq:
   - q: "What is disaster recovery as a service (DRaaS)?"
     a: "DRaaS is a disaster-recovery capability that continuously replicates your workloads and data to a second site so you can restore service after an outage, ransomware attack, or data-centre loss. On a sovereign platform the recovery infrastructure is one you operate and audit yourself, rather than an opaque hyperscaler service you cannot inspect."
@@ -54,11 +55,11 @@ faq:
 
 **Business continuity is not a line in a vendor contract — it is an outcome you have to be able to prove. Disaster recovery as a service (DRaaS) on a sovereign, self-operated platform gives you cross-data-centre synchronous replication, backups isolated from the primary environment, and recovery that is rehearsed rather than assumed. Ænix builds and operates these platforms on [Cozystack](/products/cozystack/), so your recovery-time and recovery-point objectives are architecture you own and evidence you can hand to a regulator.**
 
-> **Pairs with:** **[Ænix Private Cloud Platform](/solutions/enterprise-cloud-platform/)** for the regulated cloud foundation that DR sits on; **[DORA compliance](/solutions/dora-compliance/)** for the operational-resilience obligations DR helps you meet. Start with a **[Platform Readiness Assessment →](/contact/)**.
+> **Pairs with:** **[Ænix Private Cloud Platform](/solutions/enterprise-cloud-platform/)** for the regulated cloud foundation that DR sits on; **[DORA compliance](/solutions/dora-compliance/)** for the operational-resilience obligations DR helps you meet. Start with a **[Platform Readiness Assessment →](/services/platform-readiness-assessment/)**. Heads of infrastructure: see the [infrastructure guide](/for/head-of-infrastructure/).
 
 <div class="cta-row">
   <a class="cta-primary" href="/contact/">Book a call</a>
-  <a class="cta-secondary" href="/cases/sovereign-public-cloud/">See the case study →</a>
+  <a class="cta-secondary" href="/case-studies/sovereign-public-cloud/">See the case study →</a>
 </div>
 
 
@@ -117,9 +118,9 @@ In the three-data-centre provider case, the client regularly powers nodes off to
 
 ## Evidence: a 20-hour incident, zero data loss
 
-The clearest proof of a DR posture is how it behaves on the worst day. In our anonymized **[sovereign public cloud case study](/cases/sovereign-public-cloud/)**, a multi-tenant provider hit a cascading storage failure during a major upgrade — a DRBD race, lost patches at an intermediate step, and a breaking change in the network layer. The team worked the incident for roughly **20 hours and recovered the cloud with zero data loss**, then pushed the underlying bugs upstream into LINSTOR and its CSI driver. The same three-DC replication and geo-distributed etcd pattern carried a real production cloud through a real incident.
+The clearest proof of a DR posture is how it behaves on the worst day. In our anonymized **[sovereign public cloud case study](/case-studies/sovereign-public-cloud/)**, a multi-tenant provider hit a cascading storage failure during a major upgrade — a DRBD race, lost patches at an intermediate step, and a breaking change in the network layer. The team worked the incident for roughly **20 hours and recovered the cloud with zero data loss**, then pushed the underlying bugs upstream into LINSTOR and its CSI driver. The same three-DC replication and geo-distributed etcd pattern carried a real production cloud through a real incident.
 
-For DORA-scoped entities specifically, this is the shape of evidence [DORA (Regulation (EU) 2022/2554)](https://eur-lex.europa.eu/eli/reg/2022/2554/oj) asks for under Articles 11-12: tested recovery, documented procedures, and objectives you can show rather than assert. What the platform does not provide by default is listed on the [DORA evidence page](/certification/#security-compliance).
+For DORA-scoped entities specifically, this is the shape of evidence [DORA (Regulation (EU) 2022/2554)](https://eur-lex.europa.eu/eli/reg/2022/2554/oj) asks for under Articles 11-12: tested recovery, documented procedures, and objectives you can show rather than assert. What the platform does not provide by default is listed on the [DORA evidence page](/compliance/dora/).
 
 ---
 
@@ -143,7 +144,7 @@ Tiering is the first output of the assessment, because it decides where the expe
 
 ## How Ænix engages on disaster recovery
 
-The engagement runs as a **[Platform Readiness Assessment](/contact/)** with DR-weighted workstreams: current RTO/RPO posture per workload tier, replication and geo-topology design, backup immutability and ransomware isolation, and drill-process maturity. Output is a written report plus a Phase 2 implementation roadmap. Where the DR platform doubles as the production platform — the usual case — it pairs naturally with **[data sovereignty](/solutions/data-sovereignty/)** and DORA-alignment work, so continuity, residency, and compliance are engineered together rather than bolted on.
+The engagement runs as a **[Platform Readiness Assessment](/services/platform-readiness-assessment/)** with DR-weighted workstreams: current RTO/RPO posture per workload tier, replication and geo-topology design, backup immutability and ransomware isolation, and drill-process maturity. Output is a written report plus a Phase 2 implementation roadmap. Where the DR platform doubles as the production platform — the usual case — it pairs naturally with **[data sovereignty](/solutions/data-sovereignty/)** and DORA-alignment work, so continuity, residency, and compliance are engineered together rather than bolted on.
 
 
 ---

@@ -3,7 +3,7 @@ title: "Developer self-service — environments in hours, not weeks"
 description: "Developer self-service: golden paths that give product teams environments, databases and services without tickets, in hours instead of weeks."
 primary_keyword: "developer self-service"
 type: "page"
-related_pages: ["/solutions/internal-developer-platform/", "/solutions/enterprise-cloud-platform/", "/products/cozystack/"]
+related_pages: ["/solutions/internal-developer-platform/", "/services/platform-engineering/", "/solutions/enterprise-cloud-platform/", "/products/cozystack/"]
 language: "en"
 quick_facts_style: "rows"
 faq_style: "rows"
@@ -41,7 +41,7 @@ faq:
 
 Ænix builds developer self-service capability into platforms that product teams actually adopt — not Backstage as wallpaper, but underlying golden paths that provision what a team asks for without filing a ticket.
 
-> **Pairs with:** **[Ænix Private Cloud Platform](/solutions/enterprise-cloud-platform/)** and its developer self-service layer — GitLab automation, Argo CD workflows, self-service APIs, golden-path templates, engineering productivity dashboards. Free [Platform Engineering Maturity Assessment →](/resources/platform-engineering-maturity-assessment/).
+> **Pairs with:** **[Ænix Private Cloud Platform](/solutions/enterprise-cloud-platform/)** and its developer self-service layer — GitLab automation, Argo CD workflows, self-service APIs, golden-path templates, engineering productivity dashboards. Free [Platform Engineering Maturity Assessment →](/resources/platform-engineering-maturity-assessment/). Platform leads: see the [Head of Platform Engineering guide](/for/head-of-platform-engineering/).
 
 <div class="cta-row">
   <a class="cta-primary" href="/contact/">Book a call</a>
@@ -99,7 +99,7 @@ The honest version requires opinionated platform underneath, not just a catalog 
 
 ## How Ænix engages
 
-Self-service is part of broader platform engineering work — see **[Internal Developer Platform services](/solutions/internal-developer-platform/)** for the engagement framing. The self-service-specific output is:
+Self-service is part of broader platform engineering work — see **[Internal Developer Platform services](/solutions/internal-developer-platform/)** and **[Platform Engineering services](/services/platform-engineering/)** for the engagement framing. The self-service-specific output is:
 
 - **Golden-path inventory** — current state vs target for the 10 most-common requests
 - **Self-service paths designed** — for the priority requests
@@ -144,6 +144,7 @@ Self-service is part of broader platform engineering work — see **[Internal De
 
 - **[Self-service paths article](/blog/2026/05/developer-experience-platform-self-service-paths/)**
 - **[Internal developer platform](/solutions/internal-developer-platform/)** — broader scope
+- **[Platform engineering services](/services/platform-engineering/)** — broadest scope
 - **[Cozystack](/products/cozystack/)**
 
 ---

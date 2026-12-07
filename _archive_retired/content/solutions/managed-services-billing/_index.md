@@ -10,6 +10,7 @@ secondary_keywords: ["cloud billing for hosting providers", "usage-based billing
 related_pages:
   - /solutions/public-cloud-platform/
   - /solutions/whmcs-public-cloud/
+  - /industries/hosting-providers/
   - /webinars/launch-public-cloud/
   - /pricing/
 service:
@@ -153,7 +154,7 @@ If you already run a billing system you trust, the `UsageReport` API is the inte
 
 ## Where this runs in production
 
-Hosting providers and regional clouds run Ænix Public Cloud Platform in the EU, DACH, Central Asia and other regions. One is written up in detail: [a Swiss provider running a commercial public cloud across three data centres](/cases/sovereign-public-cloud/), with VMs, managed Kubernetes, databases and GPUs on owned infrastructure. For billing over infrastructure you keep, see [one portal over OpenNebula, VMware and Kubernetes](/cases/unified-cloud-portal-financial-group/), where usage, tariffs and invoicing sit in the same portal as the service catalogue.
+Hosting providers and regional clouds run Ænix Public Cloud Platform in the EU, DACH, Central Asia and other regions. One is written up in detail: [a Swiss provider running a commercial public cloud across three data centres](/case-studies/sovereign-public-cloud/), with VMs, managed Kubernetes, databases and GPUs on owned infrastructure. For billing over infrastructure you keep, see [one portal over OpenNebula, VMware and Kubernetes](/case-studies/unified-cloud-portal-financial-group/), where usage, tariffs and invoicing sit in the same portal as the service catalogue.
 
 ---
 
@@ -161,7 +162,7 @@ Hosting providers and regional clouds run Ænix Public Cloud Platform in the EU,
 
 If VPS resale is your whole business and its margin satisfies you, a VPS panel with a billing bolt-on is cheaper and simpler. Keep it. This platform pays off when you want to sell managed services, Kubernetes and GPU on the same hardware without building each service, and its billing, yourself.
 
-The recorded webinar [Add Kubernetes, databases and GPU to your price list](/webinars/launch-public-cloud/) walks through the catalogue, billing and migration path.
+The recorded webinar [Add Kubernetes, databases and GPU to your price list](/webinars/launch-public-cloud/) walks through the catalogue, billing and migration path. Moving off another stack first? See the [Virtuozzo migration](/migration/virtuozzo/) guide and the [comparisons](/compare/).
 
 <div class="cta-row">
   <a class="cta-primary" href="/contact/">Book a call</a>

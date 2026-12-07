@@ -8,6 +8,7 @@ related_pages:
   - /solutions/dora-compliance/
   - /solutions/cloud-repatriation/
   - /solutions/sovereign-ai/
+  - /services/platform-readiness-assessment/
   - /solutions/enterprise-cloud-platform/
   - /solutions/public-cloud-platform/
   - /products/cozystack/
@@ -83,7 +84,7 @@ Data sovereignty pressure shows up in different language depending on the buyer'
 
 If you can name a specific regulator, sectoral rule, or procurement clause that triggered this for your team — this engagement is built for that situation.
 
-> **Reading as a CISO?** The [GDPR evidence page](/certification/#security-compliance) documents encryption and key handling as they ship. AENIX s.r.o. holds [ISO/IEC 27001:2022 certification](/certification/#security-compliance) for its own ISMS.
+> **Reading as a CISO?** The [CISO guide](/for/ciso/) summarises what the platform does and does not provide, and the [GDPR evidence page](/compliance/gdpr/) documents encryption and key handling as they ship. AENIX s.r.o. holds [ISO/IEC 27001:2022 certification](/compliance/iso-27001/) for its own ISMS.
 
 <!-- /BLOCK 2 -->
 
@@ -159,7 +160,7 @@ The hyperscaler is named in the contract. The hyperscaler's data-centre operator
 </div>
 </div>
 
-The data-sovereignty engagement runs as part of our **[Platform Readiness Assessment](/contact/)**, with the sovereignty-and-regulator-gap workstream as primary focus. The 14- or 28-day engagement produces:
+The data-sovereignty engagement runs as part of our **[Platform Readiness Assessment](/services/platform-readiness-assessment/)**, with the sovereignty-and-regulator-gap workstream as primary focus. The 14- or 28-day engagement produces:
 
 - **Data-residency map** — where each data class actually lives today, including production, backup, observability, and CI/CD artifacts. Per-class jurisdiction with evidence.
 - **Encryption and key-custody review** — current encryption posture, key-custody arrangements, gap identification per data class.
@@ -193,7 +194,7 @@ Delivered by Ænix engineers — the team that created Cozystack — from engine
 
 ## What the engagement looks like
 
-Day 0 is a free 30-minute discovery call that fixes the scope. Days 1-13 (or 1-27) run four parallel workstreams with the sovereignty-and-regulator-gap workstream emphasized, on daily async updates and three sponsor checkpoints. Day 14 (or 28) is a 60-90 minute executive readout against the written report — data-residency map, key-custody review, supplier-chain map, audit-readiness and remediation plan. Full day-by-day methodology: **[Platform Readiness Assessment](/contact/)**.
+Day 0 is a free 30-minute discovery call that fixes the scope. Days 1-13 (or 1-27) run four parallel workstreams with the sovereignty-and-regulator-gap workstream emphasized, on daily async updates and three sponsor checkpoints. Day 14 (or 28) is a 60-90 minute executive readout against the written report — data-residency map, key-custody review, supplier-chain map, audit-readiness and remediation plan. Full day-by-day methodology: **[Platform Readiness Assessment](/services/platform-readiness-assessment/)**.
 
 <!-- /BLOCK 7 -->
 
@@ -203,7 +204,7 @@ Day 0 is a free 30-minute discovery call that fixes the scope. Days 1-13 (or 1-2
 
 ## Case studies
 
-Nine anonymised case studies are published on the [case studies page](/cases/), in anonymised form where the customer requires it — including a [private cloud in a bank](/cases/private-cloud-in-a-bank/) and a [three-data-centre sovereign public cloud](/cases/sovereign-public-cloud/). Reference calls are arranged under NDA where the customer agrees.
+Nine anonymised case studies are published on the [case studies page](/case-studies/), in anonymised form where the customer requires it — including a [private cloud in a bank](/case-studies/private-cloud-in-a-bank/) and a [three-data-centre sovereign public cloud](/case-studies/sovereign-public-cloud/). Reference calls are arranged under NDA where the customer agrees.
 
 {{< quote-carousel >}}
 
@@ -259,7 +260,7 @@ Or read more:
 - **[Data residency requirements 2026](/blog/2026/05/data-residency-requirements-2026/)** — practical guide
 - **[DORA compliance for cloud infrastructure](/solutions/dora-compliance/)** — regulatory adjacent trigger
 - **[Cloud repatriation](/solutions/cloud-repatriation/)** — when sovereignty + cost align
-- **[Platform Readiness Assessment](/contact/)** — engagement methodology
+- **[Platform Readiness Assessment](/services/platform-readiness-assessment/)** — engagement methodology
 - **[Cozystack](/products/cozystack/)** — sovereign-by-architecture platform
 
 <!-- /BLOCK 11 -->
