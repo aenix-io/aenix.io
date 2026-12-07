@@ -9,6 +9,9 @@ silently undo it:
   * robots: the raw app URLs are widgets, not pages. Demo shells (including the
     mock "Sign in to cozy" screens) get noindex; the quiz gets
     noindex,indexifembedded so it still counts for the Hugo page that embeds it.
+  * feedback popup: the Marketplace demo's app shell (demo-app index.html and
+    its 404.html copy) loads /js/demo-feedback.js, the "Did you like the
+    demo?" card. The mock sign-in screens under auth/ don't get it.
 
 Idempotent; run it after every sync:
 
@@ -30,6 +33,16 @@ def set_robots(html: str, content: str) -> str:
     return re.sub(r'(<meta charset="[^"]*"\s*/?>)', rf'\1\n    <meta name="robots" content="{content}" />', html, count=1, flags=re.I)
 
 
+FEEDBACK_TAG = '<script src="/js/demo-feedback.js" defer></script>'
+FEEDBACK_PAGES = {"demo-app": ["index.html", "404.html"]}
+
+
+def add_feedback(html: str) -> str:
+    if FEEDBACK_TAG in html:
+        return html
+    return re.sub(r"(\s*)</head>", rf"\1  {FEEDBACK_TAG}\1</head>", html, count=1, flags=re.I)
+
+
 def main() -> int:
     changed = 0
     for app in DEMOS + WIDGETS:
@@ -42,6 +55,8 @@ def main() -> int:
                 continue  # mock docs tree: robots.txt keeps crawlers out
             html = f.read_text()
             new = set_robots(html, robots)
+            if f.name in FEEDBACK_PAGES.get(app, []) and f.parent == root:
+                new = add_feedback(new)
             if new != html:
                 f.write_text(new)
                 changed += 1
