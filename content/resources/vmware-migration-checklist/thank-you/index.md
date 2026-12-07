@@ -1,25 +1,13 @@
 ---
-title: "Download ready: VMware Migration Checklist"
+layout: "v2-confirmation"   # 2026 design: Figma "Form confirmations · shared layout" (447:7050); copy in data/v2/confirmations.yaml
+confirmation: "resource"
+title: "Check your inbox"
 description: "Your copy of the VMware Migration Assessment Checklist (25-point PDF) from Ænix is ready to download."
+# The file this page hands out (the same links as before the redesign).
+file_title: "VMware Migration Assessment Checklist"
+downloads:
+  - { format: "PDF", url: "/downloads/aenix-vmware-migration-checklist.pdf" }
 robots: "noindex, nofollow"
 language: "en"
 page_type: "flag-page"
-hide_closing_cta: true
 ---
-
-**Thank you — your download is ready.** The VMware Migration Assessment Checklist is below. We've also sent a copy to the email you provided.
-
-<div class="cta-row">
-  <a class="cta-primary" href="/downloads/aenix-vmware-migration-checklist.pdf" download>Download PDF ↓</a>
-</div>
-
----
-
-## While you're here
-
-- See how this maps to an engagement — **[book a 30-minute discovery call](/contact/)**.
-- Browse the rest of the **[free resources](/resources/)**.
-
----
-
-*Ænix created [Cozystack](https://cozystack.io) — a CNCF Sandbox project (Incubation application in due diligence), Apache 2.0 — and co-maintains it with maintainers from other companies.*

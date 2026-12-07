@@ -1,13 +1,13 @@
 ---
+layout: "v2-legal"   # 2026 design: Figma "Privacy policy · /privacy-policy/" (447:7049); the legal text below is unchanged
 title: "Privacy Policy"
-seo_title: "Privacy Policy — how Ænix handles personal data"
 description: "How AENIX s.r.o. collects and uses personal data on aenix.io: analytics, forms, cookies, processors, retention, transfers and your rights under the GDPR."
-layout: "single"
+# Shown under the introduction as "Effective date: 8 October 2026". Update it
+# whenever the policy changes (see "Changes to this policy").
+effective_date: "2026-10-08"
 page_type: "flag-page"
 url: "/privacy-policy/"
 ---
-
-**Effective date:** 8 October 2026
 
 This policy explains what personal data we collect on [aenix.io](https://aenix.io), why, who processes it for us, how long we keep it, and what rights you have.
 
@@ -43,7 +43,7 @@ We do not sell personal data, and we do not use it for automated decisions that 
 
 When you first visit, a banner asks whether you accept analytics. Analytics scripts load only after you accept. You can change your choice at any time:
 
-<a href="#" data-aenix-consent-open class="btn btn-secondary">Open cookie settings</a>
+<button type="button" data-aenix-consent-open class="btn btn--secondary">Open cookie settings</button>
 
 The same control is available as **Cookie settings** in the footer of every page.
 

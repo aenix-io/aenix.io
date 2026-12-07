@@ -1,15 +1,9 @@
 ---
-title: "Thank you — your partner application is in"
+layout: "v2-confirmation"   # 2026 design: Figma "Form confirmations · shared layout" (447:7050); copy in data/v2/confirmations.yaml
+confirmation: "partners"
+title: "Application received"
 description: "Your Ænix Partner Program application reached the team. We reply by email with next steps."
 robots: "noindex, nofollow"
 language: "en"
 page_type: "flag-page"
-hide_closing_cta: true
 ---
-
-**Thank you — your partner application reached the Ænix team.** We reply by email with next steps and a time for an intro call.
-
-<div class="cta-row">
-  <a class="cta-primary" href="/partners/">Back to the Partner Program</a>
-  <a class="cta-secondary" href="/cases/">Read case studies →</a>
-</div>

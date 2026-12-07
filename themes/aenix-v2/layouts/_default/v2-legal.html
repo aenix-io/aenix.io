@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+{{- /* Legal pages, 2026 theme: /privacy-policy/ (Figma "Privacy policy ·
+       /privacy-policy/", 447:7049: light 447:3881, dark 447:4710, mobile
+       447:5519 / 447:6344). The legal text stays in the page's Markdown;
+       this layout only lays it out.
+       Introduction: H1 = page title, lead = `lead` or the description,
+       `effective_date` (YYYY-MM-DD). "On this page" lists the text's H2s.
+       Tables: the column names are copied into each cell's data-label, so
+       below 768px every row can show as a card (legal.css). */ -}}
+{{- $html := string .Content -}}
+
+{{- /* H2s for "On this page" (render-heading.html gives each one an id). */ -}}
+{{- $toc := slice -}}
+{{- range findRESubmatch `<h2 id="([^"]+)"[^>]*>([\s\S]*?)</h2>` $html -}}
+  {{- $toc = $toc | append (dict "id" (index . 1) "label" (index . 2 | plainify | htmlUnescape)) -}}
+{{- end -}}
+
+{{- /* Tables: wrap each one and label its cells with the column names. */ -}}
+{{- $out := "" -}}
+{{- range $i, $chunk := split $html "<table>" -}}
+  {{- if eq $i 0 -}}
+    {{- $out = $chunk -}}
+  {{- else -}}
+    {{- $parts := split $chunk "</table>" -}}
+    {{- $table := index $parts 0 -}}
+    {{- $after := delimit (after 1 $parts) "</table>" -}}
+    {{- $labels := slice -}}
+    {{- range findRESubmatch `<th(?:\s[^>]*)?>([\s\S]*?)</th>` $table -}}
+      {{- $labels = $labels | append (index . 1 | plainify | htmlUnescape | strings.TrimSpace | htmlEscape) -}}
+    {{- end -}}
+    {{- $rows := "" -}}
+    {{- range $j, $row := split $table "<tr>" -}}
+      {{- if eq $j 0 -}}
+        {{- $rows = $row -}}
+      {{- else -}}
+        {{- $cells := split $row "<td" -}}
+        {{- $r := index $cells 0 -}}
+        {{- range $k, $cell := after 1 $cells -}}
+          {{- $r = printf "%s<td data-label=\"%s\"%s" $r (index $labels $k | default "") $cell -}}
+        {{- end -}}
+        {{- $rows = printf "%s<tr>%s" $rows $r -}}
+      {{- end -}}
+    {{- end -}}
+    {{- $out = printf "%s<div class=\"legal-table legal-table--cols-%d\"><table>%s</table></div>%s" $out (len $labels) $rows $after -}}
+  {{- end -}}
+{{- end -}}
+
+{{- $date := "" -}}
+{{- with .Params.effective_date }}{{ $date = time.AsTime . }}{{ end -}}
+<html lang="{{ site.LanguageCode | default "en" }}" data-theme="dark">
+<head>
+  {{ partial "v2/head.html" . }}
+</head>
+<body class="v2 v2-legal">
+  <a class="skip-link" href="#content">Skip to content</a>
+  {{ partial "v2/header.html" . }}
+  <main id="content" class="legal-main" data-pagefind-body data-pagefind-meta="title:{{ .Title }}">
+    <section class="legal-intro" aria-labelledby="page-title">
+      <div class="container">
+        <div class="legal-intro__group">
+          <h1 class="legal-intro__title" id="page-title">{{ partial "v2/nobr.html" .Title }}</h1>
+          {{- with .Params.lead | default .Description }}
+          <p class="legal-intro__lead">{{ . }}</p>
+          {{- end }}
+          {{- with $date }}
+          <p class="legal-intro__date">Effective date: <time datetime="{{ .Format "2006-01-02" }}">{{ .Format "2 January 2006" }}</time></p>
+          {{- end }}
+        </div>
+      </div>
+    </section>
+
+    <div class="legal-body">
+      <div class="container legal-layout">
+        {{- with $toc }}
+        <nav class="legal-toc" aria-labelledby="toc-title">
+          <h2 class="legal-toc__title" id="toc-title">On this page</h2>
+          <ul class="legal-toc__list" role="list">
+            {{- range . }}
+            <li><a class="legal-toc__link" href="#{{ .id }}">{{ .label }}{{ partial "v2/icon.html" (dict "name" "chevron-right" "size" 20) }}</a></li>
+            {{- end }}
+          </ul>
+        </nav>
+        {{- end }}
+        <article class="legal-prose">
+          {{ $out | safeHTML }}
+        </article>
+      </div>
+    </div>
+  </main>
+  {{ partial "v2/footer.html" . }}
+  {{ partial "v2/scripts.html" . }}
+</body>
+</html>

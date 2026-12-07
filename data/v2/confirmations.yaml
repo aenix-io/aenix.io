@@ -1,0 +1,38 @@
+# Form confirmation pages, layout v2-confirmation. Figma "Form confirmations ·
+# shared layout" (447:7050): Contact · Message sent (447:4154 / 447:4984),
+# Partners · Application received (447:4235 / 447:5066), Demo · Request
+# received (447:4316 / 447:5148), Course · Registration received (447:4397 /
+# 447:5230), Resource · Download confirmation (447:4478 / 447:5312).
+#
+# Each thank-you page names its variant in front matter (`confirmation:`).
+# The H1 is the page's own `title`, so <title> and og:title always equal it.
+# The download links of the six resource pages live in their front matter
+# (`downloads:`), next to the file they hand out.
+#
+# Not in the mockup, kept because the old pages had them: the zcal booking
+# link on Contact and Demo (same invite as data/v2/contact.yaml booking.invite)
+# and the PDF/CSV download buttons on the resource pages.
+
+contact:
+  lead: The Ænix team has received your message. We’ll reply to the email address you provided.
+  primary: { label: Explore solutions, url: /solutions/ }
+  secondary: { label: Book a call, url: "https://zcal.co/i/s5C4-cO1", external: true }
+
+partners:
+  lead: We’ve received your partner application. The partnerships team will get in touch by email.
+  primary: { label: Back to Partners, url: /partners/ }
+
+demo:
+  lead: We’ll follow up at the email address you provided. You can explore the live platform while you wait.
+  primary: { label: Explore live demo, url: /demo/ }
+  secondary: { label: Book a call, url: "https://zcal.co/i/s5C4-cO1", external: true }
+
+course:
+  lead: We’ve received your registration for Kubernetes Deep Dive. Look for an email from the course team about next steps.
+  primary: { label: Back to the course, url: /products/kubernetes-deep-dive/ }
+
+resource:
+  lead: We’ve sent a link to the resource to the email address you provided. If it hasn’t arrived, check your spam folder.
+  primary: { label: Browse more guides, url: /resources/guides/ }
+  # Button text before each file's format: "Download PDF", "Download CSV".
+  download_label: Download
