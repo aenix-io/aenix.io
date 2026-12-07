@@ -1,5 +1,7 @@
 ---
+layout: "v2-resource"   # 2026 design (Figma 12 · Resources): copy in `resource:` below + data/v2/resources/download.yaml; the markdown body is not rendered
 title: "VMware Migration Assessment Checklist — download free"
+seo_title: "VMware Migration Assessment Checklist"   # = the Figma H1 (owner's rule)
 description: "A free 25-point checklist for a VMware exit: inventory, dependencies, network and storage redesign, multi-tenancy, GPU, sovereignty and cost trajectory."
 primary_keyword: "VMware migration checklist"
 secondary_keywords:
@@ -41,6 +43,23 @@ faq:
     a: "Yes. The checklist supports internal discovery; for TCO modelling and architecture design, Ænix runs a fixed-price Platform Readiness Assessment of 14 or 28 days. The resulting build is quoted after the assessment; support tiers for self-run Cozystack start at $1,250 per 10 nodes per month."
   - q: "Does the checklist address AI and GPU workloads?"
     a: "Yes. It compares VMware vGPU to KubeVirt vGPU so teams running GPU-backed AI/ML workloads can plan how those map onto a Kubernetes-based platform after a VMware exit."
+
+# v2-resource copy (Figma). `form` is the lead-magnet key of the pipedrive-form shortcode.
+resource:
+  form: vmware-migration-checklist
+  kicker: "Migration · PDF"
+  title: "VMware Migration Assessment Checklist"
+  lead: "Use a 25-point checklist to inventory VMware workloads and identify what you need to validate before a migration."
+  inside:
+    - icon: book
+      title: "Workload inventory"
+      text: "Record VMs, operating systems, criticality and dependencies such as NSX and vSAN."
+    - icon: network
+      title: "Target architecture"
+      text: "Flag networking, storage, tenant and GPU requirements that may need a redesign."
+    - icon: check
+      title: "Operational readiness"
+      text: "Review recovery procedures, ownership and the cost inputs for your migration plan."
 ---
 
 **A 25-point checklist for organizations evaluating a VMware exit. Covers inventory, dependencies, networking, storage, multi-tenancy, AI/GPU, sovereignty, and operational readiness. Used by Ænix during Platform Readiness Assessments (14 or 28 days) and offered free to teams in early evaluation.**

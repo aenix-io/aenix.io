@@ -1,6 +1,7 @@
 ---
+layout: "v2-resource"   # 2026 design (Figma 12 · Resources): copy in `resource:` below + data/v2/resources/download.yaml; the markdown body is not rendered
 title: "NIS2 Compliance Cloud Architecture Checklist — download free"
-seo_title: "NIS2 Compliance Checklist for Cloud Architecture"
+seo_title: "NIS2 Compliance Checklist"   # = the Figma H1 (owner's rule)
 primary_keyword: "NIS2 compliance checklist"
 secondary_keywords:
   - "NIS2 checklist"
@@ -40,6 +41,23 @@ faq:
     a: "Ænix uses this checklist during NIS2-aligned readiness engagements and offers NIS2 compliance services for deeper work. The platform supplies controls, not compliance: NIS2 obligations sit with the essential or important entity, and no platform can hold them. Ænix Private Cloud Platform, built on the CNCF Sandbox project Cozystack, supports relevant controls through Tenant CRD segmentation with Cilium NetworkPolicy, opt-in volume encryption, and API audit logging with configurable retention (30 days by default) that you can ship to your own immutable store."
   - q: "What is Cozystack and how does it relate to this checklist?"
     a: "Cozystack is an open-source, Apache 2.0 cloud platform and CNCF Sandbox project that runs VMs and containers on one Kubernetes API via KubeVirt, with Cilium (eBPF) networking and LINSTOR/DRBD storage. Ænix created it and co-maintains it with maintainers from other companies; Ænix Private Cloud Platform is built on it. The checklist itself is platform-neutral."
+
+# v2-resource copy (Figma). `form` is the lead-magnet key of the pipedrive-form shortcode.
+resource:
+  form: nis2-compliance-checklist
+  kicker: "Compliance & sovereignty · PDF"
+  title: "NIS2 Compliance Checklist"
+  lead: "Use 35 checkpoints to review how your cloud architecture supports NIS2 risk management, incident reporting and business continuity."
+  inside:
+    - icon: book
+      title: "Risk management"
+      text: "Review access controls, vulnerability management, encryption and audit evidence."
+    - icon: network
+      title: "Incident response"
+      text: "Check how incident handling and reporting are built into day-to-day operations."
+    - icon: check
+      title: "Continuity and suppliers"
+      text: "Review backups, recovery objectives and supplier security."
 ---
 
 **A 35-point checklist for essential and important entities subject to NIS2. Covers Article 21 risk management measures (10 areas), Article 23 incident reporting timelines, supply-chain transparency, business continuity, MFA, encryption, and architecture-level controls. Used by Ænix during NIS2-aligned readiness engagements.**

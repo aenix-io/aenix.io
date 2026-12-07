@@ -1,0 +1,43 @@
+{{- /* Download card of a resource page (Figma "Resource download form",
+       415:7011: Default / Invalid email / Confirmation, desktop + mobile).
+       Context: dict "page" (the page), "form" (data/v2/resources/download.yaml
+       → form), "slug" (the lead-magnet key of the pipedrive-form shortcode).
+
+       While form.endpoint is empty the resource's own Pipedrive form stays,
+       unchanged: same form per resource, UTM restore, lazy loader, redirect to
+       /resources/<slug>/thank-you/ set in Pipedrive, and the generate_lead
+       event from /js/aenix-events.js (.pipedrive-form--lead-magnet). The
+       site's own form below then shows only with ?form=preview
+       (v2/js/download.js), where it validates and sends nothing. */ -}}
+{{- $f := .form -}}
+{{- $p := .page -}}
+{{- $native := ne ($f.endpoint | default "") "" -}}
+<section class="card dl-form{{ if $native }} dl-form--native{{ end }}" id="download" aria-labelledby="dl-title" data-dl-card data-resource="{{ .slug }}">
+  <div class="dl-form__step" data-dl-step>
+    <span class="dl-glyph dl-glyph--download" aria-hidden="true"></span>
+    <h2 class="dl-form__title" id="dl-title">{{ $f.title }}</h2>
+    <p class="dl-form__text">{{ $f.text }}</p>
+    {{- if not $native }}
+    <div class="dl-form__embed" data-dl-embed>{{ printf "{{< pipedrive-form type=\"lead-magnet\" resource=%q >}}" .slug | $p.RenderString }}</div>
+    {{- end }}
+    <form class="dl-form__form" data-dl-form data-endpoint="{{ $f.endpoint }}" novalidate{{ if not $native }} hidden{{ end }}
+          data-msg-invalid="{{ $f.invalid }}" data-msg-sending="{{ $f.sending }}">
+      <div class="dl-field" data-dl-field>
+        <label class="dl-field__label" for="dl-email">{{ $f.label }}</label>
+        <input class="dl-field__control" id="dl-email" name="email" type="email" autocomplete="email" inputmode="email" spellcheck="false" autocapitalize="off" maxlength="200" required placeholder="{{ $f.placeholder }}" aria-describedby="dl-email-err">
+        <p class="dl-field__error" id="dl-email-err" aria-live="polite"></p>
+      </div>
+      {{- /* Honeypot: real people never see or fill it. */}}
+      <div class="dl-form__trap" aria-hidden="true"><label>Website <input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+      <button class="btn btn--primary dl-form__submit" type="submit"><span class="dl-form__spinner" aria-hidden="true"></span><span data-dl-label>{{ $f.submit }}</span></button>
+      <p class="dl-form__status" role="alert" data-dl-status hidden>{{ $f.failed }} <a href="mailto:{{ site.Params.email }}">{{ site.Params.email }}</a></p>
+    </form>
+    <a class="dl-link dl-form__privacy" href="{{ $f.privacy.url }}" target="_blank" rel="noopener">{{ $f.privacy.label }}<span class="sr-only"> (opens in a new tab)</span>{{ partial "v2/icon.html" (dict "name" "external" "size" 20) }}</a>
+  </div>
+  <div class="dl-form__done" data-dl-done hidden tabindex="-1">
+    <span class="dl-glyph dl-glyph--check" aria-hidden="true"></span>
+    <h2 class="dl-form__title" id="dl-done-title">{{ $f.done.title }}</h2>
+    <p class="dl-form__text">{{ $f.done.text }}</p>
+    <p class="dl-form__preview" data-dl-preview hidden>{{ $f.done.preview }}</p>
+  </div>
+</section>

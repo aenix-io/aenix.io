@@ -1,6 +1,7 @@
 ---
+layout: "v2-resource"   # 2026 design (Figma 12 · Resources): copy in `resource:` below + data/v2/resources/download.yaml; the markdown body is not rendered
 title: "DORA Compliance Cloud Architecture Checklist — download free"
-seo_title: "DORA Compliance Checklist for Cloud Architecture"
+seo_title: "DORA Compliance Checklist"   # = the Figma H1 (owner's rule)
 primary_keyword: "DORA compliance checklist"
 secondary_keywords:
   - "DORA checklist"
@@ -44,6 +45,23 @@ faq:
     a: "No. It is a self-assessment working surface to evaluate your current cloud architecture and prepare for supervisor dialog. For a full engagement, see the DORA compliance services page on aenix.io."
   - q: "Is Cozystack open source and what is its licensing model?"
     a: "Cozystack is open source under Apache 2.0 with no per-CPU or per-core licensing, and is a CNCF Sandbox project. Ænix Private Cloud Platform, built on it for regulated organisations, is quoted per RFP after a Platform Readiness Assessment; support tiers for self-run Cozystack start at $1,250 per 10 nodes per month."
+
+# v2-resource copy (Figma). `form` is the lead-magnet key of the pipedrive-form shortcode.
+resource:
+  form: dora-compliance-checklist
+  kicker: "Compliance & sovereignty · PDF"
+  title: "DORA Compliance Checklist"
+  lead: "Review your cloud architecture against DORA with a 35-point checklist for security, platform and compliance teams."
+  inside:
+    - icon: book
+      title: "ICT risk and resilience"
+      text: "Review risk management, incident handling, continuity and resilience testing."
+    - icon: network
+      title: "Third-party and exit risk"
+      text: "Check supplier dependencies, contracts, concentration risk and workload portability."
+    - icon: check
+      title: "Audit preparation"
+      text: "Map each checkpoint to the relevant DORA provision and identify evidence gaps."
 ---
 
 **A 35-point checklist for financial entities and ICT third-party providers evaluating DORA compliance posture for their cloud infrastructure. Covers the ICT risk-management framework (Articles 5-16), incident classification and reporting (Articles 17-19), resilience testing and TLPT (Articles 24-27), ICT third-party risk, exit strategies and key contractual provisions (Articles 28-30), encryption and audit-readiness. Used by Ænix during DORA-aligned readiness engagements.**

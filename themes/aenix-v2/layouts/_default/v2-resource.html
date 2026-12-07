@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+{{- /* Resource download pages /resources/<slug>/, 2026 theme (Figma
+       "12 · Resources", 335:3979: DORA 415:7110, NIS2 415:7851, VMware
+       415:8348, TCO 415:8845, Sovereign AI 415:9342, Platform engineering
+       415:9839; light, dark and 390 frames). Per-page copy: front matter
+       `resource:`; shared copy and the form: data/v2/resources/download.yaml.
+       The markdown body is not rendered. The front-matter FAQ is (not in the
+       Figma frames: site policy keeps the FAQ visible wherever the FAQPage
+       JSON-LD is emitted from the front matter). The thank-you pages below
+       each resource keep their own layout. */ -}}
+{{- $d := site.Data.v2.resources.download -}}
+{{- $r := .Params.resource -}}
+{{- if not $r }}{{ errorf "v2-resource: %s has no `resource:` front matter" .File.Path }}{{ end -}}
+{{- $slug := $r.form | default (path.Base (strings.TrimSuffix "/" .RelPermalink)) -}}
+<html lang="{{ site.LanguageCode | default "en" }}" data-theme="dark">
+<head>
+  {{ partial "v2/head.html" . }}
+</head>
+<body class="v2 v2-resource">
+  <a class="skip-link" href="#content">Skip to content</a>
+  {{ partial "v2/header.html" . }}
+  <main id="content" class="dl-main" data-pagefind-body data-pagefind-meta="title:{{ $r.title }}">
+    <section class="dl-hero" aria-labelledby="page-title">
+      <div class="container dl-hero__grid">
+        <div class="dl-hero__intro">
+          <a class="dl-link dl-link--back" href="{{ $d.back.url }}">{{ partial "v2/icon.html" (dict "name" "arrow-left" "size" 20) }}{{ $d.back.label }}</a>
+          <p class="dl-kicker">{{ $r.kicker }}</p>
+          <h1 class="dl-hero__title" id="page-title">{{ partial "v2/nobr.html" $r.title }}</h1>
+          <p class="dl-hero__lead">{{ partial "v2/nobr.html" $r.lead }}</p>
+        </div>
+        {{ partial "v2/resource/form.html" (dict "page" . "form" $d.form "slug" $slug) }}
+      </div>
+    </section>
+
+    {{- with $r.inside }}
+    <section class="dl-inside" aria-labelledby="inside-title">
+      <div class="container">
+        <h2 class="dl-inside__title" id="inside-title">{{ $d.inside_title }}</h2>
+        <ul class="dl-cards" role="list" data-reveal>
+          {{- range . }}
+          <li class="card dl-card">
+            <span class="dl-glyph dl-glyph--{{ .icon }}" aria-hidden="true"></span>
+            <h3 class="dl-card__title">{{ partial "v2/nobr.html" .title }}</h3>
+            <p class="dl-card__text">{{ partial "v2/nobr.html" .text }}</p>
+          </li>
+          {{- end }}
+        </ul>
+      </div>
+    </section>
+    {{- end }}
+
+    {{ partial "v2/product/faq.html" . }}
+
+    {{- with $d.related }}
+    <nav class="dl-related" aria-label="Related resources">
+      <div class="container dl-related__inner">
+        <ul class="dl-related__list" role="list">
+          {{- range . }}
+          <li><a class="dl-link" href="{{ .url }}">{{ .label }}{{ partial "v2/icon.html" (dict "name" "arrow-right" "size" 20) }}</a></li>
+          {{- end }}
+        </ul>
+      </div>
+    </nav>
+    {{- end }}
+  </main>
+  {{ partial "v2/footer.html" . }}
+  {{ partial "v2/scripts.html" . }}
+  {{- $js := resources.Get "v2/js/download.js" | js.Build (dict "minify" hugo.IsProduction "target" "es2019") | fingerprint }}
+  <script src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}" defer></script>
+</body>
+</html>

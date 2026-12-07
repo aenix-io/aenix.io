@@ -1,6 +1,7 @@
 ---
+layout: "v2-resource"   # 2026 design (Figma 12 · Resources): copy in `resource:` below + data/v2/resources/download.yaml; the markdown body is not rendered
 title: "Sovereign AI Architecture Decision Guide — decision tree + reference architectures (free PDF)"
-seo_title: "Sovereign AI Architecture Decision Guide (free PDF)"
+seo_title: "Sovereign AI Architecture Decision Guide"   # = the Figma H1 (owner's rule)
 primary_keyword: "sovereign AI architecture guide"
 secondary_keywords:
   - "sovereign AI decision guide"
@@ -38,6 +39,23 @@ faq:
     a: "Cozystack runs VMs and containers on one Kubernetes API via KubeVirt, uses Cilium (eBPF) for networking and LINSTOR/DRBD for storage, and isolates teams through a Tenant CRD. This supports namespace-per-team, cluster-per-tenant, and multi-tenant GPU scheduling under Apache 2.0 with no per-core licensing. GPUs are allocated through the NVIDIA GPU Operator: whole-GPU passthrough or NVIDIA vGPU (with the customer's NVIDIA vGPU licence) for VMs, and MIG partitions or time-sliced sharing via HAMi for pods in tenant Kubernetes clusters."
   - q: "How much does the decision guide cost?"
     a: "The decision guide is a free PDF download. Ænix AI Platform, the infrastructure it maps to, is quoted per RFP after an assessment, because GPU estate, models and operating model vary widely."
+
+# v2-resource copy (Figma). `form` is the lead-magnet key of the pipedrive-form shortcode.
+resource:
+  form: sovereign-ai-decision-guide
+  kicker: "AI & GPU · PDF"
+  title: "Sovereign AI Architecture Decision Guide"
+  lead: "Work through seven decisions and four reference architectures for running AI on infrastructure you control."
+  inside:
+    - icon: book
+      title: "Model and GPU sizing"
+      text: "Choose a model and estimate compute, memory and networking needs."
+    - icon: network
+      title: "Isolation and control"
+      text: "Review tenant isolation, encryption, key custody and where data can be processed."
+    - icon: check
+      title: "Reference architectures"
+      text: "Compare inference, fine-tuning, retrieval and air-gapped deployment patterns."
 ---
 
 **A 10-page decision guide for organizations evaluating sovereign AI infrastructure. A master decision tree leads through 7 key decisions: trigger profile, regulatory scope, model selection, hardware sizing, multi-tenancy model, sovereignty controls, operational model. Used by Ænix during sovereign AI engagement scoping.**

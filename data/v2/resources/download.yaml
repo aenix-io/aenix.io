@@ -1,0 +1,45 @@
+# Download landing pages /resources/<slug>/ (layout v2-resource), shared copy.
+# Figma "12 · Resources" (335:3979): the six resource sections and the shared
+# "Resource download form · Shared components and states" (415:7011).
+# Per-page copy (kicker, H1, lead, "What's inside" cards) lives in each page's
+# front matter under `resource:`.
+#
+# Lives in data/v2/resources/ next to data/v2/resources.yaml (the Guides page):
+# Hugo merges both, so this file is site.Data.v2.resources.download.
+
+back:
+  label: Guides and checklists
+  url: /resources/guides/
+
+inside_title: What’s inside
+
+# Figma also links "Platform Readiness Assessment" here; that page is withdrawn
+# (data/redirects/retired.yaml), so the link is left out until it returns.
+related:
+  - label: Explore all guides
+    url: /resources/guides/
+
+form:
+  title: Get the download
+  text: Enter your work email and we’ll send you the download link.
+  privacy:
+    label: Privacy policy
+    url: /privacy-policy/
+  # The site's own form (Figma Default / Invalid email / Confirmation).
+  # While `endpoint` is empty, the Pipedrive form for each resource keeps taking
+  # the requests (same form, UTM, redirect to /resources/<slug>/thank-you/ and
+  # analytics as before), and this form only shows with ?form=preview, where it
+  # validates and sends nothing. Set `endpoint` to a URL that accepts
+  # POST JSON {email, resource, page, referrer, utm, website} and answers
+  # {ok: true} (optionally {ok: true, redirect: "/resources/<slug>/thank-you/"}).
+  endpoint: ""
+  label: Work email
+  placeholder: you@company.com
+  submit: Send download link
+  sending: Sending…
+  invalid: Enter a valid email address.
+  failed: The request did not go through. Try again, or email us.
+  done:
+    title: Check your inbox
+    text: We’ve sent the download link to the email address you entered.
+    preview: "Preview: the form checked the address and sent nothing."
