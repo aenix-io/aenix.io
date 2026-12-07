@@ -108,7 +108,7 @@ If your workloads are containers only, plain upstream Kubernetes — on your own
 
 There is a case that falls between "stay on a hyperscaler" and "run Cozystack yourself", and it is the right answer for more small companies than either. You need in-country infrastructure, perhaps a managed database or a small Kubernetes cluster, but you have nobody to operate a platform.
 
-Regional hosting providers and MSPs solve exactly this. Several of them run the [Ænix Public Cloud Platform](/solutions/public-cloud-platform/) — the productized Cozystack distribution with billing, a brandable customer portal and service wizards — and sell VMs, managed Kubernetes, databases and S3 storage to their customers under their own brand. You buy a service with a price per month; the provider carries the platform team, the hardware and the subscription. The [sovereign public cloud case study](/case-studies/sovereign-public-cloud/) describes one such provider: a Swiss cloud provider whose market includes the public sector and finance, running VMs, managed Kubernetes, databases and GPUs across three data centres in the country.
+Regional hosting providers and MSPs solve exactly this. Several of them run the [Ænix Public Cloud Platform](/solutions/public-cloud-platform/) — the productized Cozystack distribution with billing, a brandable customer portal and service wizards — and sell VMs, managed Kubernetes, databases and S3 storage to their customers under their own brand. You buy a service with a price per month; the provider carries the platform team, the hardware and the subscription. The [sovereign public cloud case study](/cases/sovereign-public-cloud/) describes one such provider: a Swiss cloud provider whose market includes the public sector and finance, running VMs, managed Kubernetes, databases and GPUs across three data centres in the country.
 
 For a small company this is usually the better trade. You get data residency and an exit path that does not depend on one hyperscaler, without turning infrastructure into a department. If you later grow into three of the six criteria, the move to your own platform is shorter, because the workloads already run on the same open-source foundation. Ænix works with such providers through its [partner programme](/partners/); a discovery call is a quick way to ask whether one operates in your region.
 
@@ -120,7 +120,7 @@ A regional bank with operations in several jurisdictions under DORA, a mid-size 
 
 ### Mid-market becoming multi-tenant
 
-A SaaS company with 100 or more customers that need hard isolation, a B2B platform serving regulated industries, a specialty cloud product for a vertical market. The [messaging-API SaaS case study](/case-studies/bare-metal-kubernetes-messaging-saas/) is a good reference for how small such a team can be: the company consolidated 13 Proxmox hosts onto one Cozystack cluster on bare metal, moved roughly 25,000 isolated per-customer instances onto KubeVirt VMs without rewriting the application, and runs the platform with an effectively one-person infrastructure team and L3 support from Ænix behind it. Company size did not decide that project; the number of tenants and the onboarding rate did.
+A SaaS company with 100 or more customers that need hard isolation, a B2B platform serving regulated industries, a specialty cloud product for a vertical market. The [messaging-API SaaS case study](/cases/bare-metal-kubernetes-messaging-saas/) is a good reference for how small such a team can be: the company consolidated 13 Proxmox hosts onto one Cozystack cluster on bare metal, moved roughly 25,000 isolated per-customer instances onto KubeVirt VMs without rewriting the application, and runs the platform with an effectively one-person infrastructure team and L3 support from Ænix behind it. Company size did not decide that project; the number of tenants and the onboarding rate did.
 
 ### Mid-market with a strong platform team
 
@@ -137,7 +137,7 @@ If two of them apply, it is worth a conversation, not a migration.
 We keep the first steps cheap on purpose, because for most small companies the right outcome is that nothing gets built.
 
 - **A [30-minute discovery call](/contact/)** — free and without sales pressure. We tell you whether Cozystack fits, and if it does not, what we would use in your place.
-- **A [Platform Readiness Assessment](/services/platform-readiness-assessment/)** — optional, fixed price, 14 days focused or 28 days full, for organisations that want a written, structured answer before committing budget. The report names the recommended stack, and says so when that is not Cozystack.
+- **A [Platform Readiness Assessment](/contact/)** — optional, fixed price, 14 days focused or 28 days full, for organisations that want a written, structured answer before committing budget. The report names the recommended stack, and says so when that is not Cozystack.
 - **Implementation** — only if the assessment confirms the fit. At mid-market scale, self-run Cozystack with [Ænix enterprise support](/pricing/) is often enough; the same subscription covers the [Public Cloud Platform](/solutions/public-cloud-platform/) if you are building a product for customers.
 
 The open-source project and its documentation are on [cozystack.io](https://cozystack.io/) if you want to try it in a lab first.

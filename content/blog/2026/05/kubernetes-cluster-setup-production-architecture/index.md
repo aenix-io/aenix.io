@@ -215,7 +215,7 @@ Cluster is "owned" by everyone, operated by no one. Drift accumulates; nobody ca
 
 Before building or scaling, an architecture review is the cheapest insurance. The output is a written report of where you stand, where the gaps are, and what production readiness looks like for your scale.
 
-Ænix runs Kubernetes architecture reviews as part of the fixed-price **[Platform Readiness Assessment](/services/platform-readiness-assessment/)**: 14 days (focused) or 28 days (full).
+Ænix runs Kubernetes architecture reviews as part of the fixed-price **[Platform Readiness Assessment](/contact/)**: 14 days (focused) or 28 days (full).
 
 ## Want to dig deeper?
 

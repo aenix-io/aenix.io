@@ -54,7 +54,7 @@ case:
   category: Case study · Academic computing
   title: Hybrid AI Cloud for Large-Scale Research
   text: "An academic computing platform runs workloads across bare metal, a public hyperscaler and a sovereign Swiss cloud, adding GPU capacity when demand spikes."
-  url: /case-studies/multicloud-academic-gpu/
+  url: /cases/multicloud-academic-gpu/
   metric: "≈11,000"
   context: active users on the platform
 contact:

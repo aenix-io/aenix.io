@@ -264,7 +264,7 @@ Poor fit:
 
 - **Discovery call** (executive level, 60–90 min) — strategic fit
   assessment
-- **[Platform Readiness Assessment](/services/platform-readiness-assessment/)**
+- **[Platform Readiness Assessment](/contact/)**
   (fixed price, 28 days full) — input to partnership formation;
   output is a signed engagement plan
 - **Pilot** (Phases 0–1, 3–6 months), then **Phases 2–4** (9–18 months

@@ -111,7 +111,7 @@ If you would like an in-depth architecture review instead, mention "architecture
 
 *The addresses above are company offices. Visits only by prior arrangement.*
 
-AENIX s.r.o. holds ISO/IEC 27001:2022 certification for its information security management system. [Certificate details →](/compliance/iso-27001/)
+AENIX s.r.o. holds ISO/IEC 27001:2022 certification for its information security management system. [Certificate details →](/certification/#security-compliance)
 
 ---
 

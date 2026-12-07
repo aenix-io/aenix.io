@@ -265,7 +265,7 @@ Article 20 requires members of the management body to follow cybersecurity train
 
 ## How to assess where you stand
 
-A structured NIS2 readiness assessment is the cheapest insurance before a regulator dialogue. Ænix runs this as part of the **[Platform Readiness Assessment](/services/platform-readiness-assessment/)** with the sovereignty/regulator workstream emphasized.
+A structured NIS2 readiness assessment is the cheapest insurance before a regulator dialogue. Ænix runs this as part of the **[Platform Readiness Assessment](/contact/)** with the sovereignty/regulator workstream emphasized.
 
 For details, see **[Enterprise Cloud Platform](/solutions/enterprise-cloud-platform/)**.
 

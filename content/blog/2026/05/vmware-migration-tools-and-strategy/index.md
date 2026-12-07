@@ -8,7 +8,6 @@ author: "Timur Tukaev"
 type: "article"
 topics: ["VMware", "Nutanix", "OpenShift", "Kubernetes", "Cozystack", "KubeVirt"]
 language: "en"
-companion_landing: "/migration/vmware/"
 quiz:
   title: "Test yourself: VMware migration tooling"
   questions:
@@ -178,7 +177,7 @@ Migration completes; the platform team thinks it's done. Actually, the real work
 
 For planning:
 
-- **Assessment:** [Platform Readiness Assessment](/services/platform-readiness-assessment/), fixed price, 14 days focused or 28 days full.
+- **Assessment:** [Platform Readiness Assessment](/contact/), fixed price, 14 days focused or 28 days full.
 - **Destination platform foundation:** live in weeks once hardware is ready; up to 3 months with integrations, depending on scale.
 - **Migration cohort labor:** 8-15 person-days per cohort of 10-50 VMs.
 - **Total elapsed:** about 8-12 months for ~100 VMs and 18-24 months for ~1,000 VMs, including planning and migration waves; mid-size estates fall in between, depending on dependencies.

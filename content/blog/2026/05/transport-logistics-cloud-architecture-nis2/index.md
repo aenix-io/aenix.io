@@ -75,7 +75,7 @@ It helps to start with the builder, because the same architecture looks very dif
 
 **Regional cloud providers and system integrators** serve the long tail. A mid-size forwarder or a regional bus company will never run its own Kubernetes platform, but it still needs a sovereign home for its TMS, its customer portal and its telematics data. A provider with data centres in the right jurisdiction can sell that as a service on the [Ænix Public Cloud Platform](/solutions/public-cloud-platform/), under its own brand: white-labelling of the portal is an open-source Cozystack feature, and the billing and WHMCS integration come with the subscription. An integrator delivering a terminal project can install the same platform into the customer's site, air-gapped if needed, and hand it over.
 
-We have no transport operator among our published case studies, so we will not pretend otherwise. The closest reference is [a sovereign public cloud on bare metal](/case-studies/sovereign-public-cloud/): a Swiss provider running VMs, managed Kubernetes, databases and GPUs across three data centres with synchronous replication, for a market — public sector and finance — where data has to stay in the country. That is the shape of the regional-provider path.
+We have no transport operator among our published case studies, so we will not pretend otherwise. The closest reference is [a sovereign public cloud on bare metal](/cases/sovereign-public-cloud/): a Swiss provider running VMs, managed Kubernetes, databases and GPUs across three data centres with synchronous replication, for a market — public sector and finance — where data has to stay in the country. That is the shape of the regional-provider path.
 
 ## Three tiers, and why the edge is the hard one
 
@@ -107,11 +107,11 @@ Be precise about what this is not. There is no automated cross-site failover of 
 
 ## NIS2 controls that are specific to transport
 
-The general mapping is the same as for any entity: the ten Article 21(2) measures and the Article 23 deadlines of 24 hours for an early warning, 72 hours for the notification and one month for the final report. The [NIS2 evidence page](/compliance/nis2/) shows, measure by measure, what the platform supplies and what stays with you; the [NIS2 checklist for cloud architecture](/blog/2026/05/nis2-requirements-cloud-infrastructure-checklist/) is the short version. Four things deserve extra attention in transport.
+The general mapping is the same as for any entity: the ten Article 21(2) measures and the Article 23 deadlines of 24 hours for an early warning, 72 hours for the notification and one month for the final report. The [NIS2 evidence page](/certification/#security-compliance) shows, measure by measure, what the platform supplies and what stays with you; the [NIS2 checklist for cloud architecture](/blog/2026/05/nis2-requirements-cloud-infrastructure-checklist/) is the short version. Four things deserve extra attention in transport.
 
 **Cross-border data.** Freight data crosses jurisdictions on every consignment. Residency has to be a property of where a workload is pinned — which cluster, which tenant, which storage class — not a contract clause. That is easier when every site runs the same platform and placement is declared rather than remembered.
 
-**Supply chains with many links.** Article 21(3) asks you to assess the vulnerabilities and practices of each direct supplier. In logistics, the chain of carriers, forwarders, brokers and handlers behind one shipment is long, and visibility beyond the direct supplier is limited. The platform helps with your own side of it: an open-source engine you can audit, components pinned to image digests, and Ænix assessable as a supplier with its [ISO/IEC 27001:2022](/compliance/iso-27001/) certification for its own ISMS.
+**Supply chains with many links.** Article 21(3) asks you to assess the vulnerabilities and practices of each direct supplier. In logistics, the chain of carriers, forwarders, brokers and handlers behind one shipment is long, and visibility beyond the direct supplier is limited. The platform helps with your own side of it: an open-source engine you can audit, components pinned to image digests, and Ænix assessable as a supplier with its [ISO/IEC 27001:2022](/certification/#security-compliance) certification for its own ISMS.
 
 **Continuity for physical disruption.** Port closures, blocked roads and storms are ordinary events in transport planning. Business continuity here means site autonomy plus tested restores, not a promise that everything fails over by itself.
 
@@ -131,7 +131,7 @@ If your whole estate is a handful of SaaS applications and a TMS hosted by its v
 
 ## How Ænix engages
 
-For operators and public-sector IT, the path is a free 30-minute discovery call, then the [Platform Readiness Assessment](/services/platform-readiness-assessment/) — fixed price, 14 days focused or 28 days full — with a transport workstream covering site topology, the OT boundary and NIS2 gaps. A [private cloud build](/solutions/enterprise-cloud-platform/) follows in 3 to 12 months depending on scope, often starting with one site or one business unit. Enterprise Cloud Platform and AI Cloud Platform are quoted per RFP.
+For operators and public-sector IT, the path is a free 30-minute discovery call, then the [Platform Readiness Assessment](/contact/) — fixed price, 14 days focused or 28 days full — with a transport workstream covering site topology, the OT boundary and NIS2 gaps. A [private cloud build](/solutions/enterprise-cloud-platform/) follows in 3 to 12 months depending on scope, often starting with one site or one business unit. Enterprise Cloud Platform and AI Cloud Platform are quoted per RFP.
 
 For regional providers, Public Cloud Platform is live in weeks once the hardware is ready, through the productized installer; subscriptions start at $1,250 per 10 nodes per month on the [published tiers](/pricing/). National multi-region programmes run a 3 to 6 month pilot, then 9 to 18 months to full multi-region. [Public Cloud Platform](/solutions/public-cloud-platform/) covers that route.
 

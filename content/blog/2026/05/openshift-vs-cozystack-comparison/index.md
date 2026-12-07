@@ -101,7 +101,7 @@ For organizations standardized on Red Hat procurement, OpenShift is administrati
 
 - SLA-backed support from the maintainers — published response times,
   24×7 on the Plus and Enterprise tiers ([pricing](/pricing/)); AENIX
-  s.r.o. holds [ISO/IEC 27001](/compliance/iso-27001/)
+  s.r.o. holds [ISO/IEC 27001](/certification/#security-compliance)
 - Open-source-first procurement
 - Service-provider model (multi-customer cloud)
 - Sovereignty / regulator requirements where open source matters
@@ -124,4 +124,4 @@ Realistic migration timeline: 3–9 months for a mid-size deployment.
 
 If your situation matches OpenShift's strengths (Red Hat ecosystem, enterprise procurement, broad capability surface) — OpenShift Virtualization. If your situation matches Cozystack's strengths (open source, service-provider model, lighter footprint) — Cozystack.
 
-For a specific evaluation, the assessment phase of either engagement helps clarify the choice. See **[Platform Readiness Assessment](/services/platform-readiness-assessment/)**.
+For a specific evaluation, the assessment phase of either engagement helps clarify the choice. See **[Platform Readiness Assessment](/contact/)**.

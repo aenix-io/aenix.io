@@ -9,8 +9,6 @@ author: "Timur Tukaev"
 type: "announcement"
 topics: ["Compliance", "Financial Services", "DORA", "NIS2", "Sovereignty"]
 language: "en"
-companion_landing: "/compliance/iso-27001/"
-companion_label: "Certificate details →"
 direct_answer: "**AENIX s.r.o., the Czech company behind the Ænix platforms, holds an ISO/IEC 27001:2022 certificate for its information security management system, № SIC.MS.008.ISO/IEC27001.5719, issued on 27 February 2026 and valid through 26 February 2027 with annual surveillance audits.** The scope covers software development, IT consulting, hosting, data services and web portals. It certifies how the company runs information security, not a software product: Cozystack and the Ænix platforms are not \"certified software\", and a customer's own environment needs its own certification."
 quick_facts:
   - label: "Certified company"
@@ -50,10 +48,10 @@ The certificate is valid through 26 February 2027 and is renewed through an annu
 
 ISO/IEC 27001 certifies a company, not software. It tells you that the people who build, support and host your platform work inside a controlled process: risks are written down and treated, access is not granted by habit, an incident has a procedure and an owner, and someone outside the company checks all of this every year.
 
-It does not turn Cozystack or the Ænix platforms into "certified software", and it does not certify your environment. If you run a regulated service on Ænix Private Cloud Platform, your scope, your risks and your controls remain yours. What the platform contributes — tenant isolation, audit logging, access control, opt-in volume encryption, declarative change control — is mapped control by control on our [compliance evidence pages](/certification/), for [DORA](/compliance/dora/), [GDPR](/compliance/gdpr/), [PCI DSS](/compliance/pci-dss/) and the [CIS Benchmark](/compliance/cis-benchmark/).
+It does not turn Cozystack or the Ænix platforms into "certified software", and it does not certify your environment. If you run a regulated service on Ænix Private Cloud Platform, your scope, your risks and your controls remain yours. What the platform contributes — tenant isolation, audit logging, access control, opt-in volume encryption, declarative change control — is mapped control by control on our [compliance evidence pages](/certification/), for [DORA](/certification/#security-compliance), [GDPR](/certification/#security-compliance), [PCI DSS](/certification/#security-compliance) and the [CIS Benchmark](/certification/#security-compliance).
 
 One more distinction matters for procurement. The certificate is held by AENIX s.r.o., the Czech company that contracts with customers in the European Economic Area. AENIX INC, which contracts in the United States, is not named on it.
 
 ## How to check it
 
-The certificate carries a QR code and its number, which can be checked with the certification body through the System of International Certification. If your vendor assessment needs the signed PDF or copies of our policies, [ask us](/contact/): we send the certificate directly and the policies under NDA. The full details — certification body, accreditation, dates — are on the [ISO/IEC 27001 page](/compliance/iso-27001/).
+The certificate carries a QR code and its number, which can be checked with the certification body through the System of International Certification. If your vendor assessment needs the signed PDF or copies of our policies, [ask us](/contact/): we send the certificate directly and the policies under NDA. The full details — certification body, accreditation, dates — are on the [ISO/IEC 27001 page](/certification/#security-compliance).

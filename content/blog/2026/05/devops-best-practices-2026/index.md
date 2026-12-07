@@ -237,7 +237,7 @@ An annual external assessment is worth doing if your organization has more than 
 - Board / leadership benefits from an independent perspective
 - Platform investment decisions need a defensible data point
 
-Ænix runs this as a **[Platform Readiness Assessment](/services/platform-readiness-assessment/)** with the DevOps maturity workstream emphasized. The output is a written report that names, per practice, where you stand and where the leverage is.
+Ænix runs this as a **[Platform Readiness Assessment](/contact/)** with the DevOps maturity workstream emphasized. The output is a written report that names, per practice, where you stand and where the leverage is.
 
 ## Want to dig deeper?
 

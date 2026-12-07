@@ -9,7 +9,6 @@ type: "tutorial"
 topics: ["VMware", "Kubernetes", "Cozystack", "Sovereignty", "AI and ML", "GPU"]
 language: "en"
 images: ["img/og/og-vmware-replacement-broadcom.jpg"]
-companion_landing: "/migration/vmware/"
 quiz:
   title: "Test yourself: VMware replacement essentials"
   questions:
@@ -210,7 +209,7 @@ Cozystack was built for service providers first. The same model works for any or
 | **Ops model** | Vendor support requires environment access | Your choice: advisory + runbooks + GitOps PR review with no cluster access, or remote access with your approval |
 | **Sovereignty** | Closed source, US vendor | Open source, hosted on your hardware, EU contracting entity (AENIX s.r.o.) |
 | **Air-gap install** | Supported (additional licensing) | Supported (no additional cost) |
-| **Compliance posture** | Customer responsibility on top of VCF | Architecture aligned with DORA / NIS2 controls; CNCF Certified Kubernetes distribution, CNCF Kubernetes AI Conformance, OpenSSF Best Practices; AENIX s.r.o. holds [ISO/IEC 27001](/compliance/iso-27001/) |
+| **Compliance posture** | Customer responsibility on top of VCF | Architecture aligned with DORA / NIS2 controls; CNCF Certified Kubernetes distribution, CNCF Kubernetes AI Conformance, OpenSSF Best Practices; AENIX s.r.o. holds [ISO/IEC 27001](/certification/#security-compliance) |
 | **Pricing transparency** | Quote-driven; non-public | Public pricing on aenix.io/pricing; OSS is free |
 
 ---

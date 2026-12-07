@@ -12,6 +12,8 @@ images: ["img/og/og-case-sovereign-public-cloud.jpg"]
 related_pages:
   - /solutions/public-cloud-platform/
   - /solutions/enterprise-cloud-platform/
+aliases:
+  - /case-studies/sovereign-public-cloud/   # moved to /cases/ on 2026-12-07
 ---
 
 <div class="cs-tags">
@@ -32,7 +34,7 @@ related_pages:
 
 <div class="cta-row">
   <a class="cta-primary" href="/contact/">Book a call</a>
-  <a class="cta-secondary" href="/case-studies/">All case studies →</a>
+  <a class="cta-secondary" href="/cases/">All case studies →</a>
 </div>
 
 ## About the project

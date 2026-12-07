@@ -32,7 +32,7 @@ case:
   category: Case study · Swiss cloud provider
   title: Swiss Sovereign Cloud with Three-Site Replication
   text: A Swiss provider launched a sovereign public cloud on its own hardware. Its team recovered from a storage incident without losing data.
-  url: /case-studies/sovereign-public-cloud/
+  url: /cases/sovereign-public-cloud/
   metric: "3"
   context: Swiss data centres
 contact:

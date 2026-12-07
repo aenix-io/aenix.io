@@ -29,6 +29,8 @@ faq:
     a: "For VXLAN networks the controller embeds a BGP speaker, one instance per network, and announces the addresses living on its node as EVPN Type-2 routes plus Type-3 for BUM traffic, consuming what its peers announce and programming the node's forwarding database. When a workload moves, the new node announces the address, the old one withdraws it, and the fabric converges on its own. Reachability is carried by a routing protocol instead of being implied by a cable."
   - q: "Can this coexist with the segments that cannot move yet?"
     a: "That was a requirement — no provider migrates every customer subnet in one night. Three modes share one configuration format: VXLAN with EVPN for the general case, VXLAN without BGP where MAC learning is enough, and plain VLAN for segments that stay as they are. All three run side by side on the same nodes."
+aliases:
+  - /case-studies/metallb-evpn-address-mobility/   # moved to /cases/ on 2026-12-07
 ---
 
 <div class="cs-tags">
@@ -49,7 +51,7 @@ faq:
 
 <div class="cta-row">
   <a class="cta-primary" href="/contact/">Book a call</a>
-  <a class="cta-secondary" href="/case-studies/">All case studies →</a>
+  <a class="cta-secondary" href="/cases/">All case studies →</a>
 </div>
 
 ## The client's problem

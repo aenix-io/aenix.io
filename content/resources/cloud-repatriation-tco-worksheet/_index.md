@@ -111,7 +111,7 @@ faq:
 
 ## After downloading
 
-The worksheet gives you the analytical foundation. For full TCO modelling and architecture design see **[Enterprise Cloud Platform](/solutions/enterprise-cloud-platform/)** or **[Platform Readiness Assessment](/services/platform-readiness-assessment/)**.
+The worksheet gives you the analytical foundation. For full TCO modelling and architecture design see **[Enterprise Cloud Platform](/solutions/enterprise-cloud-platform/)** or **[Platform Readiness Assessment](/contact/)**.
 
 ---
 

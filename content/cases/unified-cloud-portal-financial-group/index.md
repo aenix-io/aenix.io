@@ -30,6 +30,8 @@ faq:
     a: "Yes. A provider is a backend module behind the same API — the pattern is the same one used for OpenNebula and VMware. Adding a further platform, or an external service provider, does not change the frontend or the catalogue model."
   - q: "What did the customer's team get besides the software?"
     a: "Training and hands-on accompaniment through the build, L3 support for the first year, and a deliberate transfer of competence, so the group operates the portal itself rather than depending on us to keep it alive."
+aliases:
+  - /case-studies/unified-cloud-portal-financial-group/   # moved to /cases/ on 2026-12-07
 ---
 
 <div class="cs-tags">
@@ -50,7 +52,7 @@ faq:
 
 <div class="cta-row">
   <a class="cta-primary" href="/contact/">Book a call</a>
-  <a class="cta-secondary" href="/case-studies/">All case studies →</a>
+  <a class="cta-secondary" href="/cases/">All case studies →</a>
 </div>
 
 ## About the project

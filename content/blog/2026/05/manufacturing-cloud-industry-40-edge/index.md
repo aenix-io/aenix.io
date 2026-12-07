@@ -133,7 +133,7 @@ This is also why a hyperscaler edge service is a poor fit for a factory. If the 
 
 Visual inspection has a specific shape: many small models, each watching one station, running continuously. Giving each a whole GPU wastes most of the card.
 
-NVIDIA data-centre GPUs are supported through the NVIDIA GPU Operator. In tenant Kubernetes clusters, the operator exposes MIG partitions on MIG-capable cards as schedulable resources, which separates workloads in hardware, while HAMi provides time-sliced sharing with memory and compute limits per workload. Virtual machines take whole GPUs by passthrough, or NVIDIA vGPU with your own NVIDIA vGPU licence. Training for these models usually belongs at headquarters, where the GPUs can be pooled; the [Ænix AI Cloud Platform](/solutions/ai-cloud-platform/) covers that side. The [internal data and AI platform](/case-studies/internal-data-and-ai-platform/) case study shows GPU pools with per-tenant quotas and one scheduler for pods and VMs — not in manufacturing, but the same pattern.
+NVIDIA data-centre GPUs are supported through the NVIDIA GPU Operator. In tenant Kubernetes clusters, the operator exposes MIG partitions on MIG-capable cards as schedulable resources, which separates workloads in hardware, while HAMi provides time-sliced sharing with memory and compute limits per workload. Virtual machines take whole GPUs by passthrough, or NVIDIA vGPU with your own NVIDIA vGPU licence. Training for these models usually belongs at headquarters, where the GPUs can be pooled; the [Ænix AI Cloud Platform](/solutions/ai-cloud-platform/) covers that side. The [internal data and AI platform](/cases/internal-data-and-ai-platform/) case study shows GPU pools with per-tenant quotas and one scheduler for pods and VMs — not in manufacturing, but the same pattern.
 
 ## Sovereignty for industrial IP
 
@@ -145,11 +145,11 @@ The architectural answer has three parts. The platform runs on hardware and in a
 
 NIS2 lists manufacturing of critical products — medical devices, computers, electronic equipment, machinery, motor vehicles — among the important entities in Annex II. The Article 21 risk-management measures and the Article 23 reporting timelines therefore reach many plants that never thought of themselves as critical infrastructure.
 
-The platform is built to support those measures: tenant isolation, network segmentation, opt-in encryption, audit logs and air-gapped operation. The obligations, the risk register and the incident process stay with the manufacturer. The [NIS2 evidence page](/compliance/nis2/) maps each Article 21 area to what the platform provides and what it does not, and the [NIS2 checklist for cloud infrastructure](/blog/2026/05/nis2-requirements-cloud-infrastructure-checklist/) walks through the architecture work.
+The platform is built to support those measures: tenant isolation, network segmentation, opt-in encryption, audit logs and air-gapped operation. The obligations, the risk register and the incident process stay with the manufacturer. The [NIS2 evidence page](/certification/#security-compliance) maps each Article 21 area to what the platform provides and what it does not, and the [NIS2 checklist for cloud infrastructure](/blog/2026/05/nis2-requirements-cloud-infrastructure-checklist/) walks through the architecture work.
 
 ## What the evidence looks like today
 
-No manufacturing customer is named on this site. The closest published deployment with the same structural pattern — multi-site, tenant-isolated, operated by the customer — is the [sovereign public cloud](/case-studies/sovereign-public-cloud/) case: a provider running one compute cluster across three data centres with synchronous replication, tenants and sub-tenants, and volume encryption. The energy sector has a similar IT/OT split, described in [smart-grid platform architecture](/blog/2026/05/smart-grid-platform-architecture-it-ot/).
+No manufacturing customer is named on this site. The closest published deployment with the same structural pattern — multi-site, tenant-isolated, operated by the customer — is the [sovereign public cloud](/cases/sovereign-public-cloud/) case: a provider running one compute cluster across three data centres with synchronous replication, tenants and sub-tenants, and volume encryption. The energy sector has a similar IT/OT split, described in [smart-grid platform architecture](/blog/2026/05/smart-grid-platform-architecture-it-ot/).
 
 ## When this doesn't fit
 
@@ -163,6 +163,6 @@ No manufacturing customer is named on this site. The closest published deploymen
 
 ## How to start
 
-For group IT, the path is a free 30-minute discovery call, then the fixed-price [Platform Readiness Assessment](/services/platform-readiness-assessment/) of 14 or 28 days, then a build of 3–12 months depending on scope — often starting with one site or one workload class. Enterprise Cloud Platform is quoted per RFP.
+For group IT, the path is a free 30-minute discovery call, then the fixed-price [Platform Readiness Assessment](/contact/) of 14 or 28 days, then a build of 3–12 months depending on scope — often starting with one site or one workload class. Enterprise Cloud Platform is quoted per RFP.
 
 For providers and integrators, Public Cloud Platform is a productized installer that goes live in weeks once the hardware is ready. Subscriptions start at $1,250 per 10 nodes per month on the Basic tier with annual billing; the full matrix is on the [pricing page](/pricing/). The open-source project documentation lives at [cozystack.io](https://cozystack.io).

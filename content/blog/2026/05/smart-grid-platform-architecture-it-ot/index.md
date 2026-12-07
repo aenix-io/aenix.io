@@ -207,7 +207,7 @@ Grid operations have public-safety implications. DR posture must be tested and p
 
 ## Where Ænix engages
 
-The standard **[Platform Readiness Assessment](/services/platform-readiness-assessment/)** with energy-specific workstream emphasis covers the full picture. For details and engagement structure, see **[Enterprise Cloud Platform](/solutions/enterprise-cloud-platform/)**.
+The standard **[Platform Readiness Assessment](/contact/)** with energy-specific workstream emphasis covers the full picture. For details and engagement structure, see **[Enterprise Cloud Platform](/solutions/enterprise-cloud-platform/)**.
 
 For AI on grid data, see **[AI Cloud Platform](/solutions/ai-cloud-platform/)**.
 
@@ -217,5 +217,5 @@ For AI on grid data, see **[AI Cloud Platform](/solutions/ai-cloud-platform/)**.
 
 - **[Enterprise Cloud Platform](/solutions/enterprise-cloud-platform/)** — engagement details
 - **[AI Cloud Platform](/solutions/ai-cloud-platform/)** — AI on grid data
-- **[Platform Readiness Assessment](/services/platform-readiness-assessment/)** — methodology
+- **[Platform Readiness Assessment](/contact/)** — methodology
 - **[Cozystack](/products/cozystack/)** — open-source platform foundation

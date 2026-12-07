@@ -88,7 +88,7 @@ The post-Broadcom virtualization market has three main options this article comp
 
 **Best for:** Existing VMware estates that haven't yet been triggered out by economics. New deployments rarely choose VMware in 2026.
 
-(See **[VMware migration](/migration/vmware/)** for migration guidance.)
+(See **[VMware migration](/resources/vmware-migration-checklist/)** for migration guidance.)
 
 ## Cozystack — open-source, Kubernetes-native, multi-tenant
 
@@ -131,7 +131,7 @@ The post-Broadcom virtualization market has three main options this article comp
 VM images (qcow2) import directly into KubeVirt CDI. The multi-tenant model is designed during migration (Proxmox didn't have one to migrate). Storage and network are re-architected. Typical: a 14- or 28-day assessment + 3–9 months of implementation.
 
 ### VMware → Cozystack
-KubeVirt-based migration with image conversion. Windows VMs supported; specific tooling for VMware Tools cleanup. The multi-tenant model maps from vCloud Director to the Tenant CRD. (Full guidance: **[VMware migration](/migration/vmware/)**.)
+KubeVirt-based migration with image conversion. Windows VMs supported; specific tooling for VMware Tools cleanup. The multi-tenant model maps from vCloud Director to the Tenant CRD. (Full guidance: **[VMware migration](/resources/vmware-migration-checklist/)**.)
 
 ### Proxmox → VMware
 Rare in 2026; reverse migration usually doesn't make economic sense post-Broadcom.

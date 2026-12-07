@@ -97,7 +97,7 @@ A regional provider can offer an education cloud to many districts at once, in t
 
 ### System integrators
 
-Integrators often hold the authority's framework contract and need a platform they can deploy into its environment, build their services on, and hand over. A published case shows exactly that pattern: an integrator [built a corporate AI platform on Cozystack and shipped the same distribution into a state-owned customer's environment](/case-studies/ai-universal-installer/), with data staying inside the customer's boundary. The customer there is not a school system, but the delivery model is the same.
+Integrators often hold the authority's framework contract and need a platform they can deploy into its environment, build their services on, and hand over. A published case shows exactly that pattern: an integrator [built a corporate AI platform on Cozystack and shipped the same distribution into a state-owned customer's environment](/cases/ai-universal-installer/), with data staying inside the customer's boundary. The customer there is not a school system, but the delivery model is the same.
 
 All three run the same engine — [Cozystack](/products/cozystack/), the CNCF Sandbox project Ænix created and co-maintains, whose Incubation application is in due diligence. What differs is who consumes the capacity.
 
@@ -105,7 +105,7 @@ All three run the same engine — [Cozystack](/products/cozystack/), the CNCF Sa
 
 The core design decision is to run one platform for the whole authority and use tenancy, not separate clusters, to keep districts, schools and classes apart. Separate clusters per school multiply the operational load; one shared namespace gives no real isolation.
 
-In Cozystack a tenant is a boundary for quotas, RBAC, network policy, storage and monitoring, and tenants nest. An authority sits at the root. Each district, or each school in a single district, gets its own tenant. Below a school, a class, a pilot project or an in-house EdTech team can get a tenant of its own. A school administrator manages what is inside the school's tenant without seeing the school next door, and central IT keeps control of the boundaries. That is the same split that made self-service acceptable in a regulated organisation in [a private cloud inside a bank](/case-studies/private-cloud-in-a-bank/): freedom inside the tenant, control at the boundary. In that case the platform also integrated with the identity system the organisation already ran instead of creating a second one, which is what a school system needs as well.
+In Cozystack a tenant is a boundary for quotas, RBAC, network policy, storage and monitoring, and tenants nest. An authority sits at the root. Each district, or each school in a single district, gets its own tenant. Below a school, a class, a pilot project or an in-house EdTech team can get a tenant of its own. A school administrator manages what is inside the school's tenant without seeing the school next door, and central IT keeps control of the boundaries. That is the same split that made self-service acceptable in a regulated organisation in [a private cloud inside a bank](/cases/private-cloud-in-a-bank/): freedom inside the tenant, control at the boundary. In that case the platform also integrated with the identity system the organisation already ran instead of creating a second one, which is what a school system needs as well.
 
 ### What runs inside the tenants
 
@@ -117,7 +117,7 @@ Configuration can be declared and reconciled through GitOps, so a hundred school
 
 The platform runs on hardware the authority or its provider controls, in the jurisdiction the procurement requires, and it can be installed and updated fully air-gapped when a ministry needs that.
 
-Volume encryption at rest is opt-in per storage class, using LUKS on LINSTOR with a passphrase the authority holds. Decide it at design time: converting a populated volume later means migrating the data. Audit logs have configurable retention (30 days by default) and can be shipped to the authority's SIEM or to an immutable archive it controls. The [GDPR evidence page](/compliance/gdpr/) states plainly what the platform provides and what stays with you — erasure from backups, for example, is a retention policy you document, not a switch.
+Volume encryption at rest is opt-in per storage class, using LUKS on LINSTOR with a passphrase the authority holds. Decide it at design time: converting a populated volume later means migrating the data. Audit logs have configurable retention (30 days by default) and can be shipped to the authority's SIEM or to an immutable archive it controls. The [GDPR evidence page](/certification/#security-compliance) states plainly what the platform provides and what stays with you — erasure from backups, for example, is a retention policy you document, not a switch.
 
 GDPR and FERPA obligations stay with the district or authority; the platform is built to support them, not to discharge them.
 
@@ -135,7 +135,7 @@ The awkward part of a consortium is splitting the cost. Per-tenant usage reports
 
 A three-to-five-year cycle punishes per-core licences that grow with every server and platforms that must be replaced halfway through. Cozystack is Apache 2.0 with no per-core licensing, and it keeps running without Ænix, which gives procurement a documented exit path.
 
-What Ænix sells on top is a subscription — support, commercial modules and services — not a licence. For providers, [Public Cloud Platform subscriptions](/pricing/) start at $1,250 per 10 nodes per month on annual billing. For an authority running its own platform, Enterprise Cloud Platform is quoted per RFP. The usual sequence is a free 30-minute discovery call, a fixed-price [Platform Readiness Assessment](/services/platform-readiness-assessment/) of 14 or 28 days, then a 3–12 month build depending on scope, often starting with one district or one workload class. A provider building an education cloud on Public Cloud Platform goes live in weeks once the hardware is ready.
+What Ænix sells on top is a subscription — support, commercial modules and services — not a licence. For providers, [Public Cloud Platform subscriptions](/pricing/) start at $1,250 per 10 nodes per month on annual billing. For an authority running its own platform, Enterprise Cloud Platform is quoted per RFP. The usual sequence is a free 30-minute discovery call, a fixed-price [Platform Readiness Assessment](/contact/) of 14 or 28 days, then a 3–12 month build depending on scope, often starting with one district or one workload class. A provider building an education cloud on Public Cloud Platform goes live in weeks once the hardware is ready.
 
 ## Common pitfalls
 
@@ -157,7 +157,7 @@ A single district with no residency mandate, no in-house development and nobody 
 
 - [Ænix solutions](/#solutions) — when the platform fits school districts, in brief
 - [Enterprise Cloud Platform](/solutions/enterprise-cloud-platform/) — procurement, NIS2 and air-gapped deployments
-- [Case studies](/case-studies/) — nine anonymised deployments with architecture and figures
+- [Case studies](/cases/) — nine anonymised deployments with architecture and figures
 
 ---
 

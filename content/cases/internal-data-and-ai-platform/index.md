@@ -28,6 +28,8 @@ faq:
     a: "Full automation — provisioning, driver management, lifecycle — is in place for NVIDIA. Cards from other vendors are supported through GPU passthrough today, with automation for them on the roadmap."
   - q: "What state is the project in?"
     a: "In rollout. GPU support is complete: automated provisioning, passthrough, monitoring and accounting. The AI-services MVP is about seventy percent through a two-month phase. Expanded services, better orchestration and MIG support follow in a three-month phase after that."
+aliases:
+  - /case-studies/internal-data-and-ai-platform/   # moved to /cases/ on 2026-12-07
 ---
 
 <div class="cs-tags">
@@ -48,7 +50,7 @@ faq:
 
 <div class="cta-row">
   <a class="cta-primary" href="/contact/">Book a call</a>
-  <a class="cta-secondary" href="/case-studies/">All case studies →</a>
+  <a class="cta-secondary" href="/cases/">All case studies →</a>
 </div>
 
 ## About the project

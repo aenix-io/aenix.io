@@ -120,6 +120,7 @@ SECTIONS = {  # first path segment -> (EN label, DE label, motif of the old isom
     "products": ("Product", "Produkt", None), "produkte": ("Product", "Produkt", None),
     "topics": ("Topic", "Thema", None),
     "case-studies": ("Customer case", "Kundenfall", None),
+    "cases": ("Customer case", "Kundenfall", None),
     "workshop": ("Workshop", "Workshop", "migration"), "workshops": ("Workshop", "Workshop", "migration"),
     "webinars": ("Webinar", "Webinar", None), "web0826": ("Webinar", "Webinar", None),
     "blog": ("Blog", "Blog", None), "authors": ("Blog", "Blog", None), "types": ("Blog", "Blog", None),

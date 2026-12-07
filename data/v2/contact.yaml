@@ -116,4 +116,4 @@ offices:
   certification:
     title: ISO/IEC 27001:2022
     text: AENIX s.r.o. holds this certification for its information security management system.
-    link: { label: Certificate details, url: /compliance/iso-27001/ }
+    link: { label: Certificate details, url: /certification/#security-compliance }

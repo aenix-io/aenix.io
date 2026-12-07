@@ -283,7 +283,7 @@ hyperscaler-managed cloud product as a smaller-margin route.
 For providers where Public Cloud Platform fits:
 
 - **Discovery call** (30 min, free)
-- **[Platform Readiness Assessment](/services/platform-readiness-assessment/)**
+- **[Platform Readiness Assessment](/contact/)**
   (fixed price, 14 days focused or 28 days full) — current estate
   inventory, target architecture, migration plan
 - **Platform live and pilot cohort** — the platform goes live in weeks

@@ -10,7 +10,6 @@ description: "A free 35-point checklist for financial entities and ICT third-par
 type: "page"
 related_pages:
   - /solutions/enterprise-cloud-platform/
-  - /compliance/dora/
   - /resources/nis2-compliance-checklist/
 language: "en"
 quick_facts_style: "rows"
@@ -49,7 +48,7 @@ faq:
 
 **A 35-point checklist for financial entities and ICT third-party providers evaluating DORA compliance posture for their cloud infrastructure. Covers the ICT risk-management framework (Articles 5-16), incident classification and reporting (Articles 17-19), resilience testing and TLPT (Articles 24-27), ICT third-party risk, exit strategies and key contractual provisions (Articles 28-30), encryption and audit-readiness. Used by Ænix during DORA-aligned readiness engagements.**
 
-> **Pairs with:** **[Ænix Private Cloud Platform](/solutions/enterprise-cloud-platform/)** — built to supply the platform-side controls a DORA programme draws on: opt-in volume encryption, audit logging with configurable retention that you can ship to your own immutable store, Tenant CRD multi-tenancy you can align with ICT risk classification, an open supplier record, and an exit you can rehearse. See the [DORA evidence page](/compliance/dora/) for what it does and does not cover.
+> **Pairs with:** **[Ænix Private Cloud Platform](/solutions/enterprise-cloud-platform/)** — built to supply the platform-side controls a DORA programme draws on: opt-in volume encryption, audit logging with configurable retention that you can ship to your own immutable store, Tenant CRD multi-tenancy you can align with ICT risk classification, an open supplier record, and an exit you can rehearse. See the [DORA evidence page](/certification/#security-compliance) for what it does and does not cover.
 
 <div class="lead-magnet-form">
 {{< pipedrive-form type="lead-magnet" resource="dora-compliance-checklist" >}}
@@ -69,7 +68,7 @@ faq:
 5. **Third-party risk and contracting** (4 checkpoints) — Articles 28-30
 6. **Risk management and incident handling** (12 checkpoints) — the ICT risk-management framework of Articles 5-16 (Article 6 in particular) and incident classification, reporting and handling under Articles 17-19
 
-The PDF closes with architecture-level recommendations and a generic reference pattern; they describe what the Ænix platforms actually provide: volume encryption at rest is opt-in (LINSTOR and LUKS) with a passphrase you hold, and the key-management process is designed with you; audit logs have configurable retention (default 30 days) and can be shipped to your own immutable store; DR is backup and restore with Velero plus rehearsed runbooks, with no SRM-style orchestrated cross-site failover. The next step it offers is the [Platform Readiness Assessment](/services/platform-readiness-assessment/) of 14 or 28 days. The [DORA evidence page](/compliance/dora/) goes control by control.
+The PDF closes with architecture-level recommendations and a generic reference pattern; they describe what the Ænix platforms actually provide: volume encryption at rest is opt-in (LINSTOR and LUKS) with a passphrase you hold, and the key-management process is designed with you; audit logs have configurable retention (default 30 days) and can be shipped to your own immutable store; DR is backup and restore with Velero plus rehearsed runbooks, with no SRM-style orchestrated cross-site failover. The next step it offers is the [Platform Readiness Assessment](/contact/) of 14 or 28 days. The [DORA evidence page](/certification/#security-compliance) goes control by control.
 
 <div class="arch-section__fig">
 <div class="diagram">
@@ -101,9 +100,8 @@ The checklist gives you the working surface to assess your current cloud archite
 ## Related resources
 
 - **[Enterprise Cloud Platform](/solutions/enterprise-cloud-platform/)** — full engagement
-- **[DORA evidence page](/compliance/dora/)** — what the platform does and does not provide, control by control
-- **[ISO/IEC 27001 certificate](/compliance/iso-27001/)** — AENIX s.r.o. holds ISO/IEC 27001:2022 for its own ISMS
-- **[Bank case study](/case-studies/private-cloud-in-a-bank/)** — a private cloud with developer self-service at a bank
+- **[Security & compliance](/certification/#security-compliance)** — what the platform does and does not provide, control by control
+- **[Bank case study](/cases/private-cloud-in-a-bank/)** — a private cloud with developer self-service at a bank
 
 ---
 

@@ -72,7 +72,7 @@ The first thing that changes is the unit of work. Today the MSP's effort scales 
 
 On a multi-tenant platform the MSP runs one upgrade cycle, one storage layer, one monitoring stack and one set of runbooks, and each customer becomes a tenant on it. The work does not disappear, but it stops multiplying. An engineer who fixes something fixes it for every customer at once, and an upgrade is rehearsed once on staging and then rolled out, instead of being negotiated customer by customer.
 
-The second change is how customers get things. In the estate model most requests become tickets: provision a VM, open a port, resize a disk. On a platform, those become self-service actions in a portal, with quotas setting the limits. The MSP's engineers move from executing requests to deciding what is offered and keeping it healthy. One of the nine anonymised case studies, a [financial group that put one self-service portal over three infrastructures](/case-studies/unified-cloud-portal-financial-group/), shows the effect plainly: the team was not short of people, it was short of automated provisioning, and fixing that is what changed the workload.
+The second change is how customers get things. In the estate model most requests become tickets: provision a VM, open a port, resize a disk. On a platform, those become self-service actions in a portal, with quotas setting the limits. The MSP's engineers move from executing requests to deciding what is offered and keeping it healthy. One of the nine anonymised case studies, a [financial group that put one self-service portal over three infrastructures](/cases/unified-cloud-portal-financial-group/), shows the effect plainly: the team was not short of people, it was short of automated provisioning, and fixing that is what changed the workload.
 
 The third change is what the MSP sells. Instead of "we look after your servers", the offer becomes a catalog: virtual machines, managed Kubernetes, managed PostgreSQL and other databases, S3-compatible storage, and GPU capacity, each with the MSP's operations behind it. That is where managed-service margin comes from on a cloud — not from reselling raw capacity.
 
@@ -94,11 +94,11 @@ No MSP moves its whole customer base in one go, and it should not try. In practi
 
 The first group wants something new: a Kubernetes cluster for a product team, a managed database, a GPU for an AI pilot. These customers can start on the platform as soon as it is live, and they are the best first cohort, because nothing has to be migrated.
 
-The second group runs on VMware or another hypervisor that the MSP manages today. They move in waves. During the migration the platform runs alongside the existing VMware, OpenStack or OpenNebula infrastructure, and Ænix provides migration tooling and runbooks. The [VMware migration guide](/migration/vmware/) is the reference for timing: including planning and waves, a ~100-VM estate typically takes about 8–12 months, a ~1,000-VM estate 18–24 months. Plan customer contracts and notice periods around those ranges, not around the date the platform goes live.
+The second group runs on VMware or another hypervisor that the MSP manages today. They move in waves. During the migration the platform runs alongside the existing VMware, OpenStack or OpenNebula infrastructure, and Ænix provides migration tooling and runbooks. The [VMware migration guide](/resources/vmware-migration-checklist/) is the reference for timing: including planning and waves, a ~100-VM estate typically takes about 8–12 months, a ~1,000-VM estate 18–24 months. Plan customer contracts and notice periods around those ranges, not around the date the platform goes live.
 
 The third group needs hardware inside its own building, for latency, regulation or habit. For them the MSP keeps managing on-site infrastructure, and the platform simply does not apply. Being honest about that group early avoids forcing a migration nobody benefits from.
 
-The [sovereign public cloud case study](/case-studies/sovereign-public-cloud/) shows the end state from a provider's perspective: a provider moved off its hypervisor stack, set up an operator model with tenants and sub-tenants for each customer's production, development and test, and now sells VMs, Kubernetes and GPUs from its own hardware across three data centres.
+The [sovereign public cloud case study](/cases/sovereign-public-cloud/) shows the end state from a provider's perspective: a provider moved off its hypervisor stack, set up an operator model with tenants and sub-tenants for each customer's production, development and test, and now sells VMs, Kubernetes and GPUs from its own hardware across three data centres.
 
 ## What the managed service looks like afterwards
 
@@ -108,7 +108,7 @@ Some operational habits have to be built on purpose. Backups need to exist at bo
 
 ## Sequencing the change
 
-The sequence that works is short at the start and paced by the business afterwards. It begins with a free 30-minute discovery call and a fixed-price [Platform Readiness Assessment](/services/platform-readiness-assessment/) of 14 days (focused) or 28 days (full), which covers the current customer estates, the target architecture and the first services to offer.
+The sequence that works is short at the start and paced by the business afterwards. It begins with a free 30-minute discovery call and a fixed-price [Platform Readiness Assessment](/contact/) of 14 days (focused) or 28 days (full), which covers the current customer estates, the target architecture and the first services to offer.
 
 At provider scale, the platform then goes live in weeks once the hardware is ready, through the productized installer. The MSP runs its own internal workloads on it first, then brings in the first cohort of customers who want something new, then starts the migration waves. Branding, catalog curation and billing integration can follow at the MSP's own pace. Nothing after the installer is a fixed build phase; how quickly the platform fills is set by the MSP's sales and by the migration waves.
 

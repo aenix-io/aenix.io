@@ -7,9 +7,7 @@ secondary_keywords:
   - "VMware migration assessment"
 type: "page"
 related_pages:
-  - /migration/vmware/
   - /blog/2026/05/cozystack-vs-vmware-deep-dive/
-  - /services/platform-readiness-assessment/
   - /solutions/public-cloud-platform/
   - /solutions/enterprise-cloud-platform/
 language: "en"
@@ -90,13 +88,12 @@ faq:
 
 ## After downloading
 
-The checklist gives you the structured discovery your organization can do internally. For deeper assessment with TCO modelling and architecture design, see **[Platform Readiness Assessment](/services/platform-readiness-assessment/)** or **[VMware migration hub](/migration/vmware/)**.
+The checklist gives you the structured discovery your organization can do internally. For deeper assessment with TCO modelling and architecture design, see **[Platform Readiness Assessment](/contact/)** or **VMware migration hub**.
 
 ---
 
 ## Related resources
 
-- **[VMware migration](/migration/vmware/)** — how the migration itself runs
 - **[Cozystack vs VMware deep dive](/blog/2026/05/cozystack-vs-vmware-deep-dive/)** — head-to-head comparison
 - **[Best VMware alternatives in 2026](/blog/2026/05/best-vmware-alternatives-2026-detailed-comparison/)** — market comparison
 - **[Enterprise Cloud Platform](/solutions/enterprise-cloud-platform/)** — when VMware exit aligns with hyperscaler exit

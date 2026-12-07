@@ -5,7 +5,7 @@ main:
   - label: Solutions
     menu: solutions
   - label: Cases
-    url: /case-studies/
+    url: /cases/
   - label: Pricing
     url: /pricing/
   - label: Resources
@@ -72,12 +72,12 @@ resources:
       text: Plan, install and operate your cloud.
       links:
         - { label: Cozystack documentation, url: "https://cozystack.io/docs/", external: true }
-        - { label: Guides and checklists, url: /resources/ }
+        - { label: Guides and checklists, url: /resources/guides/ }
     - title: Training & certification
       icon: shield-check
       text: Build hands-on skills and demonstrate them.
       links:
-        - { label: Kubernetes Deep Dive, url: /kubernetes-deep-dive/ }
+        - { label: Kubernetes Deep Dive, url: /products/kubernetes-deep-dive/ }
         - { label: Certification, url: /certification/ }
         - { label: Security & compliance, url: /certification/#security-compliance }   # Figma 362:3617; the anchor arrives with the Certification redesign
 
@@ -101,13 +101,15 @@ footer:
         - { label: AI Platform, url: /solutions/ai-cloud-platform/ }
     - title: Support
       links:
-        - { label: VMware migration, url: /migration/vmware/ }
-        - { label: Readiness assessment, url: /services/platform-readiness-assessment/ }
+        # Page map 2026-12-04 (kvaps): migration and services pages withdrawn
         - { label: Enterprise support, url: /pricing/ }
+        - { label: VMware migration checklist, url: /resources/vmware-migration-checklist/ }
+        - { label: Kubernetes Deep Dive, url: /products/kubernetes-deep-dive/ }
+        - { label: Request a quote, url: /contact/ }
     - title: Resources
       links:
-        - { label: Case Studies, url: /case-studies/ }
-        - { label: Guides and checklists, url: /resources/ }
+        - { label: Case Studies, url: /cases/ }
+        - { label: Guides and checklists, url: /resources/guides/ }
         - { label: Cozystack docs, url: "https://cozystack.io/docs/", external: true }
         - { label: Certification, url: /certification/ }
     - title: Company

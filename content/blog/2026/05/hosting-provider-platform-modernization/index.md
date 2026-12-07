@@ -111,13 +111,13 @@ Operations change more than most providers expect. A VPS team patches hypervisor
 
 Ænix sizes platform operations in engineer-days per node, which comes to about 1.3 full-time engineers at 10 nodes and about 2.6 at 40. Round-the-clock on-call needs more people than that arithmetic, or the 24×7 coverage of the Plus support tier. Customer support for cloud customers is a separate headcount and grows with the customer count, not the node count.
 
-The written-up [sovereign public cloud case study](/case-studies/sovereign-public-cloud/) shows what that maturity looks like in practice: a provider running a commercial public cloud across three data centres, which built its process around notifying customers before changes, rehearsing upgrades on staging and keeping ready runbooks for storage recovery and platform upgrades.
+The written-up [sovereign public cloud case study](/cases/sovereign-public-cloud/) shows what that maturity looks like in practice: a provider running a commercial public cloud across three data centres, which built its process around notifying customers before changes, rehearsing upgrades on staging and keeping ready runbooks for storage recovery and platform upgrades.
 
 ## Sequencing the move
 
 The order matters more than the speed.
 
-1. **Assessment.** The [Platform Readiness Assessment](/services/platform-readiness-assessment/) is fixed-price, 14 days focused or 28 days full: current platform, customer profile, catalogue gap and migration plan.
+1. **Assessment.** The [Platform Readiness Assessment](/contact/) is fixed-price, 14 days focused or 28 days full: current platform, customer profile, catalogue gap and migration plan.
 2. **Platform live.** With the productized installer the platform goes live in weeks once the hardware is ready, deployed in parallel with the existing estate and validated internally.
 3. **Beta cohort.** A handful of friendly customers on the new platform, with billing running for real. Rough edges get fixed here, not in public.
 4. **Limited availability.** A larger group, with billing patterns and support load validated before the open launch.

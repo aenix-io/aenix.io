@@ -9,7 +9,7 @@ page_type: "product"
 primary_keyword: "aenix products"
 secondary_keywords: ["cozystack commercial platform", "kubernetes cloud platform products", "sovereign cloud products"]
 images: ["img/og/products.jpg"]
-related_pages: ["/solutions/public-cloud-platform/", "/solutions/enterprise-cloud-platform/", "/solutions/ai-cloud-platform/", "/products/cozystack-enterprise-support/", "/solutions/whmcs-public-cloud/"]
+related_pages: ["/solutions/public-cloud-platform/", "/solutions/enterprise-cloud-platform/", "/solutions/ai-cloud-platform/", "/solutions/whmcs-public-cloud/"]
 direct_answer: |
   **Ænix sells three cloud platforms plus two supporting products, all built on Cozystack — the Apache 2.0 CNCF project Ænix created and maintains with maintainers from other companies. Ænix Public Cloud Platform is for organizations that sell cloud capacity: hosting providers, MSPs, telcos and national operators, with the Ænix billing system, WHMCS integration and a brandable customer portal. Ænix Private Cloud Platform is for regulated organizations that run cloud for themselves, with DORA- and NIS2-aligned architecture, encryption and audit logging designed with you, and a developer self-service layer. Ænix AI Platform adds multi-tenant GPU scheduling, model serving and vector databases for inference and fine-tuning on owned hardware. Alongside them, Ænix offers enterprise support for self-run Cozystack and a WHMCS integration for hosters. The three platforms are one engine with different surfaces switched on, so combining them is a configuration decision rather than a second procurement.**
 quick_facts:
@@ -37,8 +37,8 @@ faq:
   - q: "Is there vendor lock-in?"
     a: "The core is Apache 2.0 with no per-CPU or per-core licensing, and it is a CNCF project rather than an Ænix-owned codebase, so the engine outlives any commercial relationship with us. The proprietary Ænix modules (billing system, WHMCS integration) and Ænix support are what stop if you leave; you keep running the open-source platform on the same hardware."
 # Not built since 2026-12-04 (team review of PR #220: the lineup page was a
-# Figma overview, reachable only from the 404 page). /products/ and its old
-# alias redirect to the home page's solutions block (content/_index.md).
+# Figma overview, reachable only from the 404 page). /products/ redirects to
+# the /solutions/ overview (page map 2026-12-04, alias in content/solutions/_index.md).
 # The section stays: it holds /products/cozystack/ and the support page.
 build:
   render: never
@@ -111,7 +111,7 @@ Quoted per RFP: a 14- or 28-day assessment, then a 3-12 month build depending on
 
 SLA-backed support from the maintainers on the published tiers, from $1,250 per 10 physical nodes per month. It is the same subscription as Public Cloud Platform: every tier includes the proprietary Ænix commercial modules (billing system and WHMCS integration), which a self-run team can simply leave unused. The common entry point for teams on Hetzner, OVH or leased bare metal.
 
-[Enterprise support for Cozystack →](/products/cozystack-enterprise-support/)
+[Enterprise support for Cozystack →](/pricing/)
 
 ## WHMCS integration
 

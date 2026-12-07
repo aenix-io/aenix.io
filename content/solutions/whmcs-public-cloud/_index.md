@@ -16,12 +16,7 @@ primary_keyword: "whmcs kubernetes"
 secondary_keywords: ["whmcs cloud", "sell kubernetes via whmcs", "kubernetes billing", "whmcs cozystack integration"]
 related_pages:
   - /solutions/public-cloud-platform/
-  - /industries/hosting-providers/
-  - /industries/msp/
-  - /services/white-label-cloud/
-  - /for/head-of-cloud/
-  - /migration/proxmox/
-  - /case-studies/sovereign-public-cloud/
+  - /cases/sovereign-public-cloud/
 direct_answer: |
   **The Ænix WHMCS integration plugs Cozystack straight into the billing panel you already run: your customers order modern cloud services from WHMCS, you bill them through WHMCS, and Cozystack provisions and meters them — no separate control plane, no rip-and-replace. It is a proprietary Ænix module, not part of open-source Cozystack, and it is included in every tier of the Ænix Public Cloud Platform subscription (from $1,250 per 10 nodes per month). It is built for hosting providers, ISPs, MSPs and regional clouds that want to add Kubernetes, databases, VMs and GPU to their offering without building a cloud platform from scratch.**
 quick_facts:
@@ -67,7 +62,7 @@ aliases:
 
 <div class="cta-row">
   <a class="cta-primary" href="/contact/">Book a call</a>
-  <a class="cta-secondary" href="/industries/hosting-providers/">For hosting providers →</a>
+  <a class="cta-secondary" href="/resources/">For hosting providers →</a>
 </div>
 
 <div class="arch-section__fig">
@@ -135,11 +130,11 @@ The module itself is **proprietary Ænix software**, delivered and supported by 
 
 Not on WHMCS, or running something else? We also help hosters and clouds:
 
-- **Migrate** workloads off other hosting panels, OpenStack, VMware and legacy stacks — see **[migration](/migration/)** and **[VMware alternative](/alternatives/vmware-alternative/)**.
+- **Migrate** workloads off other hosting panels, OpenStack, VMware and legacy stacks — see the [VMware migration checklist](/resources/vmware-migration-checklist/).
 - **Integrate** Cozystack and billing with other control panels.
 - **Package and add** the specific apps and services your customers ask for.
 
-See the **[Ænix Public Cloud Platform](/solutions/public-cloud-platform/)**, read the anonymized **[sovereign public cloud case study](/case-studies/sovereign-public-cloud/)**, and watch the recorded webinar **[Add Kubernetes, databases and GPU to your price list](/webinars/launch-public-cloud/)**, which uses WHMCS as a worked example.
+See the **[Ænix Public Cloud Platform](/solutions/public-cloud-platform/)**, read the anonymized **[sovereign public cloud case study](/cases/sovereign-public-cloud/)**, and watch the recorded webinar **[Add Kubernetes, databases and GPU to your price list](/events/)**, which uses WHMCS as a worked example.
 
 ---
 

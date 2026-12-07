@@ -327,7 +327,7 @@ Poor fit:
 ## Engagement structure
 
 - **Discovery call** (30 min, free)
-- **[Platform Readiness Assessment](/services/platform-readiness-assessment/)**
+- **[Platform Readiness Assessment](/contact/)**
   (fixed price, 14 days focused or 28 days full) — workload buckets,
   phasing options, risk flags
 - **Pilot deployment** (2–3 months) — Cozystack stood up, 50–100

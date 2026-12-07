@@ -10,9 +10,6 @@ title: "Internal developer platform — built for adoption, not just architectur
 seo_title: "Give developers self-service"   # = the Figma H1 (owner, 2026-12-04)
 description: "IDP engagements measured in adoption, not architecture: 5-10 golden paths on a multi-tenant Kubernetes foundation, with handover. Backstage only where it fits."
 related_pages:
-  - /services/platform-engineering/
-  - /services/kubernetes-consulting/
-  - /services/platform-readiness-assessment/
   - /solutions/enterprise-cloud-platform/
   - /products/cozystack/
 language: "en"
@@ -163,7 +160,7 @@ Without explicit headcount and protected golden-path work time, the platform tea
 
 The IDP engagement runs in three phases:
 
-- **Phase 1: Platform Readiness Assessment (14 or 28 days)** — current-state platform maturity, target IDP architecture, golden-path priorities, RACI for platform team. See **[Platform Readiness Assessment](/services/platform-readiness-assessment/)**.
+- **Phase 1: Platform Readiness Assessment (14 or 28 days)** — current-state platform maturity, target IDP architecture, golden-path priorities, RACI for platform team. See **[Platform Readiness Assessment](/contact/)**.
 - **Phase 2: Build engagement (3-9 months)** — Ænix engineers integrated with your platform team, building the foundation, golden paths, and runbooks. Knowledge transfer is a first-class deliverable, not an afterthought.
 - **Phase 3 (optional): Managed operation** — for organizations that need the IDP but cannot build internal platform-team capacity.
 
@@ -195,7 +192,7 @@ Engagements typically start with Phase 1; Phase 2 sequencing emerges from assess
 | **Phase 2: Build (3-9 months)** | Foundation + golden paths + runbooks + knowledge transfer | Production IDP, operational by your team |
 | **Phase 3: Operate (optional, ongoing)** | Managed-services or fully in-house | Sustained IDP |
 
-For methodology see **[Platform Readiness Assessment](/services/platform-readiness-assessment/)**.
+For methodology see **[Platform Readiness Assessment](/contact/)**.
 
 <!-- /BLOCK 7 -->
 
@@ -240,8 +237,7 @@ The assessment is fixed-price, quoted before it starts, and delivers a written t
 
 Or read more:
 - **[IDP examples without Backstage lock-in](/blog/2026/05/internal-developer-platform-examples-without-backstage/)** — practical patterns
-- **[Platform engineering services](/services/platform-engineering/)** — broader scope
-- **[Platform Readiness Assessment](/services/platform-readiness-assessment/)** — assessment methodology
+- **[Platform Readiness Assessment](/contact/)** — assessment methodology
 - **[Cozystack](/products/cozystack/)** — the foundation we typically build on
 
 <!-- /BLOCK 11 -->

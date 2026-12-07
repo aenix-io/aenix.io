@@ -1,11 +1,13 @@
 ---
 layout: "v2-course"   # 2026 design: data/v2/course.yaml (Figma 12 · Resources); FAQ below; the body is not rendered
 title: "Kubernetes Deep Dive Course on the Cozystack stack"
+page_type: "flag-page"   # as before the move: the /products/** cascade would make it a product landing
 seo_title: "Kubernetes Deep Dive"
 description: "Kubernetes Deep Dive Course from Ænix — advanced, hands-on training for engineers on the Cozystack stack: Talos, LINSTOR, Cilium, KubeVirt, Cluster API, Flux."
 hero_subtitle: "Hands-on advanced training on the Cozystack stack"
 language: "en"
 aliases:
+  - /kubernetes-deep-dive/   # moved under /products/ on 2026-12-07 (page map, kvaps 04.12)
   - /kubernetes-deep-dive-course/
 faq:
   - q: "Is this for beginners?"
@@ -27,7 +29,7 @@ faq:
 **Advanced Kubernetes course from Ænix. Engineers learn the same stack that powers Cozystack and the Ænix platforms — Talos Linux, LINSTOR, Cilium, KubeVirt, Cluster API, Flux. Hands-on, production-grade, taught by the engineers who maintain Cozystack.**
 
 <div class="cta-row">
-  <a class="cta-primary" href="/kubernetes-deep-dive/#enroll">Enroll in next cohort</a>
+  <a class="cta-primary" href="/products/kubernetes-deep-dive/#enroll">Enroll in next cohort</a>
   <a class="cta-secondary" href="/certification/">Ænix Certification for Cozystack →</a>
 </div>
 

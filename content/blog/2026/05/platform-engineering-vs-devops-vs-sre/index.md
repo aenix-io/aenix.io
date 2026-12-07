@@ -243,5 +243,5 @@ It's the wrong call when:
 
 - **[Internal Developer Platform](/solutions/internal-developer-platform/)** — engagement details
 - **[Internal developer platform](/solutions/internal-developer-platform/)** — IDP-specific engagement
-- **[Platform Readiness Assessment](/services/platform-readiness-assessment/)** — assessment methodology
+- **[Platform Readiness Assessment](/contact/)** — assessment methodology
 - **[Cozystack](/products/cozystack/)** — the platform we typically build on

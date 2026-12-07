@@ -32,7 +32,7 @@ faq:
   - q: "Is Cozystack an Ænix product?"
     a: "No. Cozystack is a CNCF project under Apache 2.0. Ænix created it and is one of its maintainers, with maintainers from other companies. What Ænix sells is a subscription — support, commercial modules such as billing and the WHMCS integration, and engineering services — not a licence to Cozystack."
   - q: "Does Ænix hold any certifications?"
-    a: "Yes. AENIX s.r.o. holds ISO/IEC 27001:2022 for its information security management system, valid through 26 February 2027 — see the [ISO 27001 page](/compliance/iso-27001/). There is no SOC 2 report. Cozystack is a CNCF Certified Kubernetes distribution and was accepted into the CNCF Kubernetes AI Conformance programme in September 2026."
+    a: "Yes. AENIX s.r.o. holds ISO/IEC 27001:2022 for its information security management system, valid through 26 February 2027 — see the [ISO 27001 page](/certification/#security-compliance). There is no SOC 2 report. Cozystack is a CNCF Certified Kubernetes distribution and was accepted into the CNCF Kubernetes AI Conformance programme in September 2026."
   - q: "Why three platforms and not one?"
     a: "Because the commercial surface differs, not the technology. Selling capacity to customers needs billing, payments, a customer portal and tenant suspension. Running cloud for your own organisation under a regulator needs audit logging, air-gapped installs, control mapping and developer self-service. Running GPUs needs allocation, sharing and per-tenant usage measurement. One engine, three surfaces — and they combine."
   - q: "How big is Ænix, and can it support a large programme?"
@@ -153,7 +153,7 @@ This is the open-core model, as with Confluent on Kafka or GitLab CE/EE: the ope
 
 Cozystack is a **CNCF Sandbox** project. Its **CNCF Incubation** application, filed in October 2025, is in due diligence with the CNCF Technical Oversight Committee.
 
-- **Conformance:** CNCF Certified Kubernetes distribution; accepted into the CNCF Kubernetes AI Conformance programme in September 2026 — see the [Kubernetes conformance evidence](/compliance/kubernetes-conformance/)
+- **Conformance:** CNCF Certified Kubernetes distribution; accepted into the CNCF Kubernetes AI Conformance programme in September 2026 — see the [Kubernetes conformance evidence](/certification/#security-compliance)
 - **Architecture:** Talos Linux + Kubernetes + KubeVirt + Cilium + LINSTOR + Tenant CRD + Cozystack Dashboard + VictoriaMetrics + VictoriaLogs
 - **Licence:** Apache 2.0 — anyone can run it
 - **GitHub:** [github.com/cozystack/cozystack](https://github.com/cozystack/cozystack)
@@ -167,8 +167,8 @@ Per CNCF community norms, **cozystack.io stays vendor-neutral** — no commercia
 
 ## Certifications
 
-- **ISO/IEC 27001:2022** — AENIX s.r.o., certificate SIC.MS.008.ISO/IEC27001.5719, valid through 26 February 2027. [Certificate details and scope →](/compliance/iso-27001/)
-- **CNCF Certified Kubernetes** and **CNCF Kubernetes AI Conformance** — for Cozystack, the engine of all three platforms. [Evidence →](/compliance/kubernetes-conformance/)
+- **ISO/IEC 27001:2022** — AENIX s.r.o., certificate SIC.MS.008.ISO/IEC27001.5719, valid through 26 February 2027. [Certificate details and scope →](/certification/#security-compliance)
+- **CNCF Certified Kubernetes** and **CNCF Kubernetes AI Conformance** — for Cozystack, the engine of all three platforms. [Evidence →](/certification/#security-compliance)
 - There is no SOC 2 report. The platforms themselves are not certified; they supply controls and evidence for your own ISO 27001, DORA, NIS2 and GDPR work. [Compliance evidence →](/certification/#security-compliance)
 
 ---
@@ -181,7 +181,7 @@ We started as a team of platform engineers building cloud infrastructure for ser
 So we built Cozystack — a Kubernetes-native multi-tenant cloud platform — as the foundation we wished we'd had years earlier. It became a CNCF project. Then we built the commercial layer on top, as three platforms matched to who consumes the capacity.
 {{< /two-cols >}}
 
-Cozystack runs in production at hosting providers and regional clouds, and Ænix delivers platform engagements for banks under NDA. Nine [case studies](/case-studies/) are published with architecture and figures, anonymised where contracts require it.
+Cozystack runs in production at hosting providers and regional clouds, and Ænix delivers platform engagements for banks under NDA. Nine [case studies](/cases/) are published with architecture and figures, anonymised where contracts require it.
 
 ---
 
@@ -204,7 +204,7 @@ For governments and sovereign cloud builders, engagements run through public-sec
 
 **Public production customers** running Ænix Public Cloud Platform: GoHost.kz, HDReady, Beby Cloud, HiKube, UseTech, Cloupard, Cloudsy.
 
-**Engagements under NDA** (banks, sovereign cloud, AI/ML): Ænix Private Cloud Platform and Public Cloud Platform deployments; naming permitted from mid-2027. [Our nine published case studies](/case-studies/) are anonymised by contract but keep architecture and figures intact.
+**Engagements under NDA** (banks, sovereign cloud, AI/ML): Ænix Private Cloud Platform and Public Cloud Platform deployments; naming permitted from mid-2027. [Our nine published case studies](/cases/) are anonymised by contract but keep architecture and figures intact.
 
 **Platform R&D for ecosystem vendors:** CSI driver development, virtualization platform research, public-cloud and VPS hosting platforms, lightweight VDI, and backup systems that reduced storage cost by up to 75%.
 

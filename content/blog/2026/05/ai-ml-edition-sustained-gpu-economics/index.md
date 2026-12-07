@@ -288,7 +288,7 @@ Poor fit:
 ## Engagement structure
 
 - **Discovery call** (30 min, free)
-- **[Platform Readiness Assessment](/services/platform-readiness-assessment/)**
+- **[Platform Readiness Assessment](/contact/)**
   (fixed price, 14 days focused or 28 days full) — using the
   [Sovereign AI Decision Guide](/resources/sovereign-ai-decision-guide/) framework plus Ænix experience
 - **Pilot engagement** (3-6 months) — defined slice: one workload

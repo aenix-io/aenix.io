@@ -29,6 +29,8 @@ faq:
     a: "Yes — the platform integrates with the bank's external Ceph cluster. Storage the organisation already owns, operates and has capacity planning for does not need to be rebuilt to stand up a cloud on top of it."
   - q: "How long did it take?"
     a: "Three months from the start of integration to production. The short path came from the platform being a product rather than a bespoke build: the work was integration with the bank's identity, storage and processes, not construction of a cloud from parts."
+aliases:
+  - /case-studies/private-cloud-in-a-bank/   # moved to /cases/ on 2026-12-07
 ---
 
 <div class="cs-tags">
@@ -49,7 +51,7 @@ faq:
 
 <div class="cta-row">
   <a class="cta-primary" href="/contact/">Book a call</a>
-  <a class="cta-secondary" href="/case-studies/">All case studies →</a>
+  <a class="cta-secondary" href="/cases/">All case studies →</a>
 </div>
 
 ## About the project

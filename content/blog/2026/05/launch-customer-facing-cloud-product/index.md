@@ -99,7 +99,7 @@ Generic cloud product with no differentiation from the hyperscalers. Customers d
 
 Ænix has built customer-facing cloud products end-to-end on Cozystack for hosting providers and regional cloud operators. The engagement structure:
 
-- **Free 30-minute discovery call**, then a fixed-price [Platform Readiness Assessment](/services/platform-readiness-assessment/) (14 days focused or 28 days full)
+- **Free 30-minute discovery call**, then a fixed-price [Platform Readiness Assessment](/contact/) (14 days focused or 28 days full)
 - **Platform build** — platform live in weeks once hardware is ready; portal, billing, operations workflows and first-cohort onboarding follow. Multi-region programmes: 3-6 month pilot, then 9-18 months to full multi-region
 - **Ongoing (optional)** — support subscription from the [published tiers](/pricing/), plus managed services during ramp
 

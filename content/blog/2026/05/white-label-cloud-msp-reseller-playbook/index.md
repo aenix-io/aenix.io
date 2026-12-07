@@ -81,7 +81,7 @@ A reseller business needs at least three levels: the operator of the platform, t
 
 Each tenant has its own quotas, network isolation, access rights and monitoring scope. That gives you three things a reseller needs. You can cap what a customer consumes without touching anyone else. You can hand a customer administrator rights to their own tenant without exposing a neighbour. And you can see, per tenant, what is running and how it behaves, which is what per-customer SLA tracking is built on.
 
-If you sell through your own partners, the same nesting gives you sub-resellers: a partner gets a tenant, creates tenants for its customers inside it, and stays within the limits you set. The [anonymised sovereign public cloud case study](/case-studies/sovereign-public-cloud/) shows this operator model in production: an admin provisions tenants and sub-tenants with role separation, the way the big clouds do.
+If you sell through your own partners, the same nesting gives you sub-resellers: a partner gets a tenant, creates tenants for its customers inside it, and stays within the limits you set. The [anonymised sovereign public cloud case study](/cases/sovereign-public-cloud/) shows this operator model in production: an admin provisions tenants and sub-tenants with role separation, the way the big clouds do.
 
 ## Branding: what changes and what doesn't
 
@@ -135,6 +135,6 @@ And if every sub-reseller needs a visually distinct portal on day one, check tha
 
 ## How an engagement runs
 
-It starts with a free 30-minute discovery call to check fit. Then comes the fixed-price [Platform Readiness Assessment](/services/platform-readiness-assessment/), 14 days focused or 28 days full, which covers the product, the reseller model and the architecture. Once your hardware is ready, the platform is live in weeks through the productized installer; branding, catalogue curation, billing integration and the operations workflow are set up in parallel. Optional managed services can carry you through the ramp-up.
+It starts with a free 30-minute discovery call to check fit. Then comes the fixed-price [Platform Readiness Assessment](/contact/), 14 days focused or 28 days full, which covers the product, the reseller model and the architecture. Once your hardware is ready, the platform is live in weeks through the productized installer; branding, catalogue curation, billing integration and the operations workflow are set up in parallel. Optional managed services can carry you through the ramp-up.
 
 You can see what your customers would see in the [live demo](/demo/), which runs the customer portal and the operator back-office on demo data in your browser. The [Public Cloud Platform](/solutions/public-cloud-platform/) page summarises the engagement.

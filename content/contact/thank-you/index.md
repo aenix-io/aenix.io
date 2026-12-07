@@ -13,7 +13,7 @@ Want to skip the back-and-forth? Pick a time for the 30-minute discovery call yo
 
 <div class="cta-row">
   <a class="cta-primary" href="https://zcal.co/i/s5C4-cO1" target="_blank" rel="noopener">Book a call</a>
-  <a class="cta-secondary" href="/case-studies/">Read case studies →</a>
+  <a class="cta-secondary" href="/cases/">Read case studies →</a>
 </div>
 
 ## Before the call

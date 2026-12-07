@@ -84,7 +84,7 @@ Work outside a tier's scope is billed at $150 per hour. The row-by-row compariso
 
 Customers of the Ænix Public Cloud Platform buy this same subscription and put the commercial modules it includes (billing and WHMCS integration) to work. Private Cloud Platform and AI Platform programmes are quoted per RFP and include the support tier chosen during scoping.
 
-[Ænix platforms →](/products/) | [Support tiers and pricing →](/pricing/#support)
+[Ænix platforms →](/solutions/) | [Support tiers and pricing →](/pricing/#support)
 
 ---
 

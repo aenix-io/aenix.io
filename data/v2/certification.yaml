@@ -67,7 +67,7 @@ exam:
     note: "The program is in beta: the question bank is still growing and the passing score will be refined. A certificate issued during the beta is valid for the same 24 months."
 
 # id is the target of the header's Resources menu (nav.yaml).
-evidence:
+evidence:   # cards are plain text since /compliance/* was withdrawn (page map 2026-12-04)
   id: "security-compliance"
   title: "Security & compliance evidence"
   text: "Find the certificate scope, published tests and control mappings. Results from Cozystack describe the tested setup. Your deployment has its own scope and controls."
@@ -77,31 +77,24 @@ evidence:
     - icon: "shield-check"
       title: "ISO/IEC 27001:2022"
       text: "Review the certificate holder, covered activities and scope."
-      url: "/compliance/iso-27001/"
     - icon: "check"
       title: "Kubernetes conformance"
       text: "Review the published conformance runs for Cozystack tenant clusters."
-      url: "/compliance/kubernetes-conformance/"
     - icon: "receipt-text"
       title: "CIS Kubernetes Benchmark"
       text: "See the benchmark reports and how to reproduce the measurements."
-      url: "/compliance/cis-benchmark/"
     - icon: "server"
       title: "DORA"
       text: "Review platform evidence for resilience, incident handling and recovery."
-      url: "/compliance/dora/"
     - icon: "network"
       title: "NIS2"
       text: "Review the mapping of platform capabilities to risk-management measures."
-      url: "/compliance/nis2/"
     - icon: "shield-check"
       title: "GDPR"
       text: "See where residency, encryption and access controls can help."
-      url: "/compliance/gdpr/"
     - icon: "receipt-text"
       title: "PCI DSS"
       text: "See available technical controls and the requirements you manage."
-      url: "/compliance/pci-dss/"
 
 next:
   title: "Need evidence for an assessment?"

@@ -33,7 +33,7 @@ case:
   category: Case study · Public cloud
   title: "Resilient Cloud Portal for 10,000+ Users"
   text: "A financial group unified service requests across OpenNebula, VMware and Kubernetes in one self-service portal."
-  url: /case-studies/unified-cloud-portal-financial-group/
+  url: /cases/unified-cloud-portal-financial-group/
   metric: "3"
   context: infrastructures, one portal
 contact:

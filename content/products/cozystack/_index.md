@@ -5,7 +5,7 @@ faq_skip: [5]   # hidden in the 2026 design: answer quotes prices
 title: "Cozystack — open-source cloud platform on Kubernetes"
 seo_title: "Build your cloud with Cozystack"   # = the Figma H1 (owner, 2026-12-04)
 description: "Cozystack is an open-source CNCF cloud platform on Kubernetes for VMs, containers, managed databases, S3 and GPUs. Created by Ænix; support from $1,250."
-related_pages: ["/products/cozystack-enterprise-support/", "/pricing/", "/products/", "/solutions/public-cloud-platform/", "/alternatives/vmware-alternative/"]
+related_pages: ["/pricing/", "/solutions/public-cloud-platform/"]
 language: "en"
 quick_facts_style: "rows"
 faq_style: "rows"
@@ -45,10 +45,10 @@ aliases:
 
 **Cozystack is an open-source cloud platform and a CNCF project, created by Ænix and maintained by Ænix together with maintainers from other companies. It runs virtual machines, containers, managed databases, S3 object storage, and GPU workloads on bare metal you own — under one Kubernetes-native control plane with multi-tenant isolation. Apache 2.0 licence, currently CNCF Sandbox (CNCF Incubating application in due diligence), CNCF Certified Kubernetes distribution, CNCF Kubernetes AI Conformance, OpenSSF Best Practices badge.**
 
-This page explains Cozystack from Ænix's side: what the project is and how Ænix supports it commercially. The project itself lives at **[cozystack.io](https://cozystack.io)** with documentation, install guides and the community. For the commercial platforms built on Cozystack, see **[the Ænix platforms](/products/)**.
+This page explains Cozystack from Ænix's side: what the project is and how Ænix supports it commercially. The project itself lives at **[cozystack.io](https://cozystack.io)** with documentation, install guides and the community. For the commercial platforms built on Cozystack, see **[the Ænix platforms](/solutions/)**.
 
 <div class="cta-row">
-  <a class="cta-primary" href="/products/cozystack-enterprise-support/">Get enterprise support</a>
+  <a class="cta-primary" href="/pricing/">Get enterprise support</a>
   <a class="cta-secondary" href="https://cozystack.io">cozystack.io →</a>
 </div>
 
@@ -117,7 +117,7 @@ Cozystack Dashboard for self-service, with runtime branding for white-labeling.
 
 - **Cozystack** — open-source cloud platform. CNCF project (currently Sandbox; CNCF Incubating application in due diligence). Apache 2.0. Community-governed, with maintainers from several companies. Anyone can deploy, contribute or fork it.
 - **Ænix** — the company that created Cozystack and is one of its maintainers. Sells support for Cozystack, three commercial platforms built on it, and engagement services.
-- **The Ænix platforms** — [Public Cloud](/solutions/public-cloud-platform/), [Private Cloud](/solutions/enterprise-cloud-platform/) and [AI Platform](/solutions/ai-cloud-platform/): Cozystack plus proprietary Ænix modules, a productized installer, delivery and enterprise SLA. **[Compare the platforms →](/products/)**
+- **The Ænix platforms** — [Public Cloud](/solutions/public-cloud-platform/), [Private Cloud](/solutions/enterprise-cloud-platform/) and [AI Platform](/solutions/ai-cloud-platform/): Cozystack plus proprietary Ænix modules, a productized installer, delivery and enterprise SLA. **[Compare the platforms →](/solutions/)**
 - **cozystack.io** — official project site. Documentation, install, releases, community. Vendor-neutral.
 - **aenix.io** (this site) — Ænix's commercial offering.
 
@@ -129,7 +129,7 @@ Not part of open-source Cozystack, and sold by Ænix:
 
 - **[WHMCS integration](/solutions/whmcs-public-cloud/)** — a proprietary Ænix module that sells Cozystack services from WHMCS and bills them there. Part of the Ænix Public Cloud Platform subscription, included in every support tier.
 - **Ænix billing system** — proprietary, part of the same subscription and included in every support tier.
-- **[Enterprise support](/products/cozystack-enterprise-support/)**, delivery and managed operations.
+- **[Enterprise Support](/pricing/)**, delivery and managed operations.
 
 You can use Cozystack without Ænix. Everything Ænix sells on top is optional.
 
@@ -142,7 +142,7 @@ You can use Cozystack without Ænix. Everything Ænix sells on top is optional.
 Production deployments across the EU, DACH and Central Asia, including:
 
 - Service providers running multi-tenant cloud products (publicly: GoHost.kz, HDReady, Beby Cloud, HiKube, UseTech, Cloupard, Cloudsy on Ænix Public Cloud Platform)
-- Banks and financial groups running internal private clouds (anonymized [case studies](/case-studies/))
+- Banks and financial groups running internal private clouds (anonymized [case studies](/cases/))
 - Telecom integrators and AI / GPU operators running inference and AI platforms
 - Enterprise platform teams building internal developer platforms
 
@@ -173,22 +173,20 @@ Suitable when your team has the Kubernetes expertise to operate it and needs no 
 If Cozystack already runs in production, Ænix enterprise support puts the maintainers on call for your clusters. It is priced from the published list — Basic $1,250, Standard $3,000, Plus $5,500 per 10 physical nodes per month on annual billing, Enterprise custom. Every support tier includes the proprietary Ænix commercial modules (billing system and WHMCS integration); the price list is the Ænix Public Cloud Platform subscription, and a team running Cozystack itself buys the same subscription and can simply leave the commercial modules unused. Tiers cover incident response SLAs, CVE fixes, supervised upgrades from Standard and 24×7 coverage from Plus.
 
 <div class="cta-row">
-  <a class="cta-primary" href="/products/cozystack-enterprise-support/">Enterprise support for Cozystack →</a>
+  <a class="cta-primary" href="/pricing/">Enterprise support for Cozystack →</a>
   <a class="cta-secondary" href="/pricing/#support">Support tiers and prices →</a>
 </div>
 
 ### Path 3: Ænix-delivered platform
 
 Ænix runs the engagement end-to-end:
-- **[Platform Readiness Assessment](/services/platform-readiness-assessment/)** — 14 or 28 days, fixed price, written report
+- **[Platform Readiness Assessment](/contact/)** — 14 or 28 days, fixed price, written report
 - **Build** — live in weeks for Ænix Public Cloud Platform at provider scale; a 3-12 month build for Ænix Private Cloud Platform, depending on scope
 - **Managed operations** — Ænix operates the platform under contract
 
 For specific use cases see:
-- **[Private cloud consulting](/services/private-cloud-consulting/)** — broad scope
-- **[VMware alternative](/alternatives/vmware-alternative/)** — VMware exit
-- **[Sovereign AI](/solutions/sovereign-ai/)** — AI workload focus
-- **[DORA compliance](/solutions/dora-compliance/)** — financial services
+- **[AI Cloud Platform](/solutions/ai-cloud-platform/)** — AI workload focus
+- **[Enterprise Cloud Platform](/solutions/enterprise-cloud-platform/)** — financial services
 
 ---
 
@@ -200,7 +198,7 @@ Enterprise support for self-run Cozystack and Ænix Public Cloud Platform are on
 
 <div class="cta-row">
   <a class="cta-secondary" href="/pricing/">Pricing details →</a>
-  <a class="cta-secondary" href="/products/">Compare platforms →</a>
+  <a class="cta-secondary" href="/solutions/">Compare platforms →</a>
 </div>
 
 ---
@@ -212,8 +210,8 @@ Enterprise support for self-run Cozystack and Ænix Public Cloud Platform are on
 
 - **[cozystack.io](https://cozystack.io)** — install, documentation, community
 - **[Cozystack architecture article](/blog/2026/05/cozystack-introduction-architecture/)**
-- **[Enterprise support for Cozystack](/products/cozystack-enterprise-support/)** — for teams that already run it
-- **[The Ænix platforms](/products/)** — commercial platforms built on Cozystack
+- **[Enterprise Support](/pricing/)** — for teams that already run it
+- **[The Ænix platforms](/solutions/)** — commercial platforms built on Cozystack
   - [Public Cloud Platform](/solutions/public-cloud-platform/) — for organisations selling cloud, from regional hosters to national operators
   - [Private Cloud Platform](/solutions/enterprise-cloud-platform/) — for regulated organisations running cloud for themselves, developer self-service included
   - [AI Platform](/solutions/ai-cloud-platform/) — for inference, fine-tuning and RAG on your own GPUs

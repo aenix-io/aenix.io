@@ -7,6 +7,7 @@ hide_child_cards: true
 layout: "v2-case-hub"
 language: "en"
 aliases:
+  - /case-studies/   # moved to /cases/ on 2026-12-07 (page map, kvaps 04.12)
   - /kubefarm/
 ---
 
@@ -16,39 +17,39 @@ aliases:
 
 ## The detailed cases
 
-### [8xH100 inference on your own bare metal](/case-studies/bare-metal-gpu-inference/)
+### [8xH100 inference on your own bare metal](/cases/bare-metal-gpu-inference/)
 
 A mass-market mobile photo and video app moved AI inference off a rented per-hour GPU cloud onto its own 8xH100 server, with KubeVirt GPU passthrough. Two to three times the GPU efficiency at the same workload, roughly two months to production.
 
-### [Bare-metal Kubernetes for a messaging-API SaaS](/case-studies/bare-metal-kubernetes-messaging-saas/)
+### [Bare-metal Kubernetes for a messaging-API SaaS](/cases/bare-metal-kubernetes-messaging-saas/)
 
 Thirteen Proxmox hypervisor hosts consolidated onto a single declarative cluster carrying 25,000 workload instances, managed databases included, run by one engineer through GitOps.
 
-### [A sovereign public cloud on bare metal](/case-studies/sovereign-public-cloud/)
+### [A sovereign public cloud on bare metal](/cases/sovereign-public-cloud/)
 
 A Swiss provider replaced a hypervisor stack with a full commercial public cloud across three data centres — synchronous cross-DC replication, at-rest encryption, GPU in production, and a 20-hour incident closed with zero data loss.
 
-### [From public cloud to bare metal, bursting on demand](/case-studies/multicloud-academic-gpu/)
+### [From public cloud to bare metal, bursting on demand](/cases/multicloud-academic-gpu/)
 
 A European academic-computing SaaS left a hyperscaler for owned bare metal without downtime for thousands of active users, kept one Cluster API across bare metal, hyperscaler and a sovereign OpenStack cloud, and cut GPU cost about fivefold.
 
-### [One portal over OpenNebula, VMware and Kubernetes](/case-studies/unified-cloud-portal-financial-group/)
+### [One portal over OpenNebula, VMware and Kubernetes](/cases/unified-cloud-portal-financial-group/)
 
 A financial group in Asia put one self-service catalogue over three infrastructures it kept running underneath — OpenNebula, VMware and Kubernetes-as-a-Service. Four months to production, and the provisioning that used to arrive as tickets became automation.
 
-### [A private cloud inside a bank](/case-studies/private-cloud-in-a-bank/)
+### [A private cloud inside a bank](/cases/private-cloud-in-a-bank/)
 
 Internal teams get environments and managed services on demand, inside the bank, with per-tenant RBAC, self-managed firewall and load-balancer rules, backup policy and threshold alerting. Three months from the start of integration, on the bank's own Keycloak and Ceph.
 
-### [An internal data and AI platform, GPUs included](/case-studies/internal-data-and-ai-platform/)
+### [An internal data and AI platform, GPUs included](/cases/internal-data-and-ai-platform/)
 
 One platform for analytics, data lakes and model training as well as AI/ML services: GPU pools with per-tenant quotas, a single scheduler for pods and VMs, and usage metrics precise enough to charge teams. In rollout, with the GPU layer already complete.
 
-### [When the return packet takes the wrong door](/case-studies/metallb-evpn-address-mobility/)
+### [When the return packet takes the wrong door](/cases/metallb-evpn-address-mobility/)
 
 A hosting provider's public addresses were pinned to a rack and half the traffic died silently. A controller turned six manual commands per subnet per node into declared state and made every node a VTEP in the provider's EVPN fabric, so the address follows the workload.
 
-### [Cozystack as a universal installer](/case-studies/ai-universal-installer/)
+### [Cozystack as a universal installer](/cases/ai-universal-installer/)
 
 A telecom operator and integrator built a corporate AI platform — GPU scheduling, RAG on Qdrant, NVIDIA Dynamo inference, geo-distributed GPU — then shipped the same distribution into a state-owned end customer's own environment.
 
@@ -62,7 +63,7 @@ A telecom operator and integrator built a corporate AI platform — GPU scheduli
 
 - **Platform R&D engagements:** CSI driver development, block storage research, virtualization platform prototypes — for ecosystem vendors
 - **Detailed written-up deployments:** nine, anonymized by contract, with architecture and figures published in full (above)
-- **Banks:** Ænix Private Cloud Platform engagements under NDA; one is written up anonymously above ([a private cloud inside a bank](/case-studies/private-cloud-in-a-bank/))
+- **Banks:** Ænix Private Cloud Platform engagements under NDA; one is written up anonymously above ([a private cloud inside a bank](/cases/private-cloud-in-a-bank/))
 - **Engagement sizes:** from Ænix Public Cloud Platform subscriptions on the published [support tiers](/pricing/) to Private Cloud Platform programmes quoted per RFP
 
 ---
@@ -88,9 +89,9 @@ These customers use Ænix Public Cloud Platform to deliver multi-tenant cloud pr
 
 ### Banks and regulated finance (under NDA)
 
-Ænix Private Cloud Platform engagements for banks and financial groups, on customer-owned hardware, with tenant isolation, audit logging the customer routes and retains, and backups and encryption configured during the build. The DORA obligations remain the bank's; the platform supplies controls it can evidence — see the [DORA evidence page](/compliance/dora/). Two of these are written up anonymously: [a private cloud inside a bank](/case-studies/private-cloud-in-a-bank/) and [one portal for a financial group](/case-studies/unified-cloud-portal-financial-group/). Named write-ups depend on customer permission.
+Ænix Private Cloud Platform engagements for banks and financial groups, on customer-owned hardware, with tenant isolation, audit logging the customer routes and retains, and backups and encryption configured during the build. The DORA obligations remain the bank's; the platform supplies controls it can evidence — see the [DORA evidence page](/certification/#security-compliance). Two of these are written up anonymously: [a private cloud inside a bank](/cases/private-cloud-in-a-bank/) and [one portal for a financial group](/cases/unified-cloud-portal-financial-group/). Named write-ups depend on customer permission.
 
-[DORA readiness engagement →](/solutions/dora-compliance/)
+[DORA readiness engagement →](/solutions/enterprise-cloud-platform/)
 
 ### Earlier platform R&D (no write-ups)
 

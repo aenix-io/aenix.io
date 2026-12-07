@@ -29,6 +29,8 @@ faq:
     a: "No. Cozystack is Apache 2.0 open source under the CNCF, and the engagement ran with no private fork. Two pieces of work from this project — a first-class MongoDB app and the RabbitMQ v4 chart — landed upstream in the public project. The customer's sovereignty is backed by code they can inspect and self-host, not by a proprietary contract."
   - q: "Proxmox vs bare-metal Kubernetes — when should a SaaS switch?"
     a: "When manual hypervisor operations start capping growth. Adding a Proxmox host here was a manual, cluster-risking chore, and a fleet of 13 hosts had become the bottleneck for a service onboarding hundreds of customers a day. Bare-metal Kubernetes with GitOps makes a node or VM a declarative Git change, which is why a one-person infrastructure team can now operate roughly 25,000 instances. Proxmox remains fine for small, static fleets; the switch pays off when provisioning must scale without more operators."
+aliases:
+  - /case-studies/bare-metal-kubernetes-messaging-saas/   # moved to /cases/ on 2026-12-07
 ---
 
 <div class="cs-tags">
@@ -49,7 +51,7 @@ faq:
 
 <div class="cta-row">
   <a class="cta-primary" href="/contact/">Book a call</a>
-  <a class="cta-secondary" href="/case-studies/">All case studies →</a>
+  <a class="cta-secondary" href="/cases/">All case studies →</a>
 </div>
 
 ## About the project

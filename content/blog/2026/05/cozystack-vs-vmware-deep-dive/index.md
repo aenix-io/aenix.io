@@ -8,7 +8,6 @@ author: "Timur Tukaev"
 type: "article"
 topics: ["VMware", "Kubernetes", "Cozystack", "KubeVirt", "Cilium", "LINSTOR"]
 language: "en"
-companion_landing: "/migration/vmware/"
 quiz:
   title: "Test yourself: Cozystack vs VMware deep-dive"
   questions:
@@ -51,7 +50,7 @@ lastmod: "2026-10-09T07:27:00+05:00"
 ---
 
 
-This article assumes familiarity with both platforms. For broader VMware exit guidance, see **[VMware migration](/migration/vmware/)**.
+This article assumes familiarity with both platforms. For broader VMware exit guidance, see **[VMware migration](/resources/vmware-migration-checklist/)**.
 
 ## Compute layer
 

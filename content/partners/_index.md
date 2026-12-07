@@ -210,7 +210,6 @@ Or email [sales@aenix.io](mailto:sales@aenix.io).
 
 ## Partner resources
 
-- **[For Heads of Alliances](/for/head-of-alliances/)** and **[For Heads of Cloud](/for/head-of-cloud/)** — role pages for your champions.
 
 ---
 

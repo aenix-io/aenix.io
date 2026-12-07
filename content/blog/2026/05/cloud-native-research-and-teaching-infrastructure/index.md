@@ -8,7 +8,7 @@ author: "Timur Tukaev"
 type: "article"
 topics: ["Kubernetes", "AI and ML", "GPU", "Multi-tenancy"]
 language: "en"
-companion_landing: "/case-studies/multicloud-academic-gpu/"
+companion_landing: "/cases/multicloud-academic-gpu/"
 quiz:
   title: "Test yourself: cloud-native infra for universities"
   questions:
@@ -177,4 +177,4 @@ Building research infrastructure without reproducibility patterns from day 1 mea
 - **Phased engagement** aligned with grant cycles where applicable
 - **Multi-institution consortia** supported
 
-For a real deployment, see the **[Hybrid AI Cloud for Large-Scale Research](/case-studies/multicloud-academic-gpu/)** case study.
+For a real deployment, see the **[Hybrid AI Cloud for Large-Scale Research](/cases/multicloud-academic-gpu/)** case study.

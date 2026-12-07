@@ -4,7 +4,6 @@ description: "Ænix builds cloud platforms on Cozystack (CNCF): public cloud for
 language: "en"
 # /products/ (the lineup page) stopped being built on 2026-12-04; its URLs land here.
 aliases:
-  - /products/
   - /products/aenix-platform/
 hero_h1: "Your own cloud — for hosting providers, enterprises leaving VMware, and GPU clouds."
 hero_subtitle: "Hosting and cloud providers launch a public cloud with billing and WHMCS. Enterprises replace VMware with a private cloud they control. GPU and AI clouds turn the GPUs they own into a multi-tenant service. All three run on Cozystack, the CNCF project Ænix created and co-maintains."
@@ -61,11 +60,11 @@ One question settles it: who consumes the capacity? The same Cozystack engine ru
       <span class="card-link">Explore →</span>
     </div>
   </a>
-  <p style="margin:.75rem 0 0;font-size:.95rem">Selling GPU capacity to customers? See <a href="/solutions/gpu-as-a-service/">GPU as a Service →</a></p>
+  <p style="margin:.75rem 0 0;font-size:.95rem">Selling GPU capacity to customers? See <a href="/solutions/ai-cloud-platform/">GPU as a Service →</a></p>
 </div>
 
 <div class="edition-panel" id="edition-panel-3" role="tabpanel" aria-labelledby="edition-tab-3">
-  <a href="/products/cozystack-enterprise-support/" class="card card--edition card--neutral">
+  <a href="/pricing/" class="card card--edition card--neutral">
     <div class="card-body">
       <div class="card-tag">Open source, with us on call</div>
       <h3 class="card-title">Cozystack + Ænix support</h3>
@@ -100,7 +99,7 @@ If you came here for one of these, start at the linked page.
 <p class="replace-group__label">Migration / replacement</p>
 <div class="card-grid card-grid--replace">
 
-  <a href="/alternatives/vmware-alternative/" class="card card--replace card--anchor">
+  <a href="/resources/" class="card card--replace card--anchor">
     <div class="card-body">
       <div class="card-tag">Leaving VMware</div>
       <h3 class="card-title">VMware / vSphere replacement</h3>
@@ -109,7 +108,7 @@ If you came here for one of these, start at the linked page.
     </div>
   </a>
 
-  <a href="/alternatives/openstack-alternative/" class="card card--replace">
+  <a href="/resources/" class="card card--replace">
     <div class="card-body">
       <div class="card-tag">Replacing OpenStack</div>
       <h3 class="card-title">A modern alternative to OpenStack</h3>
@@ -118,7 +117,7 @@ If you came here for one of these, start at the linked page.
     </div>
   </a>
 
-  <a href="/solutions/cloud-repatriation/" class="card card--replace">
+  <a href="/solutions/enterprise-cloud-platform/" class="card card--replace">
     <div class="card-body">
       <div class="card-tag">Cloud repatriation</div>
       <h3 class="card-title">Bring workloads back from AWS / Azure / GCP</h3>
@@ -134,7 +133,7 @@ If you came here for one of these, start at the linked page.
 <p class="replace-group__label">New cloud / sovereignty / compliance</p>
 <div class="card-grid card-grid--replace">
 
-  <a href="/solutions/dora-compliance/" class="card card--replace">
+  <a href="/solutions/enterprise-cloud-platform/" class="card card--replace">
     <div class="card-body">
       <div class="card-tag">DORA / NIS2</div>
       <h3 class="card-title">Compliance-driven cloud architecture</h3>
@@ -143,7 +142,7 @@ If you came here for one of these, start at the linked page.
     </div>
   </a>
 
-  <a href="/solutions/sovereign-ai/" class="card card--replace">
+  <a href="/solutions/ai-cloud-platform/" class="card card--replace">
     <div class="card-body">
       <div class="card-tag">Sovereign AI</div>
       <h3 class="card-title">Run AI on infrastructure you control</h3>
@@ -187,7 +186,7 @@ What that buys you in practice:
 <span class="trust-pill">CNCF Sandbox project</span>
 <span class="trust-pill">CNCF Certified Kubernetes</span>
 <span class="trust-pill">CNCF Kubernetes AI Conformance</span>
-<a class="trust-pill" href="/compliance/iso-27001/">ISO/IEC 27001:2022 — AENIX s.r.o.</a>
+<a class="trust-pill" href="/certification/#security-compliance">ISO/IEC 27001:2022 — AENIX s.r.o.</a>
 <span class="trust-pill">Apache 2.0</span>
 <span class="trust-pill">AENIX s.r.o. (Czech Republic)</span>
 <span class="trust-pill">AENIX INC (Delaware, USA)</span>

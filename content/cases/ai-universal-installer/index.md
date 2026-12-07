@@ -10,6 +10,8 @@ language: "en"
 images: ["img/og/og-case-ai-universal-installer.jpg"]
 related_pages:
   - /solutions/ai-cloud-platform/
+aliases:
+  - /case-studies/ai-universal-installer/   # moved to /cases/ on 2026-12-07
 ---
 
 <div class="cs-tags">
@@ -30,7 +32,7 @@ related_pages:
 
 <div class="cta-row">
   <a class="cta-primary" href="/contact/">Book a call</a>
-  <a class="cta-secondary" href="/case-studies/">All case studies →</a>
+  <a class="cta-secondary" href="/cases/">All case studies →</a>
 </div>
 
 ## About the project

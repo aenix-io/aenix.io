@@ -223,7 +223,7 @@ The hybrid pattern that fits depends on the trigger that drove repatriation — 
 
 A typical repatriation, end-to-end:
 
-- **14 or 28 days:** assessment phase ([Platform Readiness Assessment](/services/platform-readiness-assessment/), fixed price, with the cost-and-cloud-spend workstream emphasized).
+- **14 or 28 days:** assessment phase ([Platform Readiness Assessment](/contact/), fixed price, with the cost-and-cloud-spend workstream emphasized).
 - **3-12 months, overlapping with the first cohorts:** destination platform build — greenfield infrastructure, base services, observability, identity, IaC and GitOps tooling, runbooks. The platform is usable for the first cohort well before the build is complete.
 - **The bulk of the programme:** workload migration in cohorts. The earliest cohorts move quickly; later cohorts respect commitment ladders. For ~1,000 VMs, expect 18-24 months in total.
 - **Ongoing:** platform operation and continuous optimization. The post-repatriation platform is a long-term asset that compounds value.
@@ -234,7 +234,7 @@ For an organization with 100 VMs and a moderate cloud bill, total elapsed time f
 
 If repatriation is on the table for your organization, the structured next step is a focused assessment. The output is honest enough to support a board-level decision either way: repatriate (with a plan), don't repatriate (with the reasons), or selective repatriation (with the workload list).
 
-Ænix runs this as a 14- or 28-day **[Platform Readiness Assessment](/services/platform-readiness-assessment/)** with the cost-and-cloud-spend workstream emphasized. See **[Enterprise Cloud Platform](/solutions/enterprise-cloud-platform/)** for the engagement details.
+Ænix runs this as a 14- or 28-day **[Platform Readiness Assessment](/contact/)** with the cost-and-cloud-spend workstream emphasized. See **[Enterprise Cloud Platform](/solutions/enterprise-cloud-platform/)** for the engagement details.
 
 ---
 

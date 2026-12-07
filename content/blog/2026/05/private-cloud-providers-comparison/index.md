@@ -185,5 +185,5 @@ Most modern private-cloud deployments are migrations from existing infrastructur
 ## Want to dig deeper?
 
 - **[Enterprise Cloud Platform — private cloud on Cozystack](/solutions/enterprise-cloud-platform/)**
-- **[VMware migration](/migration/vmware/)** — VMware exit
+- **[VMware migration checklist](/resources/vmware-migration-checklist/)** — VMware exit
 - **[cozystack.io](https://cozystack.io)** — open-source project

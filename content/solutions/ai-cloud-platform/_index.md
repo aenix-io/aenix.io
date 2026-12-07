@@ -10,11 +10,11 @@ seo_title: "Turn GPUs into AI services"   # = the Figma H1 (owner, 2026-12-04)
 description: "Ænix AI Cloud Platform: self-hosted AI infrastructure on your own NVIDIA GPUs — multi-tenant GPU scheduling, HAMi sharing, model serving, vector databases."
 type: "page"
 language: "en"
-hero_cta: {secondary_text: "GPU as a Service for providers", secondary_url: "/solutions/gpu-as-a-service/"}
+hero_cta: {secondary_text: "GPU as a Service for providers", secondary_url: "/solutions/ai-cloud-platform/"}
 primary_keyword: "sovereign ai infrastructure"
 secondary_keywords: ["private gpu cloud", "self-hosted llm infrastructure", "multi-tenant gpu scheduling", "on-premise ai platform", "kubernetes ai conformance"]
 images: ["img/og/ai-platform.jpg"]
-related_pages: ["/solutions/enterprise-cloud-platform/", "/solutions/public-cloud-platform/", "/solutions/sovereign-ai/", "/solutions/private-llm/", "/case-studies/bare-metal-gpu-inference/"]
+related_pages: ["/solutions/enterprise-cloud-platform/", "/solutions/public-cloud-platform/", "/cases/bare-metal-gpu-inference/"]
 quick_facts_style: "rows"
 faq_style: "rows"
 direct_answer_image: "/images/screens/ai-platform-ai-gateway.jpg"
@@ -123,10 +123,10 @@ Migration planning from AWS Bedrock, Azure OpenAI Service or GCP Vertex AI to se
 
 | Case | What happened |
 |---|---|
-| [8×H100 inference on your own bare metal](/case-studies/bare-metal-gpu-inference/) | A mobile photo/video app moved GPU inference off a rented GPU cloud onto its own 8×H100 server: about two months to production, KubeVirt passthrough |
-| [From public cloud to bare metal](/case-studies/multicloud-academic-gpu/) | A European academic-computing SaaS moved to owned bare metal and cut GPU cost about five times |
-| [Cozystack as a universal installer](/case-studies/ai-universal-installer/) | A telecom operator and integrator built a corporate AI platform with RAG on Qdrant and NVIDIA Dynamo inference, then shipped it into its end customer's environment |
-| [An internal data and AI platform](/case-studies/internal-data-and-ai-platform/) | GPU pools with per-tenant quotas and usage metrics that feed billing, in rollout |
+| [8×H100 inference on your own bare metal](/cases/bare-metal-gpu-inference/) | A mobile photo/video app moved GPU inference off a rented GPU cloud onto its own 8×H100 server: about two months to production, KubeVirt passthrough |
+| [From public cloud to bare metal](/cases/multicloud-academic-gpu/) | A European academic-computing SaaS moved to owned bare metal and cut GPU cost about five times |
+| [Cozystack as a universal installer](/cases/ai-universal-installer/) | A telecom operator and integrator built a corporate AI platform with RAG on Qdrant and NVIDIA Dynamo inference, then shipped it into its end customer's environment |
+| [An internal data and AI platform](/cases/internal-data-and-ai-platform/) | GPU pools with per-tenant quotas and usage metrics that feed billing, in rollout |
 
 ---
 
@@ -170,7 +170,7 @@ Project plus optional managed retainer, quoted per RFP after a discovery call. G
 - **Managed retainer** (optional, ongoing) — Ænix runs the AI platform under SLA
 
 <div class="cta-row">
-  <a class="cta-secondary" href="/services/ai-platform-build/">AI Platform Build service →</a>
+  <a class="cta-secondary" href="/resources/">AI Platform Build service →</a>
   <a class="cta-secondary" href="/resources/sovereign-ai-decision-guide/">Free Sovereign AI Decision Guide →</a>
 </div>
 
@@ -181,7 +181,7 @@ Project plus optional managed retainer, quoted per RFP after a discovery call. G
 The three Ænix platforms are one engine with different surfaces switched on. AI Platform is not a separate installation — it is GPU tenancy, model serving and the data services around them, running on the same substrate as everything else you operate.
 
 - **[Private Cloud Platform](/solutions/enterprise-cloud-platform/)** — the usual pairing for regulated buyers. The DORA- and NIS2-aligned architecture, encryption and audit logging designed for the private cloud cover the AI estate too, and GPU workloads sit inside the tenant boundary the auditor already reviewed.
-- **[Public Cloud Platform](/solutions/public-cloud-platform/)** — for providers selling GPU capacity. Billing, the WHMCS integration and the customer portal come from that side; GPU scheduling and HAMi sharing come from this one, with GPU usage measured per tenant. Providers commonly start with VMs and databases and switch GPU on when demand appears. How a data centre or GPU cloud sells this capacity is described on [GPU as a service platform](/solutions/gpu-as-a-service/).
+- **[Public Cloud Platform](/solutions/public-cloud-platform/)** — for providers selling GPU capacity. Billing, the WHMCS integration and the customer portal come from that side; GPU scheduling and HAMi sharing come from this one, with GPU usage measured per tenant. Providers commonly start with VMs and databases and switch GPU on when demand appears. How a data centre or GPU cloud sells this capacity is described on GPU as a service platform.
 
 ## How to start
 

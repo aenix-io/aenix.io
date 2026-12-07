@@ -147,7 +147,7 @@ A modern private cloud has six functional layers:
 
 **Cons:** Subscription-only post-Broadcom, 2-5× price increases observed, lock-in to a single vendor's roadmap.
 
-(For VMware exit guidance see **[VMware migration](/migration/vmware/)**.)
+(For VMware exit guidance see **[VMware migration](/resources/vmware-migration-checklist/)**.)
 
 ## Architectural decisions that matter most
 
@@ -208,5 +208,5 @@ Year 4 hardware refresh ignored in initial economics. The refresh cliff arrives 
 ## Want to dig deeper?
 
 - **[Enterprise Cloud Platform](/solutions/enterprise-cloud-platform/)** — engagement details
-- **[VMware migration](/migration/vmware/)** — when coming from VMware
+- **[VMware migration checklist](/resources/vmware-migration-checklist/)** — when coming from VMware
 - **[Cozystack](/products/cozystack/)** — open-source platform foundation

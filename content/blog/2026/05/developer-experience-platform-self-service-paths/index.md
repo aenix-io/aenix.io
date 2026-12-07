@@ -143,6 +143,6 @@ Building paths that the platform team thinks are needed, only to find that the a
 
 ## How to assess and start
 
-If self-service is on the table, the structured assessment names the top requests, where current paths fail, and what the priority build sequence looks like. Ænix runs this as part of the **[Platform Readiness Assessment](/services/platform-readiness-assessment/)**.
+If self-service is on the table, the structured assessment names the top requests, where current paths fail, and what the priority build sequence looks like. Ænix runs this as part of the **[Platform Readiness Assessment](/contact/)**.
 
 For details, see **[Internal Developer Platform](/solutions/internal-developer-platform/)**.

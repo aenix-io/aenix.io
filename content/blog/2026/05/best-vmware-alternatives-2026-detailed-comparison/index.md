@@ -8,7 +8,6 @@ author: "Timur Tukaev"
 type: "article"
 topics: ["VMware", "OpenStack", "OpenShift", "Kubernetes", "Cozystack", "Sovereignty"]
 language: "en"
-companion_landing: "/migration/vmware/"
 quiz:
   title: "Test yourself: best VMware alternatives in 2026"
   questions:

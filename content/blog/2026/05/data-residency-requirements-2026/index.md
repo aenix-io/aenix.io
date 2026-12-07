@@ -220,7 +220,7 @@ A residency-focused engagement covers:
 4. **Gap analysis** — where the current architecture fails residency, prioritized.
 5. **Remediation plan** — what to fix, in what order, with effort estimates.
 
-Ænix runs this as part of the **[Platform Readiness Assessment](/services/platform-readiness-assessment/)**, with the sovereignty-and-regulator-gap workstream emphasized for residency scope. The output is a written report that names, per data class and per layer, what's compliant, what's not, and what an architecture-level remediation looks like.
+Ænix runs this as part of the **[Platform Readiness Assessment](/contact/)**, with the sovereignty-and-regulator-gap workstream emphasized for residency scope. The output is a written report that names, per data class and per layer, what's compliant, what's not, and what an architecture-level remediation looks like.
 
 ---
 

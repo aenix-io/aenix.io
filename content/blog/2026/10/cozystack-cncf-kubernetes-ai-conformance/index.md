@@ -56,7 +56,7 @@ Nine of the requirements are met by how Cozystack is configured out of the box. 
 
 Conformance submissions are public, and we kept ours honest. Two points are recorded in it as they are. The default KubeRay installation does not deploy its own webhooks, so the webhook part of the operator requirement rests on Kueue, whose mutating webhook suspends batch jobs until they are admitted. And Dynamic Resource Allocation is served by the API, but no DRA driver is installed, so device classes and resource slices stay empty until a driver is added.
 
-The full evidence, requirement by requirement, is on [cozystack.io](https://cozystack.io/compliance/ai-conformance/), and our overview of Cozystack's conformance results is on the [Kubernetes conformance page](/compliance/kubernetes-conformance/).
+The full evidence, requirement by requirement, is on [cozystack.io](https://cozystack.io/compliance/ai-conformance/), and our overview of Cozystack's conformance results is on the [Kubernetes conformance page](/certification/#security-compliance).
 
 ## What it means for Ænix customers
 

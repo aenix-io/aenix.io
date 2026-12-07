@@ -110,7 +110,7 @@
             <aside class="blog-end-cta" aria-labelledby="end-cta-title" data-pagefind-ignore>
               <h2 class="blog-end-cta__title" id="end-cta-title">{{ cond $tut "Want this built with you?" "Talk to Ænix?" }}</h2>
               <div class="blog-end-cta__actions">
-                <a class="btn btn--primary" href="{{ cond $tut "/services/platform-readiness-assessment/" "/contact/" }}">{{ cond $tut "Get readiness assessment" "Book a call" }}</a>
+                <a class="btn btn--primary" href="/contact/">{{ cond $tut "Request a quote" "Book a call" }}</a>
               </div>
             </aside>
             {{- else if not .Params.companion_landing }}

@@ -18,7 +18,7 @@ secondary_keywords: ["sovereign cloud platform", "dora compliant cloud", "nis2 c
 direct_answer_image: "/images/screens/private-cloud-idp-apps.jpg"
 direct_answer_image_alt: "Developer self-service in Ænix Private Cloud Platform: the application catalog with running apps, environments and deploy history"
 images: ["img/og/private-cloud-platform.jpg"]
-related_pages: ["/solutions/public-cloud-platform/", "/solutions/ai-cloud-platform/", "/solutions/dora-compliance/", "/solutions/nis2-compliance/", "/migration/vmware/"]
+related_pages: ["/solutions/public-cloud-platform/", "/solutions/ai-cloud-platform/"]
 direct_answer: |
   **Ænix Private Cloud Platform is a private and hybrid sovereign cloud for regulated organizations that run cloud for themselves rather than sell it — banks, insurance carriers, public administration, telco and healthcare operators. It runs on Cozystack, the CNCF project Ænix created and maintains with maintainers from other companies, and runs alongside existing VMware, OpenNebula and OpenShift estates while workloads move, instead of forcing a rip-and-replace. Ænix designs it for your regulator: DORA- and NIS2-aligned architecture, volume encryption where you need it, audit-log retention and archive set to your requirement, multi-site designs, and control evidence for your own ISO 27001 work. A developer self-service layer with GitLab CI/CD and Argo CD golden paths is part of the platform. It is quoted per RFP: a 14- or 28-day assessment, then a 3-12 month build depending on scope, with the support tier chosen during scoping. No per-CPU or per-core licensing.**
 quick_facts:
@@ -70,11 +70,11 @@ aliases:
 
 ### Multi-site private and hybrid sovereign cloud
 
-Stretched and multi-site designs across two or more data centres, with synchronous replication where the design calls for it — a Swiss provider runs one across [three data centres](/case-studies/sovereign-public-cloud/). There is no automated cross-site VM failover: site failover is a runbook that we design and rehearse with you, and backups go to storage outside the cluster they protect. See the [DORA evidence page](/compliance/dora/) for what the platform provides and what it does not.
+Stretched and multi-site designs across two or more data centres, with synchronous replication where the design calls for it — a Swiss provider runs one across [three data centres](/cases/sovereign-public-cloud/). There is no automated cross-site VM failover: site failover is a runbook that we design and rehearse with you, and backups go to storage outside the cluster they protect. See the [DORA evidence page](/certification/#security-compliance) for what the platform provides and what it does not.
 
 ### Coexistence with VMware / OpenNebula / OpenShift
 
-The platform is built for **coexistence**, not rip-and-replace. It runs next to existing VMware Cloud Foundation, OpenStack, OpenNebula and OpenShift estates while workloads move at their own pace; a financial group in Asia runs [one self-service portal over OpenNebula, VMware and Kubernetes](/case-studies/unified-cloud-portal-financial-group/).
+The platform is built for **coexistence**, not rip-and-replace. It runs next to existing VMware Cloud Foundation, OpenStack, OpenNebula and OpenShift estates while workloads move at their own pace; a financial group in Asia runs [one self-service portal over OpenNebula, VMware and Kubernetes](/cases/unified-cloud-portal-financial-group/).
 
 ### DORA architecture controls
 
@@ -84,10 +84,10 @@ The platform is built for **coexistence**, not rip-and-replace. It runs next to 
 - An open-source exit path: the platform keeps running without Ænix (Article 28(8))
 - Supplier transparency for the register of information (Article 28(3))
 
-The [DORA evidence page](/compliance/dora/) maps each article to what Cozystack provides, what you configure, and what is not provided.
+The [DORA evidence page](/certification/#security-compliance) maps each article to what Cozystack provides, what you configure, and what is not provided.
 
 <div class="cta-row">
-  <a class="cta-secondary" href="/solutions/dora-compliance/">DORA compliance services →</a>
+  <a class="cta-secondary" href="/solutions/enterprise-cloud-platform/">DORA compliance services →</a>
   <a class="cta-secondary" href="/resources/dora-compliance-checklist/">Free DORA checklist →</a>
 </div>
 
@@ -98,7 +98,7 @@ The [DORA evidence page](/compliance/dora/) maps each article to what Cozystack 
 - Tenant boundaries with NetworkPolicy / Cilium for segmentation
 
 <div class="cta-row">
-  <a class="cta-secondary" href="/solutions/nis2-compliance/">NIS2 compliance services →</a>
+  <a class="cta-secondary" href="/solutions/enterprise-cloud-platform/">NIS2 compliance services →</a>
   <a class="cta-secondary" href="/resources/nis2-compliance-checklist/">Free NIS2 checklist →</a>
 </div>
 
@@ -108,7 +108,7 @@ Customer-controlled hardware in a customer-controlled jurisdiction. Air-gapped o
 
 ### Encryption
 
-Volume encryption at rest is opt-in per storage class, and backups can be encrypted and sent to storage you control. The key-management process — who holds keys, rotation, dual control — is designed with you during the build. The [GDPR evidence page](/compliance/gdpr/) describes the current mechanics and their limits.
+Volume encryption at rest is opt-in per storage class, and backups can be encrypted and sent to storage you control. The key-management process — who holds keys, rotation, dual control — is designed with you during the build. The [GDPR evidence page](/certification/#security-compliance) describes the current mechanics and their limits.
 
 ### Audit logging
 
@@ -120,11 +120,11 @@ Tenant CRD with quota / RBAC / observability per workload. Tenant boundary enfor
 
 ### Education and training
 
-Engineering team training as part of the engagement, plus monthly training hours on every support tier. On Plus and Enterprise, one full [Kubernetes Deep Dive Course](/kubernetes-deep-dive/) per year is included, covering the Cozystack stack (Talos, LINSTOR, Cilium, KubeVirt, Cluster API, Flux).
+Engineering team training as part of the engagement, plus monthly training hours on every support tier. On Plus and Enterprise, one full [Kubernetes Deep Dive Course](/products/kubernetes-deep-dive/) per year is included, covering the Cozystack stack (Talos, LINSTOR, Cilium, KubeVirt, Cluster API, Flux).
 
 ### Enterprise SLA and audit support
 
-The support tier is chosen during scoping, from the same [tiers](/pricing/#support) as the price list: response times down to 1 hour on Enterprise, 24×7 from Plus, compliance audit support from Plus. The platform supplies control evidence for your own ISO 27001 or SOC 2 work; Ænix does not certify your organization. Ænix itself holds [ISO/IEC 27001:2022](/compliance/iso-27001/) for its own information security management. Ænix engineering teams are in the EU and Central Asia; EU contracts are signed with AENIX s.r.o.
+The support tier is chosen during scoping, from the same [tiers](/pricing/#support) as the price list: response times down to 1 hour on Enterprise, 24×7 from Plus, compliance audit support from Plus. The platform supplies control evidence for your own ISO 27001 or SOC 2 work; Ænix does not certify your organization. Ænix itself holds [ISO/IEC 27001:2022](/certification/#security-compliance) for its own information security management. Ænix engineering teams are in the EU and Central Asia; EU contracts are signed with AENIX s.r.o.
 
 ---
 
@@ -155,8 +155,8 @@ The practical consequence: choosing Private Cloud Platform now does not foreclos
 |---|---|
 | **Nutanix** | Nutanix sells an appliance-grade experience: HCI with Prism, one vendor for hardware and software, and an operations story that genuinely works out of the box. The costs are the licence per core, the hardware compatibility list, and an exit that gets harder each renewal — and quotes swing widely, so the same estate can price anywhere in a broad band. Ænix Private Cloud Platform runs on commodity hardware with no per-core licence, and Kubernetes is the API rather than a bolted-on add-on. |
 | **Azure Stack HCI / Azure Local** | The right answer if your target state is Azure and this is a landing zone for workloads that cannot leave the building yet: the Azure control plane, Azure billing, Azure identity, one operating model. It is also the opposite of sovereignty — the control plane is Microsoft's, the meter runs to Microsoft, and a jurisdiction question about the control plane has one answer. Private Cloud Platform puts the control plane inside your perimeter, including fully air-gapped, with opt-in volume encryption at rest (LINSTOR and LUKS) using a passphrase you hold; the key-management process is designed with you. |
-| **VMware / VCF under Broadcom** | The migration everyone is currently modelling. See [Cozystack vs VMware](/compare/cozystack-vs-vmware/). |
-| **OpenShift** | A real ecosystem advantage in certified operators and images, against a per-core subscription and a heavier platform. [The honest version](/compare/cozystack-vs-openshift/). |
+| **VMware / VCF under Broadcom** | The migration everyone is currently modelling. See [Cozystack vs VMware](/blog/2026/05/cozystack-vs-vmware-deep-dive/). |
+| **OpenShift** | A real ecosystem advantage in certified operators and images, against a per-core subscription and a heavier platform. [The honest version](/blog/2026/05/openshift-vs-cozystack-comparison/). |
 
 ---
 
@@ -164,7 +164,7 @@ The practical consequence: choosing Private Cloud Platform now does not foreclos
 
 | Buyer | Typical engagement |
 |---|---|
-| Bank or financial group | DORA-aligned private cloud with developer self-service ([bank case](/case-studies/private-cloud-in-a-bank/), [financial group case](/case-studies/unified-cloud-portal-financial-group/)) |
+| Bank or financial group | DORA-aligned private cloud with developer self-service ([bank case](/cases/private-cloud-in-a-bank/), [financial group case](/cases/unified-cloud-portal-financial-group/)) |
 | Insurance carrier | DORA scope + GDPR + sectoral; sovereignty for regulated workloads |
 | Large public administration | Sovereign cloud aligned with national procurement mandates |
 | Telco operator | NIS2 essential-entity compliance + customer-cloud product opportunity |
@@ -188,13 +188,13 @@ Quoted per RFP after a discovery call and a Platform Readiness Assessment. The [
 - **Build** (3-12 months, depending on scope) — production deployment, often starting with a defined slice (one workload class, one business unit, one site), plus audit support and operations team training
 - **Managed operations** (optional, ongoing) — Ænix runs the platform under SLA
 
-[Platform Readiness Assessment →](/services/platform-readiness-assessment/)
+[Platform Readiness Assessment →](/contact/)
 
 ---
 
 ## Customer evidence
 
-[Nine case studies are published in full](/case-studies/), anonymized by contract but with architecture and figures intact — including [a private cloud inside a bank](/case-studies/private-cloud-in-a-bank/) and [one portal over OpenNebula, VMware and Kubernetes for a financial group](/case-studies/unified-cloud-portal-financial-group/). Reference calls with existing customers can be arranged under NDA for an active opportunity.
+[Nine case studies are published in full](/cases/), anonymized by contract but with architecture and figures intact — including [a private cloud inside a bank](/cases/private-cloud-in-a-bank/) and [one portal over OpenNebula, VMware and Kubernetes for a financial group](/cases/unified-cloud-portal-financial-group/). Reference calls with existing customers can be arranged under NDA for an active opportunity.
 
 ---
 

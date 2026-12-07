@@ -102,7 +102,9 @@
             <span class="icon-tile icon-tile--lg" aria-hidden="true">{{ partial "v2/icon.html" (dict "name" .icon "size" 23 "stroke" 1.58) }}</span>
             <h3 class="cert-card__title">{{ partial "v2/nobr.html" .title }}</h3>
             <p class="cert-card__text">{{ partial "v2/nobr.html" .text }}</p>
+            {{- if .url }}
             <a class="cert-card__more card__stretch" href="{{ .url }}">{{ $link }}<span class="sr-only">: {{ .title }}</span>{{ partial "v2/icon.html" (dict "name" "arrow-right" "size" 16) }}</a>
+            {{- end }}
           </li>
           {{- end }}
         </ul>

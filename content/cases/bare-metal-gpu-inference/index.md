@@ -28,6 +28,8 @@ faq:
     a: "Two pipelines run side by side. Asynchronous jobs flow through an API gateway into a RabbitMQ queue, are processed by GPU ML workers, and return via webhook. Synchronous HTTP inference is autoscaled with KEDA driven by nginx-ingress request rate (RPS) metrics collected in VictoriaMetrics, so worker pods scale up and down with live traffic."
   - q: "Bare-metal GPU inference vs a rented GPU cloud — when does it pay off?"
     a: "Once inference load is steady and predictable, owned hardware typically delivers 2-3x better GPU efficiency than paying per hour on a public GPU cloud, because you stop renting idle headroom and margin. It also keeps model weights and user data on infrastructure you control. Rented capacity still makes sense for short-lived spikes and experiments; the two models are complementary."
+aliases:
+  - /case-studies/bare-metal-gpu-inference/   # moved to /cases/ on 2026-12-07
 ---
 
 <div class="cs-tags">
@@ -48,7 +50,7 @@ faq:
 
 <div class="cta-row">
   <a class="cta-primary" href="/contact/">Book a call</a>
-  <a class="cta-secondary" href="/case-studies/">All case studies →</a>
+  <a class="cta-secondary" href="/cases/">All case studies →</a>
 </div>
 
 ## About the project

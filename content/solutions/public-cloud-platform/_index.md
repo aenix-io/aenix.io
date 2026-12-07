@@ -17,7 +17,7 @@ secondary_keywords: ["cloud platform for hosting providers", "openstack alternat
 direct_answer_image: "/images/screens/public-cloud-marketplace.jpg"
 direct_answer_image_alt: "Ænix Public Cloud Platform customer portal: the service marketplace with VMs, Kubernetes, S3, AI Gateway and VMware Cloud Director tenants"
 images: ["img/og/public-cloud-platform.jpg"]
-related_pages: ["/solutions/enterprise-cloud-platform/", "/solutions/ai-cloud-platform/", "/solutions/whmcs-public-cloud/", "/migration/vmware/", "/alternatives/openstack-alternative/"]
+related_pages: ["/solutions/enterprise-cloud-platform/", "/solutions/ai-cloud-platform/", "/solutions/whmcs-public-cloud/"]
 direct_answer: |
   **Ænix Public Cloud Platform is a complete, Kubernetes-native public-cloud product for organizations that sell cloud capacity to someone else — hosting providers, MSPs and regional clouds at one end, telcos, national operators and banks running a commercial cloud at the other. It is the productized, supported distribution of Cozystack (Apache 2.0, a CNCF project that Ænix created and maintains with maintainers from other companies), adding the commercial surfaces a cloud business needs: full billing back-end and front-end, WHMCS integration, a brandable customer portal, payment processing, automatic tenant lock and suspension, and service-creation wizards for VMs, Kubernetes clusters, managed databases, S3 storage and GPU workloads. It runs multi-region and alongside an existing VMware or OpenStack estate during migration, rather than forcing a rip-and-replace. A subscription starts at $1,250 per 10 physical nodes per month (Basic support tier plus the proprietary Ænix commercial modules); national multi-region programmes are quoted per RFP.**
 quick_facts:
@@ -117,11 +117,11 @@ Managed PostgreSQL (CloudNativePG), MariaDB, Valkey, Kafka, ClickHouse, RabbitMQ
 
 ### Migration tooling and expertise
 
-Built-in VM migration tooling and runbooks for moving off VMware, OpenStack, Virtuozzo and OpenNebula. Migration is guided by Ænix on the Plus tier and managed by Ænix on Enterprise; on the other tiers it is quoted as a service. [Migration guides →](/migration/)
+Built-in VM migration tooling and runbooks for moving off VMware, OpenStack, Virtuozzo and OpenNebula. Migration is guided by Ænix on the Plus tier and managed by Ænix on Enterprise; on the other tiers it is quoted as a service.
 
 ### What the subscription includes
 
-A subscription is a support tier plus the proprietary Ænix commercial modules (billing system and WHMCS integration), priced per 10 physical nodes per month: Basic $1,250, Standard $3,000, Plus $5,500 on annual billing, Enterprise custom. A team running Cozystack itself buys the same subscription as [enterprise support for self-run Cozystack](/products/cozystack-enterprise-support/) and can simply leave the commercial modules unused. Platform installation is included from Standard, 24×7 support from Plus. If the subscription ends, the open-source Cozystack platform keeps running on your hardware; the commercial modules and Ænix support stop. [Full tier comparison →](/pricing/#support)
+A subscription is a support tier plus the proprietary Ænix commercial modules (billing system and WHMCS integration), priced per 10 physical nodes per month: Basic $1,250, Standard $3,000, Plus $5,500 on annual billing, Enterprise custom. A team running Cozystack itself buys the same subscription as [enterprise support for self-run Cozystack](/pricing/) and can simply leave the commercial modules unused. Platform installation is included from Standard, 24×7 support from Plus. If the subscription ends, the open-source Cozystack platform keeps running on your hardware; the commercial modules and Ænix support stop. [Full tier comparison →](/pricing/#support)
 
 ## Why providers choose this over OpenStack
 
@@ -174,7 +174,7 @@ A telco selling a sovereign cloud product while running its own regulated intern
 
 Providers running Ænix Public Cloud Platform include **GoHost.kz, HDReady, Beby Cloud, HiKube, UseTech, Cloupard, Cloudsy**, delivering multi-tenant cloud products across the EU, DACH, Central Asia and other regions.
 
-One commercial public cloud built on this platform is written up in detail: [a Swiss provider running three data centres with synchronous cross-DC replication and GPU in production](/case-studies/sovereign-public-cloud/).
+One commercial public cloud built on this platform is written up in detail: [a Swiss provider running three data centres with synchronous cross-DC replication and GPU in production](/cases/sovereign-public-cloud/).
 
 ## Engagement structure
 
@@ -184,7 +184,7 @@ One commercial public cloud built on this platform is written up in detail: [a S
 - **Build** — live in weeks at provider scale once the hardware is ready, via the productized installer; 9-18 months to full multi-region production for operator-scale programmes
 - **Managed operations** (optional) — Ænix runs the control plane under SLA
 
-[Platform Readiness Assessment →](/services/platform-readiness-assessment/)
+[Platform Readiness Assessment →](/contact/)
 
 ## How to start
 
@@ -192,7 +192,7 @@ Tell us your scale, your current stack and what you sell today — we reply by e
 
 {{< pipedrive-form type="demo" >}}
 
-The recorded webinar [Add Kubernetes, databases and GPU to your price list](/webinars/launch-public-cloud/) walks through the catalogue, billing and migration path.
+The recorded webinar [Add Kubernetes, databases and GPU to your price list](/events/) walks through the catalogue, billing and migration path.
 
 <div class="cta-row">
   <a class="cta-primary" href="/contact/">Book a call</a>

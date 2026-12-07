@@ -120,7 +120,7 @@ Specifically for sovereign cloud builders:
 
 A sovereign cloud product takes longer to build than a non-sovereign one:
 
-- **Discovery + assessment:** free 30-minute discovery call, then a fixed-price [Platform Readiness Assessment](/services/platform-readiness-assessment/) (14 or 28 days)
+- **Discovery + assessment:** free 30-minute discovery call, then a fixed-price [Platform Readiness Assessment](/contact/) (14 or 28 days)
 - **Single provider at provider scale:** platform live in weeks once hardware is ready, with the productized installer
 - **National or operator programme:** a 3-6 month pilot, then 9-18 months to full multi-region operation
 - **Certification work:** runs alongside the build; its scope can move the date of the first certified service

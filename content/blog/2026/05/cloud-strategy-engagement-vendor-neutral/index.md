@@ -279,7 +279,7 @@ engagement first, then assessment, then implementation.
 
 - **[Enterprise Support](/pricing/)** —
   the commercial landing
-- **[Platform Readiness Assessment](/services/platform-readiness-assessment/)** —
+- **[Platform Readiness Assessment](/contact/)** —
   the tactical assessment engagement
 - **[Cloud Readiness Assessment — 14-day methodology](/blog/2026/05/cloud-readiness-assessment-14-day-methodology/)** —
   methodology detail for the tactical engagement

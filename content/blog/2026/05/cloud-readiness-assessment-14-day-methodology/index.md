@@ -8,7 +8,6 @@ author: "Timur Tukaev"
 type: "article"
 topics: ["DORA", "NIS2", "Nutanix", "Kubernetes", "Sovereignty", "Cloud Repatriation"]
 language: "en"
-companion_landing: "/services/platform-readiness-assessment/"
 quiz:
   title: "Test yourself: 14-day Cloud Readiness Assessment"
   questions:
@@ -231,7 +230,7 @@ It's a strong fit when:
 
 ## Want the short version?
 
-If you're evaluating an Ænix Platform Readiness Assessment specifically, the **[services landing page](/services/platform-readiness-assessment/)** has the same structure in a 5-minute read with pricing and a discovery-call form.
+If you're evaluating an Ænix Platform Readiness Assessment specifically, the **[services landing page](/contact/)** has the same structure in a 5-minute read with pricing and a discovery-call form.
 
 If your trigger is a specific regulator or cost pressure, the dedicated solutions pages go deeper:
 

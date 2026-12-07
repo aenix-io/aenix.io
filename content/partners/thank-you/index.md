@@ -11,5 +11,5 @@ hide_closing_cta: true
 
 <div class="cta-row">
   <a class="cta-primary" href="/partners/">Back to the Partner Program</a>
-  <a class="cta-secondary" href="/case-studies/">Read case studies →</a>
+  <a class="cta-secondary" href="/cases/">Read case studies →</a>
 </div>
