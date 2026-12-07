@@ -42,9 +42,10 @@ websites:
       text: Work through cloud migration and AI infrastructure with Cozystack engineers.
       link: { label: Explore workshops, url: /workshops/ }
     - icon: globe
-      # Moved from 10–11 December 2026 (owner, 2026-12-04). After it runs,
-      # drop this card and keep only the recording, if there is one.
-      meta: February 2027 · Online
+      # Moved from 10–11 December 2026 to one day, 24 February 2027 (owner,
+      # 2026-12-07). After it runs, drop this card and keep only the
+      # recording, if there is one.
+      meta: February 24, 2027 · Online
       title: AenixCon 2026
       text: A free conference with cloud native engineering talks and real-world case studies.
       link: { label: Visit AenixCon, url: /con/ }
