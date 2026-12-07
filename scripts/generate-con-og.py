@@ -29,15 +29,15 @@ DM_MONO = os.path.join(ROOT, "scripts", "og-src", "fonts", "dm-mono-500-latin.wo
 # (file, eyebrow, headline lines, lead, footer left)
 CARDS = [
     ("og-aenixcon",
-     "Online · December 10–11, 2026 · Free",
+     "Online · February 24, 2027 · Free",
      ["Build the layers", "others depend on."],
-     "Two days, two tracks, one community for people building open clouds.",
+     "One day, two tracks, one community for people building open clouds.",
      "Build  /  Run  /  Scale  /  Open"),
     ("og-aenixcon-cfp",
-     "CFP open · Closes November 1, 2026",
-     ["Speak at", "AenixCon 2026."],
-     "Submit your talk by November 1.<br>Decisions by November 5.",
-     "Online · December 10–11 · Free"),
+     "CFP open · Closes January 25, 2027",
+     ["Speak at", "AenixCon 2027."],
+     "Submit your talk by January 25.<br>Decisions by January 28.",
+     "Online · February 24 · Free"),
 ]
 
 CHROME_CANDIDATES = [
