@@ -47,14 +47,17 @@
         <circle class="arch__port" cx="414" cy="2" r="2.6"/>
       </svg>
 
-      <div class="arch__foundation">
+      {{- $f := .diagram.foundation }}
+      {{- /* The foundation opens the Cozystack product page, like the platforms above it open theirs. */}}
+      {{ if $f.url }}<a class="arch__foundation" href="{{ $f.url }}">{{ else }}<div class="arch__foundation">{{ end }}
         <span class="arch__f-icon">{{ partial "v2/icon.html" (dict "name" "layers" "size" 26 "stroke" 1.6) }}</span>
         <span class="arch__f-text">
-          <span class="arch__f-name">{{ .diagram.foundation.name }}</span>
-          <span class="arch__f-sub">{{ .diagram.foundation.sub }}</span>
+          <span class="arch__f-name">{{ $f.name }}</span>
+          <span class="arch__f-sub">{{ $f.sub }}</span>
         </span>
-        {{ with .diagram.foundation.badge }}<span class="arch__badge">{{ . }}</span>{{ end }}
-      </div>
+        {{ with $f.badge }}<span class="arch__badge">{{ . }}</span>{{ end }}
+        {{- if $f.url }}{{ partial "v2/icon.html" (dict "name" "arrow-up-right" "size" 16 "class" "arch__f-open") }}{{ end }}
+      {{ if $f.url }}</a>{{ else }}</div>{{ end }}
 
       <div class="arch__link" aria-hidden="true"><span></span></div>
 

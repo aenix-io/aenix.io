@@ -220,6 +220,22 @@
   filter: blur(12px);
   opacity: 0.8;
 }
+a.arch__foundation {
+  color: var(--arch-ink);
+  text-decoration: none;
+  /* `translate`, not `transform`: the entrance animation owns transform */
+  transition: translate var(--dur-base) var(--ease-out), border-color var(--dur-base) var(--ease-out), box-shadow var(--dur-base) var(--ease-out);
+}
+a.arch__foundation:hover { color: var(--arch-ink); border-color: var(--arch-edge-hover); translate: 0 -2px; }
+.arch__f-open {
+  flex: none;
+  width: max(12px, 2.96cqi);
+  height: max(12px, 2.96cqi);
+  margin-left: -1cqi;
+  color: var(--arch-icon-1);
+  transition: transform var(--dur-fast) var(--ease-out);
+}
+a.arch__foundation:hover .arch__f-open { transform: translate(2px, -2px); }
 .arch__f-icon { color: var(--arch-icon-1); display: grid; }
 .arch__f-icon .icon { width: max(22px, 4.8cqi); height: max(22px, 4.8cqi); }
 .arch__f-text { display: grid; flex: 1; min-width: 0; }

@@ -17,7 +17,7 @@ hero:
       - { name: Public Cloud, sub: Build a cloud, icon: cloud, url: /solutions/public-cloud-platform/ }
       - { name: Enterprise, sub: Internal cloud, icon: layers, url: /solutions/enterprise-cloud-platform/ }
       - { name: AI Platform, sub: Run AI, icon: cpu, url: /solutions/ai-cloud-platform/ }
-    foundation: { name: Cozystack, sub: Open-source cloud foundation, badge: CNCF }
+    foundation: { name: Cozystack, sub: Open-source cloud foundation, badge: CNCF, url: /products/cozystack/ }
     hardware: { name: Your hardware, sub: "Compute, storage, network" }
 
 solutions:
