@@ -14,8 +14,7 @@ related_pages:
   - /solutions/sovereign-ai/
   - /solutions/gpu-cloud-bursting/
   - /solutions/ai-cloud-platform/
-  - /services/ai-platform-build/
-  - /case-studies/ai-universal-installer/
+  - /cases/ai-universal-installer/
 service:
   type: "Private LLM Platform"
   areaServed: ["EU", "DACH"]
@@ -37,7 +36,7 @@ quick_facts:
     value: "Cozystack is open source under Apache 2.0 — no per-GPU or per-CPU licensing."
   - label: "Distinct from sovereign AI"
     value: "Private LLM is the workload; sovereign AI is the broader jurisdiction-and-control strategy it fits inside."
-quick_facts_source: "[AI universal installer case study](/case-studies/ai-universal-installer/)"
+quick_facts_source: "[AI universal installer case study](/cases/ai-universal-installer/)"
 faq:
   - q: "What is a private LLM?"
     a: "A private LLM is a large language model you host on your own GPUs and network, rather than calling a third-party AI API. Prompts, retrieved documents, embeddings, model weights, and the audit trail all stay inside your infrastructure and jurisdiction, so sensitive text never leaves your control. Most private LLM deployments use open-weight models such as Llama, Mistral, or Qwen."
@@ -55,11 +54,11 @@ faq:
 
 **Run your own large language model on hardware you control — open-weight models like Llama, Mistral, and Qwen, served for inference, grounded in your documents with RAG, and fine-tuned on your data when you need it. A private LLM keeps prompts, embeddings, weights, keys, and the audit trail on your side of the boundary, so you get modern GenAI without shipping sensitive text to a third-party API. Ænix builds these platforms on [Cozystack](/products/cozystack/), on your own GPUs.**
 
-> **Pairs with:** **[Ænix AI Platform](/solutions/ai-cloud-platform/)** — GPU scheduling and fractional sharing for inference and fine-tuning, quoted per RFP. For the elastic GPU capacity underneath it, combine with **[GPU cloud bursting](/solutions/gpu-cloud-bursting/)**. For the wider strategy, see **[Sovereign AI](/solutions/sovereign-ai/)**. ML platform leads: see the [Head of AI/ML guide](/for/head-of-ai-ml/).
+> **Pairs with:** **[Ænix AI Platform](/solutions/ai-cloud-platform/)** — GPU scheduling and fractional sharing for inference and fine-tuning, quoted per RFP. For the elastic GPU capacity underneath it, combine with **[GPU cloud bursting](/solutions/gpu-cloud-bursting/)**. For the wider strategy, see **[Sovereign AI](/solutions/sovereign-ai/)**.
 
 <div class="cta-row">
   <a class="cta-primary" href="/contact/">Book a call</a>
-  <a class="cta-secondary" href="/case-studies/ai-universal-installer/">See the case study →</a>
+  <a class="cta-secondary" href="/cases/ai-universal-installer/">See the case study →</a>
 </div>
 
 
@@ -107,7 +106,7 @@ The defining property of a private LLM is custody. On this platform the model we
 
 ## Evidence: a RAG-and-inference platform shipped into a customer's boundary
 
-The pattern is already in production. In our anonymized **[AI universal installer case study](/case-studies/ai-universal-installer/)**, a telecom integrator built a corporate AI platform on Cozystack — corporate LLM assistants, RAG search over regulatory documentation, and computer vision — and used the same distribution to ship those services *into an end customer's environment, with data staying inside the customer's boundary*.
+The pattern is already in production. In our anonymized **[AI universal installer case study](/cases/ai-universal-installer/)**, a telecom integrator built a corporate AI platform on Cozystack — corporate LLM assistants, RAG search over regulatory documentation, and computer vision — and used the same distribution to ship those services *into an end customer's environment, with data staying inside the customer's boundary*.
 
 Concretely, the team packaged **Qdrant** as a platform app for RAG next to the GPU workloads, packaged **NVIDIA Dynamo** as a full inference stack to raise GPU utilization, and ran a **geo-distributed GPU** cluster joined to the main cluster by an encrypted WireGuard mesh — models reachable by every tenant as ordinary services. That is a private LLM platform doing real work: every managed platform component deployed and healthy, single sign-on, multi-tenancy, and no prompts leaving the customer's jurisdiction.
 
@@ -134,7 +133,7 @@ Right-sizing the GPU fleet against this mix is exactly what an assessment settle
 
 ## How Ænix engages on private LLM
 
-The engagement runs as an **[AI platform build](/services/ai-platform-build/)**: GPU architecture and sizing, the inference stack, a Qdrant vector database for RAG, multi-tenant isolation and SSO, and — where relevant — a fine-tuning pipeline, all deployed on your own hardware. Where GPU demand is spiky, it combines with **[GPU cloud bursting](/solutions/gpu-cloud-bursting/)** so you own the baseline and burst peaks; where the driver is jurisdiction and governance rather than a single workload, it rolls up into a **[sovereign AI](/solutions/sovereign-ai/)** programme on the **[AI Platform](/solutions/ai-cloud-platform/)**.
+The engagement runs as an **AI platform build**: GPU architecture and sizing, the inference stack, a Qdrant vector database for RAG, multi-tenant isolation and SSO, and — where relevant — a fine-tuning pipeline, all deployed on your own hardware. Where GPU demand is spiky, it combines with **[GPU cloud bursting](/solutions/gpu-cloud-bursting/)** so you own the baseline and burst peaks; where the driver is jurisdiction and governance rather than a single workload, it rolls up into a **[sovereign AI](/solutions/sovereign-ai/)** programme on the **[AI Platform](/solutions/ai-cloud-platform/)**.
 
 
 ---

@@ -7,8 +7,6 @@ type: "page"
 related_pages:
   - /solutions/data-sovereignty/
   - /solutions/sovereign-ai/
-  - /services/platform-readiness-assessment/
-  - /industries/financial-services/
   - /solutions/enterprise-cloud-platform/
   - /products/cozystack/
 language: "en"
@@ -72,9 +70,8 @@ ISO/IEC 27001:2022 (AENIX s.r.o.) · Mutual NDA at kickoff · Written deliverabl
 
 ## Who this is for
 
-> **The measured evidence behind these controls** — full CIS Kubernetes Benchmark results, Kubernetes conformance listings, and a plain statement of what Ænix does and does not claim — lives on the [compliance evidence pages](/certification/#security-compliance), including the [DORA evidence page](/compliance/dora/). Those pages are run output and reasoning, published so an assessor can check it. AENIX s.r.o. itself holds [ISO/IEC 27001:2022 certification](/compliance/iso-27001/) for its own ISMS.
+> **The measured evidence behind these controls** — full CIS Kubernetes Benchmark results, Kubernetes conformance listings, and a plain statement of what Ænix does and does not claim — lives on the [compliance evidence pages](/certification/#security-compliance), including the [DORA evidence page](/certification/#security-compliance). Those pages are run output and reasoning, published so an assessor can check it. AENIX s.r.o. itself holds [ISO/IEC 27001:2022 certification](/certification/#security-compliance) for its own ISMS.
 
-> **Reading as a CISO?** The [CISO guide](/for/ciso/) summarises what the platform does and does not provide.
 
 DORA applies, directly or indirectly, to almost every organization in the EU's financial supply chain. We work most often with:
 
@@ -167,7 +164,7 @@ Article 30(2)(a) requires the contract to state whether ICT services supporting 
 </div>
 </div>
 
-Our DORA engagement is built into the **[Platform Readiness Assessment](/services/platform-readiness-assessment/)**, with the sovereignty-and-regulator-gap workstream emphasized for DORA-specific scope. The 14- or 28-day engagement produces:
+Our DORA engagement is built into the **[Platform Readiness Assessment](/contact/)**, with the sovereignty-and-regulator-gap workstream emphasized for DORA-specific scope. The 14- or 28-day engagement produces:
 
 - **DORA control-level map** — a control-by-control table showing what you can demonstrate today, what is partially met, and where the architectural gaps are.
 - **Concentration-risk picture** — supplier-chain mapping (to the second hop), with quantified concentration position per critical function.
@@ -201,7 +198,7 @@ We are different in three concrete ways:
 
 ## What the engagement looks like
 
-Day 0 is a free 30-minute discovery call that fixes the scope. Days 1-13 (or 1-27) run four parallel workstreams with the sovereignty-and-regulator-gap workstream emphasized, on daily async updates and three sponsor checkpoints. Day 14 (or 28) is a 60-90 minute executive readout against the written report — DORA control map, concentration analysis, exit-feasibility, resilience-testing readiness and remediation plan. Full day-by-day methodology: **[Platform Readiness Assessment](/services/platform-readiness-assessment/)**.
+Day 0 is a free 30-minute discovery call that fixes the scope. Days 1-13 (or 1-27) run four parallel workstreams with the sovereignty-and-regulator-gap workstream emphasized, on daily async updates and three sponsor checkpoints. Day 14 (or 28) is a 60-90 minute executive readout against the written report — DORA control map, concentration analysis, exit-feasibility, resilience-testing readiness and remediation plan. Full day-by-day methodology: **[Platform Readiness Assessment](/contact/)**.
 
 <!-- /BLOCK 7 -->
 
@@ -213,10 +210,10 @@ Day 0 is a free 30-minute discovery call that fixes the scope. Days 1-13 (or 1-2
 
 Bank and financial-group work is published in anonymised form:
 
-- **[Private cloud in a bank](/case-studies/private-cloud-in-a-bank/)** — developer self-service on the bank's own infrastructure.
-- **[Unified cloud portal for a financial group](/case-studies/unified-cloud-portal-financial-group/)** — one self-service portal over existing estates.
+- **[Private cloud in a bank](/cases/private-cloud-in-a-bank/)** — developer self-service on the bank's own infrastructure.
+- **[Unified cloud portal for a financial group](/cases/unified-cloud-portal-financial-group/)** — one self-service portal over existing estates.
 
-All nine published case studies are on the [case studies page](/case-studies/). Reference calls are arranged under NDA where the customer agrees.
+All nine published case studies are on the [case studies page](/cases/). Reference calls are arranged under NDA where the customer agrees.
 
 <!-- /BLOCK 8 -->
 
@@ -267,7 +264,7 @@ We confirm fit, narrow the scope to the articles that actually bind you, and rec
 Or read more:
 - **[DORA compliance checklist](/resources/dora-compliance-checklist/)** — the control-level checklist
 - **[DORA ICT requirements for cloud architecture](/blog/2026/05/dora-compliance-checklist-cloud-architecture/)** — the long-form explainer
-- **[Platform Readiness Assessment](/services/platform-readiness-assessment/)** — the engagement that includes the DORA workstream
+- **[Platform Readiness Assessment](/contact/)** — the engagement that includes the DORA workstream
 - **[Data sovereignty in 2026](/solutions/data-sovereignty/)** — adjacent regulatory trigger
 - **[Cozystack](/products/cozystack/)** — the platform we typically recommend for sovereign architectures
 

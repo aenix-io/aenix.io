@@ -7,7 +7,6 @@ type: "page"
 related_pages:
   - /solutions/cloud-repatriation/
   - /solutions/data-sovereignty/
-  - /services/platform-readiness-assessment/
   - /solutions/public-cloud-platform/
   - /solutions/enterprise-cloud-platform/
   - /products/cozystack/
@@ -50,7 +49,7 @@ faq:
 
 **Public-cloud bills don't shrink by themselves. The combination of underutilized commitments, idle resources, egress charges, and hyperscaler-managed-service premiums means most cloud spend is 20-40% higher than it needs to be — before any architectural change. The right cloud cost optimization engagement names where the spend leaks, what's worth fixing inside the hyperscaler, and what's worth moving to a platform you control.**
 
-> **Pairs with:** **[Ænix Public Cloud Platform](/solutions/public-cloud-platform/)** if you sell cloud to customers; **[Private Cloud Platform](/solutions/enterprise-cloud-platform/)** if you run it for your own organisation. Free [Cloud Repatriation TCO Worksheet →](/resources/cloud-repatriation-tco-worksheet/). CTOs: see the [CTO guide](/for/cto/).
+> **Pairs with:** **[Ænix Public Cloud Platform](/solutions/public-cloud-platform/)** if you sell cloud to customers; **[Private Cloud Platform](/solutions/enterprise-cloud-platform/)** if you run it for your own organisation. Free [Cloud Repatriation TCO Worksheet →](/resources/cloud-repatriation-tco-worksheet/).
 
 <div class="cta-row">
   <a class="cta-primary" href="/contact/">Book a call</a>
@@ -157,7 +156,7 @@ The honest engagement names which of these apply to your situation, and tells yo
 </div>
 </div>
 
-The cost engagement runs as part of our **[Platform Readiness Assessment](/services/platform-readiness-assessment/)** with the cost-and-cloud-spend workstream as primary focus. The 14- or 28-day engagement produces:
+The cost engagement runs as part of our **[Platform Readiness Assessment](/contact/)** with the cost-and-cloud-spend workstream as primary focus. The 14- or 28-day engagement produces:
 
 - **Honest TCO model** — current spend by account, service, team, with normalized comparison to alternative architectures.
 - **Cost-leak inventory** — quantified, with named commitments, instance IDs, and ownership.
@@ -191,7 +190,7 @@ Delivered by Ænix engineers who have built and operated production platforms ac
 
 ## What the engagement looks like
 
-Day 0 is a free 30-minute discovery call that fixes the scope. Days 1-13 (or 1-27) run four parallel workstreams with the cost-and-cloud-spend workstream emphasized, on daily async updates and three sponsor checkpoints. Day 14 (or 28) is a 60-90 minute executive readout against the written report — TCO model, cost-leak inventory, right-sizing, architectural decisions, 12-month trajectory and FinOps plan. Full day-by-day methodology: **[Platform Readiness Assessment](/services/platform-readiness-assessment/)**.
+Day 0 is a free 30-minute discovery call that fixes the scope. Days 1-13 (or 1-27) run four parallel workstreams with the cost-and-cloud-spend workstream emphasized, on daily async updates and three sponsor checkpoints. Day 14 (or 28) is a 60-90 minute executive readout against the written report — TCO model, cost-leak inventory, right-sizing, architectural decisions, 12-month trajectory and FinOps plan. Full day-by-day methodology: **[Platform Readiness Assessment](/contact/)**.
 
 <!-- /BLOCK 7 -->
 
@@ -203,7 +202,7 @@ Day 0 is a free 30-minute discovery call that fixes the scope. Days 1-13 (or 1-2
 
 {{< clients >}}
 
-Hosting providers running Ænix Public Cloud Platform in production. Cost outcomes from specific deployments — for example [GPU cost on owned hardware versus rented capacity](/case-studies/multicloud-academic-gpu/) — are on the [case studies page](/case-studies/).
+Hosting providers running Ænix Public Cloud Platform in production. Cost outcomes from specific deployments — for example [GPU cost on owned hardware versus rented capacity](/cases/multicloud-academic-gpu/) — are on the [case studies page](/cases/).
 
 {{< quote-carousel >}}
 
@@ -259,7 +258,7 @@ Or read more:
 - **[Cloud cost optimization strategies guide](/blog/2026/05/cloud-cost-optimization-strategies-2026/)** — practical depth
 - **[Cloud repatriation](/solutions/cloud-repatriation/)** — when optimization isn't enough
 - **[Data sovereignty](/solutions/data-sovereignty/)** — when sovereignty + cost align
-- **[Platform Readiness Assessment](/services/platform-readiness-assessment/)** — engagement methodology
+- **[Platform Readiness Assessment](/contact/)** — engagement methodology
 - **[Cozystack](/products/cozystack/)** — destination platform we typically recommend
 
 <!-- /BLOCK 11 -->

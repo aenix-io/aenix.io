@@ -12,10 +12,9 @@ related_pages:
   - /solutions/public-cloud-platform/
   - /solutions/ai-cloud-platform/
   - /solutions/whmcs-public-cloud/
-  - /case-studies/sovereign-public-cloud/
-  - /case-studies/bare-metal-gpu-inference/
+  - /cases/sovereign-public-cloud/
+  - /cases/bare-metal-gpu-inference/
   - /webinars/build-your-gpu-cloud/
-  - /compliance/kubernetes-conformance/
   - /pricing/
 service:
   type: "GPU as a Service Platform"
@@ -124,18 +123,18 @@ GPU support covers NVIDIA data-centre GPUs through the NVIDIA GPU Operator. Æni
 - **Managed Kubernetes** with GPU node groups. Each tenant cluster has its own control plane.
 - **Managed databases and queues:** PostgreSQL, MariaDB, Valkey, Kafka, ClickHouse, RabbitMQ, NATS, MongoDB, OpenSearch, and Qdrant as a vector database.
 - **S3-compatible object storage** for datasets and model checkpoints.
-- **AI services** delivered with [Ænix AI Platform](/solutions/ai-cloud-platform/): model serving and the AI stack around it. A telecom operator and integrator, for example, runs NVIDIA Dynamo inference and RAG on Qdrant on its platform, packaged as Cozystack services ([case study](/case-studies/ai-universal-installer/)).
+- **AI services** delivered with [Ænix AI Platform](/solutions/ai-cloud-platform/): model serving and the AI stack around it. A telecom operator and integrator, for example, runs NVIDIA Dynamo inference and RAG on Qdrant on its platform, packaged as Cozystack services ([case study](/cases/ai-universal-installer/)).
 
 ### Kubernetes for AI, with third-party proof
 
-Cozystack is a CNCF Certified Kubernetes distribution. In September 2026 it was accepted into the [CNCF Kubernetes AI Conformance](https://github.com/cncf/k8s-ai-conformance) program for Kubernetes v1.35, which checks that a platform runs AI workloads the way the Kubernetes community specifies. Conformance details and how to reproduce the runs are on the [Kubernetes conformance page](/compliance/kubernetes-conformance/).
+Cozystack is a CNCF Certified Kubernetes distribution. In September 2026 it was accepted into the [CNCF Kubernetes AI Conformance](https://github.com/cncf/k8s-ai-conformance) program for Kubernetes v1.35, which checks that a platform runs AI workloads the way the Kubernetes community specifies. Conformance details and how to reproduce the runs are on the [Kubernetes conformance page](/certification/#security-compliance).
 
 ---
 
 ## How do billing and the portal work?
 
 - **WHMCS.** The Ænix WHMCS integration, a proprietary Ænix module, sells GPU VMs, Kubernetes, databases and storage as WHMCS products. It works in two modes: WHMCS as the customer storefront, or the Ænix portal as the storefront with WHMCS as the billing back-end. [More on WHMCS →](/solutions/whmcs-public-cloud/)
-- **Your own billing.** Providers with their own system take per-tenant usage from the platform. A Swiss provider on Cozystack bills dedicated resources hourly from its in-house system ([case study](/case-studies/sovereign-public-cloud/)).
+- **Your own billing.** Providers with their own system take per-tenant usage from the platform. A Swiss provider on Cozystack bills dedicated resources hourly from its in-house system ([case study](/cases/sovereign-public-cloud/)).
 - **Ænix billing.** Ænix Public Cloud Platform also includes a billing back-end and front-end with payment processing, for providers that have neither.
 
 You set the price per GPU, per hour or per bundle. The platform supplies usage per tenant; it does not dictate your price list.
@@ -147,7 +146,7 @@ You set the price per GPU, per hour or per bundle. The platform supplies usage p
 - **Your hardware, your jurisdiction.** The platform runs on your servers. Customer data and model weights stay in your data centre.
 - **Air-gapped installation** is supported, and telemetry is off unless you turn it on.
 - **Open source underneath.** Cozystack is Apache 2.0. If you stop the Ænix subscription, the platform keeps running.
-- **Ænix as a supplier:** AENIX s.r.o. holds [ISO/IEC 27001:2022](/compliance/iso-27001/) certification.
+- **Ænix as a supplier:** AENIX s.r.o. holds [ISO/IEC 27001:2022](/certification/#security-compliance) certification.
 
 ---
 
@@ -195,10 +194,10 @@ Network fabric design for multi-node training (InfiniBand, RoCE) is scoped in th
 
 These deployments are written up in full, with the customers anonymised as their contracts require:
 
-- **[A sovereign public cloud on bare metal](/case-studies/sovereign-public-cloud/)**: a Swiss provider sells VMs, Kubernetes and GPUs from three data centres, with billing from its own system.
-- **[8×H100 inference on your own bare metal](/case-studies/bare-metal-gpu-inference/)**: all eight GPUs passed through to one isolated tenant VM, about two months to production.
-- **[Cozystack as a universal installer](/case-studies/ai-universal-installer/)**: a telecom operator and integrator runs GPU passthrough into VMs and clusters, NVIDIA Dynamo and geo-distributed GPU.
-- **[From public cloud to bare metal, bursting on demand](/case-studies/multicloud-academic-gpu/)**: fractional GPU sharing and GPU cost about five times lower than the previous hyperscaler setup.
+- **[A sovereign public cloud on bare metal](/cases/sovereign-public-cloud/)**: a Swiss provider sells VMs, Kubernetes and GPUs from three data centres, with billing from its own system.
+- **[8×H100 inference on your own bare metal](/cases/bare-metal-gpu-inference/)**: all eight GPUs passed through to one isolated tenant VM, about two months to production.
+- **[Cozystack as a universal installer](/cases/ai-universal-installer/)**: a telecom operator and integrator runs GPU passthrough into VMs and clusters, NVIDIA Dynamo and geo-distributed GPU.
+- **[From public cloud to bare metal, bursting on demand](/cases/multicloud-academic-gpu/)**: fractional GPU sharing and GPU cost about five times lower than the previous hyperscaler setup.
 
 The largest GPU deployment written up here is a single 8×H100 node. For a larger fleet, we scope a proof of concept on your own hardware.
 

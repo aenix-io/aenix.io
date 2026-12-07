@@ -66,8 +66,8 @@
 
 # Sections withdrawn by the team (URL-map Word addendum, Appendix B). Since the
 # 2026-12-04 page map (kvaps): /services/, /migration/, /industries/, /for/,
-# /alternatives/ and /compare/ all go to /resources/; old /solutions/* pages keep
-# their Appendix B targets.
+# /alternatives/ and /compare/ all go to /resources/; the old /solutions/* pages
+# are live again since 2026-12-07 (the map keeps them).
 - { from: "/alternatives/", to: "/resources/", kind: section }
 - { from: "/alternatives/backstage-alternative/", to: "/resources/", kind: page }
 - { from: "/alternatives/nutanix-alternative/", to: "/resources/", kind: page }
@@ -128,38 +128,9 @@
 - { from: "/services/sovereign-cloud-builder/", to: "/resources/", kind: page }
 - { from: "/services/sre-consulting/", to: "/resources/", kind: page }
 - { from: "/services/white-label-cloud/", to: "/resources/", kind: page }
-- { from: "/solutions/cloud-cost-optimization/", to: "/#solutions", kind: page }
-- { from: "/solutions/cloud-repatriation/", to: "/solutions/enterprise-cloud-platform/", kind: page }
-- { from: "/solutions/data-sovereignty/", to: "/solutions/enterprise-cloud-platform/", kind: page }
-- { from: "/solutions/developer-self-service/", to: "/solutions/internal-developer-platform/", kind: page }
-- { from: "/solutions/disaster-recovery/", to: "/solutions/enterprise-cloud-platform/", kind: page }
-- { from: "/solutions/dora-compliance/", to: "/solutions/enterprise-cloud-platform/", kind: page }
-- { from: "/solutions/gpu-as-a-service/", to: "/solutions/ai-cloud-platform/", kind: page }
-- { from: "/solutions/gpu-cloud-bursting/", to: "/solutions/ai-cloud-platform/", kind: page }
-- { from: "/solutions/hybrid-cloud-platform/", to: "/solutions/enterprise-cloud-platform/", kind: page }
-- { from: "/solutions/managed-services-billing/", to: "/solutions/public-cloud-platform/", kind: page }
-- { from: "/solutions/nis2-compliance/", to: "/solutions/enterprise-cloud-platform/", kind: page }
-- { from: "/solutions/private-cloud-platform/", to: "/solutions/enterprise-cloud-platform/", kind: page }
-- { from: "/solutions/private-llm/", to: "/solutions/ai-cloud-platform/", kind: page }
-- { from: "/solutions/sovereign-ai/", to: "/solutions/ai-cloud-platform/", kind: page }
 
-# Russian/French pages, old event pages, labs badge, quiz
-- { from: "/fr/", to: "/events/", kind: section }
-- { from: "/fr/atelier-migration-vmware-paris/", to: "/events/", kind: page }
-- { from: "/quiz-app/", to: "/", kind: section }
-- { from: "/quiz-app/modern-cloud/", to: "/", kind: page }
-- { from: "/quiz/", to: "/", kind: section }
-- { from: "/quiz/modern-cloud/", to: "/", kind: page }
-- { from: "/ru/workshops/", to: "/workshops/", kind: section }
-- { from: "/ru/workshops/vmware-to-cozystack-online/", to: "/workshops/vmware-to-cozystack/", kind: page }
-- { from: "/ru/workshops/vmware-to-cozystack/", to: "/workshops/vmware-to-cozystack/", kind: page }
-- { from: "/tour-2026/", to: "/events/", kind: page }
-- { from: "/web0826/", to: "/events/", kind: page }
-- { from: "/webinars/build-your-gpu-cloud/", to: "/events/", kind: page }
-- { from: "/webinars/distributed-cluster/", to: "/events/", kind: page }
-- { from: "/webinars/launch-public-cloud/", to: "/events/", kind: page }
-- { from: "/workshop/", to: "/ru/certification/", kind: section }
-- { from: "/workshop/labs/", to: "/ru/certification/", kind: page }
+# Russian/French pages, old event pages, labs badge and quiz: brought back on
+# 2026-12-07 (page map 2026-12-04 keeps them), together with the old /solutions/* pages.
 
 # IDP demo (team decision 2026-12-04)
 - { from: "/idp-app/", to: "/solutions/internal-developer-platform/", kind: page }

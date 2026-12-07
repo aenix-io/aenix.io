@@ -4,7 +4,7 @@ seo_title: "What is a private cloud platform? Open-source guide"
 description: "What a private cloud platform is, what it has to provide, and how the open-source Kubernetes-native option compares with VMware VCF, OpenStack and OpenShift."
 primary_keyword: "what is a private cloud platform"
 secondary_keywords: ["private cloud platform", "open source private cloud", "kubernetes private cloud", "vmware cloud foundation alternative"]
-related_pages: ["/solutions/enterprise-cloud-platform/", "/services/private-cloud-consulting/", "/solutions/data-sovereignty/", "/solutions/cloud-repatriation/", "/alternatives/vmware-alternative/", "/products/cozystack/"]
+related_pages: ["/solutions/enterprise-cloud-platform/", "/solutions/data-sovereignty/", "/solutions/cloud-repatriation/", "/products/cozystack/"]
 language: "en"
 quick_facts_style: "rows"
 faq_style: "rows"
@@ -47,9 +47,9 @@ faq:
 
 **A private cloud platform is the software that turns hardware you own into self-service cloud — compute, storage, networking, multi-tenancy, managed data services and a provisioning surface, under your own governance. This page explains what the category has to provide, and how the open-source Kubernetes-native option compares with VMware Cloud Foundation, OpenStack and OpenShift Virtualization.**
 
-The open-source reference implementation here is [Cozystack](/products/cozystack/) — a CNCF Sandbox project under Apache 2.0, created by Ænix and co-maintained with maintainers from other companies; [nine production deployments](/case-studies/) are written up as case studies.
+The open-source reference implementation here is [Cozystack](/products/cozystack/) — a CNCF Sandbox project under Apache 2.0, created by Ænix and co-maintained with maintainers from other companies; [nine production deployments](/cases/) are written up as case studies.
 
-> **Buying rather than learning?** The supported commercial version for a regulated estate is **[Ænix Private Cloud Platform](/solutions/enterprise-cloud-platform/)** — architecture, build, support and pricing are on the product page. Heads of infrastructure can start with the [infrastructure guide](/for/head-of-infrastructure/).
+> **Buying rather than learning?** The supported commercial version for a regulated estate is **[Ænix Private Cloud Platform](/solutions/enterprise-cloud-platform/)** — architecture, build, support and pricing are on the product page.
 
 <div class="cta-row">
   <a class="cta-primary" href="/solutions/enterprise-cloud-platform/">See Ænix Private Cloud Platform →</a>
@@ -144,7 +144,7 @@ Cozystack Dashboard for service provisioning. Operators that bill tenants add th
 Two paths:
 
 - **Self-deploy** — Cozystack is open source. Architecture, install and operations documentation: **[cozystack.io](https://cozystack.io)**. Community support in #cozystack on Kubernetes Slack and on Telegram.
-- **Buy the supported product** — **[Ænix Private Cloud Platform](/solutions/enterprise-cloud-platform/)** adds an architecture built to support DORA and NIS2 work, multi-DC designs and runbooks, opt-in volume encryption with key handling designed with you, audit logging with configurable retention, SLA-backed support and developer self-service. Delivery runs through **[private cloud consulting](/services/private-cloud-consulting/)**.
+- **Buy the supported product** — **[Ænix Private Cloud Platform](/solutions/enterprise-cloud-platform/)** adds an architecture built to support DORA and NIS2 work, multi-DC designs and runbooks, opt-in volume encryption with key handling designed with you, audit logging with configurable retention, SLA-backed support and developer self-service.
 
 For sovereignty / DORA / repatriation / AI-specific motivations, the relevant solution pages:
 
@@ -152,7 +152,6 @@ For sovereignty / DORA / repatriation / AI-specific motivations, the relevant so
 - **[DORA compliance](/solutions/dora-compliance/)**
 - **[Cloud repatriation](/solutions/cloud-repatriation/)**
 - **[Sovereign AI](/solutions/sovereign-ai/)**
-- **[VMware alternative](/alternatives/vmware-alternative/)**
 
 <!-- /BLOCK 5 -->
 
@@ -164,7 +163,7 @@ For sovereignty / DORA / repatriation / AI-specific motivations, the relevant so
 
 {{< clients >}}
 
-Hosting providers running Ænix Public Cloud Platform in production. Regulated, telecom and GPU deployments are written up in anonymised form on the [case studies page](/case-studies/).
+Hosting providers running Ænix Public Cloud Platform in production. Regulated, telecom and GPU deployments are written up in anonymised form on the [case studies page](/cases/).
 
 {{< quote-carousel >}}
 
@@ -200,8 +199,7 @@ Cozystack itself is **open source under Apache 2.0** and free to run: no per-CPU
 Or:
 - **[Ænix Private Cloud Platform](/solutions/enterprise-cloud-platform/)** — the supported product for regulated estates
 - **[cozystack.io](https://cozystack.io)** — install and documentation
-- **[Private cloud consulting](/services/private-cloud-consulting/)** — engineering services
-- **[Platform Readiness Assessment](/services/platform-readiness-assessment/)** — assessment methodology
+- **[Platform Readiness Assessment](/contact/)** — assessment methodology
 - **[Private cloud providers comparison](/blog/2026/05/private-cloud-providers-comparison/)** — full guide
 
 <!-- /BLOCK 9 -->

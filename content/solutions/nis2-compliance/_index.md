@@ -7,7 +7,6 @@ type: "page"
 related_pages:
   - /solutions/dora-compliance/
   - /solutions/data-sovereignty/
-  - /services/platform-readiness-assessment/
   - /solutions/enterprise-cloud-platform/
   - /products/cozystack/
 language: "en"
@@ -70,9 +69,8 @@ ISO/IEC 27001:2022 (AENIX s.r.o.) · Mutual NDA · No hyperscaler bias · Writte
 
 ## Who has NIS2 in scope
 
-> **The measured evidence behind these controls** — full CIS Kubernetes Benchmark results, Kubernetes conformance listings, and a plain statement of what Ænix does and does not claim — lives on the [compliance evidence pages](/certification/#security-compliance). Those pages are run output and reasoning, published so an assessor can check it. AENIX s.r.o. itself holds [ISO/IEC 27001:2022 certification](/compliance/iso-27001/) for its own ISMS.
+> **The measured evidence behind these controls** — full CIS Kubernetes Benchmark results, Kubernetes conformance listings, and a plain statement of what Ænix does and does not claim — lives on the [compliance evidence pages](/certification/#security-compliance). Those pages are run output and reasoning, published so an assessor can check it. AENIX s.r.o. itself holds [ISO/IEC 27001:2022 certification](/certification/#security-compliance) for its own ISMS.
 
-> **Reading as a CISO?** The [CISO guide](/for/ciso/) summarises what the platform does and does not provide.
 
 NIS2 applies broadly to:
 
@@ -156,7 +154,7 @@ Patch cycles run on monthly cadence; critical vulnerabilities get emergency patc
 </div>
 </div>
 
-The NIS2 engagement runs as part of our **[Platform Readiness Assessment](/services/platform-readiness-assessment/)** with sovereignty + regulator-gap workstream emphasized. The 14- or 28-day engagement produces:
+The NIS2 engagement runs as part of our **[Platform Readiness Assessment](/contact/)** with sovereignty + regulator-gap workstream emphasized. The 14- or 28-day engagement produces:
 
 - **NIS2 control-level map** — control-by-control review of what your architecture demonstrates
 - **Supply chain mapping** — to second hop for critical-function ICT third parties
@@ -199,7 +197,7 @@ Delivered by Ænix engineers with regulator-dialog experience (engineering teams
 
 ## Case studies
 
-Nine anonymised case studies are published on the [case studies page](/case-studies/), in anonymised form where the customer requires it. Reference calls are arranged under NDA where the customer agrees.
+Nine anonymised case studies are published on the [case studies page](/cases/), in anonymised form where the customer requires it. Reference calls are arranged under NDA where the customer agrees.
 
 {{< quote-carousel >}}
 

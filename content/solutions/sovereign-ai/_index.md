@@ -7,8 +7,6 @@ type: "page"
 related_pages:
   - /solutions/data-sovereignty/
   - /solutions/dora-compliance/
-  - /services/platform-readiness-assessment/
-  - /services/ai-platform-build/
   - /solutions/ai-cloud-platform/
   - /products/cozystack/
 language: "en"
@@ -82,7 +80,7 @@ Sovereign AI is not for every workload. It is the right answer when at least thr
 
 If you have none of these, sovereign AI is over-engineering.
 
-> **Leading an ML platform team?** The [Head of AI/ML guide](/for/head-of-ai-ml/) covers GPU allocation, model serving and the operations model. If you have three or more, the question is not whether — it's how, by when, and at what cost.
+> **Leading an ML platform team?** If you have three or more, the question is not whether — it's how, by when, and at what cost.
 
 {{< factoid number="14 or 28 days" label="from Platform Readiness Assessment to a written architecture, GPU strategy, and sovereignty controls for your data class" >}}
 
@@ -162,7 +160,7 @@ The honest answer is usually a Kubernetes-native AI platform on customer-control
 </div>
 </div>
 
-The sovereign-AI engagement runs as part of our **[Platform Readiness Assessment](/services/platform-readiness-assessment/)** with sovereignty + AI-platform workstreams emphasized. Where the engagement leads to implementation, Ænix delivers the platform end-to-end.
+The sovereign-AI engagement runs as part of our **[Platform Readiness Assessment](/contact/)** with sovereignty + AI-platform workstreams emphasized. Where the engagement leads to implementation, Ænix delivers the platform end-to-end.
 
 The assessment phase produces:
 
@@ -202,7 +200,7 @@ The implementation phase delivers:
 
 ## What the engagement looks like
 
-Day 0 is a free 30-minute discovery call that fixes the scope. Days 1-13 (or 1-27) run four parallel workstreams with sovereignty and AI-platform emphasized. Day 14 (or 28) is a 60-90 minute executive readout against the written report — architecture options, sovereignty controls, GPU strategy, operations model and Phase 2 roadmap. Phase 2 is the Ænix-delivered build, typically 3-12 months to a production platform and handover, depending on scope. Full day-by-day methodology: **[Platform Readiness Assessment](/services/platform-readiness-assessment/)**.
+Day 0 is a free 30-minute discovery call that fixes the scope. Days 1-13 (or 1-27) run four parallel workstreams with sovereignty and AI-platform emphasized. Day 14 (or 28) is a 60-90 minute executive readout against the written report — architecture options, sovereignty controls, GPU strategy, operations model and Phase 2 roadmap. Phase 2 is the Ænix-delivered build, typically 3-12 months to a production platform and handover, depending on scope. Full day-by-day methodology: **[Platform Readiness Assessment](/contact/)**.
 
 <!-- /BLOCK 7 -->
 
@@ -214,10 +212,10 @@ Day 0 is a free 30-minute discovery call that fixes the scope. Days 1-13 (or 1-2
 
 Four GPU deployments are written up in anonymised form:
 
-- **[Bare-metal GPU inference](/case-studies/bare-metal-gpu-inference/)** — an 8×H100 inference platform on owned hardware.
-- **[Multi-cloud GPU for an academic platform](/case-studies/multicloud-academic-gpu/)** — owned GPUs plus burst capacity.
-- **[Universal AI installer](/case-studies/ai-universal-installer/)** — a repeatable AI stack for a telecom operator and integrator.
-- **[Internal data and AI platform](/case-studies/internal-data-and-ai-platform/)** — shared GPU pools with per-team chargeback.
+- **[Bare-metal GPU inference](/cases/bare-metal-gpu-inference/)** — an 8×H100 inference platform on owned hardware.
+- **[Multi-cloud GPU for an academic platform](/cases/multicloud-academic-gpu/)** — owned GPUs plus burst capacity.
+- **[Universal AI installer](/cases/ai-universal-installer/)** — a repeatable AI stack for a telecom operator and integrator.
+- **[Internal data and AI platform](/cases/internal-data-and-ai-platform/)** — shared GPU pools with per-team chargeback.
 
 The quotes below come from hosting providers running platforms built with Ænix, not from the GPU deployments above.
 
@@ -275,7 +273,7 @@ Or read more:
 - **[Private LLM deployment guide](/blog/2026/05/private-llm-deployment-guide/)** — practical architecture
 - **[Data sovereignty](/solutions/data-sovereignty/)** — adjacent regulatory trigger
 - **[DORA compliance](/solutions/dora-compliance/)** — financial-services regulatory trigger
-- **[Platform Readiness Assessment](/services/platform-readiness-assessment/)** — assessment methodology
+- **[Platform Readiness Assessment](/contact/)** — assessment methodology
 - **[Cozystack](/products/cozystack/)** — the platform we run AI workloads on
 
 <!-- /BLOCK 11 -->

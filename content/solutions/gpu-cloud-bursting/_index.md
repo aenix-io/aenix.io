@@ -16,10 +16,8 @@ related_pages:
   - /solutions/sovereign-ai/
   - /solutions/hybrid-cloud-platform/
   - /solutions/ai-cloud-platform/
-  - /services/ai-platform-build/
-  - /industries/universities/
-  - /case-studies/bare-metal-gpu-inference/
-  - /case-studies/multicloud-academic-gpu/
+  - /cases/bare-metal-gpu-inference/
+  - /cases/multicloud-academic-gpu/
 service:
   type: "GPU Cloud Bursting"
   areaServed: ["EU", "DACH"]
@@ -41,7 +39,7 @@ quick_facts:
     value: "WireGuard mesh stitches sites and clouds into one pod and service network"
   - label: "Isolation"
     value: "Per-tenant hosted control planes (Kamaji) for secure multi-tenancy"
-quick_facts_source: "[Cluster API docs](https://cluster-api.sigs.k8s.io/), [Cozystack](https://cozystack.io), [academic multi-cloud GPU case study](/case-studies/multicloud-academic-gpu/)"
+quick_facts_source: "[Cluster API docs](https://cluster-api.sigs.k8s.io/), [Cozystack](https://cozystack.io), [academic multi-cloud GPU case study](/cases/multicloud-academic-gpu/)"
 faq:
   - q: "What is cloud bursting?"
     a: "Cloud bursting is a hybrid pattern where an application runs on private or owned infrastructure as its baseline, then 'bursts' into an external cloud when demand exceeds local capacity. For GPU workloads it lets you own the steady-state cost and pay for extra GPU only during peaks, releasing that capacity afterwards."
@@ -61,11 +59,11 @@ faq:
 
 Bursting is delivered as an engagement on Cozystack and Cluster API, designed around your burst targets; it is not a one-click feature you switch on in a proof of concept.
 
-> **Pairs with:** **[Ænix AI Platform](/solutions/ai-cloud-platform/)** — multi-tenant GPU scheduling and fractional sharing (HAMi) for inference and fine-tuning; quoted per RFP. For the elastic self-service cloud underneath it, combine with **[Public Cloud Platform](/solutions/public-cloud-platform/)**. Watch the [build-your-GPU-cloud webinar](/webinars/build-your-gpu-cloud/). ML platform leads: see the [Head of AI/ML guide](/for/head-of-ai-ml/).
+> **Pairs with:** **[Ænix AI Platform](/solutions/ai-cloud-platform/)** — multi-tenant GPU scheduling and fractional sharing (HAMi) for inference and fine-tuning; quoted per RFP. For the elastic self-service cloud underneath it, combine with **[Public Cloud Platform](/solutions/public-cloud-platform/)**. Watch the [build-your-GPU-cloud webinar](/webinars/build-your-gpu-cloud/).
 
 <div class="cta-row">
   <a class="cta-primary" href="/contact/">Book a call</a>
-  <a class="cta-secondary" href="/case-studies/multicloud-academic-gpu/">See the case study →</a>
+  <a class="cta-secondary" href="/cases/multicloud-academic-gpu/">See the case study →</a>
 </div>
 
 
@@ -121,7 +119,7 @@ This is the same class of open, [CNCF](https://www.cncf.io/)-aligned building bl
 
 GPU is the scarce, expensive resource, and its price is under pressure: GPU prices are volatile and have spiked sharply in short windows. Owning the baseline and bursting the peaks — rather than renting GPU 24/7 in a hyperscaler — is precisely where that pressure is absorbed.
 
-In the **[academic multi-cloud case study](/case-studies/multicloud-academic-gpu/)**, a European academic-computing SaaS moved its backend and user workloads off a public hyperscaler onto owned bare metal on Cozystack, kept a single Cluster API across bare metal, a hyperscaler and a sovereign OpenStack cloud, and burst GPU on demand. GPU on the sovereign cloud came out roughly **5x cheaper** than the prior hyperscaler setup — with fractional sharing and per-tenant isolation intact, and no downtime for thousands of active users.
+In the **[academic multi-cloud case study](/cases/multicloud-academic-gpu/)**, a European academic-computing SaaS moved its backend and user workloads off a public hyperscaler onto owned bare metal on Cozystack, kept a single Cluster API across bare metal, a hyperscaler and a sovereign OpenStack cloud, and burst GPU on demand. GPU on the sovereign cloud came out roughly **5x cheaper** than the prior hyperscaler setup — with fractional sharing and per-tenant isolation intact, and no downtime for thousands of active users.
 
 Your mix of baseline, peak and burst target decides the saving.
 

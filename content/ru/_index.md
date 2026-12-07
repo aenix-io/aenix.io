@@ -1,13 +1,9 @@
 ---
-title: "Ænix по-русски (снято)"
-description: "This page was withdrawn with the 2026 redesign; it redirects to its replacement."
-# Withdrawn 2026-12-04 (owner, after the team's decision in the "Новый сайт"
-# chat). The pages under this section that stay are unaffected; the withdrawn
-# ones are redirect stubs from data/redirects/retired.yaml. The original page
-# is kept in _archive_retired/content/ru/_index.md.
-layout: "redirect"
-target: "/"
-page_type: "flag-page"
+title: "Ænix по-русски"
+description: "Русскоязычные страницы aenix.io: воркшопы и события. Основной сайт — на английском."
 language: "ru"
-outputs: ["HTML"]
+hreflang_en: "/"
+robots: "noindex, follow"
 ---
+
+**Русскоязычный раздел aenix.io.** Сейчас здесь живёт страница [практического воркшопа по миграции с VMware](/ru/workshops/vmware-to-cozystack/). Основной сайт — [на английском](/).

@@ -5,6 +5,7 @@ language: "en"
 # The German version was withdrawn; its URL redirects here.
 aliases: ["/de/workshops/vmware-zu-cozystack/"]
 layout: "event-landing"
+hreflang_ru: "/ru/workshops/vmware-to-cozystack/"
 primary_keyword: "vmware migration workshop"
 secondary_keywords: ["vmware alternative", "vmware exit training", "open source virtualization workshop", "cozystack training"]
 images: ["img/og/og-workshop-en.png?v=2"]
@@ -114,7 +115,7 @@ faq:
   - q: "I run VMware but don't know Kubernetes. Will I keep up?"
     a: "Yes. The workshop is built for exactly your profile: everything is explained through VMware concepts you already know, and assistants are there whenever something doesn't work. Your experience is the foundation we build on."
   - q: "What language is the workshop in?"
-    a: "Russian. Commands and materials are in English."
+    a: "Russian. Commands and materials are in English. This page also has a [Russian version](/ru/workshops/vmware-to-cozystack/)."
   - q: "What should I bring?"
     a: "A laptop with a browser — that's all. Your working environment is prepared in advance; there is nothing to install."
   - q: "Is this a sales presentation?"

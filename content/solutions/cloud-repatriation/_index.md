@@ -7,8 +7,6 @@ type: "page"
 related_pages:
   - /solutions/cloud-cost-optimization/
   - /solutions/data-sovereignty/
-  - /services/platform-readiness-assessment/
-  - /products/
   - /products/cozystack/
   - /pricing/
 language: "en"
@@ -52,7 +50,7 @@ faq:
 
 Ænix runs the technical engagement that turns "we need to leave AWS / Azure / GCP" from a board statement into a working plan with workloads ranked, costs modelled, and a destination architecture that won't reinvent the public cloud the wrong way.
 
-> **Pairs with** the **[Ænix platform](/#solutions)** that matches the destination: **[Private Cloud Platform](/solutions/enterprise-cloud-platform/)** if you run the capacity for your own business units, **[Public Cloud Platform](/solutions/public-cloud-platform/)** if you sell it on, **[AI Platform](/solutions/ai-cloud-platform/)** if the repatriated workloads are GPU-bound. Free [Cloud Repatriation TCO Worksheet →](/resources/cloud-repatriation-tco-worksheet/). CTOs weighing the decision: see the [CTO guide](/for/cto/).
+> **Pairs with** the **[Ænix platform](/#solutions)** that matches the destination: **[Private Cloud Platform](/solutions/enterprise-cloud-platform/)** if you run the capacity for your own business units, **[Public Cloud Platform](/solutions/public-cloud-platform/)** if you sell it on, **[AI Platform](/solutions/ai-cloud-platform/)** if the repatriated workloads are GPU-bound. Free [Cloud Repatriation TCO Worksheet →](/resources/cloud-repatriation-tco-worksheet/).
 
 <div class="cta-row">
   <a class="cta-primary" href="/contact/">Book a call</a>
@@ -170,7 +168,7 @@ These failure modes are independent of cloud provider, vendor, or destination pl
 </div>
 </div>
 
-The repatriation engagement runs as part of our **[Platform Readiness Assessment](/services/platform-readiness-assessment/)**, with the cost-and-cloud-spend workstream as primary focus. The 14- or 28-day engagement produces:
+The repatriation engagement runs as part of our **[Platform Readiness Assessment](/contact/)**, with the cost-and-cloud-spend workstream as primary focus. The 14- or 28-day engagement produces:
 
 - **Honest TCO model** — current public cloud spend (incl. egress, commitment underutilization, hidden costs) vs. realistic destination cost on private cloud or hybrid.
 - **Workload repatriation ranking** — every workload classified as "repatriate now / repatriate later / stay in cloud," ranked by ROI and risk.
@@ -178,7 +176,7 @@ The repatriation engagement runs as part of our **[Platform Readiness Assessment
 - **Cutover sequencing** — repatriation cohorts that respect commitment expirations and minimize cross-environment data movement.
 - **Phase 2 implementation roadmap** — what an Ænix-delivered Phase 2 would do, in what sequence, with effort estimates.
 
-Delivered by Ænix engineers who have built production platforms for service providers, a bank and AI operators (see the [case studies](/case-studies/)). The report's bias is toward what we can stand behind technically.
+Delivered by Ænix engineers who have built production platforms for service providers, a bank and AI operators (see the [case studies](/cases/)). The report's bias is toward what we can stand behind technically.
 
 </div>
 </div>
@@ -207,7 +205,7 @@ Delivered by Ænix engineers who have built production platforms for service pro
 
 ## What the engagement looks like
 
-Day 0 is a free 30-minute discovery call that fixes the scope. Days 1-13 (or 1-27) run four parallel workstreams with the cost-and-cloud-spend workstream emphasized, on daily async updates and three sponsor checkpoints. Day 14 (or 28) is a 60-90 minute executive readout against the written report — workload ranking, TCO model, destination architecture, cutover sequencing and Phase 2 roadmap. Full day-by-day methodology: **[Platform Readiness Assessment](/services/platform-readiness-assessment/)**.
+Day 0 is a free 30-minute discovery call that fixes the scope. Days 1-13 (or 1-27) run four parallel workstreams with the cost-and-cloud-spend workstream emphasized, on daily async updates and three sponsor checkpoints. Day 14 (or 28) is a 60-90 minute executive readout against the written report — workload ranking, TCO model, destination architecture, cutover sequencing and Phase 2 roadmap. Full day-by-day methodology: **[Platform Readiness Assessment](/contact/)**.
 
 <!-- /BLOCK 7 -->
 
@@ -219,7 +217,7 @@ Day 0 is a free 30-minute discovery call that fixes the scope. Days 1-13 (or 1-2
 
 {{< clients >}}
 
-Hosting providers running Ænix Public Cloud Platform in production. Repatriation-related work is written up on the [case studies page](/case-studies/), for example a [Proxmox-to-Kubernetes move onto bare metal](/case-studies/bare-metal-kubernetes-messaging-saas/) and [GPU inference on owned hardware](/case-studies/bare-metal-gpu-inference/).
+Hosting providers running Ænix Public Cloud Platform in production. Repatriation-related work is written up on the [case studies page](/cases/), for example a [Proxmox-to-Kubernetes move onto bare metal](/cases/bare-metal-kubernetes-messaging-saas/) and [GPU inference on owned hardware](/cases/bare-metal-gpu-inference/).
 
 {{< quote-carousel >}}
 
@@ -274,7 +272,7 @@ We confirm fit, identify the workloads worth moving, and name the 14-day or 28-d
 Or read more:
 - **[Reverse cloud migration playbook](/blog/2026/05/reverse-cloud-migration-playbook/)** — the long-form playbook
 - **[Cloud cost optimization](/solutions/cloud-cost-optimization/)** — adjacent FinOps trigger
-- **[Platform Readiness Assessment](/services/platform-readiness-assessment/)** — the engagement methodology
+- **[Platform Readiness Assessment](/contact/)** — the engagement methodology
 - **[Cozystack](/products/cozystack/)** — the platform we typically recommend as repatriation destination
 
 <!-- /BLOCK 11 -->
