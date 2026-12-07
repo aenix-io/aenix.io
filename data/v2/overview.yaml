@@ -1,38 +1,67 @@
 # Section overview pages /solutions/ and /resources/ (layout v2-overview).
 # Page map 2026-12-04 (kvaps): each overview lists the same items as its
-# header menu, so the groups and links come from data/v2/nav.yaml; only the
-# hero and the one-line card texts live here. No Figma frame yet: card texts
-# are the first sentence of each target page's Figma lead (data/v2/*.yaml).
+# header menu, so the groups' links come from data/v2/nav.yaml (a group here
+# is matched to the menu group with the same title). Everything else on the
+# page is the Figma copy and lives here.
 
-solutions:
-  title: Ænix
-  accent: solutions
-  lead: Cozystack is available on its own and powers Enterprise Cloud, Public Cloud and AI Platform.   # data/v2/products/lineup.yaml
-  jump_label: Browse by audience
-  foundation_title: Cozystack
-  link_label: Open page
-
+# Figma "15" · Resources · /resources/ (section 447:7048): Light 447:3732,
+# Dark 447:4559, 390 447:5394 / 447:6217.
 resources:
-  title: Ænix
-  accent: resources
-  lead: Articles, events, guides and training from the engineers behind Cozystack.
-  jump_label: Browse by topic
-  link_label: Open page
+  title: Resources                     # H1 in the heading-accent gradient
+  lead: Learn, build and run your cloud with Cozystack. Find documentation, practical guides, events and training.
+  section_label: Resource categories
+  groups:
+    - title: Community
+      icon: globe
+      text: Follow updates and meet the people building Cozystack.
+    - title: Docs & guides
+      icon: book-open
+      text: Plan a deployment and get practical help with day-to-day operations.
+    - title: Training & certification
+      icon: shield-check
+      text: Build hands-on skills and review security and compliance evidence.
 
-# Card text by link URL.
+# Figma "14 · Solutions, Migration & Comparisons" · /solutions/ (section
+# 405:3719): Light 405:3720, Dark 405:3999, 390 405:4281 / 405:4516.
+solutions:
+  kicker: Solutions
+  title: Cloud platforms
+  accent: on your terms                # second H1 line, link colour
+  lead: Launch a public cloud, give internal teams self-service, or run AI on infrastructure you control.
+  primary: { label: Explore solutions, url: "#what-are-you-building" }
+  secondary: { label: Explore Cozystack, url: /products/cozystack/ }
+  diagram:
+    - { icon: cloud, title: Ænix solutions, text: "Cloud platforms, self-service and AI" }
+    - { icon: layers, title: Cozystack, text: Open-source foundation, accent: true }
+    - { icon: server, title: Your infrastructure, text: "Compute, networking and storage" }
+  catalogue:
+    id: what-are-you-building
+    title: What are you building?
+    link_label: Explore solution
+  groups:
+    - title: Cloud Providers
+      icon: cloud
+      text: Sell cloud services on infrastructure you operate.
+    - title: Enterprises
+      icon: layers
+      text: Give internal teams access to infrastructure they control.
+    - title: AI
+      icon: cpu
+      text: Run AI workloads on infrastructure you control.
+  section_label: Cozystack foundation
+  featured:
+    title: A shared Cozystack foundation
+    text: An open-source platform for virtual machines, Kubernetes, and managed services underpins every Ænix solution.
+    cta: { label: Explore Cozystack, url: /products/cozystack/ }
+  cta:
+    title: Plan your cloud
+    text: Tell us what you need to run and where you want it to run.
+    cta: { label: Talk to an engineer, url: /contact/ }   # four words: the mockup's label
+
+# Solution card text by link URL (Figma 405:3765).
 texts:
-  /solutions/public-cloud-platform/: Give customers a cloud they can buy and manage themselves.
-  /solutions/whmcs-public-cloud/: Add cloud services to the WHMCS storefront your customers already use.
-  /solutions/enterprise-cloud-platform/: Run a private cloud on infrastructure you control, with Cozystack, Ænix Enterprise modules and contracted engineering support.
-  /solutions/internal-developer-platform/: Let development teams provision environments and launch applications from a single portal.
-  /solutions/ai-cloud-platform/: Offer models through an API, give teams ready-to-use AI applications, and run GPU workloads on infrastructure you control.
-  /products/cozystack/: A CNCF Incubating project for running virtual machines, Kubernetes, databases and storage on your own infrastructure.
-  /pricing/: Compare Ænix support tiers for Cozystack deployments, from day‑to‑day guidance to incident response and migration support.
-  /blog/: Articles, deep dives, news and field notes from the Ænix team.
-  /events/: Join the engineers behind Cozystack for hands-on workshops, live webinars and conference talks.
-  /oss-contribution/: A snapshot of what Ænix engineers contributed to Cozystack, its upstream dependencies and personal open-source projects.
-  "https://cozystack.io/docs/": Install, configure and operate Cozystack.
-  /resources/guides/: Practical resources for compliance reviews, cloud migration and platform architecture.
-  /products/kubernetes-deep-dive/: Hands-on training on the stack behind Cozystack, led by its maintainers and Ænix engineers.
-  /certification/: Prepare for the Cozystack Fundamentals exam.
-  /certification/#security-compliance: Find the certificate scope, published tests and control mappings.
+  /solutions/public-cloud-platform/: Launch a branded portal with self-service, tenant management and billing.
+  /solutions/whmcs-public-cloud/: Offer cloud services through your existing WHMCS storefront and billing.
+  /solutions/enterprise-cloud-platform/: Run virtual machines, Kubernetes and managed services on your own hardware.
+  /solutions/internal-developer-platform/: Give developers a catalogue and repeatable workflows for environments and deployments.
+  /solutions/ai-cloud-platform/: Offer models, applications and GPU compute from your own cloud.

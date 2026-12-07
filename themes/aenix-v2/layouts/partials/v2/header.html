@@ -19,7 +19,8 @@
           <button class="nav__link" type="button" data-menu-trigger aria-expanded="false" aria-controls="menu-resources">
             {{ .label }}{{ partial "v2/icon.html" (dict "name" "chevron-down" "size" 16) }}
           </button>
-          {{- /* Same link rows as Solutions (Figma 342:26993), three groups. */}}
+          {{- /* Figma "Panel · Resources" 449:8611 / 449:8643: three groups with
+                 the Solutions link rows (342:26993), then "All resources". */}}
           <div class="nav-panel nav-panel--wide nav-panel--resources" id="menu-resources" data-open="false">
             <div class="nav-panel__head">
               <p class="nav-panel__heading">{{ .label }}</p>
@@ -28,16 +29,21 @@
             <div class="solutions-menu solutions-menu--groups">
               {{- range $nav.resources.groups }}
               <section class="solutions-menu__group">
-                <h2 class="solutions-menu__title">{{ partial "v2/icon.html" (dict "name" .icon "size" 16) }}{{ .title }}</h2>
+                <h2 class="solutions-menu__title">{{ partial "v2/icon.html" (dict "name" .icon "size" 20) }}{{ .title }}</h2>
                 <p class="solutions-menu__text">{{ .text }}</p>
                 <ul class="solutions-menu__links" role="list">
                   {{- range .links }}
-                  <li><a class="solutions-menu__link" href="{{ .url }}"{{ if .external }} rel="noopener"{{ end }}>{{ .label }}{{ partial "v2/icon.html" (dict "name" "chevron-right" "size" 16) }}</a></li>
+                  <li><a class="solutions-menu__link" href="{{ .url }}"{{ if .external }} target="_blank" rel="noopener"{{ end }}>{{ .label }}{{ if .external }}<span class="sr-only"> (opens in a new tab)</span>{{ end }}{{ partial "v2/icon.html" (dict "name" "chevron-right" "size" 20) }}</a></li>
                   {{- end }}
                 </ul>
               </section>
               {{- end }}
             </div>
+            {{- with $nav.resources.all }}
+            <div class="nav-panel__actions">
+              <a class="btn btn--secondary" href="{{ .url }}">{{ .label }}</a>
+            </div>
+            {{- end }}
           </div>
         </li>
         {{- else if eq .menu "company" }}

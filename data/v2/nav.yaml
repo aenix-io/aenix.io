@@ -56,9 +56,11 @@ solutions:
       label: Request a quote
       url: /contact/
 
-# Figma "Navigation · Desktop · Resources · Shared navigation" (337:7201,
-# page 12 · Resources): three groups, link rows as in Solutions.
+# Figma "Panel · Resources" (449:8611 light / 449:8643 dark, page 15): three
+# groups, link rows as in Solutions, then "All resources" (the /resources/
+# overview, which shows the same groups and links).
 resources:
+  all: { label: All resources, url: /resources/ }
   groups:
     - title: Community
       icon: globe
@@ -79,7 +81,7 @@ resources:
       links:
         - { label: Kubernetes Deep Dive, url: /products/kubernetes-deep-dive/ }
         - { label: Certification, url: /certification/ }
-        - { label: Security & compliance, url: /certification/#security-compliance }   # Figma 362:3617; the anchor arrives with the Certification redesign
+        - { label: Security & compliance, url: /certification/#security-compliance }   # Figma 362:3617; anchor on the Certification page
 
 company:
   links:
