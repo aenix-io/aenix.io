@@ -46,7 +46,7 @@ websites:
       # 2026-12-07). After it runs, drop this card and keep only the
       # recording, if there is one.
       meta: February 24, 2027 · Online
-      title: AenixCon 2026
+      title: AenixCon 2027
       text: A free conference with cloud native engineering talks and real-world case studies.
       link: { label: Visit AenixCon, url: /con/ }
 
