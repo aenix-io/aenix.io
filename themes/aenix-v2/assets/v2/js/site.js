@@ -376,32 +376,6 @@ function initEnrol() {
 }
 
 /* ---------------------------------------------------------------------
-   Booking: the live zcal invite is framed only when the card comes near
-   the viewport (zcal is slow to load); it fades in over a placeholder.
-   The direct link under the card always works without it.
-   ------------------------------------------------------------------ */
-function initBooking() {
-  document.querySelectorAll("[data-booking]").forEach((box) => {
-    const load = () => {
-      if (box.dataset.loaded) return;
-      box.dataset.loaded = "true";
-      const frame = document.createElement("iframe");
-      frame.src = box.dataset.src;
-      frame.title = "Book a discovery call with Ænix (zcal)";
-      frame.loading = "lazy";
-      frame.referrerPolicy = "strict-origin-when-cross-origin";
-      frame.addEventListener("load", () => box.classList.add("is-loaded"));
-      box.appendChild(frame);
-    };
-    if (!("IntersectionObserver" in window)) { load(); return; }
-    const io = new IntersectionObserver((entries) => {
-      if (entries.some((e) => e.isIntersecting)) { io.disconnect(); load(); }
-    }, { rootMargin: "600px 0px" });
-    io.observe(box);
-  });
-}
-
-/* ---------------------------------------------------------------------
    Search (Pagefind). The index is fetched only when the dialog opens.
    ⌘K / Ctrl+K or "/" opens it; arrows move through results, Enter opens.
    ------------------------------------------------------------------ */
@@ -553,25 +527,19 @@ function initSearch() {
 }
 
 /* ---------------------------------------------------------------------
-   Lead form (the site's own; posts to the Cloudflare Worker). While no
-   endpoint is configured the Pipedrive embed stays and this form only
-   shows with ?form=preview, where it validates and sends nothing.
+   Lead form (the site's own; posts JSON to data/v2/contact.yaml
+   form.endpoint). ?form=preview validates and sends nothing, so the form
+   can be reviewed on deploy previews that have no API behind them.
    ------------------------------------------------------------------ */
 function initLeadForm() {
   const card = document.querySelector("[data-contact-form]");
   if (!card) return;
   const form = card.querySelector("[data-lead-form]");
   const nativeBox = card.querySelector("[data-form-native]");
-  const embed = card.querySelector("[data-form-embed]");
   if (!form || !nativeBox) return;
   const endpoint = form.dataset.endpoint || "";
-  const preview = !endpoint && new URLSearchParams(location.search).get("form") === "preview";
+  const preview = new URLSearchParams(location.search).get("form") === "preview";
   if (!endpoint && !preview) return;
-  if (preview) {
-    if (embed) embed.hidden = true;
-    nativeBox.hidden = false;
-    card.classList.add("contact-form--native");
-  }
 
   const msg = (k) => form.dataset[`msg${k[0].toUpperCase()}${k.slice(1)}`] || "";
   const status = form.querySelector("[data-lead-status]");
@@ -715,8 +683,9 @@ function loadTurnstile() {
 }
 
 /* ---------------------------------------------------------------------
-   Own booking (Worker + Google Calendar). Gate like the form: with no
-   endpoint the zcal embed stays, and ?booking=preview shows demo slots.
+   Own booking (data/v2/contact.yaml booking.endpoint: GET {endpoint}/slots,
+   POST {endpoint}). ?booking=preview shows demo slots and books nothing,
+   for deploy previews that have no API behind them.
    ------------------------------------------------------------------ */
 const TEAM = { tz: "Europe/Prague", days: [1, 2, 3, 4, 5], start: 9 * 60, end: 18 * 60, slot: 30, noticeH: 12, horizonD: 30 };
 function tzParts(ms, tz) {
@@ -754,16 +723,8 @@ function initOwnBooking() {
   const root = own && own.querySelector("[data-bk]");
   if (!root) return false;
   const endpoint = (root.dataset.endpoint || "").replace(/\/+$/, "");
-  const preview = !endpoint && new URLSearchParams(location.search).get("booking") === "preview";
+  const preview = new URLSearchParams(location.search).get("booking") === "preview";
   if (!endpoint && !preview) return false;
-  if (preview) {
-    const frame = card.querySelector("[data-booking]");
-    if (frame) frame.remove();
-    const zl = card.querySelector("[data-zcal-link]");
-    if (zl) zl.hidden = true;
-    own.hidden = false;
-    card.classList.add("booking--own");
-  }
 
   const $ = (sel) => root.querySelector(sel);
   const msg = (k) => root.dataset[`msg${k[0].toUpperCase()}${k.slice(1)}`] || "";
@@ -1017,7 +978,7 @@ function init() {
   initSequences();
   initEvents();
   initEnrol();
-  if (!initOwnBooking()) initBooking();
+  initOwnBooking();
   initSearch();
   initLeadForm();
   initReroute();

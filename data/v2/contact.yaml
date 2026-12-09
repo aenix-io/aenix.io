@@ -1,8 +1,9 @@
 # /contact/ — Figma "03 · Contact" (123:10067). Offices and FAQ come from the
 # page front matter (content/contact/_index.md); everything else is here.
-# Designer's note (123:11431): embed the live zcal invite, keep the direct
-# booking link and the email fallback visible, keep the existing Pipedrive
-# discovery form with its fields, consent, reCAPTCHA and UTM handling.
+# Booking and the message form are the site's own (no zcal, no Pipedrive
+# embed): partials/v2/booking.html and partials/v2/lead-form.html, wired in
+# assets/v2/js/site.js. Both post JSON to the endpoints below; the API
+# contract is in workers/contact/README.md.
 
 hero:
   title: Talk to us
@@ -12,13 +13,9 @@ hero:
 booking:
   title: Book a discovery call
   text: Free 30‑minute call with the Ænix team.
-  invite: "https://zcal.co/i/s5C4-cO1"
-  link: Open booking in zcal
-  loading: Loading available times…
-  # Own scheduler (Cloudflare Worker + Google Calendar). Empty = keep the zcal
-  # embed; the own calendar is then visible only with ?booking=preview, which
-  # shows demo slots and books nothing.
-  endpoint: ""
+  # GET {endpoint}/slots?from&to lists free times, POST {endpoint} books one.
+  # ?booking=preview shows demo times and books nothing (deploy previews).
+  endpoint: "/api/booking"
   host: Ænix team
   meeting: Discovery call
   duration: 30 min
@@ -49,10 +46,8 @@ form:
   title: Send a message
   text: Tell us what you need. We usually reply within one business day.
   jump: Send a message
-  # The site's own form posts here (Cloudflare Worker, workers/contact/).
-  # Empty = keep the Pipedrive embed; the native form is then only visible
-  # with ?form=preview, which validates but sends nothing.
-  endpoint: ""
+  # POST JSON here. ?form=preview validates and sends nothing (deploy previews).
+  endpoint: "/api/contact"
   # Cloudflare Turnstile site key (public). Empty = no challenge widget.
   turnstile_sitekey: ""
   fields:

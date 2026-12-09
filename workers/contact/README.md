@@ -32,10 +32,12 @@ npx wrangler secret put PIPEDRIVE_FIELD_MAP      # optional, JSON below
 npx wrangler deploy
 ```
 
-Then in `data/v2/contact.yaml` set `form.endpoint: /api/contact` and
-`form.turnstile_sitekey: <public site key>`. The site switches from the
-Pipedrive embed to its own form. Before that, the own form is visible only
-with `/contact/?form=preview` and sends nothing.
+The contact page already posts to `/api/contact` (`form.endpoint` in
+`data/v2/contact.yaml`); there is no Pipedrive embed on it any more. Once
+Turnstile is on, set `form.turnstile_sitekey: <public site key>` there.
+Until this Worker is deployed the form shows its send error and the email
+fallback. `/contact/?form=preview` validates and sends nothing, for deploy
+previews without an API.
 
 ### Field map (optional)
 
@@ -88,9 +90,10 @@ npx wrangler secret put GOOGLE_SA_KEY        # the private_key PEM
 npx wrangler deploy
 ```
 
-Then set `booking.endpoint: /api/booking` in `data/v2/contact.yaml`. Until
-then the zcal embed stays and the own calendar shows only at
-`/contact/?booking=preview` (demo slots, books nothing). Without the Google
+The contact page already asks `/api/booking` for times (`booking.endpoint`
+in `data/v2/contact.yaml`); zcal is gone from it. Until this Worker is
+deployed the calendar shows its load error and the email fallback.
+`/contact/?booking=preview` shows demo slots and books nothing. Without the Google
 settings the Worker answers in dry run: working-hour slots, no busy check,
 no event.
 

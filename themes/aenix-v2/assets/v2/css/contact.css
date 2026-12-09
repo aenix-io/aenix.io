@@ -40,41 +40,6 @@
 .contact-card__title { font-size: var(--fs-card); line-height: var(--lh-card); letter-spacing: var(--ls-card); font-weight: 800; }
 
 .booking { justify-content: space-between; }
-.booking__frame {
-  position: relative;
-  flex: 1;
-  min-height: 560px;
-  overflow: hidden;
-  border: 1px solid var(--border-default);
-  border-radius: var(--radius-panel);
-  background: var(--surface-subtle);
-}
-@media (max-width: 767px) { .booking__frame { min-height: 640px; } }
-.booking__frame iframe {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  border: 0;
-  opacity: 0;
-  transition: opacity var(--dur-slow) var(--ease-out);
-}
-.booking__frame.is-loaded iframe { opacity: 1; }
-.booking__placeholder {
-  position: absolute;
-  inset: 0;
-  display: grid;
-  place-content: center;
-  justify-items: center;
-  gap: 14px;
-  color: var(--text-muted);
-  font-size: var(--fs-small);
-  font-weight: 700;
-  transition: opacity var(--dur-base) var(--ease-out);
-}
-.booking__frame.is-loaded .booking__placeholder { opacity: 0; }
-.booking__pulse { width: 34px; height: 34px; border-radius: 50%; border: 2px solid var(--border-strong); border-top-color: var(--action-primary); }
-@media (prefers-reduced-motion: no-preference) { .booking__pulse { animation: spin 900ms linear infinite; } }
 @keyframes spin { to { transform: rotate(360deg); } }
 .booking__link { align-self: flex-start; min-height: 32px; font-size: var(--fs-nav); line-height: 20px; font-weight: 700; }
 
@@ -176,11 +141,10 @@
    the labels vanish. */
 .contact-form__embed iframe { color-scheme: light; }
 
-/* Third-party widgets (zcal, the Pipedrive form) draw their own dark theme.
-   In the light site theme their cards switch to the dark tokens, so the pair
-   reads as one deliberate dark block instead of dark islands on white. The
-   site's own form (.contact-form--native) follows the theme normally. */
-:root[data-theme="light"] .booking,
+/* The Pipedrive forms (partners, course) draw their own dark theme. In the
+   light site theme their cards switch to the dark tokens, so each reads as
+   one deliberate dark block instead of a dark island on white. The site's
+   own form and calendar (.contact-form--native, .booking) follow the theme. */
 :root[data-theme="light"] .contact-form:not(.contact-form--native),
 :root[data-theme="light"] .rs-enrol__form {
   color-scheme: dark;
@@ -310,7 +274,7 @@
 .lead-done__preview { padding: 8px 10px; border-radius: 8px; background: var(--surface-accent); color: var(--text-link); font-size: var(--fs-caption); font-weight: 700; }
 @media (prefers-reduced-motion: reduce) { .lead-done__icon path { stroke-dashoffset: 0; } }
 
-/* ---- Own booking calendar (replaces the zcal frame) ----------------- */
+/* ---- Own booking calendar ------------------------------------------- */
 .booking__own[hidden] { display: none; }
 .booking--own .booking__own { flex: 1; }
 .bk {
