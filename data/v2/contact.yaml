@@ -56,9 +56,9 @@ form:
     company: { label: Company name, placeholder: Company name }
     title: { label: Job title, placeholder: Your role }
     interests:
-      label: I’m interested in
+      label: I’m interested in (optional)
       hint: Select all that apply
-      options: [Public Cloud Edition, ISP Edition, Enterprise Edition, IDP Edition, AI/ML Edition, Pure Cozystack Support, Not sure yet]
+      options: [Public Cloud, Enterprise Cloud, AI, Support, Partnership, Training]
     size:
       label: Company size
       options: ["1–50", "50–500", "500–5000", "5000+ employees"]
@@ -69,7 +69,6 @@ form:
   errors:
     required: Fill in this field.
     email: Enter a work email like you@company.com.
-    interests: Choose at least one option.
     size: Choose your company size.
     consent: Tick the box so we can reply.
     send: "We couldn’t send your message. Try again, or email info@aenix.io."

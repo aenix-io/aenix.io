@@ -32,7 +32,7 @@ On `/contact/` this is the site's own form (`partials/v2/lead-form.html`), not t
 | First name / Last name / Work email / Company name | text | yes |
 | Job title | text | yes |
 | Company size | select: 1-50 / 50-500 / 500-5000 / 5000+ | yes |
-| I'm interested in | multi-select: Public Cloud / ISP / Enterprise / IDP / AI/ML / Pure Cozystack / Not sure | yes |
+| I'm interested in | multi-select: Public Cloud / Enterprise Cloud / AI / Support / Partnership / Training | no |
 | Brief context (1-3 sentences) | textarea | no |
 | GDPR consent | checkbox | yes |
 

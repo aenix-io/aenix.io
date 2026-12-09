@@ -3,7 +3,7 @@
        as the Pipedrive "discovery" form. Posts JSON to .endpoint. */ -}}
 {{- $f := .fields -}}{{- $e := .errors -}}
 <form class="lead-form" data-lead-form data-endpoint="{{ .endpoint }}"{{ with .turnstile_sitekey }} data-turnstile="{{ . }}"{{ end }} novalidate
-      data-msg-required="{{ $e.required }}" data-msg-email="{{ $e.email }}" data-msg-interests="{{ $e.interests }}" data-msg-size="{{ $e.size }}" data-msg-consent="{{ $e.consent }}" data-msg-send="{{ $e.send }}" data-msg-sending="{{ .sending }}">
+      data-msg-required="{{ $e.required }}" data-msg-email="{{ $e.email }}" data-msg-size="{{ $e.size }}" data-msg-consent="{{ $e.consent }}" data-msg-send="{{ $e.send }}" data-msg-sending="{{ .sending }}">
   <div class="lead-form__grid">
     {{- range slice (slice "name" "text" "name") (slice "email" "email" "email") (slice "company" "text" "organization") (slice "title" "text" "organization-title") }}
     {{- $key := index . 0 }}{{ $fld := index $f $key }}
@@ -16,7 +16,7 @@
   </div>
 
   <fieldset class="lead-field lead-field--group" data-field="interests" aria-describedby="lf-interests-err">
-    <legend class="lead-field__label">{{ $f.interests.label }} <span aria-hidden="true">*</span> <span class="lead-field__hint">{{ $f.interests.hint }}</span></legend>
+    <legend class="lead-field__label">{{ $f.interests.label }} <span class="lead-field__hint">{{ $f.interests.hint }}</span></legend>
     <div class="lead-chips">
       {{- range $i, $o := $f.interests.options }}
       <label class="lead-chip"><input type="checkbox" name="interests" value="{{ $o }}"><span>{{ $o }}</span></label>

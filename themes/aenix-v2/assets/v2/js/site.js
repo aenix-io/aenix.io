@@ -592,7 +592,6 @@ function initLeadForm() {
     ["name", "company", "title"].forEach((k) => { if (!v[k]) errors[k] = msg("required"); });
     if (!v.email) errors.email = msg("required");
     else if (!emailRe.test(v.email)) errors.email = msg("email");
-    if (!v.interests.length) errors.interests = msg("interests");
     if (!v.size) errors.size = msg("size");
     if (!v.consent) errors.consent = msg("consent");
     ["name", "email", "company", "title", "interests", "size", "consent"].forEach((k) => setError(k, errors[k]));
