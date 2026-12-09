@@ -54,7 +54,7 @@ form:
   # POST JSON here. ?form=preview validates and sends nothing (deploy previews).
   endpoint: "https://book.aenix.io/api/v1/leads"
   # Cloudflare Turnstile site key (public). Empty = no challenge widget.
-  turnstile_sitekey: ""
+  turnstile_sitekey: "0x4AAAAAAGoWeFwdv-M7i6s6"
   fields:
     name: { label: Full name, placeholder: Jane Smith }
     email: { label: Work email, placeholder: you@company.com }
