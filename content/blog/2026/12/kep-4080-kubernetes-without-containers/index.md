@@ -3,7 +3,7 @@ title: "KEP-4080: Kubernetes will finally let you throw containers out of its co
 seo_title: "KEP-4080: Kubernetes without containers in its core"
 description: "KEP-4080 splits the Kubernetes API server from its container code. We took it further: a core without pods, machines on ten OSes and containers as a module."
 date: "2026-12-05"
-cover_image: "/img/blog/covers/kep-4080-kubernetes-without-containers.jpg"
+cover_image: "/img/blog/covers/kep-4080-kubernetes-without-containers-2.jpg"
 author: "Timur Tukaev"
 type: "article"
 topics: ["Kubernetes", "Open Source", "CNCF", "Platform Engineering", "Distributed Systems"]
