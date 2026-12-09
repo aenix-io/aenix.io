@@ -2,8 +2,8 @@
 # page front matter (content/contact/_index.md); everything else is here.
 # Booking and the message form are the site's own (no zcal, no Pipedrive
 # embed): partials/v2/booking.html and partials/v2/lead-form.html, wired in
-# assets/v2/js/site.js. Both post JSON to the endpoints below; the API
-# contract is in workers/contact/README.md.
+# assets/v2/js/site.js. Both talk to the booking service at book.aenix.io
+# (private repository aenix-io/book; API reference in its docs/api.md).
 
 hero:
   title: Talk to us
@@ -13,9 +13,12 @@ hero:
 booking:
   title: Book a discovery call
   text: Free 30‑minute call with the Ænix team.
-  # GET {endpoint}/slots?from&to lists free times, POST {endpoint} books one.
-  # ?booking=preview shows demo times and books nothing (deploy previews).
-  endpoint: "/api/booking"
+  # API base. GET {endpoint}/pages/{page}/slots lists free times,
+  # POST {endpoint}/bookings books one. ?booking=preview shows demo times and
+  # books nothing (deploy previews).
+  endpoint: "https://book.aenix.io/api/v1"
+  page: discovery
+  minutes: 30
   host: Ænix team
   meeting: Discovery call
   duration: 30 min
@@ -38,6 +41,8 @@ booking:
   done:
     title: You’re booked
     invite: We sent a calendar invite to
+    pending: "We’ll send the calendar invite shortly to"
+    manage: Reschedule or cancel
     meet: Join on Google Meet
     preview: "Preview mode: demo times, nothing was booked."
   email_fallback: { label: "Prefer email? info@aenix.io", url: "mailto:info@aenix.io" }
@@ -47,7 +52,7 @@ form:
   text: Tell us what you need. We usually reply within one business day.
   jump: Send a message
   # POST JSON here. ?form=preview validates and sends nothing (deploy previews).
-  endpoint: "/api/contact"
+  endpoint: "https://book.aenix.io/api/v1/leads"
   # Cloudflare Turnstile site key (public). Empty = no challenge widget.
   turnstile_sitekey: ""
   fields:

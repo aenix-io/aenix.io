@@ -641,23 +641,20 @@ function initLeadForm() {
       return;
     }
     const utm = window.aenixUTM || null;
-    const payload = Object.assign({}, v, {
-      turnstileToken,
-      page: location.pathname,
-      referrer: document.referrer || "",
-      utm: utm ? { first: utm.first(), last: utm.last() } : {},
-    });
+    const payload = {
+      kind: "Lead",
+      spec: Object.assign({}, v, {
+        source: { page: location.pathname, referrer: document.referrer || "", utm: utm ? { first: utm.first(), last: utm.last() } : {} },
+      }),
+    };
     try {
-      const res = await fetch(endpoint, {
-        method: "POST",
-        headers: { "content-type": "application/json" },
-        body: JSON.stringify(payload),
-        credentials: "omit",
-      });
+      const headers = { "content-type": "application/json" };
+      if (turnstileToken) headers["x-turnstile-token"] = turnstileToken;
+      const res = await fetch(endpoint, { method: "POST", headers, body: JSON.stringify(payload), credentials: "omit" });
       const data = await res.json().catch(() => ({}));
-      if (res.ok && data.ok) { busy(false); showDone(); return; }
-      if (res.status === 422 && data.errors) {
-        Object.entries(data.errors).forEach(([k, t]) => setError(k, t));
+      if (res.ok) { busy(false); showDone(); return; }
+      if (res.status === 422 && data.fields) {
+        Object.entries(data.fields).forEach(([k, t]) => setError(k, t));
       }
       throw new Error("send failed");
     } catch (err) {
@@ -723,6 +720,10 @@ function initOwnBooking() {
   const root = own && own.querySelector("[data-bk]");
   if (!root) return false;
   const endpoint = (root.dataset.endpoint || "").replace(/\/+$/, "");
+  const page = root.dataset.page || "discovery";
+  const minutes = Number(root.dataset.minutes) || 0;
+  // On a guest's change/cancel page the widget moves an existing booking.
+  const reschedule = root.dataset.reschedule || "";
   const preview = new URLSearchParams(location.search).get("booking") === "preview";
   if (!endpoint && !preview) return false;
 
@@ -775,10 +776,14 @@ function initOwnBooking() {
         await new Promise((r) => setTimeout(r, 250));
         list = demoSlots(Date.UTC(y, m - 1, 0), Date.UTC(y, m, 1, 23, 59), now);
       } else {
-        const res = await fetch(`${endpoint}/slots?from=${from}&to=${to}`, { credentials: "omit" });
+        const dur = minutes ? `&duration=${minutes}` : "";
+        const url = reschedule
+          ? `${endpoint}/bookings/${encodeURIComponent(reschedule)}/slots?from=${from}&to=${to}`
+          : `${endpoint}/pages/${encodeURIComponent(page)}/slots?from=${from}&to=${to}${dur}`;
+        const res = await fetch(url, { credentials: "omit" });
         const data = await res.json();
-        if (!res.ok || !data.ok) throw new Error("slots");
-        list = data.slots.map((s) => Date.parse(s));
+        if (!res.ok || !Array.isArray(data.items)) throw new Error("slots");
+        list = data.items.map((s) => Date.parse(s.spec.start));
       }
       list.forEach((s) => slots.add(s));
       note.hidden = true;
@@ -857,7 +862,7 @@ function initOwnBooking() {
 
   const chosen = $("[data-bk-chosen]"), chosenTz = $("[data-bk-chosen-tz]");
   function whenText(ms) {
-    const end = ms + TEAM.slot * 60000;
+    const end = ms + (minutes || TEAM.slot) * 60000;
     return `${fmt({ weekday: "short", day: "numeric", month: "short" }).format(ms)} · ${fmt({ hour: "2-digit", minute: "2-digit" }).format(ms)}–${fmt({ hour: "2-digit", minute: "2-digit" }).format(end)}`;
   }
   slotsEl.addEventListener("click", (e) => {
@@ -870,6 +875,12 @@ function initOwnBooking() {
     formEl.hidden = false;
     formEl.classList.remove("is-in");
     requestAnimationFrame(() => formEl.classList.add("is-in"));
+    if (reschedule) {
+      formEl.classList.add("bk__details--move");
+      if (root.dataset.msgMove) submitLabel.textContent = root.dataset.msgMove;
+      submitBtn.focus();
+      return;
+    }
     formEl.querySelector("#bk-name").focus();
     const ts = formEl.querySelector("[data-bk-ts]");
     const key = own.dataset.turnstile;
@@ -890,8 +901,30 @@ function initOwnBooking() {
   }
   const lf = document.querySelector("[data-lead-form]");
   const m2 = (k) => (lf && lf.dataset[`msg${k[0].toUpperCase()}${k.slice(1)}`]) || "Fill in this field.";
+  async function move() {
+    status.textContent = "";
+    formEl.classList.add("is-sending"); submitBtn.disabled = true;
+    try {
+      const res = await fetch(`${endpoint}/bookings/${encodeURIComponent(reschedule)}/actions/reschedule`, {
+        method: "POST", credentials: "omit", headers: { "content-type": "application/json" },
+        body: JSON.stringify({ kind: "Booking", spec: { start: new Date(selectedSlot).toISOString() } }),
+      });
+      if (res.ok) { location.reload(); return; }
+      formEl.classList.remove("is-sending"); submitBtn.disabled = false;
+      if (res.status === 409) {
+        slots.delete(selectedSlot); formEl.hidden = true; pick.hidden = false; render();
+        note.textContent = msg("taken"); note.hidden = false; return;
+      }
+      status.textContent = msg("error");
+    } catch (err) {
+      formEl.classList.remove("is-sending"); submitBtn.disabled = false;
+      status.textContent = msg("error");
+    }
+  }
+
   formEl.addEventListener("submit", async (e) => {
     e.preventDefault();
+    if (reschedule) { move(); return; }
     const fd = new FormData(formEl);
     const v = {
       name: String(fd.get("name") || "").trim(), email: String(fd.get("email") || "").trim(),
@@ -912,20 +945,27 @@ function initOwnBooking() {
     const finish = () => { formEl.classList.remove("is-sending"); submitBtn.disabled = false; submitLabel.textContent = idle; };
     try {
       let data;
-      if (preview) { await new Promise((r) => setTimeout(r, 700)); data = { ok: true, meetUrl: "" }; }
+      if (preview) { await new Promise((r) => setTimeout(r, 700)); data = { status: { phase: "DryRun" } }; }
       else {
         const utm = window.aenixUTM;
-        const res = await fetch(endpoint, {
-          method: "POST", credentials: "omit", headers: { "content-type": "application/json" },
-          body: JSON.stringify({ ...v, start: new Date(selectedSlot).toISOString(), timeZone: tz, turnstileToken: tsToken, page: location.pathname, utm: utm ? { first: utm.first(), last: utm.last() } : {} }),
+        const headers = { "content-type": "application/json" };
+        if (tsToken) headers["x-turnstile-token"] = tsToken;
+        const res = await fetch(`${endpoint}/bookings`, {
+          method: "POST", credentials: "omit", headers,
+          body: JSON.stringify({ kind: "Booking", spec: {
+            page, start: new Date(selectedSlot).toISOString(), duration: minutes || undefined,
+            guest: { name: v.name, email: v.email, company: v.company, notes: v.notes, timeZone: tz },
+            consent: v.consent, website: v.website,
+            source: { page: location.pathname, referrer: document.referrer || "", utm: utm ? { first: utm.first(), last: utm.last() } : {} },
+          } }),
         });
         data = await res.json().catch(() => ({}));
         if (res.status === 409) {
           finish(); slots.delete(selectedSlot); formEl.hidden = true; pick.hidden = false; render();
           note.textContent = msg("taken"); note.hidden = false; return;
         }
-        if (res.status === 422 && data.errors) Object.entries(data.errors).forEach(([k, t2]) => setErr(k, t2));
-        if (!res.ok || !data.ok) throw new Error("book");
+        if (res.status === 422 && data.fields) Object.entries(data.fields).forEach(([k, t2]) => setErr(k.replace(/^guest\./, ""), t2));
+        if (!res.ok) throw new Error("book");
       }
       finish();
       formEl.hidden = true;
@@ -933,7 +973,12 @@ function initOwnBooking() {
       $("[data-bk-done-when]").textContent = `${whenText(selectedSlot)} (${tz.replace(/_/g, " ")})`;
       $("[data-bk-done-email]").textContent = v.email;
       const meet = $("[data-bk-meet]");
-      if (data.meetUrl) { meet.href = data.meetUrl; meet.hidden = false; }
+      const st = data.status || {};
+      if (st.meetUrl) { meet.href = st.meetUrl; meet.hidden = false; }
+      const invite = $("[data-bk-done-invite]");
+      if (st.phase === "Pending" && invite.dataset.pending) invite.textContent = invite.dataset.pending;
+      const manage = $("[data-bk-manage]");
+      if (manage && st.manageUrl) { manage.href = st.manageUrl; manage.hidden = false; }
       $("[data-bk-preview-note]").hidden = !preview;
       requestAnimationFrame(() => done.classList.add("is-in"));
       done.focus();
@@ -969,6 +1014,52 @@ function initReroute() {
   });
 }
 
+/* The guest's change/cancel page on book.aenix.io (layouts/_default/v2-book.html):
+   the call's time in the visitor's zone, cancel with a confirmation, and the
+   booking widget in reschedule mode. */
+function initManage() {
+  const root = document.querySelector("[data-manage]");
+  if (!root) return;
+  const $ = (sel) => root.querySelector(sel);
+  const api = (root.dataset.api || "").replace(/\/+$/, "");
+  const token = root.dataset.token || "";
+  const when = $("[data-manage-when]");
+  if (when && when.dataset.start) {
+    try {
+      const tz = Intl.DateTimeFormat().resolvedOptions().timeZone;
+      const s = Date.parse(when.dataset.start), e = Date.parse(when.dataset.end);
+      const f = (o) => new Intl.DateTimeFormat("en-GB", { timeZone: tz, ...o });
+      when.textContent = `${f({ weekday: "short", day: "numeric", month: "short", year: "numeric" }).format(s)} · ${f({ hour: "2-digit", minute: "2-digit" }).format(s)}–${f({ hour: "2-digit", minute: "2-digit" }).format(e)} (${tz.replace(/_/g, " ")})`;
+    } catch (e) { /* keep the server's text */ }
+  }
+  const actions = $("[data-manage-actions]"), confirm = $("[data-manage-confirm]"), status = $("[data-manage-status]");
+  const picker = document.querySelector("[data-manage-picker]");
+  const moveBtn = $("[data-manage-move]");
+  if (moveBtn && picker) moveBtn.addEventListener("click", () => {
+    picker.hidden = false;
+    moveBtn.hidden = true;
+    picker.scrollIntoView({ block: "start", behavior: reduceMotion.matches ? "auto" : "smooth" });
+  });
+  const cancelBtn = $("[data-manage-cancel]");
+  if (cancelBtn) cancelBtn.addEventListener("click", () => { actions.hidden = true; confirm.hidden = false; status.textContent = ""; });
+  const keep = $("[data-manage-keep]");
+  if (keep) keep.addEventListener("click", () => { confirm.hidden = true; actions.hidden = false; });
+  const yes = $("[data-manage-cancel-yes]");
+  if (yes) yes.addEventListener("click", async () => {
+    yes.disabled = true;
+    try {
+      const res = await fetch(`${api}/bookings/${encodeURIComponent(token)}/actions/cancel`, { method: "POST", credentials: "omit" });
+      if (!res.ok && res.status !== 409) throw new Error("cancel");
+      $("[data-manage-live]").hidden = true;
+      if (picker) picker.hidden = true;
+      $("[data-manage-cancelled]").hidden = false;
+    } catch (e) {
+      yes.disabled = false;
+      status.textContent = root.dataset.msgError || "";
+    }
+  });
+}
+
 function init() {
   initTheme();
   initHeader();
@@ -979,6 +1070,7 @@ function init() {
   initEvents();
   initEnrol();
   initOwnBooking();
+  initManage();
   initSearch();
   initLeadForm();
   initReroute();

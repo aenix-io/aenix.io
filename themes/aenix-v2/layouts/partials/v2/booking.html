@@ -1,7 +1,7 @@
 {{- /* Own scheduler UI (Figma "zcal · Embedded booking" drawing, now real).
-       Slots and booking come from the Worker (workers/contact/src/booking.js). */ -}}
+       Slots and booking come from book.aenix.io (aenix-io/book). */ -}}
 {{- $d := .details -}}
-<div class="bk" data-bk data-endpoint="{{ .endpoint }}"
+<div class="bk" data-bk data-endpoint="{{ .endpoint }}" data-page="{{ .page }}" data-minutes="{{ .minutes }}"{{ with .reschedule }} data-reschedule="{{ . }}"{{ end }}{{ with .move_submit }} data-msg-move="{{ . }}"{{ end }}
      data-msg-load="{{ .load_error }}" data-msg-taken="{{ $d.taken }}" data-msg-error="{{ $d.error }}" data-msg-sending="{{ $d.sending }}" data-msg-none="{{ .no_times }}">
   <div class="bk__top">
     <span class="bk__who"><span class="bk__host">{{ .host }}</span><strong class="bk__meeting">{{ .meeting }}</strong></span>
@@ -64,8 +64,9 @@
     <span class="lead-done__icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>
     <h4 class="lead-done__title">{{ .done.title }}</h4>
     <p><strong data-bk-done-when></strong></p>
-    <p>{{ .done.invite }} <span data-bk-done-email></span>.</p>
+    <p><span data-bk-done-invite data-pending="{{ .done.pending }}">{{ .done.invite }}</span> <span data-bk-done-email></span>.</p>
     <a class="link-arrow" data-bk-meet href="#" target="_blank" rel="noopener" hidden>{{ .done.meet }}{{ partial "v2/icon.html" (dict "name" "external" "size" 16) }}</a>
+    <a class="link-arrow" data-bk-manage href="#" hidden>{{ .done.manage }}</a>
     <p class="lead-done__preview" data-bk-preview-note hidden>{{ .done.preview }}</p>
   </div>
 </div>

@@ -25,7 +25,7 @@ per-magnet attribution (§7).
 ## 1. Discovery Call — `type="discovery"`  (funnel: BOFU, primary conversion)
 
 **Placement:** `/contact/` (and `/de/kontakt/`). All landing CTAs point here.
-On `/contact/` this is the site's own form (`partials/v2/lead-form.html`), not the Pipedrive embed: it posts JSON to `/api/contact`, and the Worker in `workers/contact/` creates the Pipedrive lead with the same fields. Call booking on that page is the site's own calendar (`/api/booking`), not zcal.
+On `/contact/` this is the site's own form (`partials/v2/lead-form.html`), not the Pipedrive embed: it posts a `Lead` to `https://book.aenix.io/api/v1/leads`, and the booking service (private repository `aenix-io/book`) creates the Pipedrive lead with the same fields. Call booking on that page is the site's own calendar on the same service (`/api/v1/pages/discovery/slots`, `/api/v1/bookings`), not zcal.
 
 | Field | Type | Required |
 |---|---|---|

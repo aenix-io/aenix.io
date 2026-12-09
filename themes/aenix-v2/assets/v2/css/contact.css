@@ -365,3 +365,36 @@
 .bk__change { display: inline-flex; align-items: center; gap: 4px; padding: 4px 0; border: 0; background: none; color: var(--text-link); font-size: var(--fs-small); font-weight: 800; }
 .lead-field--full { grid-column: 1 / -1; }
 .bk__done { background: var(--surface-card); }
+
+/* book.aenix.io pages (layouts/_default/v2-book.html): who the call is with
+   and its length on the left, the booking widget or the guest's
+   change/cancel block on the right. */
+.book { padding-top: clamp(32px, 4vw, 64px); }
+.book__grid { display: grid; gap: 24px 48px; align-items: start; }
+.book__grid > * { min-width: 0; }
+@media (min-width: 960px) { .book__grid { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); } }
+.book__intro { display: flex; flex-direction: column; gap: 16px; }
+.book__hosts { display: flex; flex-wrap: wrap; gap: 12px 20px; margin: 0; padding: 0; list-style: none; }
+.book__host { display: flex; align-items: center; gap: 12px; color: var(--text-heading); font-size: var(--fs-small); font-weight: 600; }
+.book__avatar { width: 56px; height: 56px; border-radius: 50%; object-fit: cover; flex: none; background: var(--surface-subtle); }
+.book__avatar--initials { display: inline-grid; place-items: center; color: var(--text-heading); background: var(--surface-accent); font-weight: 700; }
+.book__title { margin: 0; }
+.book__lead { margin: 0; }
+.book__durations { display: flex; flex-wrap: wrap; gap: 8px; }
+.book__duration { padding: 8px 16px; border: 1px solid var(--border-default); border-radius: var(--radius-control); color: var(--text-heading); font-size: var(--fs-small); text-decoration: none; transition: border-color var(--dur-fast) var(--ease-out); }
+.book__duration:hover { border-color: var(--text-link); }
+.book__duration.is-active { border-color: var(--text-link); background: var(--surface-accent); font-weight: 600; }
+
+.book-manage { display: flex; flex-direction: column; gap: 16px; }
+.book-manage__live, .book-manage__cancelled { display: flex; flex-direction: column; gap: 12px; align-items: flex-start; }
+.book-manage [hidden] { display: none; }
+.book-manage__label { margin: 0; color: var(--text-muted); font-size: var(--fs-caption); }
+.book-manage__when { margin: 0; color: var(--text-heading); font-size: 1.25rem; }
+.book-manage__actions { display: flex; flex-wrap: wrap; gap: 12px; }
+.book-manage__confirm { display: flex; flex-direction: column; gap: 12px; }
+
+/* Reschedule mode of the widget: no details to fill in, only the button. */
+.bk__details--move .lead-form__grid,
+.bk__details--move [data-field],
+.bk__details--move .lead-form__trap,
+.bk__details--move .lead-form__turnstile { display: none; }

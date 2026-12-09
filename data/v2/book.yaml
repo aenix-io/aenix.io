@@ -1,0 +1,32 @@
+# book.aenix.io pages: copy and avatars. The pages themselves are rendered
+# by the booking service (private repository aenix-io/book) from the
+# template content/book/template/ builds; [[= =]] in the layout are its
+# actions, filled in per page.
+
+# Host id (as in the service's config) → portrait under assets/. Hosts
+# without one show their initials.
+avatars:
+  timur: v2/img/about/portrait-timur-tukaev.png
+  andrei: v2/img/about/portrait-andrei-kvapil.png
+  leonella: v2/img/book/leonella.jpg
+
+durations_label: Length
+email_fallback: { label: "Prefer email? info@aenix.io", url: "mailto:info@aenix.io" }
+
+manage:
+  title: Your call
+  when: Scheduled for
+  meet: Join on Google Meet
+  reschedule: Reschedule
+  cancel: Cancel call
+  confirm: "Cancel this call? Everyone gets a cancellation from Google Calendar."
+  confirm_yes: Yes, cancel
+  keep: Keep it
+  cancelled_title: Call cancelled
+  cancelled_text: Nobody will join this call. Pick a new time whenever it suits you.
+  book_again: Book a new time
+  locked: "This call can no longer be changed online. Email info@aenix.io and we’ll sort it out."
+  not_found_title: Booking not found
+  not_found_text: "The link may be incomplete, or the call was removed. Email info@aenix.io and we’ll help."
+  error: "We couldn’t reach the calendar. Try again, or email info@aenix.io."
+  move_submit: Move call
