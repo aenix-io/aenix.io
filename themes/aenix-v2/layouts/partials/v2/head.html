@@ -50,7 +50,7 @@
   (resources.Get "v2/css/search.css")
   (resources.Get "v2/css/consent.css")
   | resources.Concat "v2/css/site.css" | minify | fingerprint }}
-<link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
+<link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}" crossorigin="anonymous">
 
 {{- /* Shared SEO/GEO emission (Rule 2). The "v2" flag makes it skip the
        legacy stylesheets; canonical, OG and JSON-LD stay identical. */}}

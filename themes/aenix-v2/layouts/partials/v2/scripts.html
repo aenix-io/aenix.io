@@ -12,7 +12,7 @@
 <script src="/js/aenix-events.js" defer></script>
 
 {{- $js := resources.Get "v2/js/site.js" | js.Build (dict "minify" hugo.IsProduction "target" "es2019") | fingerprint }}
-<script src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}" defer></script>
+<script src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}" crossorigin="anonymous" defer></script>
 {{- /* Blog filters, "Load more" and the article contents: only on the blog
        templates (v2-blog, v2-topic, v2-series, v2-article set .Store "v2-blog"). */}}
 {{- if .Store.Get "v2-blog" }}
