@@ -584,6 +584,7 @@ function initLeadForm() {
       context: (fd.get("context") || "").toString().trim(),
       consent: fd.get("consent") === "yes",
       website: (fd.get("website") || "").toString(),
+      timeZone: (Intl.DateTimeFormat().resolvedOptions().timeZone || ""),
     };
   }
 
