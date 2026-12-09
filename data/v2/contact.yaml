@@ -61,8 +61,8 @@ form:
     company: { label: Company name, placeholder: Company name }
     title: { label: Job title, placeholder: Your role }
     interests:
-      label: I’m interested in (optional)
-      hint: Select all that apply
+      label: I’m interested in
+      hint: Select all that apply (optional)
       options: [Public Cloud, Enterprise Cloud, AI, Support, Partnership, Training]
     size:
       label: Company size

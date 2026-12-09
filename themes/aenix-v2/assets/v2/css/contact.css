@@ -208,7 +208,6 @@
 .lead-chip span {
   display: inline-flex;
   align-items: center;
-  gap: 6px;
   min-height: 38px;
   padding: 8px 12px;
   border: 1px solid var(--border-default);
@@ -224,17 +223,19 @@
   content: "";
   width: 0;
   height: 10px;
+  /* Takes no room until checked, so an empty chip has even padding. */
   border: solid currentColor;
-  border-width: 0 2px 2px 0;
+  border-width: 0;
+  margin-right: 0;
   opacity: 0;
   transform: rotate(45deg) translateY(-1px);
-  transition: width var(--dur-fast) var(--ease-out), opacity var(--dur-fast) var(--ease-out);
+  transition: width var(--dur-fast) var(--ease-out), margin-right var(--dur-fast) var(--ease-out), opacity var(--dur-fast) var(--ease-out);
 }
 .lead-chip--radio span::before { display: none; }
 .lead-chip input:hover + span { border-color: var(--border-strong); color: var(--text-heading); }
 .lead-chip input:active + span { transform: scale(0.97); }
 .lead-chip input:checked + span { border-color: color-mix(in srgb, var(--text-link) 55%, transparent); background: var(--surface-accent); color: var(--text-link); }
-.lead-chip input:checked + span::before { width: 5px; opacity: 1; }
+.lead-chip input:checked + span::before { width: 5px; margin-right: 8px; border-width: 0 2px 2px 0; opacity: 1; }
 .lead-chip input:focus-visible + span { outline: 2px solid var(--focus-ring); outline-offset: 2px; }
 .lead-field.is-invalid .lead-chip span { border-color: color-mix(in srgb, #ff8a8a 60%, var(--border-default)); }
 
