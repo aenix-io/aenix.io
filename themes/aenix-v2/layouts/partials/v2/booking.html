@@ -66,7 +66,7 @@
     <p><strong data-bk-done-when></strong></p>
     <p><span data-bk-done-invite data-pending="{{ .done.pending }}">{{ .done.invite }}</span> <span data-bk-done-email></span>.</p>
     <a class="link-arrow" data-bk-meet href="#" target="_blank" rel="noopener" hidden>{{ .done.meet }}{{ partial "v2/icon.html" (dict "name" "external" "size" 16) }}</a>
-    <a class="link-arrow" data-bk-manage href="#" hidden>{{ .done.manage }}</a>
+    <a class="link-arrow" data-bk-manage href="#" target="_blank" rel="noopener" hidden>{{ .done.manage }}</a>
     <p class="lead-done__preview" data-bk-preview-note hidden>{{ .done.preview }}</p>
   </div>
 </div>

@@ -399,3 +399,13 @@
 .bk__details--move [data-field],
 .bk__details--move .lead-form__trap,
 .bk__details--move .lead-form__turnstile { display: none; }
+
+/* ?embed=1: only the length switch and the widget, inside an iframe. */
+.v2-book--embed { background: transparent; }
+.v2-book--embed .book { padding: 0; }
+.v2-book--embed .book .container { padding: 0; max-width: none; }
+.v2-book--embed .book__grid { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+.v2-book--embed .book__hosts,
+.v2-book--embed .book__title,
+.v2-book--embed .book__lead { display: none; }
+.v2-book--embed .booking__link { display: none; }

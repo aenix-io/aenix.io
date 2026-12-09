@@ -14,10 +14,13 @@
          scripts, the header and footer) must still point at the site. */}}
   <base href="{{ site.BaseURL }}">
   {{ partial "v2/head.html" . }}
+  [[= with .Theme =]]<script>document.documentElement.setAttribute("data-theme", "[[= . =]]");</script>[[= end =]]
 </head>
-<body class="v2 v2-contact v2-book">
+<body class="v2 v2-contact v2-book[[= if .Embed =]] v2-book--embed[[= end =]]">
+  [[= if not .Embed =]]
   <a class="skip-link" href="#content">Skip to content</a>
   {{ partial "v2/header.html" . }}
+  [[= end =]]
   [[= $av := dict {{ range $id, $p := $d.avatars }}{{ with resources.Get $p }}{{ with .Fill "160x160 Center webp" }}"{{ $id }}" "{{ .Permalink }}" {{ end }}{{ end }}{{ end }}=]]
   <main id="content">
     <section class="contact-main book" aria-labelledby="book-title">
@@ -96,7 +99,23 @@
       </div>
     </section>
   </main>
+  [[= if .Embed =]]
+  {{- /* In an iframe on another aenix.io page (static/links/*): tell the
+         parent how tall the widget is. No footer, so no cookie banner. */}}
+  <script>
+    (function () {
+      var last = 0;
+      function send() {
+        var h = Math.ceil(document.querySelector("main").getBoundingClientRect().height);
+        if (h !== last) { last = h; parent.postMessage({ type: "aenix-book-height", height: h }, "*"); }
+      }
+      new ResizeObserver(send).observe(document.querySelector("main"));
+      addEventListener("load", send);
+    })();
+  </script>
+  [[= else =]]
   {{ partial "v2/footer.html" . }}
+  [[= end =]]
   {{ partial "v2/scripts.html" . }}
 </body>
 </html>
