@@ -11,11 +11,9 @@ For shortcode reference see [`SHORTCODES.md`](SHORTCODES.md). For frontmatter sc
 ```
 content/blog/                       # EN posts
 content/blog/YYYY/MM/<slug>/index.md
-content/de/blog/                    # DE posts (mirror structure)
-content/de/blog/YYYY/MM/<slug>/index.md
 ```
 
-Permalink pattern: `/blog/:year/:month/:slug/` (configured in `hugo.yaml` → `permalinks:`). DE posts auto-prefix with `/de/`.
+Permalink pattern: `/blog/:year/:month/:slug/` (configured in `hugo.yaml` → `permalinks:`). The German posts under `/de/blog/` were withdrawn on 2026-12-03; their URLs redirect to the English posts (`data/redirects/de.yaml`). Posts are English only.
 
 ---
 
@@ -29,8 +27,7 @@ date: 2026-05-11
 author: "Timur Tukaev"        # or "Andrei Kvapil"; never "Aenix Team" (CLAUDE.md, Content rules)
 type: "article"                # one of: article / tutorial / news / announcement / case-study / opinion
 topics: ["Cozystack", "Kubernetes", "DORA"]   # 1-6 topics
-language: "en"                 # or "de"
-hreflang_de: "/de/blog/YYYY/MM/<german-slug>/"  # German version in the same PR: docs/GERMAN_TRANSLATION.md
+language: "en"
 ---
 
 Body in markdown. Use `##` for sections, `###` for subsections. H1 comes from frontmatter — don't write `# Heading` in body.

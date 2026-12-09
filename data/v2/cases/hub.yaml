@@ -1,0 +1,48 @@
+# /cases/ — Figma "Cases / Dark / 1440" (285:4171).
+label: Case studies
+title: Cloud deployments
+accent: in practice.
+lead: See how cloud providers and enterprise teams launched services, rebuilt infrastructure and ran production workloads on Cozystack.
+featured:
+  category: Public cloud · Switzerland
+  title: Swiss Sovereign Cloud with Three-Site Replication
+  text: A Swiss provider launched a cloud on its own infrastructure, with synchronous storage replication across three sites.
+  link: Read the Swiss cloud case
+  url: /cases/sovereign-public-cloud/
+  icon: network
+  metric: "3"
+  metric_label: Swiss data centres
+topics_label: Browse by topic
+sections:
+  - id: public-cloud
+    chip: Public cloud
+    title: Public cloud
+    text: Launching and operating a commercial cloud offering.
+    cards: [portal, metallb]
+  - id: enterprise-infrastructure
+    chip: Enterprise
+    title: Enterprise infrastructure
+    text: Cloud platforms for internal teams and production workloads.
+    cards: [bank, messaging]
+  - id: ai-gpu
+    chip: AI & GPU
+    title: AI & GPU
+    text: Making GPU capacity available across workloads and locations.
+    cards: [hybrid, h100, dataai, telecom]
+cta:
+  title: Have a similar project?
+  text: Tell us what you’re building. We can walk through the deployment closest to your needs.
+  primary: { label: Book a call, url: /contact/ }
+  secondary: { label: Open the live demo, url: /demo/ }
+
+# One card per case, reused by the hub and the "Related deployments" blocks.
+cards:
+  swiss: { category: Swiss cloud provider, title: Swiss Sovereign Cloud with Three-Site Replication, text: A provider launched a commercial cloud across three Swiss data centres with synchronous storage replication., url: /cases/sovereign-public-cloud/ }
+  portal: { category: Financial services, title: "Resilient Cloud Portal for 10,000+ Users", text: "A self-service catalogue automated requests across OpenNebula, VMware and Kubernetes while the three systems stayed in service.", url: /cases/unified-cloud-portal-financial-group/ }
+  metallb: { category: Hosting infrastructure, title: Public IPs that follow the workload, text: A hosting provider moved public IPs with its workloads across racks and replaced manual network configuration with declared state., url: /cases/metallb-evpn-address-mobility/ }
+  bank: { category: Banking, title: A private cloud inside a bank, text: "Internal teams request environments and managed services on the bank’s infrastructure, with tenant roles and security controls.", url: /cases/private-cloud-in-a-bank/ }
+  messaging: { category: Messaging SaaS, title: Bare-metal Kubernetes for messaging SaaS, text: "One GitOps-managed cluster replaced 13 Proxmox hosts and ran 25,000 workload instances, including managed databases.", url: /cases/bare-metal-kubernetes-messaging-saas/ }
+  hybrid: { category: Academic computing, title: Hybrid AI Cloud for Large-Scale Research, text: A research platform moved its baseline workload to owned hardware and kept the option to add capacity from other clouds., url: /cases/multicloud-academic-gpu/ }
+  h100: { category: Consumer AI, title: AI inference on an owned H100 server, text: A mobile photo and video app moved inference onto eight H100s and reported two to three times the GPU efficiency., url: /cases/bare-metal-gpu-inference/ }
+  dataai: { category: Enterprise data platform, title: One platform for internal data and AI, text: "A shared platform brings analytics, data lakes and model training together. The GPU layer is complete and wider rollout is underway.", url: /cases/internal-data-and-ai-platform/ }
+  telecom: { category: Telecom, title: A portable AI platform for a telecom operator, text: A carrier and integrator built a corporate AI platform and deployed the same distribution in a customer-owned environment., url: /cases/ai-universal-installer/ }

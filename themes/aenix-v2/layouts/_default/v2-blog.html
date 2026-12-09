@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+{{- /* /blog/, 2026 theme (Figma "02 · Blog", Blog index 113:40080 / 113:40406).
+       The pinned post (pinned: true) is the featured card on page 1 and is
+       left out of the grid; the grid is every other English post, newest
+       first, 12 a page (/blog/page/N/). Filters and "Load more":
+       assets/v2/js/blog.js over /blog/index.json (v2-blog.json.json). */ -}}
+{{- $posts := partialCached "v2/blog/posts.html" "posts" -}}
+{{- $pinned := false -}}
+{{- $pinnedURL := "" -}}
+{{- with where $posts "Params.pinned" true }}{{ $pinned = index . 0 }}{{ $pinnedURL = $pinned.RelPermalink }}{{ end -}}
+{{- $feed := $posts -}}
+{{- with $pinnedURL }}{{ $feed = where $posts "RelPermalink" "ne" . }}{{ end -}}
+{{- $pag := .Paginate $feed 12 -}}
+{{- /* Page 2+ gets its own <title> and a self canonical (v2/head.html, seo/head.html). */ -}}
+{{- .Store.Set "v2_pager" $pag -}}
+{{- $first := eq $pag.PageNumber 1 -}}
+<html lang="{{ site.LanguageCode | default "en" }}" data-theme="dark">
+<head>
+  {{ partial "v2/head.html" . }}
+</head>
+<body class="v2 v2-blog">
+  {{- partial "v2/blog/js-flag.html" . }}
+  <a class="skip-link" href="#content">Skip to content</a>
+  {{ partial "v2/header.html" . }}
+  <main id="content" class="blog-main"{{ if $first }} data-pagefind-body data-pagefind-meta="title:{{ .Title }}"{{ end }}>
+    <section class="blog-intro" aria-labelledby="blog-title">
+      <div class="container blog-intro__inner">
+        <div class="blog-intro__head">
+          <h1 class="blog-intro__title" id="blog-title">{{ .Title }}<span class="sr-only" data-blog-title-suffix>{{ if not $first }}, page {{ $pag.PageNumber }}{{ end }}</span></h1>
+          <p class="blog-intro__lead">{{ partial "v2/nobr.html" (.Params.lead | default .Description) }}</p>
+          <a class="blog-rss" href="{{ "blog/index.xml" | relURL }}" type="application/rss+xml">RSS feed</a>
+        </div>
+        {{- if and $pinned $first }}
+        {{- with $pinned }}
+        <article class="card blog-featured" data-spotlight data-blog-featured>
+          <div class="blog-featured__media">
+            {{- partial "v2/blog/cover.html" (dict "page" . "sizes" "(min-width: 1296px) 624px, (min-width: 900px) 45vw, 100vw" "eager" true) -}}
+          </div>
+          <div class="blog-featured__body">
+            <p class="blog-card__meta"><span class="blog-card__topic">{{ partialCached "v2/blog/topic-label.html" .Params.primary_topic (string .Params.primary_topic) }}</span> <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "Jan 2, 2006" }}</time></p>
+            <h2 class="blog-featured__title">{{ partial "v2/blog/title.html" (dict "title" .Title "accent" .Params.title_accent) }}</h2>
+            <p class="blog-featured__summary">{{ partial "v2/nobr.html" .Description }}</p>
+            {{- $f := partial "v2/blog/format.html" .Params.type }}
+            {{- $cta := .Params.featured_cta | default (printf "Read the %s" (lower $f.eyebrow)) }}
+            {{- /* The card's one link is the button, stretched over the card; its
+                   name starts with the visible label and carries the title. */}}
+            <a class="btn btn--primary blog-featured__cta card__stretch" href="{{ .RelPermalink }}" aria-label="{{ $cta }}: {{ .Title }}">{{ $cta }}</a>
+          </div>
+        </article>
+        {{- end }}
+        {{- end }}
+      </div>
+    </section>
+
+    <section class="blog-results" aria-labelledby="latest-title" data-pagefind-ignore>
+      <div class="container blog-results__inner" id="blog-results">
+        <h2 class="blog-results__title" id="latest-title">Latest posts</h2>
+        {{ partial "v2/blog/filters.html" (dict "topic" "") }}
+        {{ partial "v2/blog/results.html" (dict "page" . "pag" $pag "level" 3 "pinned" $pinnedURL) }}
+      </div>
+    </section>
+  </main>
+  {{ partial "v2/footer.html" . }}
+  {{ .Store.Set "v2-blog" true }}
+  {{ partial "v2/scripts.html" . }}
+</body>
+</html>

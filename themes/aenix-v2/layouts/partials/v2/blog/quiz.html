@@ -1,0 +1,65 @@
+{{- /* "Test yourself" quiz of a 2026 blog article, from the post's `quiz:`
+       front matter (same shape as partials/blog/quiz.html, which the German
+       blog keeps). Driven by assets/v2/js/blog.js (initQuiz):
+       - the block is `hidden` until the script runs, so without JavaScript
+         there is no dead "Start quiz" button;
+       - every option carries its verdict as text and an icon, not only a
+         colour; the result of each answer and the score are announced in a
+         polite live region;
+       - focus moves to the question, stays on the chosen answer, and lands on
+         the score at the end.
+       Context: the page. */ -}}
+{{- $quiz := .Params.quiz -}}
+{{- $questions := $quiz.questions | default slice -}}
+{{- with $questions }}
+{{- $n := len . }}
+<div class="blog-quiz-wrap" data-pagefind-ignore data-blog-quiz hidden>
+  <section class="blog-quiz" aria-labelledby="quiz-title">
+    <div class="blog-quiz__header">
+      <h2 class="blog-quiz__heading" id="quiz-title">{{ partial "v2/nobr.html" ($quiz.title | default "Test yourself") }}</h2>
+      <p class="blog-quiz__intro">{{ $n }} questions · ~2 min</p>
+    </div>
+    <p class="sr-only" role="status" data-quiz-live></p>
+
+    <div class="blog-quiz__screen" data-quiz-screen="intro">
+      <button class="blog-quiz__start" type="button" data-quiz-action="start">Start quiz</button>
+    </div>
+
+    <div class="blog-quiz__screen" data-quiz-screen="game" hidden>
+      {{- range $i, $q := . }}
+      <div class="blog-quiz__question" data-quiz-question hidden>
+        <p class="blog-quiz__progress">Question {{ add $i 1 }} of {{ $n }}</p>
+        <h3 class="blog-quiz__q" id="quiz-q-{{ $i }}" tabindex="-1">{{ partial "v2/nobr.html" $q.q }}</h3>
+        <div class="blog-quiz__options" role="group" aria-labelledby="quiz-q-{{ $i }}">
+          {{- range $q.options }}
+          <button class="blog-quiz__option" type="button" data-quiz-option{{ if .correct }} data-quiz-correct{{ end }}>
+            <span class="blog-quiz__option-text">{{ .text }}</span>
+            <span class="blog-quiz__verdict" data-quiz-verdict hidden>
+              {{- if .correct }}{{ partial "v2/icon.html" (dict "name" "check" "size" 16 "stroke" 2.5) }}<span>Correct</span>
+              {{- else }}{{ partial "v2/icon.html" (dict "name" "x" "size" 16 "stroke" 2.5) }}<span>Incorrect</span>{{ end -}}
+            </span>
+          </button>
+          {{- end }}
+        </div>
+        {{- with $q.explanation }}
+        <p class="blog-quiz__explanation" data-quiz-explanation hidden><strong>Why:</strong> {{ . }}</p>
+        {{- end }}
+        <button class="blog-quiz__next" type="button" data-quiz-action="next" hidden>
+          <span>{{ if eq (add $i 1) $n }}See result{{ else }}Next question{{ end }}</span>{{ partial "v2/icon.html" (dict "name" "arrow-right" "size" 16) }}
+        </button>
+      </div>
+      {{- end }}
+    </div>
+
+    <div class="blog-quiz__screen blog-quiz__result" data-quiz-screen="result" hidden>
+      <p class="blog-quiz__score" tabindex="-1" data-quiz-score-box>
+        <span aria-hidden="true"><span data-quiz-score>0</span> / {{ $n }}</span>
+        <span class="sr-only" data-quiz-score-text></span>
+      </p>
+      <h3 class="blog-quiz__tier" data-quiz-tier></h3>
+      <p class="blog-quiz__praise" data-quiz-praise></p>
+      <button class="blog-quiz__retry" type="button" data-quiz-action="retry">Try again</button>
+    </div>
+  </section>
+</div>
+{{- end }}

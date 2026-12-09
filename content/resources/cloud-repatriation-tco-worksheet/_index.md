@@ -1,14 +1,14 @@
 ---
+layout: "v2-resource"   # 2026 design (Figma 12 · Resources): copy in `resource:` below + data/v2/resources/download.yaml; the markdown body is not rendered
 title: "Cloud Repatriation TCO Worksheet — model your exit case (free PDF + CSV)"
-seo_title: "Cloud Repatriation TCO Worksheet (free PDF + CSV)"
+seo_title: "Cloud Repatriation TCO Worksheet"   # = the Figma H1 (owner's rule)
 primary_keyword: "cloud repatriation TCO worksheet"
 secondary_keywords:
   - "cloud repatriation cost model"
   - "public cloud vs private cloud TCO template"
 description: "A free worksheet that takes your actual public-cloud spend and turns it into an honest five-year TCO comparison against private cloud. PDF plus editable CSV."
 type: "page"
-related_pages: ["/solutions/cloud-repatriation/", "/solutions/cloud-cost-optimization/", "/cloud-calculator/", "/products/"]
-hreflang_de: /de/ressourcen/cloud-repatriation-tco-worksheet/
+related_pages: ["/solutions/enterprise-cloud-platform/"]
 language: "en"
 quick_facts_style: "rows"
 faq_style: "rows"
@@ -42,11 +42,28 @@ faq:
     a: "A platform built on Cozystack, an Apache 2.0 CNCF Sandbox project. It runs virtual machines via KubeVirt and containers on a single Kubernetes API, with Cilium eBPF networking, LINSTOR/DRBD storage, and Tenant-CRD multi-tenancy. Which platform fits depends on buyer profile: Ænix Public Cloud Platform if you sell cloud to customers, Ænix Private Cloud Platform if you run it for your own organisation, with Ænix AI Platform added for GPU-heavy estates."
   - q: "What happens after I download and fill in the worksheet?"
     a: "The worksheet gives you the analytical foundation. For full TCO modelling and architecture design, Ænix offers Cloud repatriation services and a Platform Readiness Assessment, where the worksheet feeds the cost workstream."
+
+# v2-resource copy (Figma). `form` is the lead-magnet key of the pipedrive-form shortcode.
+resource:
+  form: cloud-repatriation-tco-worksheet
+  kicker: "Cloud costs · PDF + editable CSV"
+  title: "Cloud Repatriation TCO Worksheet"
+  lead: "Compare five years of public-cloud spend with the cost of running workloads on infrastructure you control."
+  inside:
+    - icon: book
+      title: "Current cloud spend"
+      text: "Break down egress, idle capacity, service premiums and unused commitments."
+    - icon: network
+      title: "Private-cloud costs"
+      text: "Estimate hardware, facilities, networking and the people needed to operate the platform."
+    - icon: check
+      title: "Workload decisions"
+      text: "Use the editable CSV to compare staying, moving selected workloads or moving more broadly."
 ---
 
 **A nine-page worksheet — PDF plus an editable CSV that opens in Excel or Google Sheets — that takes your actual public-cloud spend and produces an honest five-year TCO comparison against private cloud. Models hidden costs (egress, idle resources, commitment underutilization, hyperscaler-managed-service premiums) plus realistic destination costs (hardware, datacenter, platform-team capacity, ops). Used by Ænix during the cost workstream of a Platform Readiness Assessment.**
 
-> **Pairs with:** any **[Ænix platform](/products/)** — the repatriation destination depends on buyer profile. If you sell cloud to customers → [Public Cloud Platform](/products/public-cloud-platform/). If you run it for your own organisation → [Private Cloud Platform](/products/private-cloud-platform/). GPU-heavy either way → add the [AI Platform](/products/ai-platform/).
+> **Pairs with:** any **[Ænix platform](/#solutions)** — the repatriation destination depends on buyer profile. If you sell cloud to customers → [Public Cloud Platform](/solutions/public-cloud-platform/). If you run it for your own organisation → [Private Cloud Platform](/solutions/enterprise-cloud-platform/). GPU-heavy either way → add the [AI Platform](/solutions/ai-cloud-platform/).
 
 <div class="lead-magnet-form">
 {{< pipedrive-form type="lead-magnet" resource="cloud-repatriation-tco-worksheet" >}}
@@ -112,14 +129,14 @@ faq:
 
 ## After downloading
 
-The worksheet gives you the analytical foundation. For full TCO modelling and architecture design see **[Cloud repatriation services](/solutions/cloud-repatriation/)** or **[Platform Readiness Assessment](/services/platform-readiness-assessment/)**.
+The worksheet gives you the analytical foundation. For full TCO modelling and architecture design see **[Enterprise Cloud Platform](/solutions/enterprise-cloud-platform/)** or **[Platform Readiness Assessment](/contact/)**.
 
 ---
 
 ## Related resources
 
-- **[Cloud repatriation services](/solutions/cloud-repatriation/)** — engagement details
-- **[Cloud cost optimization](/solutions/cloud-cost-optimization/)** — without architectural change
+- **[Enterprise Cloud Platform](/solutions/enterprise-cloud-platform/)** — engagement details
+- **[Ænix solutions](/#solutions)** — without architectural change
 - **[VMware migration checklist](/resources/vmware-migration-checklist/)** — adjacent migration trigger
 
 ---

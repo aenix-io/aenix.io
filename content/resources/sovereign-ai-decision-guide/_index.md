@@ -1,6 +1,7 @@
 ---
+layout: "v2-resource"   # 2026 design (Figma 12 · Resources): copy in `resource:` below + data/v2/resources/download.yaml; the markdown body is not rendered
 title: "Sovereign AI Architecture Decision Guide — decision tree + reference architectures (free PDF)"
-seo_title: "Sovereign AI Architecture Decision Guide (free PDF)"
+seo_title: "Sovereign AI Architecture Decision Guide"   # = the Figma H1 (owner's rule)
 primary_keyword: "sovereign AI architecture guide"
 secondary_keywords:
   - "sovereign AI decision guide"
@@ -8,8 +9,7 @@ secondary_keywords:
   - "GPU sizing for private AI"
 description: "A free 10-page decision guide for organizations evaluating sovereign AI infrastructure: seven decisions, four reference architectures, GPU sizing tables."
 type: "page"
-related_pages: ["/solutions/sovereign-ai/", "/services/ai-platform-build/", "/products/ai-platform/"]
-hreflang_de: /de/ressourcen/sovereign-ai-architektur-leitfaden/
+related_pages: ["/solutions/ai-cloud-platform/"]
 language: "en"
 quick_facts_style: "rows"
 faq_style: "rows"
@@ -39,11 +39,28 @@ faq:
     a: "Cozystack runs VMs and containers on one Kubernetes API via KubeVirt, uses Cilium (eBPF) for networking and LINSTOR/DRBD for storage, and isolates teams through a Tenant CRD. This supports namespace-per-team, cluster-per-tenant, and multi-tenant GPU scheduling under Apache 2.0 with no per-core licensing. GPUs are allocated through the NVIDIA GPU Operator: whole-GPU passthrough or NVIDIA vGPU (with the customer's NVIDIA vGPU licence) for VMs, and MIG partitions or time-sliced sharing via HAMi for pods in tenant Kubernetes clusters."
   - q: "How much does the decision guide cost?"
     a: "The decision guide is a free PDF download. Ænix AI Platform, the infrastructure it maps to, is quoted per RFP after an assessment, because GPU estate, models and operating model vary widely."
+
+# v2-resource copy (Figma). `form` is the lead-magnet key of the pipedrive-form shortcode.
+resource:
+  form: sovereign-ai-decision-guide
+  kicker: "AI & GPU · PDF"
+  title: "Sovereign AI Architecture Decision Guide"
+  lead: "Work through seven decisions and four reference architectures for running AI on infrastructure you control."
+  inside:
+    - icon: book
+      title: "Model and GPU sizing"
+      text: "Choose a model and estimate compute, memory and networking needs."
+    - icon: network
+      title: "Isolation and control"
+      text: "Review tenant isolation, encryption, key custody and where data can be processed."
+    - icon: check
+      title: "Reference architectures"
+      text: "Compare inference, fine-tuning, retrieval and air-gapped deployment patterns."
 ---
 
 **A 10-page decision guide for organizations evaluating sovereign AI infrastructure. A master decision tree leads through 7 key decisions: trigger profile, regulatory scope, model selection, hardware sizing, multi-tenancy model, sovereignty controls, operational model. Used by Ænix during sovereign AI engagement scoping.**
 
-> **Pairs with:** **[Ænix AI Platform](/products/ai-platform/)** — turnkey AI infrastructure with multi-tenant GPU scheduling, ready blueprints for inference + fine-tuning + RAG, sovereignty controls. The decision guide outputs an architecture pattern that maps directly to AI Platform deployment scope.
+> **Pairs with:** **[Ænix AI Platform](/solutions/ai-cloud-platform/)** — turnkey AI infrastructure with multi-tenant GPU scheduling, ready blueprints for inference + fine-tuning + RAG, sovereignty controls. The decision guide outputs an architecture pattern that maps directly to AI Platform deployment scope.
 
 <div class="lead-magnet-form">
 {{< pipedrive-form type="lead-magnet" resource="sovereign-ai-decision-guide" >}}
@@ -101,15 +118,14 @@ Practical sizing tables for common workload profiles.
 
 ## After downloading
 
-The guide gives you the architectural framework to make decisions. For specific engagement see **[Sovereign AI services](/solutions/sovereign-ai/)** or **[AI platform build](/services/ai-platform-build/)**.
+The guide gives you the architectural framework to make decisions. For specific engagement see **[AI Cloud Platform](/solutions/ai-cloud-platform/)**.
 
 ---
 
 ## Related resources
 
-- **[Sovereign AI services](/solutions/sovereign-ai/)** — engagement details
-- **[AI platform build](/services/ai-platform-build/)** — broader scope
-- **[Data sovereignty](/solutions/data-sovereignty/)** — regulator-side trigger
+- **[AI Cloud Platform](/solutions/ai-cloud-platform/)** — engagement details
+- **[Enterprise Cloud Platform](/solutions/enterprise-cloud-platform/)** — regulator-side trigger
 
 ---
 

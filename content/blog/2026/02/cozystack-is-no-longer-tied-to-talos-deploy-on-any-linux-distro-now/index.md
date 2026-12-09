@@ -4,11 +4,11 @@ seo_title: "Cozystack now runs on any Linux distribution"
 description: "Cozystack can now be installed on an existing Kubernetes cluster on any Linux distribution. When to choose Generic Kubernetes over Talos, and how to try it."
 date: "2026-02-23"
 author: "Timur Tukaev"
-hreflang_de: "/de/blog/2026/02/cozystack-ohne-talos-beliebige-linux-distribution/"
 type: "tutorial"
 topics: ["Kubernetes", "Cozystack", "KubeVirt", "Cilium", "Talos", "LINSTOR"]
 language: "en"
 cover_image: "/img/blog/medium/cozystack-is-no-longer-tied-to-talos-deploy-on-any-linux-distro-now/cover.jpg"
+hide_body_cover: true
 source_url: "https://medium.com/@tym83/cozystack-is-no-longer-tied-to-talos-deploy-on-any-linux-distro-now-dd8cd8b05b7e"
 quiz:
   title: "Test yourself: Cozystack on any Linux"
@@ -43,6 +43,12 @@ quiz:
         - { text: "Just NFS for storage and flannel for the cluster CNI", correct: false }
         - { text: "Linstor storage, Kube-OVN networking, KubeVirt virtualization", correct: true }
       explanation: "The article explicitly names: Linstor storage, Kube-OVN networking, KubeVirt virtualization, DBaaS, and one-click services like Kafka, Cilium, Grafana, Victoria Metrics, etc."
+primary_topic: "platform-operations"
+blog_topics: ["platform-operations"]
+cover_title: "Cozystack Is No Longer Tied to Talos"
+# dateModified as before the 2026 redesign (front-matter-only edits on
+# 2026-12-03 are not content changes).
+lastmod: "2026-10-09T11:41:39+05:00"
 ---
 
 

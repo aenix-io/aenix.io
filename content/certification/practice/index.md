@@ -2,7 +2,17 @@
 title: "Practice questions"
 description: "Twenty questions from the open set, with an explanation of every answer. No registration, as many times as you like."
 eyebrow: "Exam preparation"
-layout: "cert-practice"
+layout: "v2-cert-practice"
+# 2026 design (Figma 447:8574): introduction, buttons and the details card are
+# the Figma's. The body below is the earlier wording of the same points and is
+# not rendered while details.text is set.
+lead: "Work through 20 questions from the study materials and see explanations for each answer."
+actions:
+  - { label: "Start practice", type: "button", id: "practice-go", attrs: "hidden" }
+  - { label: "Study materials", url: "/certification/materials/" }
+details:
+  title: "Prepare at your own pace"
+  text: "You can repeat the practice set without registering. The questions check your understanding of the lessons. The exam uses a different set, including scenarios and multiple-answer questions."
 language: "en"
 url: "/certification/practice/"
 hreflang_ru: "/ru/certification/practice/"

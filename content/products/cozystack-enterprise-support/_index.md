@@ -1,4 +1,10 @@
 ---
+# Merged into /pricing/ in the 2026 design (Figma "04 · Pricing · Enterprise
+# Support"). Not rendered; /pricing/ owns this URL as an alias. The text stays
+# here until the copy review.
+build:
+  render: never
+  list: never
 title: "Enterprise support for Cozystack from its maintainers"
 description: "Enterprise support for self-run Cozystack from $1,250 per 10 nodes per month: incident response SLAs, upgrades, security fixes and architecture help."
 hero_subtitle: "SLA-backed support for the Cozystack you already run, from the engineers who maintain it"
@@ -8,8 +14,7 @@ faq_style: "rows"
 primary_keyword: "cozystack enterprise support"
 secondary_keywords: ["cozystack support", "kubernetes platform support", "cozystack sla", "open source cloud support contract", "cncf project commercial support"]
 images: ["img/og/cozystack-enterprise-support.jpg"]
-hreflang_de: /de/produkte/cozystack-enterprise-support/
-related_pages: ["/products/cozystack/", "/pricing/", "/products/public-cloud-platform/", "/products/private-cloud-platform/"]
+related_pages: ["/products/cozystack/", "/pricing/", "/solutions/public-cloud-platform/", "/solutions/enterprise-cloud-platform/"]
 direct_answer: |
   **Ænix enterprise support for Cozystack is a support subscription for organizations that already run open-source Cozystack themselves, on their own or leased hardware. It is priced from the published list: four tiers per 10 physical nodes per month — Basic $1,250, Standard $3,000, Plus $5,500 on annual billing, and a custom Enterprise tier. It is the same subscription as the Ænix Public Cloud Platform: every tier also includes the proprietary Ænix commercial modules (billing system and WHMCS integration), which a self-run team can simply leave unused. Every tier includes incident response with a defined SLA (emergency response from 8 hours on Basic down to 1 hour on Enterprise), CVE fixes and a dedicated support channel. Higher tiers add platform installation, supervised upgrades, fast-track security fixes, 24×7 coverage, architecture advisory and guided migration. Support comes from Ænix, which created Cozystack and maintains it together with engineers from other companies. No platform build or migration is needed.**
 quick_facts:
@@ -44,8 +49,6 @@ faq:
     a: "Community support is GitHub issues, the #cozystack channel on Kubernetes Slack and the Telegram group: best-effort answers from maintainers and other operators, and often good ones. What it cannot give you is a response time you can put in a risk register, engineers who know your topology, or an upgrade you can schedule."
   - q: "Does support include compliance work?"
     a: "Compliance audit support is included from the Plus tier. Formal certification of your organization is not something a support contract delivers; ISO 27001 or DORA programme work is scoped as a separate service."
-aliases:
-  - /enterprise-support/
 ---
 
 **Already running Cozystack? Ænix enterprise support puts the engineers who maintain it on call for your clusters, priced from the published list: from $1,250 per 10 physical nodes per month.**
@@ -81,7 +84,7 @@ Work outside a tier's scope is billed at $150 per hour. The row-by-row compariso
 
 Customers of the Ænix Public Cloud Platform buy this same subscription and put the commercial modules it includes (billing and WHMCS integration) to work. Private Cloud Platform and AI Platform programmes are quoted per RFP and include the support tier chosen during scoping.
 
-[Ænix platforms →](/products/) | [Support tiers and pricing →](/pricing/#support)
+[Ænix platforms →](/solutions/) | [Support tiers and pricing →](/pricing/#support)
 
 ---
 

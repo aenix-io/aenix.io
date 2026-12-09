@@ -28,7 +28,7 @@ Every page should serve at least one of these goals.
 - **4 compare** pages under `/compare/`
 - **4 migration hubs** under `/migration/`
 - **6 lead-magnet resources** under `/resources/`
-- **DE locale** mirrored at `/de/` — 81 landing pages
+- **DE locale withdrawn on 2026-12-03** (site owner's URL-map decision). Every former `/de/` URL is a redirect stub to its English counterpart, generated from `data/redirects/de.yaml` by `content/de/_content.gotmpl`. Do not add German pages; the German counts below are historical.
 - **Blog** at `/blog/` — 108 posts, native Hugo blog (not Medium RSS pull):
   - 70 companion articles paired with landing pages (cannibalization-safe, shifted parent_topic)
   - 14 long-form companion articles (May 2026, ~2k words each)
@@ -72,11 +72,9 @@ Many landing pages contain literal `{{LOGOS}}`, `{{QUOTE_1}}`, `{{QUOTE_X}}`, `{
 
 The llms.txt files at site root are how AI search engines (Anthropic, OpenAI, Perplexity, Google AI Overview) discover what aenix.io is about. They are not optional. When adding a major new landing or top-30 blog post, update `static/llms.txt` to reflect it.
 
-### Rule 4 — DE locale uses DE slugs and DE keywords
+### Rule 4 — No German pages (DE locale withdrawn 2026-12-03)
 
-Don't auto-translate EN → DE. DE slugs use German keywords (`/de/loesungen/...` not `/de/solutions/...`). Slug-to-slug map lives in `scripts/map-pages-to-content.py` (in research folder). DACH-relevant DE keywords have low KD; the locale is a real ranking opportunity.
-
-For full DE-slug reference: see `docs/CONTENT_OPERATIONS.md`.
+The German site was withdrawn. `content/de/` holds only `_index.md` (the `/de/` → `/` redirect) and `_content.gotmpl`, which generates one redirect stub per former German URL from `data/redirects/de.yaml` (`from` = old German URL, `to` = the final English page, never another redirect). Do not add German pages or `hreflang_de`. When an English page that is a redirect target is withdrawn, update its rows in `data/redirects/de.yaml` too. The old DE slug map in `docs/CONTENT_OPERATIONS.md` is kept for reference only.
 
 ### Rule 5 — CNCF vendor neutrality (cozystack.io specifically)
 
@@ -126,7 +124,7 @@ python3 scripts/check-content-rules.py                  # whole site + warnings 
 python3 scripts/check-content-rules.py --base origin/x  # compare against another branch
 ```
 
-1. **English first; German optional.** New pages and blog posts may ship in English only. When a page does have a German version, the pair links both ways (`hreflang_de` on the English page, `hreflang_en` on the German one), and German style, slugs and front matter follow **`docs/GERMAN_TRANSLATION.md`**. Changing one side of an existing pair without the other triggers a "EN changed, DE not — sync?" warning.
+1. **English only (locale parity retired).** Until 2026-12-03 every page shipped in English and German. The German site is withdrawn (Rule 4), so new pages and posts are English only and carry no `hreflang_de`; the locale-parity rule in the checker is off (`LOCALE_PARITY = False`) and `data/locale-parity-exceptions.yaml` is dormant.
 2. **Authors.** Every blog post has `author:` from `data/authors.yaml`, the same in EN and DE; "Aenix Team" is not allowed.
    - **Timur Tukaev** — the paleocomputing series, "the inevitable future of Kubernetes", all news, business and SEO materials, release announcements.
    - **Andrei Kvapil** — deep technical articles.
@@ -199,8 +197,7 @@ date: 2026-05-11
 author: "Timur Tukaev"  # or "Andrei Kvapil"; see "Content rules" above
 type: "article"        # article / tutorial / news / announcement / case-study / opinion
 topics: ["Cozystack", "Kubernetes", "..."]
-language: "en"         # or "de"
-hreflang_de: "/de/blog/YYYY/MM/<german-slug>/"     # the German version ships in the same PR
+language: "en"
 companion_landing: "/products/aenix-platform/..."  # optional, renders back-link card
 companion_label: "See ISP Edition →"               # optional, customises back-link text
 cover_image: "..."     # optional; scripts/generate-blog-covers.py draws one if missing
@@ -231,7 +228,7 @@ Two paths:
 
 Path 1 keeps landing source-of-truth aligned with the SEO research repo; Path 2 is for ad-hoc / direct edits.
 
-For DE locale: `content/de/<DE-section>/<DE-slug>/_index.md` with `language: "de"`. DE-section / DE-slug per the slug map in `docs/CONTENT_OPERATIONS.md`.
+No German version: the DE locale was withdrawn on 2026-12-03 (Rule 4).
 
 ---
 

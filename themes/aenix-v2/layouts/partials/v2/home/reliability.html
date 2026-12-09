@@ -1,0 +1,17 @@
+<section class="section section--subtle reliability" aria-labelledby="reliability-title">
+  <div class="container">
+    <h2 class="t-section reliability__title" id="reliability-title">{{ .title }}</h2>
+    <ul class="reliability__grid" role="list" data-reveal>
+      {{- range .items }}
+      <li class="card card--link rel-card" data-spotlight>
+        <span class="icon-tile icon-tile--lg">{{ partial "v2/icon.html" (dict "name" .icon "size" 23) }}</span>
+        <div class="rel-card__body">
+          <h3 class="t-card">{{ .title }}</h3>
+          <p>{{ .text }}</p>
+        </div>
+        <a class="link-arrow link-arrow--forward rel-card__link card__stretch" href="{{ .url }}"{{ if .external }} rel="noopener"{{ end }}>{{ .link }}{{ partial "v2/icon.html" (dict "name" "arrow-right" "size" 18) }}</a>
+      </li>
+      {{- end }}
+    </ul>
+  </div>
+</section>

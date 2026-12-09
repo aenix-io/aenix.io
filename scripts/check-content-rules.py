@@ -5,11 +5,11 @@ Enforces the rules from CLAUDE.md "Content rules (enforced by CI)" and
 docs/CANONICAL_FACTS.md. Standard library only; runs in about a second.
 
 ERRORS (exit 1):
-  locale-parity   when an English page has a German counterpart via
-                  `hreflang_de`, the pair points at each other; English-only
-                  pages are allowed
-                  (`hreflang_en` back to the same URL). Exceptions live in
-                  data/locale-parity-exceptions.yaml.
+  locale-parity   RETIRED on 2026-12-03 (LOCALE_PARITY below is False): the
+                  German site was withdrawn and every /de/ URL is a redirect
+                  stub (data/redirects/de.yaml), so English pages no longer
+                  need a German counterpart. The rule only ever paired EN and
+                  DE; RU and FR were never part of it.
   author          blog posts name an author from data/authors.yaml (never
                   "Aenix Team"); EN and DE counterparts share the author.
   banned-phrase   wording that docs/CANONICAL_FACTS.md rules out.
@@ -63,6 +63,13 @@ PHRASE_SCAN_GLOBS = [
 PHRASE_SKIP_PREFIXES = ("content/ru/", "content/fr/")
 
 NON_EN_LOCALE_DIRS = ("de", "ru", "fr")
+
+# The EN <-> DE locale-parity rule is retired: the German site was withdrawn on
+# 2026-12-03 (content/de/ holds only the redirect stubs generated from
+# data/redirects/de.yaml). check_locale_parity() and
+# data/locale-parity-exceptions.yaml stay for reference; set this back to True
+# only if a German edition returns.
+LOCALE_PARITY = False
 
 TITLE_MIN, TITLE_MAX = 30, 65
 DESC_MIN, DESC_MAX = 70, 160
@@ -392,8 +399,11 @@ def check_locale_parity(pages: list, by_url: dict, exceptions: list, rep: Report
             used.add(id(exc))
             continue
         if p.locale == "en":
-            # English-only pages are allowed: new pages and posts no longer need a German twin.
-            continue
+            rep.error(p.path, 2, "locale-parity",
+                      "English page without a German counterpart (`hreflang_de` missing).",
+                      "Ship the German page in the same PR (see docs/GERMAN_TRANSLATION.md) and set "
+                      "`hreflang_de` here and `hreflang_en` there. If this page must stay English-only, "
+                      "add it to data/locale-parity-exceptions.yaml with a reason.")
         else:
             rep.error(p.path, 2, "locale-parity",
                       "German page without `hreflang_en` pointing to its English original.",
@@ -588,7 +598,8 @@ def main() -> int:
                 print(f'- path: "{path}"\n  reason: "legacy — translate when touched"')
         return 0
 
-    check_locale_parity(pages, by_url, exceptions, rep)
+    if LOCALE_PARITY:
+        check_locale_parity(pages, by_url, exceptions, rep)
     authors = load_authors()
     check_authors(pages, by_url, authors, rep)
     for p in pages:

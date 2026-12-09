@@ -1,0 +1,45 @@
+# /cases/multicloud-academic-gpu/ — Figma 306:6824
+industry: Academic computing · Europe
+title: Hybrid AI Cloud
+accent: for Large-Scale Research
+lead: A European research platform moved its baseline workload onto its own hardware and kept the option to add CPU and GPU capacity from other clouds.
+outcome: { value: "≈5×", label: Lower GPU cost, scope: On Swiss OpenStack versus the previous hyperscaler setup }
+stats: [ { value: "~11,000", label: Active users }, { value: "3", label: Infrastructure types under one Cluster API } ]
+challenge:
+  title: Reduce GPU costs and keep research running.
+  paragraphs:
+    - "The platform serves universities and business schools, where students and researchers use browser-based tools such as Python, JupyterLab and MATLAB. Its original managed Kubernetes environment was costly, especially for GPUs."
+    - "The migration needed to preserve shared files, separate production from staging, and keep the service available for thousands of users."
+  panel: Project requirements
+  needs:
+    - { title: Owned baseline, text: Move regular workloads to owned bare metal and reuse existing Ceph storage. }
+    - { title: Burst capacity, text: Add CPU and GPU workers for demand spikes and release them afterwards. }
+    - { title: Tenant isolation, text: Keep separate control planes as customers run their own code. }
+architecture:
+  title: One Cluster API across three environments.
+  text: Cozystack runs on owned hardware. Cluster Autoscaler adds capacity where it is needed while tenant control planes remain separate.
+  diagram: Hybrid research cloud
+  rows:
+    - { type: band, tone: page, title: Cozystack management cluster, text: "Talos · Kamaji tenant control planes · Cluster API" }
+    - { type: split, cols: 3 }
+    - { type: cards, items: [ { icon: server, title: Owned bare metal, text: Baseline production capacity. }, { icon: cloud, title: Public hyperscaler, text: Burst capacity for peaks. }, { icon: cpu, title: Swiss OpenStack, text: Sovereign cloud capacity and GPUs. } ] }
+  support_band: { title: Shared connectivity and files, text: A WireGuard mesh connects the environments. External Ceph continues to serve shared files. }
+implementation:
+  title: What had to change
+  items:
+    - { icon: network, title: Cross-cloud connectivity, text: "The team adapted the mesh to the hyperscaler’s routing constraints and contributed the change upstream." }
+    - { icon: layers, title: Autoscaling on OpenStack, text: The team built an autoscaler prototype and packaged managed Kubernetes for the sovereign environment. }
+    - { icon: server, title: Shared files on new nodes, text: Workers join the encrypted mesh as they scale up and reach shared files over Ceph without manual setup. }
+results:
+  title: What changed for the research platform
+  items:
+    - { icon: check, title: Migration without downtime, text: Production moved to owned bare metal while thousands of active users kept working. }
+    - { icon: cpu, title: Capacity scales on demand, text: "CPU and GPU workers can burst into the cloud, and several jobs can share a physical GPU." }
+    - { icon: cloud, title: Sovereign tenant clusters in use, text: The same deployment definition connects hosted tenant control planes to OpenStack workers. }
+  disclosure: The research platform is described anonymously. Ask about a reference call under NDA.
+related:
+  cards: [swiss, bank]
+cta:
+  title: Planning AI infrastructure?
+  text: "Compare options for your baseline workload, burst capacity and where your data needs to stay."
+  secondary: { label: Explore AI Cloud, url: /solutions/ai-cloud-platform/ }

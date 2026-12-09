@@ -8,7 +8,7 @@ author: "Andrei Kvapil"
 type: "tutorial"
 topics: ["AI and ML", "Observability"]
 language: "en"
-companion_landing: "/solutions/hybrid-cloud-platform/"
+companion_landing: "/solutions/enterprise-cloud-platform/"
 quiz:
   title: "Test yourself: hybrid cloud architecture"
   questions:
@@ -42,11 +42,16 @@ quiz:
         - { text: "AI workload economics and GPU availability", correct: false }
         - { text: "Sovereignty — DORA, sectoral rules, data residency", correct: true }
       explanation: "Pattern 2 puts regulated workloads (banking, healthcare, public-sector) on private cloud and auxiliary workloads (analytics, internal tooling, dev/test) in public cloud. The driver is sovereignty — DORA, sectoral rules, data-residency mandates — not pure cost."
-hreflang_de: /de/blog/2026/05/hybrid-cloud-architektur-muster-2026/
+primary_topic: "platform-operations"
+blog_topics: ["platform-operations"]
+cover_title: "Hybrid cloud architecture patterns"
+# dateModified as before the 2026 redesign (front-matter-only edits on
+# 2026-12-03 are not content changes).
+lastmod: "2026-10-09T07:27:00+05:00"
 ---
 
 
-Hybrid cloud as a term has accumulated marketing weight. Vendors describe almost any non-pure-public-cloud architecture as "hybrid." The architecturally-relevant question is more specific: what coherent integration pattern connects your private and public substrates, and does it actually work for your workload portfolio?
+Hybrid cloud as a term has accumulated marketing weight. Vendors describe almost any non-pure-public-cloud architecture as "hybrid." The architecturally relevant question is more specific: what coherent integration pattern connects your private and public substrates, and does it actually work for your workload portfolio?
 
 This is the working version.
 
@@ -66,15 +71,15 @@ We engineer toward (3) because (1) becomes operational debt, and (2) is half the
 
 **What:** Predictable steady-state workloads (databases, batch processing, internal apps) on private cloud. Elastic spike workloads (customer-facing web, ML training) in public cloud. Cross-substrate data flow is designed (not accidental).
 
-**Best for:** SaaS companies with predictable steady-state customer count + spike-y customer-facing patterns. Most common hybrid pattern in 2026.
+**Best for:** SaaS companies with predictable steady-state customer count + spiky customer-facing patterns. Most common hybrid pattern in 2026.
 
 **Operational pattern:** Two substrates with shared platform abstraction (Cozystack on private + Cozystack control plane managing public-cloud Kubernetes). Workloads are portable in principle; in practice, steady-state ones don't move.
 
 ### Pattern 2: Critical on-prem + non-critical in public cloud
 
-**What:** Regulated workloads (banking, healthcare, public-sector) on private cloud. Auxiliary workloads (analytics, internal tooling, dev/test) in public cloud. Sovereignty drives the split.
+**What:** Regulated workloads (banking, healthcare, public sector) on private cloud. Auxiliary workloads (analytics, internal tooling, dev/test) in public cloud. Sovereignty drives the split.
 
-**Best for:** Financial services, healthcare, public-sector. The default when DORA / sectoral / data-residency rules drive architecture.
+**Best for:** Financial services, healthcare, public sector. The default when DORA / sectoral / data-residency rules drive architecture.
 
 **Operational pattern:** Stricter isolation between substrates than Pattern 1. Cross-substrate flows audited and minimized. Audit-readiness drives architecture.
 
@@ -88,7 +93,7 @@ We engineer toward (3) because (1) becomes operational debt, and (2) is half the
 
 ### Pattern 4: Edge + core hybrid
 
-**What:** Centralized core (private cloud or hyperscaler region) plus edge sites at customer / branch / factory locations. Cross-edge synchronization handled at platform level.
+**What:** Centralized core (private cloud or hyperscaler region) plus edge sites at customer / branch / factory locations. Cross-edge synchronization handled at the platform level.
 
 **Best for:** Telco edge compute, retail, manufacturing, smart-grid operators.
 
@@ -96,7 +101,7 @@ We engineer toward (3) because (1) becomes operational debt, and (2) is half the
 
 ### Pattern 5: AI-specific split
 
-**What:** AI training and inference on dedicated GPU infrastructure (private cloud); rest of business on public cloud or hybrid mix. AI workload economics drive the split.
+**What:** AI training and inference on dedicated GPU infrastructure (private cloud); the rest of the business on public cloud or a hybrid mix. AI workload economics drive the split.
 
 **Best for:** AI-heavy organizations where sustained GPU utilization makes hyperscaler economics untenable. Increasingly common in 2026.
 
@@ -109,13 +114,13 @@ Beyond the pattern, three architectural principles separate working hybrid from 
 ### Principle 1: one platform abstraction
 The Kubernetes API (or equivalent) is the lingua franca across substrates. Workload deployment, observability, identity, and operational practices are consistent. The platform team operates one platform, not three.
 
-Cozystack supports this directly: same control plane managing customer-hardware clusters, public-cloud-region deployments, and edge sites.
+Cozystack supports this directly: the same control plane manages customer-hardware clusters, public-cloud-region deployments, and edge sites.
 
 ### Principle 2: workload portability where it matters
 Critical workloads use platform abstractions that work on multiple substrates. Non-critical workloads can be hyperscaler-native if that's the right trade-off.
 
 ### Principle 3: explicit data flow control
-Cross-cloud and cross-region data flows are designed, costed, and monitored. Egress is a budget line; sovereignty implications are documented; latency profiles known.
+Cross-cloud and cross-region data flows are designed, costed, and monitored. Egress is a budget line; sovereignty implications are documented; latency profiles are known.
 
 ## Common failure modes
 
@@ -126,13 +131,13 @@ Public-cloud team and on-prem team operating separately. Different tooling, diff
 Architecture supports bursting from on-prem to public cloud for capacity overflow. In production, bursting capability is theoretical — cross-substrate data movement is too slow. Architecture is over-engineered for unused capability.
 
 ### Failure 3: vendor-led hybrid platform
-A vendor sells a "complete hybrid solution" running their software in your datacenter and theirs. Lock-in is structural; vendor's roadmap becomes yours.
+A vendor sells a "complete hybrid solution" running their software in your datacenter and theirs. Lock-in is structural; the vendor's roadmap becomes yours.
 
 ### Failure 4: operational drift
 Same workload runs differently on public cloud and on-prem because tooling diverges over time. Portability degrades; cost of moving workloads grows.
 
 ### Failure 5: implicit data flows
-Cross-substrate traffic emerges from accidental architecture decisions. Egress costs surprise; sovereignty audit finds compliance gaps.
+Cross-substrate traffic emerges from accidental architecture decisions. Egress costs come as a surprise; a sovereignty audit finds compliance gaps.
 
 ## When hybrid is wrong
 
@@ -150,8 +155,8 @@ The honest engagement says "stay pure" when that's the answer.
 A practical sequence for moving from fragmented multi-cloud to coherent hybrid:
 
 1. **Workload classification** — every workload labeled "this substrate, this reason."
-2. **Platform foundation** — Cozystack (or chosen platform) deployed on private substrate; control plane reach extended to public-cloud regions.
-3. **Migration cohort 1** — handful of workloads moved to the unified platform pattern; pattern validated.
+2. **Platform foundation** — Cozystack (or chosen platform) deployed on the private substrate; control plane reach extended to public-cloud regions.
+3. **Migration cohort 1** — a handful of workloads moved to the unified platform pattern; pattern validated.
 4. **Operational unification** — observability, identity, deployment unified across substrates.
 5. **Migration cohorts 2-N** — remaining workloads aligned with the pattern.
 6. **Steady state** — single platform team, single operations model, multiple substrates.
@@ -160,7 +165,5 @@ Total elapsed: typically about 8-12 months for ~100 VMs and 18-24 months for ~1,
 
 ## Want to dig deeper?
 
-- **[Hybrid cloud platform services](/solutions/hybrid-cloud-platform/)** — engagement details
-- **[Cloud repatriation](/solutions/cloud-repatriation/)** — when leaving public cloud
-- **[Private cloud consulting](/services/private-cloud-consulting/)** — private side
+- **[Enterprise Cloud Platform](/solutions/enterprise-cloud-platform/)** — engagement details
 - **[Cozystack](/products/cozystack/)** — the platform

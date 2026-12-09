@@ -1,0 +1,116 @@
+# /partners/ — Figma "09 · About, Partners, Company, Demo & Certification",
+# Partners frames 271:5835 (light 1440) / 271:6029 (dark 1440) / 271:6224 /
+# 271:6399 (390). Copy is verbatim from Figma. Layout: v2-partners.html.
+
+eyebrow: Ænix partner program
+title: Build cloud businesses
+accent: with Ænix.
+lead: Bring cloud platforms and Cozystack support to your customers, with deal registration, enablement and access to Ænix engineering.
+primary: { label: Become a partner, url: "#apply" }
+secondary: { label: Find a partner, url: "#find-a-partner" }
+
+# Hero panel "Partner program offer" (271:6081)
+offer:
+  label: Partner program offer
+  value: Up to 40% margin
+  note: On eligible subscription and support sales
+  benefits:
+    - icon: shield-check
+      title: Deal protection
+      text: Register opportunities through the partner program.
+    - icon: book-open
+      title: Technical enablement
+      text: Access training and technical pre-sales support.
+    - icon: server
+      title: Engineering escalation
+      text: Work with our team on supported deployments.
+
+# 271:6170. Whole-card links, new tab. Logo sizes are the drawn sizes; the
+# light GoHost.kz logo is a raster, the others are Figma vector exports.
+directory:
+  id: find-a-partner
+  title: Find a partner
+  text: Find local cloud providers, integrators and open-source partners in the Ænix network.
+  new_tab: opens in a new tab
+  partners:
+    - name: GoHost.kz
+      location: Kazakhstan
+      text: Local contracting, first-line support and help for resellers. GoHost runs its own Ænix-powered public cloud.
+      link: Visit GoHost.kz
+      url: "https://gohost.kz/"
+      logos:
+        dark: { src: v2/img/partners/logo-gohost-kz-dark.svg, width: 108, height: 41 }
+        light: { src: v2/img/partners/logo-gohost-kz-light.png, width: 109, height: 41 }
+    - name: Hidora
+      location: Geneva, Switzerland
+      text: Swiss cloud provider focused on sovereign cloud infrastructure.
+      link: Visit Hidora
+      url: "https://hidora.io/en"
+      logos:
+        dark: { src: v2/img/partners/logo-hidora-dark.svg, width: 102, height: 31 }
+        light: { src: v2/img/partners/logo-hidora-light.svg, width: 102, height: 31 }
+    - name: QOSI
+      location: Kazakhstan
+      text: Open-source initiative advancing Kazakhstan’s digital sovereignty through adoption, localisation and education.
+      link: Visit QOSI
+      url: "https://qosi.kz/en"
+      logos:
+        dark: { src: v2/img/partners/logo-qosi-dark.svg, width: 124, height: 44 }
+        light: { src: v2/img/partners/logo-qosi-light.svg, width: 124, height: 44 }
+    - name: TECH EVOLVERS INC
+      location: Caribbean, Central & South America
+      text: Cloud-native consultancy and systems integrator specialising in Kubernetes and private cloud.
+      link: Visit Tech Evolvers
+      url: "https://tech-evolvers.com/"
+      logos:
+        # Only a 32×32 source exists (Figma draws it at 40×40): shown at its
+        # native size until a larger or vector mark is supplied.
+        both: { src: v2/img/partners/logo-tech-evolvers.png, width: 32, height: 32, mark: true }
+
+# 271:6108
+tracks:
+  id: partner-tracks
+  title: Find your partner track.
+  text: Choose the role that fits how you work with customers.
+  items:
+    - icon: receipt-text
+      title: Reseller
+      text: Sell platform subscriptions and support to your customer base.
+    - icon: layers
+      title: Integrator
+      text: Deliver platform builds and migrations with enablement from Ænix.
+    - icon: network
+      title: Distributor
+      text: Grow and support a network of regional channel partners.
+    - icon: cloud
+      title: Regional cloud builder
+      text: Build a cloud service for your market with a platform you can operate.
+
+# 271:6143
+levels:
+  id: partner-levels
+  title: Partner levels
+  text: The level reflects your delivery capacity and the commitments you make with Ænix.
+  items:
+    - icon: check
+      title: Authorized
+      text: For new partners. Onboarding and at least one certified engineer.
+    - icon: layers
+      title: Premier
+      text: For active partners with sales targets, certified engineers and production references.
+    - icon: network
+      title: Strategic
+      text: For strategic distribution or joint builds with a material pipeline and co-development capacity.
+
+# 271:6179. No form is drawn: the primary button reveals the existing
+# Pipedrive partner form (initEnrol in site.js; #apply links open it).
+# Figma button "Open the application form" shortened to three words.
+apply:
+  id: apply
+  title: Apply to become a partner.
+  text: Tell us where you work, how you serve customers and which partner track fits your business.
+  panel_title: Partner application
+  panel_text: Use the existing application form to share your company and contact details with the partnerships team.
+  button: Open application form
+  secondary: { label: Contact Ænix, url: /contact/ }
+  form_label: Partner application form

@@ -1,0 +1,14 @@
+<ul class="offer-cards" role="list" data-reveal>
+  {{- range . }}
+  <li class="card offer-card" data-spotlight>
+    <div class="offer-card__copy">
+      <span class="offer-card__label">{{ .label }}</span>
+      <h3 class="offer-card__title">{{ .title }}</h3>
+      <p>{{ .text }}</p>
+    </div>
+    {{- with .link }}
+    <a class="link-arrow link-arrow--forward offer-card__link" href="{{ .url }}"{{ if .external }} rel="noopener"{{ end }}>{{ .label }}{{ partial "v2/icon.html" (dict "name" "arrow-right" "size" 16) }}</a>
+    {{- end }}
+  </li>
+  {{- end }}
+</ul>

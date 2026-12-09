@@ -1,5 +1,7 @@
 ---
+layout: "v2-lineup"
 title: "Ænix products: three cloud platforms on Cozystack"
+seo_title: "Ænix product lineup"   # = the Figma H1 (owner, 2026-12-04)
 description: "Ænix products: Public Cloud Platform, Private Cloud Platform and AI Platform on Cozystack, plus enterprise support for Cozystack and the WHMCS module."
 hero_subtitle: "One engine. Three platforms. Pick by who consumes the capacity."
 language: "en"
@@ -7,7 +9,7 @@ page_type: "product"
 primary_keyword: "aenix products"
 secondary_keywords: ["cozystack commercial platform", "kubernetes cloud platform products", "sovereign cloud products"]
 images: ["img/og/products.jpg"]
-related_pages: ["/products/public-cloud-platform/", "/products/private-cloud-platform/", "/products/ai-platform/", "/products/cozystack-enterprise-support/", "/products/whmcs-integration/"]
+related_pages: ["/solutions/public-cloud-platform/", "/solutions/enterprise-cloud-platform/", "/solutions/ai-cloud-platform/", "/solutions/whmcs-public-cloud/"]
 direct_answer: |
   **Ænix sells three cloud platforms plus two supporting products, all built on Cozystack — the Apache 2.0 CNCF project Ænix created and maintains with maintainers from other companies. Ænix Public Cloud Platform is for organizations that sell cloud capacity: hosting providers, MSPs, telcos and national operators, with the Ænix billing system, WHMCS integration and a brandable customer portal. Ænix Private Cloud Platform is for regulated organizations that run cloud for themselves, with DORA- and NIS2-aligned architecture, encryption and audit logging designed with you, and a developer self-service layer. Ænix AI Platform adds multi-tenant GPU scheduling, model serving and vector databases for inference and fine-tuning on owned hardware. Alongside them, Ænix offers enterprise support for self-run Cozystack and a WHMCS integration for hosters. The three platforms are one engine with different surfaces switched on, so combining them is a configuration decision rather than a second procurement.**
 quick_facts:
@@ -34,9 +36,14 @@ faq:
     a: "Yes, and the growth path is deliberately not a replatform. A provider that starts on the price list at provider scale and grows into a multi-region national operator switches multi-region on and keeps its portal, its billing and its tenants. An enterprise that starts with a regulated private cloud and later wants GPU tenancy adds it on the same substrate, inside the tenancy boundary the auditor already reviewed."
   - q: "Is there vendor lock-in?"
     a: "The core is Apache 2.0 with no per-CPU or per-core licensing, and it is a CNCF project rather than an Ænix-owned codebase, so the engine outlives any commercial relationship with us. The proprietary Ænix modules (billing system, WHMCS integration) and Ænix support are what stop if you leave; you keep running the open-source platform on the same hardware."
-aliases:
-  - /products/aenix-platform/
-hreflang_de: /de/produkte/
+# Not built since 2026-12-04 (team review of PR #220: the lineup page was a
+# Figma overview, reachable only from the 404 page). /products/ redirects to
+# the /solutions/ overview (page map 2026-12-04, alias in content/solutions/_index.md).
+# The section stays: it holds /products/cozystack/ and the support page.
+build:
+  render: never
+sitemap:
+  disable: true
 ---
 
 **Three platforms on one engine, plus two products around it. The platforms are not tiers and not alternatives — they are different surfaces on the same Cozystack foundation, and they combine.**
@@ -45,9 +52,9 @@ hreflang_de: /de/produkte/
 
 | If the capacity goes to… | You need | Platform |
 |---|---|---|
-| Customers who are not you | Billing, payments, customer portal, tenant suspension, resale | **[Public Cloud Platform](/products/public-cloud-platform/)** |
-| Your own business units, under regulation | DORA / NIS2-aligned architecture, encryption, audit logging | **[Private Cloud Platform](/products/private-cloud-platform/)** |
-| Inference, fine-tuning, RAG on your own GPUs | GPU tenancy, fractional GPU sharing, model serving, vector databases | **[AI Platform](/products/ai-platform/)** |
+| Customers who are not you | Billing, payments, customer portal, tenant suspension, resale | **[Public Cloud Platform](/solutions/public-cloud-platform/)** |
+| Your own business units, under regulation | DORA / NIS2-aligned architecture, encryption, audit logging | **[Private Cloud Platform](/solutions/enterprise-cloud-platform/)** |
+| Inference, fine-tuning, RAG on your own GPUs | GPU tenancy, fractional GPU sharing, model serving, vector databases | **[AI Platform](/solutions/ai-cloud-platform/)** |
 
 ## They combine — that is the design, not a concession
 
@@ -74,7 +81,7 @@ A complete public-cloud product for hosting providers: full billing back-end and
 
 From $1,250 per 10 nodes per month at provider scale, live in weeks once the hardware is ready; multi-region operator programmes quoted per RFP.
 
-[Ænix Public Cloud Platform →](/products/public-cloud-platform/)
+[Ænix Public Cloud Platform →](/solutions/public-cloud-platform/)
 
 ## Ænix Private Cloud Platform
 
@@ -84,7 +91,7 @@ One Kubernetes-native platform that runs alongside VMware, OpenNebula and OpenSh
 
 Quoted per RFP: a 14- or 28-day assessment, then a 3-12 month build depending on scope.
 
-[Ænix Private Cloud Platform →](/products/private-cloud-platform/)
+[Ænix Private Cloud Platform →](/solutions/enterprise-cloud-platform/)
 
 ## Ænix AI Platform
 
@@ -94,7 +101,7 @@ Multi-tenant GPU scheduling, model serving, vector databases, object storage and
 
 Quoted per RFP: a 14- or 28-day assessment, then a 3-12 month build depending on scope.
 
-[Ænix AI Platform →](/products/ai-platform/)
+[Ænix AI Platform →](/solutions/ai-cloud-platform/)
 
 ---
 
@@ -104,13 +111,13 @@ Quoted per RFP: a 14- or 28-day assessment, then a 3-12 month build depending on
 
 SLA-backed support from the maintainers on the published tiers, from $1,250 per 10 physical nodes per month. It is the same subscription as Public Cloud Platform: every tier includes the proprietary Ænix commercial modules (billing system and WHMCS integration), which a self-run team can simply leave unused. The common entry point for teams on Hetzner, OVH or leased bare metal.
 
-[Enterprise support for Cozystack →](/products/cozystack-enterprise-support/)
+[Enterprise support for Cozystack →](/pricing/)
 
 ## WHMCS integration
 
 **For hosters already running WHMCS.** A proprietary Ænix module that adds Cozystack services — Kubernetes clusters, managed databases, VMs, message brokers, object storage and GPU — to the panel you already operate, with usage metering and billing wired through. Included in every Public Cloud Platform tier.
 
-[WHMCS integration →](/products/whmcs-integration/)
+[WHMCS integration →](/solutions/whmcs-public-cloud/)
 
 ---
 

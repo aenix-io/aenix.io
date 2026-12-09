@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+{{- /* Case study page, 2026 theme (Figma "10 · Cases", template 285:4913 /
+       306:5969). Copy: data/v2/cases/<v2_data>.yaml; related cards come
+       from data/v2/cases/hub.yaml. The markdown body is not rendered; the
+       front-matter FAQ is (it also feeds the FAQPage JSON-LD).
+       Section backgrounds alternate by position (cases.css). */ -}}
+{{- $key := .Params.v2_data -}}
+{{- $c := index site.Data.v2.cases $key -}}
+{{- if not $c }}{{ errorf "v2-case: missing data/v2/cases/%s.yaml (%s)" $key .File.Path }}{{ end -}}
+{{- $cards := site.Data.v2.cases.hub.cards -}}
+<html lang="{{ site.LanguageCode | default "en" }}" data-theme="dark">
+<head>
+  {{ partial "v2/head.html" . }}
+</head>
+<body class="v2 v2-cases v2-case">
+  <a class="skip-link" href="#content">Skip to content</a>
+  {{ partial "v2/header.html" . }}
+  <main id="content" class="cases-main" data-pagefind-body data-pagefind-meta="title:{{ $c.title }} {{ $c.accent }}">
+    <section class="case-hero" aria-labelledby="case-title">
+      <div class="container">
+        <a class="case-back" href="/cases/">{{ partial "v2/icon.html" (dict "name" "arrow-left" "size" 16) }}All case studies</a>
+        <div class="case-hero__grid">
+          <div class="case-hero__copy">
+            <p class="cases-label">{{ $c.industry }}</p>
+            <h1 class="case-hero__title" id="case-title">
+              <span class="cases-line">{{ partial "v2/nobr.html" $c.title }}</span>
+              <span class="cases-line cases-accent">{{ partial "v2/nobr.html" $c.accent }}</span>
+            </h1>
+            <p class="case-hero__lead">{{ $c.lead }}</p>
+          </div>
+          <div class="case-metrics" role="group" aria-label="Key figures">
+            <div class="case-metrics__main">
+              <p class="case-metrics__value cases-accent">{{ $c.outcome.value }}</p>
+              <div class="case-metrics__context">
+                <p class="case-metrics__label">{{ $c.outcome.label }}</p>
+                <p class="case-metrics__scope">{{ $c.outcome.scope }}</p>
+              </div>
+            </div>
+            <div class="case-metrics__stats">
+              {{- range $c.stats }}
+              <div class="case-stat">
+                <p class="case-stat__value">{{ .value }}</p>
+                <p class="case-stat__label">{{ .label }}</p>
+              </div>
+              {{- end }}
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    {{- with $c.challenge }}
+    <section class="case-section" id="challenge" aria-labelledby="challenge-title">
+      <div class="container case-challenge">
+        <div class="case-challenge__copy">
+          <h2 class="case-head__title" id="challenge-title">{{ partial "v2/nobr.html" .title }}</h2>
+          {{- range .paragraphs }}
+          <p>{{ . }}</p>
+          {{- end }}
+        </div>
+        <div class="case-needs">
+          <h3 class="case-needs__title">{{ .panel }}</h3>
+          <ul class="case-needs__list" role="list">
+            {{- range .needs }}
+            <li><strong>{{ partial "v2/nobr.html" .title }}</strong> <span>{{ .text }}</span></li>
+            {{- end }}
+          </ul>
+        </div>
+      </div>
+    </section>
+    {{- end }}
+
+    {{- with $c.architecture }}
+    <section class="case-section" id="architecture" aria-labelledby="architecture-title">
+      <div class="container">
+        <div class="case-head">
+          <h2 class="case-head__title" id="architecture-title">{{ partial "v2/nobr.html" .title }}</h2>
+          <p class="case-head__intro">{{ .text }}</p>
+        </div>
+        {{ partial "v2/cases/diagram.html" . }}
+        {{- with .note }}
+        <p class="case-note">{{ . }}</p>
+        {{- end }}
+      </div>
+    </section>
+    {{- end }}
+
+    {{- with $c.incident }}
+    <section class="case-section" id="incident" aria-labelledby="incident-title">
+      <div class="container">
+        <div class="case-head">
+          <h2 class="case-head__title" id="incident-title">{{ partial "v2/nobr.html" .title }}</h2>
+        </div>
+        <div class="case-incident">
+          <ol class="case-timeline" role="list" data-reveal>
+            {{- range .stages }}
+            <li>
+              <h3 class="case-timeline__stage">{{ partial "v2/nobr.html" .title }}</h3>
+              <p>{{ .text }}</p>
+            </li>
+            {{- end }}
+          </ol>
+          {{- with .outcome }}
+          <div class="case-recovery">
+            <span class="icon-tile icon-tile--lg" aria-hidden="true">{{ partial "v2/icon.html" (dict "name" .icon "size" 23 "stroke" 1.58) }}</span>
+            <p class="case-recovery__value cases-accent">{{ .value }}</p>
+            <p class="case-recovery__label">{{ .label }}</p>
+            <p>{{ .text }}</p>
+          </div>
+          {{- end }}
+        </div>
+      </div>
+    </section>
+    {{- end }}
+
+    {{- with $c.implementation }}
+    <section class="case-section" id="implementation" aria-labelledby="implementation-title">
+      <div class="container">
+        <div class="case-head">
+          <h2 class="case-head__title" id="implementation-title">{{ partial "v2/nobr.html" .title }}</h2>
+        </div>
+        {{ partial "v2/cases/icon-cards.html" .items }}
+      </div>
+    </section>
+    {{- end }}
+
+    {{- with $c.results }}
+    <section class="case-section" id="results" aria-labelledby="results-title">
+      <div class="container">
+        <div class="case-head">
+          <h2 class="case-head__title" id="results-title">{{ partial "v2/nobr.html" .title }}</h2>
+        </div>
+        {{ partial "v2/cases/icon-cards.html" .items }}
+        {{- if or .roadmap .disclosure }}
+        <div class="case-results__notes">
+          {{- with .roadmap }}
+          <div class="case-roadmap">
+            <h3 class="case-roadmap__title">{{ partial "v2/nobr.html" .title }}</h3>
+            <p>{{ .text }}</p>
+          </div>
+          {{- end }}
+          {{- with .disclosure }}
+          <p class="case-disclosure">{{ . }}</p>
+          {{- end }}
+        </div>
+        {{- end }}
+      </div>
+    </section>
+    {{- end }}
+
+    {{- with $c.related }}
+    <section class="case-section" id="related" aria-labelledby="related-title">
+      <div class="container">
+        <div class="case-head">
+          <h2 class="case-head__title" id="related-title">{{ .title | default "Related deployments" }}</h2>
+          {{- with .text }}<p class="case-head__intro">{{ . }}</p>{{ end }}
+        </div>
+        <div class="case-grid" data-reveal>
+          {{- range .cards }}{{ partial "v2/cases/card.html" (dict "card" (index $cards .)) }}{{ end }}
+        </div>
+        <a class="link-arrow link-arrow--forward case-all" href="/cases/">All case studies {{ partial "v2/icon.html" (dict "name" "arrow-right" "size" 16) }}</a>
+      </div>
+    </section>
+    {{- end }}
+
+    {{ partial "v2/product/faq.html" . }}
+    {{ partial "v2/cases/cta.html" $c.cta }}
+  </main>
+  {{ partial "v2/footer.html" . }}
+  {{ partial "v2/scripts.html" . }}
+</body>
+</html>

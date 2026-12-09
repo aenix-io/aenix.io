@@ -1,0 +1,138 @@
+# Home page copy for the 2026 theme (themes/aenix-v2/layouts/index.html).
+# Source: Figma "Ænix - Полный редизайн", Homepage / Dark / 1440 (4:20).
+# Button labels: three words at most (Viktoriia, 2026-12-02).
+# Section kickers (small uppercase labels) follow Figma: hero, every section
+# head that has one in the design, and the tour panels.
+
+hero:
+  kicker: Open cloud infrastructure
+  title: Your infrastructure.
+  accent: Your cloud.
+  lead: Ænix builds and supports cloud platforms on infrastructure you control, powered by open-source Cozystack. For public cloud, enterprise IT and AI workloads.
+  primary: { label: Book a call, url: /contact/ }
+  secondary: { label: Explore the live demo, url: /demo/ }
+  diagram:
+    title: Platform architecture
+    products:
+      - { name: Public Cloud, sub: Build a cloud, icon: cloud, url: /solutions/public-cloud-platform/ }
+      - { name: Enterprise, sub: Internal cloud, icon: layers, url: /solutions/enterprise-cloud-platform/ }
+      - { name: AI Platform, sub: Run AI, icon: cpu, url: /solutions/ai-cloud-platform/ }
+    foundation: { name: Cozystack, sub: Open-source cloud foundation, badge: CNCF, url: /products/cozystack/ }
+    hardware: { name: Your hardware, sub: "Compute, storage, network" }
+
+solutions:
+  kicker: Solutions
+  title: What are you building?
+  intro: Start with the outcome you need. Each solution runs on the same Cozystack foundation.
+  items:
+    - { icon: cloud, title: Public Cloud Platform, text: "Give customers your own cloud storefront, portal and billing on infrastructure you operate.", link: Explore Public Cloud, url: /solutions/public-cloud-platform/ }
+    - { icon: layers, title: Enterprise Cloud Platform, text: "Run a private cloud on your infrastructure, with an internal developer platform and support.", link: Explore Enterprise Cloud, url: /solutions/enterprise-cloud-platform/ }
+    - { icon: cpu, title: AI Cloud Platform, text: "Offer models, applications and GPU compute services on infrastructure you control.", link: Explore AI Platform, url: /solutions/ai-cloud-platform/ }
+
+  # Figma "Review · Swiss case on homepage" (362:5783), now in all home frames
+  # (369:3800): one proof strip under the three cards.
+  story:
+    kicker: Customer story
+    title: One sovereign cloud across three Swiss data centres
+    link: Read the case study
+    url: /cases/sovereign-public-cloud/
+
+platform:
+  kicker: Platform
+  title: Explore the platform
+  intro: See how teams order cloud services, run infrastructure, manage databases, track billing and use AI models.
+  tabs:
+    - tab: Marketplace
+      kicker: Marketplace
+      title: Provision cloud services from one catalogue.
+      points: [Order virtual machines and Kubernetes clusters, S3-compatible object storage, A self-service catalogue for teams and customers]
+      button: { label: Open the marketplace, url: /demo-app/, new_tab: true }   # Figma 4:223
+      link: { label: Explore Public Cloud, url: /solutions/public-cloud-platform/ }
+      window: Ænix Platform · Marketplace
+      image: { src: v2/img/portal-marketplace.png, width: 1720, height: 1012, alt: "Ænix Platform marketplace: virtual machines, Kubernetes, S3 buckets, AI Gateway and managed databases, each with an Order button" }
+    - tab: Infrastructure
+      kicker: Cloud infrastructure
+      title: Run and oversee cloud resources.
+      points: [Find virtual machines and Kubernetes in the console, See CPU and memory quotas by tenant, Check the status of deployed services]
+      button: { label: Explore Cozystack, url: /products/cozystack/ }
+      link: { label: Read Cozystack docs, url: "https://cozystack.io/docs/", external: true }
+      window: Cozystack · Console
+      image: { src: v2/img/cozystack-console-apps.png, width: 1525, height: 900, alt: "Cozystack console listing a tenant's virtual machines and Kubernetes clusters with CPU and memory quotas" }
+    - tab: Self-service & billing
+      kicker: Self-service & billing
+      title: Let customers manage their cloud and billing.
+      points: [Manage cloud projects and ordered resources, "View usage, invoices and balance", Manage billing from the same portal]
+      button: { label: Open billing demo, url: "/demo-app/?route=%2Faccounting%2Faccount-acme-corp%2Finvoices%3Fproject%3Dproduction" }
+      link: { label: Explore Public Cloud Platform, url: /solutions/public-cloud-platform/ }
+      window: Ænix Platform · Billing
+      image: { src: v2/img/portal-billing-invoices.png, width: 1260, height: 740, alt: "Ænix Platform billing: invoices, usage and account balance for a customer project", fit: cover }
+    - tab: Databases
+      kicker: Managed databases
+      title: Deploy databases from the catalogue.
+      points: ["PostgreSQL, MariaDB and ClickHouse", Managed database services in the Cozystack dashboard, Deploy into the tenant you select]
+      button: { label: Read Cozystack docs, url: "https://cozystack.io/docs/", external: true }
+      link: { label: See the dashboard release, url: "https://cozystack.io/blog/2026/05/cozystack-1-4-new-dashboard-persistent-workers-backup-strategies-gpu-sharing/", external: true }
+      window: Cozystack dashboard · PaaS
+      image: { src: v2/img/cozystack-dashboard-paas.png, width: 1387, height: 815, alt: "Cozystack dashboard catalogue of managed PostgreSQL, MariaDB and ClickHouse services" }
+    - tab: AI Gateway
+      kicker: AI Gateway
+      title: Test models and track usage.
+      points: [Connect your app through the API, Choose a model and test it in the playground, Track usage against your budget]
+      button: { label: Explore AI Platform, url: /solutions/ai-cloud-platform/ }
+      link: { label: See a GPU deployment, url: /cases/bare-metal-gpu-inference/ }
+      window: Ænix Platform · AI Gateway
+      image: { src: v2/img/portal-ai-gateway.png, width: 1525, height: 1000, alt: "Ænix AI Gateway: model playground, API keys and token usage against a budget", fit: cover }
+
+cases:
+  kicker: Customer stories
+  title: What customers built
+  items:
+    - { category: Public cloud, title: "Resilient Cloud Portal for 10,000+ Users", text: "A financial group automated service requests across OpenNebula, VMware and Kubernetes through one portal.", link: Read the unified portal case, url: /cases/unified-cloud-portal-financial-group/, icon: layers }
+    - { category: Public cloud, title: Swiss Sovereign Cloud with Three-Site Replication, text: "A Swiss provider built a public cloud with synchronous storage replication and recovered from an incident without losing data.", link: Read the Swiss cloud case, url: /cases/sovereign-public-cloud/, icon: network }
+    - { category: Academic computing, title: Hybrid AI Cloud for Large-Scale Research, text: "An academic platform uses GPUs across its own hardware and public and sovereign clouds, with around 11,000 active users.", link: Read the academic GPU case, url: /cases/multicloud-academic-gpu/, icon: cpu }
+    - { category: Hosting providers, title: Hyperscaler-Grade Services via WHMCS, text: "Hosters can offer cloud services in their existing storefront, meter usage and bill customers through WHMCS.", link: Explore the WHMCS integration, url: /solutions/whmcs-public-cloud/, icon: file-text }
+  more: { label: All customer stories, url: /cases/ }
+
+testimonials:
+  kicker: Testimonials
+  title: What customers say
+  items:
+    - { quote: "Aenix has been a true partner in building Hikube, our Swiss sovereign cloud.", name: Matthieu Robin, role: "CEO, Hidora & Hikube", photo: /v2/img/avatar-matthieu-robin.jpg, logo: /v2/img/testimonial-logo-hikube-dark.png, logo_w: 103, logo_h: 27, company: Hikube }
+    - { quote: "…we can promise our customers infrastructure control, not just a workspace.", name: Alexandru Popescu, role: "CEO, Nuvolos", photo: /v2/img/avatar-alexandru-popescu.jpg, logo: /v2/img/testimonial-logo-nuvolos-dark.png, logo_w: 105, logo_h: 27, company: Nuvolos }
+    - { quote: "…they listen, move fast, and solve customer problems instead of sending them into a support maze.", name: Qasym Majen, role: "Founder, QOSI", photo: /v2/img/avatar-qasym-majen.jpg, logo: /v2/img/testimonial-logo-qosi-dark.png, logo_w: 80, logo_h: 28, company: QOSI }
+  more: { label: More customer testimonials, url: "/products/cozystack/#who-runs-cozystack-in-production" }
+
+logos:
+  title: Running in production
+  text: Hosting providers running Ænix Public Cloud Platform in production.
+  items:
+    - { name: GoHost.kz, file: gohost }
+    - { name: HDReady, file: hdready }
+    - { name: BeBy Cloud, file: beby }
+    - { name: HiKube, file: hikube }
+    - { name: UseTech, file: usetech }
+    - { name: Cloupard, file: cloupard }
+    - { name: Cloudsy, file: cloudsy }
+
+roadmap:
+  kicker: Enterprise
+  title: From discovery to production
+  lead: Work with the team that builds Cozystack from your first architecture discussion through rollout and support.
+  button: { label: Discuss your deployment, url: /contact/ }
+  steps:
+    - { title: Discovery, text: "Discuss the workloads, constraints and what a successful deployment looks like." }
+    - { title: Pilot, text: Validate the architecture and the deployment plan with a representative workload. }
+    - { title: Migration and rollout, text: Move workloads in stages and prepare the platform for production. }
+    - { title: Production and support, text: Operate the platform with ongoing engineering support. }
+
+reliability:
+  title: Support, security and engineering
+  items:
+    - { icon: life-buoy, title: Support and SLA, text: "Compare coverage, incident response and engineering assistance across support tiers.", link: Explore support, url: /pricing/ }
+    - { icon: shield-check, title: Security and compliance, text: "Review security controls, compliance evidence and ISO/IEC 27001:2022 certification.", link: Review compliance, url: /certification/#security-compliance }
+    - { icon: code, title: Open-source engineering, text: Meet the team behind Cozystack and explore the work it maintains with the community., link: Explore Cozystack, url: "https://github.com/cozystack/cozystack", external: true }
+
+cta:
+  title: Let’s plan your own cloud.
+  text: Bring your current stack and the workloads you need to run. We’ll discuss your options and where to start.
+  button: { label: Ask an engineer, url: /contact/ }

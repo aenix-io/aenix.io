@@ -1,0 +1,9 @@
+{{- /* Section heading: optional kicker, title, optional intro on the right.
+       dict "id" "kicker" "title" "intro" */ -}}
+<div class="section-head{{ if .intro }} section-head--split{{ end }}">
+  <div>
+    {{- with .kicker }}<span class="t-label section-head__kicker">{{ . }}</span>{{ end }}
+    <h2 class="t-section" id="{{ .id }}">{{ .title }}</h2>
+  </div>
+  {{- with .intro }}<p class="t-lead section-head__intro">{{ . }}</p>{{ end }}
+</div>

@@ -1,5 +1,7 @@
 ---
+layout: "v2-resource"   # 2026 design (Figma 12 · Resources): copy in `resource:` below + data/v2/resources/download.yaml; the markdown body is not rendered
 title: "VMware Migration Assessment Checklist — download free"
+seo_title: "VMware Migration Assessment Checklist"   # = the Figma H1 (owner's rule)
 description: "A free 25-point checklist for a VMware exit: inventory, dependencies, network and storage redesign, multi-tenancy, GPU, sovereignty and cost trajectory."
 primary_keyword: "VMware migration checklist"
 secondary_keywords:
@@ -7,12 +9,9 @@ secondary_keywords:
   - "VMware migration assessment"
 type: "page"
 related_pages:
-  - /migration/vmware/
-  - /alternatives/vmware-alternative/
-  - /services/platform-readiness-assessment/
-  - /products/public-cloud-platform/
-  - /products/private-cloud-platform/
-hreflang_de: /de/ressourcen/vmware-migrations-checkliste/
+  - /blog/2026/05/cozystack-vs-vmware-deep-dive/
+  - /solutions/public-cloud-platform/
+  - /solutions/enterprise-cloud-platform/
 language: "en"
 quick_facts_style: "rows"
 faq_style: "rows"
@@ -44,11 +43,28 @@ faq:
     a: "Yes. The checklist supports internal discovery; for TCO modelling and architecture design, Ænix runs a fixed-price Platform Readiness Assessment of 14 or 28 days. The resulting build is quoted after the assessment; support tiers for self-run Cozystack start at $1,250 per 10 nodes per month."
   - q: "Does the checklist address AI and GPU workloads?"
     a: "Yes. It compares VMware vGPU to KubeVirt vGPU so teams running GPU-backed AI/ML workloads can plan how those map onto a Kubernetes-based platform after a VMware exit."
+
+# v2-resource copy (Figma). `form` is the lead-magnet key of the pipedrive-form shortcode.
+resource:
+  form: vmware-migration-checklist
+  kicker: "Migration · PDF"
+  title: "VMware Migration Assessment Checklist"
+  lead: "Use a 25-point checklist to inventory VMware workloads and identify what you need to validate before a migration."
+  inside:
+    - icon: book
+      title: "Workload inventory"
+      text: "Record VMs, operating systems, criticality and dependencies such as NSX and vSAN."
+    - icon: network
+      title: "Target architecture"
+      text: "Flag networking, storage, tenant and GPU requirements that may need a redesign."
+    - icon: check
+      title: "Operational readiness"
+      text: "Review recovery procedures, ownership and the cost inputs for your migration plan."
 ---
 
 **A 25-point checklist for organizations evaluating a VMware exit. Covers inventory, dependencies, networking, storage, multi-tenancy, AI/GPU, sovereignty, and operational readiness. Used by Ænix during Platform Readiness Assessments (14 or 28 days) and offered free to teams in early evaluation.**
 
-> **Pairs with:** **[Ænix Public Cloud Platform](/products/public-cloud-platform/)** for hosting providers exiting VMware Cloud Director; **[Private Cloud Platform](/products/private-cloud-platform/)** for regulated enterprises exiting VCF.
+> **Pairs with:** **[Ænix Public Cloud Platform](/solutions/public-cloud-platform/)** for hosting providers exiting VMware Cloud Director; **[Private Cloud Platform](/solutions/enterprise-cloud-platform/)** for regulated enterprises exiting VCF.
 
 <div class="lead-magnet-form">
 {{< pipedrive-form type="lead-magnet" resource="vmware-migration-checklist" >}}
@@ -91,17 +107,15 @@ faq:
 
 ## After downloading
 
-The checklist gives you the structured discovery your organization can do internally. For deeper assessment with TCO modelling and architecture design, see **[Platform Readiness Assessment](/services/platform-readiness-assessment/)** or **[VMware migration hub](/migration/vmware/)**.
+The checklist gives you the structured discovery your organization can do internally. For deeper assessment with TCO modelling and architecture design, see **[Platform Readiness Assessment](/contact/)** or **VMware migration hub**.
 
 ---
 
 ## Related resources
 
-- **[VMware migration](/migration/vmware/)** — how the migration itself runs
-- **[VMware alternative](/alternatives/vmware-alternative/)** — our recommendation
-- **[Cozystack vs VMware](/compare/cozystack-vs-vmware/)** — head-to-head comparison
-- **[Best VMware alternatives 2026](/alternatives/vmware-alternatives/)** — market comparison
-- **[Cloud repatriation](/solutions/cloud-repatriation/)** — when VMware exit aligns with hyperscaler exit
+- **[Cozystack vs VMware deep dive](/blog/2026/05/cozystack-vs-vmware-deep-dive/)** — head-to-head comparison
+- **[Best VMware alternatives in 2026](/blog/2026/05/best-vmware-alternatives-2026-detailed-comparison/)** — market comparison
+- **[Enterprise Cloud Platform](/solutions/enterprise-cloud-platform/)** — when VMware exit aligns with hyperscaler exit
 
 ---
 

@@ -1,0 +1,16 @@
+<section class="offer-case-section section--subtle" id="case-study" aria-labelledby="case-title">
+  <div class="container">
+    <div class="offer-case">
+      <div class="offer-case__copy">
+        <p class="offer-case__cat">{{ .category }}</p>
+        <h2 class="offer-case__title" id="case-title">{{ .title }}</h2>
+        <p class="offer-case__text">{{ .text }}</p>
+        <a class="link-arrow link-arrow--forward offer-case__link" href="{{ .url }}">Read the case study{{ partial "v2/icon.html" (dict "name" "arrow-right" "size" 16) }}</a>
+      </div>
+      <div class="offer-case__metric">
+        <span class="offer-case__value">{{ .metric }}</span>
+        <span class="offer-case__context">{{ .context }}</span>
+      </div>
+    </div>
+  </div>
+</section>

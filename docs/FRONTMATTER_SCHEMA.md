@@ -122,6 +122,8 @@ keywords: ["primary kw", "secondary kw"]
 
 ### Translations / hreflang (DE locale)
 
+Not used any more: the German site was withdrawn on 2026-12-03 and German alternates are not emitted. Do not add `hreflang_de` or a `de:` translation.
+
 ```yaml
 translations:
   de: /de/loesungen/dora-compliance/    # absolute path

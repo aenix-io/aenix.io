@@ -7,13 +7,22 @@
     - q: "Another question"
       a: "Another answer"
 
-  Minimum 4 entries enforced by seo/head.html validation. */}}
+  Minimum 4 entries enforced by seo/head.html validation.
+
+  Optional `faq_skip: [5]` lists zero-based entries that are no longer
+  shown on the page (e.g. answers that still quote prices); they are left
+  out here too, so the structured data always matches the visible FAQ. */}}
+{{- $skip := .Params.faq_skip | default slice -}}
+{{- $items := slice -}}
+{{- range $i, $item := .Params.faq -}}
+  {{- if not (in $skip $i) }}{{ $items = $items | append $item }}{{ end -}}
+{{- end -}}
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
-    {{- range $i, $item := .Params.faq -}}
+    {{- range $i, $item := $items -}}
       {{- if $i }},{{ end }}
       {
         "@type": "Question",

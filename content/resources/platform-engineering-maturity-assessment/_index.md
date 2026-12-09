@@ -1,14 +1,14 @@
 ---
+layout: "v2-resource"   # 2026 design (Figma 12 · Resources): copy in `resource:` below + data/v2/resources/download.yaml; the markdown body is not rendered
 title: "Platform Engineering Maturity Assessment — score your organization (free PDF)"
-seo_title: "Platform Engineering Maturity Assessment (free PDF)"
+seo_title: "Platform Engineering Maturity Assessment"   # = the Figma H1 (owner's rule)
 primary_keyword: "platform engineering maturity assessment"
 secondary_keywords:
   - "platform engineering maturity model"
   - "internal developer platform maturity"
 description: "A free 8-dimension self-assessment that scores your platform engineering practice on a 5-stage maturity scale, with the full rubric and a scoring sheet."
 type: "page"
-related_pages: ["/services/platform-engineering/", "/services/internal-developer-platform/", "/products/private-cloud-platform/", "/for/head-of-platform-engineering/"]
-hreflang_de: /de/ressourcen/platform-engineering-maturity-assessment/
+related_pages: ["/solutions/internal-developer-platform/", "/solutions/enterprise-cloud-platform/"]
 language: "en"
 quick_facts_style: "rows"
 faq_style: "rows"
@@ -40,11 +40,28 @@ faq:
     a: "Ænix created Cozystack, a CNCF Sandbox project licensed under Apache 2.0 that runs VMs and containers on one Kubernetes API, and co-maintains it with maintainers from other companies. Ænix Private Cloud Platform, which includes developer self-service, is built on it; Ænix also sells the services and assessments that help organizations adopt it."
   - q: "What do I receive when I download it?"
     a: "A PDF self-assessment you can print and walk through: the 5-stage rubric for each of the eight dimensions, a scoring sheet that totals into a maturity stage, and guidance on which dimensions to prioritize for investment."
+
+# v2-resource copy (Figma). `form` is the lead-magnet key of the pipedrive-form shortcode.
+resource:
+  form: platform-engineering-maturity-assessment
+  kicker: "Platform engineering · PDF"
+  title: "Platform Engineering Maturity Assessment"
+  lead: "Score your platform engineering practice against a five-stage rubric and identify where to invest next."
+  inside:
+    - icon: book
+      title: "Eight dimensions"
+      text: "Review portability, GitOps, observability, secrets, identity, tenancy, recovery and self-service."
+    - icon: network
+      title: "Scoring sheet"
+      text: "Use the rubric with your team to identify your current stage and areas that need attention."
+    - icon: check
+      title: "Priorities"
+      text: "Use your scores to decide where to focus your next platform investment."
 ---
 
 **An 8-dimension self-assessment that scores your platform engineering practice on a 5-stage maturity scale. Used by Ænix during Platform Readiness Assessment to baseline organizations before recommending Phase 2 work. Now available free for self-assessment.**
 
-> **Pairs with:** the developer self-service layer of **[Ænix Private Cloud Platform](/products/private-cloud-platform/)** — the Internal Developer Platform layer (GitLab, Argo CD, APIs, golden paths) on top of the Cozystack cloud foundation. Most assessment outcomes point to that layer as the structured next step.
+> **Pairs with:** the developer self-service layer of **[Ænix Private Cloud Platform](/solutions/enterprise-cloud-platform/)** — the Internal Developer Platform layer (GitLab, Argo CD, APIs, golden paths) on top of the Cozystack cloud foundation. Most assessment outcomes point to that layer as the structured next step.
 
 <div class="lead-magnet-form">
 {{< pipedrive-form type="lead-magnet" resource="platform-engineering-maturity-assessment" >}}
@@ -97,14 +114,14 @@ For each dimension, the same 5-stage rubric: Pre-platform → Shared infrastruct
 
 ## After downloading
 
-Walk through with engineering leadership. Identify priority dimensions. For deeper engagement see **[Platform engineering services](/services/platform-engineering/)** or **[Internal developer platform](/services/internal-developer-platform/)**.
+Walk through with engineering leadership. Identify priority dimensions. For deeper engagement see **[Internal Developer Platform](/solutions/internal-developer-platform/)**.
 
 ---
 
 ## Related resources
 
-- **[Platform engineering services](/services/platform-engineering/)** — engagement details
-- **[Internal developer platform](/services/internal-developer-platform/)** — IDP-specific
+- **[Internal Developer Platform](/solutions/internal-developer-platform/)** — engagement details
+- **[Internal developer platform](/solutions/internal-developer-platform/)** — IDP-specific
 - **[VMware migration checklist](/resources/vmware-migration-checklist/)** — adjacent
 
 ---

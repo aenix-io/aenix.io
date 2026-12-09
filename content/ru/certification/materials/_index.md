@@ -2,7 +2,12 @@
 title: "Материалы к экзамену CCF"
 description: "Семь уроков и шпаргалка — ровно то, что спрашивают на экзамене, и ничего сверх этого. Читаются за вечер, проверяются лабами."
 eyebrow: "Ænix Certification for Cozystack · подготовка"
-layout: "cert-materials"
+layout: "v2-cert-materials"
+# 2026 design: the layout of the English page (Figma 447:8310); the Russian
+# copy is the page's own, the cards show each lesson's description.
+actions:
+  - { label: "Скачать PDF", url: "/ru/certification/ccf-materials.pdf", download: true }
+  - { label: "Пробные вопросы", url: "/ru/certification/practice/" }
 language: "ru"
 url: "/ru/certification/materials/"
 hreflang_en: "/certification/materials/"

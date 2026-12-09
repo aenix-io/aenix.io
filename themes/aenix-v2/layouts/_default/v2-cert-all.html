@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+{{- /* /certification/materials/all/ and the Russian edition: every lesson of
+       the edition on one page, 2026 theme. No mockup of its own: the lesson
+       template's styling (Figma 447:8464) with the lesson list as the "On this
+       page" panel. It doubles as the source of the downloadable PDF
+       (scripts/build-ccf-pdf.py prints it; saving it from the browser gives
+       the same file): on paper the site chrome, the introduction and the
+       panel drop out, a cover with the contents opens the document, every
+       lesson starts on a new page, and the colours are the light theme's
+       (certification.css, "Print"). noindex: front matter robots. */ -}}
+{{- $t := partial "v2/cert/t.html" . -}}
+{{- $sec := .CurrentSection -}}
+{{- /* Lessons of this edition only: the EN and RU copies live in different sections. */ -}}
+{{- $lessons := (where $sec.RegularPages "Params.lesson" "!=" nil).ByParam "lesson" -}}
+<html lang="{{ $t.lang }}" data-theme="dark">
+<head>
+  {{ partial "v2/head.html" . }}
+</head>
+<body class="v2 v2-cert v2-cert-all">
+  <a class="skip-link" href="#content">{{ $t.skip }}</a>
+  {{ partial "v2/header.html" . }}
+  <main id="content" class="cert-main" data-tpl="cert-all">
+    {{- /* Paper only: cover and contents. */}}
+    <section class="cert-pcover" aria-hidden="true">
+      <img class="cert-pcover__logo" src="/images/logo-full-blue.svg" alt="" width="156" height="50">
+      <p class="cert-pcover__eyebrow">Ænix Certification for Cozystack</p>
+      <p class="cert-pcover__title">{{ $sec.Title }}</p>
+      <p class="cert-pcover__lead">{{ $sec.Params.lead | default (cond $t.ru "Семь уроков и шпаргалка — ровно то, что спрашивает экзамен Cozystack Certified Fundamentals." "Seven lessons and a cheat sheet — exactly what the Cozystack Certified Fundamentals exam asks about.") }}</p>
+      <ol class="cert-pcover__toc">
+        {{- range $lessons }}<li><span>{{ .Params.lesson }}</span>{{ .Title }}</li>{{ end }}
+      </ol>
+      <p class="cert-pcover__meta">
+        {{ cond $t.ru "Русское издание" "English edition" }} · {{ now.Format "2006-01" }}<br>
+        aenix.io{{ $sec.RelPermalink }}
+      </p>
+    </section>
+
+    {{ partial "v2/cert/hero.html" (dict
+        "page" .
+        "back" (dict "label" $t.materials "url" $sec.RelPermalink)
+        "title" .Title
+        "lead" .Description) }}
+
+    <section class="cert-read cert-read--all">
+      <div class="container cert-read__grid">
+        <div class="cert-read__main">
+          {{- range $lessons }}
+          {{- $html := .Content -}}
+          {{- range findRESubmatch `(<h[2-4][^>]*>)([^<]*)(</h[2-4]>)` $html -}}
+            {{- $html = replace $html (index . 0) (printf "%s%s%s" (index . 1) (replaceRE `(\S+-\S+)` `<span class="nobr">$1</span>` (index . 2)) (index . 3)) -}}
+          {{- end }}
+          {{- $html = replace (replace $html "<table>" `<div class="cert-table"><table>`) "</table>" "</table></div>" }}
+          <article class="cert-all__lesson" id="lesson-{{ .Params.lesson }}" aria-labelledby="lesson-{{ .Params.lesson }}-title">
+            <p class="cert-kicker">{{ .Params.card_kicker | default (printf "%s %d" $t.lesson (int .Params.lesson)) }}</p>
+            <h1 class="cert-all__title" id="lesson-{{ .Params.lesson }}-title">{{ partial "v2/nobr.html" .Title }}</h1>
+            <p class="cert-all__lead">{{ .Description }}</p>
+            <div class="cert-prose">{{ $html | safeHTML }}</div>
+          </article>
+          {{- end }}
+        </div>
+        <nav class="cert-toc" aria-labelledby="toc-title">
+          <h2 class="cert-toc__title" id="toc-title">{{ $t.on_this_page }}</h2>
+          <ul class="cert-toc__list" role="list">
+            {{- range $lessons }}
+            <li><a class="cert-linkrow" href="#lesson-{{ .Params.lesson }}"><span>{{ partial "v2/nobr.html" .Title }}</span>{{ partial "v2/icon.html" (dict "name" "chevron-right" "size" 20) }}</a></li>
+            {{- end }}
+          </ul>
+        </nav>
+      </div>
+    </section>
+  </main>
+  {{ partial "v2/footer.html" . }}
+  {{ partial "v2/scripts.html" . }}
+</body>
+</html>

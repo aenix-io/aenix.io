@@ -3,7 +3,7 @@ title: "Из чего собран Cozystack"
 description: "Три слоя, четыре варианта установки и почему платформа — это просто ещё один набор объектов Kubernetes."
 lesson: 1
 weight: 1
-layout: "cert-lesson"
+layout: "v2-cert-lesson"
 language: "ru"
 url: "/ru/certification/materials/architecture/"
 hreflang_en: "/certification/materials/architecture/"

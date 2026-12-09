@@ -1,0 +1,3 @@
+name = "aenix-v2"
+description = "Ænix site, 2026 redesign: two themes (dark default, light), Nunito Sans. Layered over themes/aenix while pages migrate."
+min_version = "0.151.0"

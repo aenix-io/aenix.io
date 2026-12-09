@@ -1,0 +1,259 @@
+/* ==========================================================================
+   404: /404.html (Figma "13 · 404 — Route not found", section 392:3639)
+   Phone sizes from the 390 frames, desktop from the 1440 frames. The scene
+   has two compositions: phone (342 × 310) below 600px, desktop (680 × 412)
+   from 600px. Scene positions are % of the room; text inside it uses cqi of
+   the scene, so it scales with the picture. Colours inside the scene are the
+   design's own and stay dark in the light theme, as in Figma.
+   ========================================================================== */
+
+.nf__section { padding-block: 35px 38px; }
+.nf__grid { display: grid; gap: 30px; align-items: center; }
+@media (min-width: 1100px) {
+  .nf__section {
+    display: grid;
+    align-items: center;
+    min-height: calc(100svh - 84px);
+    padding-block: 40px;
+  }
+  .nf__grid { grid-template-columns: minmax(0, 488px) minmax(0, 680px); justify-content: space-between; gap: 40px; }
+}
+
+/* ---- Message ------------------------------------------------------------ */
+.nf__intro { display: grid; gap: 13px; justify-items: start; }
+.nf__code {
+  color: var(--text-link);
+  font-size: 0.9375rem;               /* 15 → 16 */
+  line-height: 22px;
+  letter-spacing: 2px;
+  font-weight: 800;
+}
+.nf__title {
+  font-size: clamp(2.875rem, 2.2rem + 2.9vw, 4.75rem);   /* 46 → 76 */
+  line-height: 1.025;
+  letter-spacing: -0.0457em;          /* Figma Display / Mobile: -2.1 at 46 */
+  font-weight: 900;
+  text-wrap: wrap;                    /* the design breaks "Route not / found" */
+}
+.nf__lead { font-size: 1rem; line-height: 24px; }
+.nf__actions { display: flex; flex-wrap: wrap; gap: 12px; }
+.nf__actions .btn { padding-inline: 16px; }
+@media (min-width: 1100px) {
+  .nf__intro { gap: 20px; }
+  .nf__code { font-size: 1rem; }
+  .nf__title { line-height: 1.053; letter-spacing: -0.0592em; }  /* Display / Desktop: -4.5 at 76 */
+  .nf__lead { max-width: 392px; font-size: 1.25rem; line-height: 30px; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .nf__intro > *, .nf-scene { animation: hero-rise var(--dur-enter) var(--ease-out-expo) both; }
+  .nf__title { animation-delay: 60ms; }
+  .nf__lead { animation-delay: 120ms; }
+  .nf__actions { animation-delay: 180ms; }
+  .nf-scene { animation-delay: 220ms; }
+}
+
+/* ---- Scene -------------------------------------------------------------- */
+.nf-scene {
+  container-type: inline-size;
+  width: 100%;
+  max-width: 680px;
+  overflow: hidden;
+  border: 1px solid #263c60;
+  border-radius: 20px;
+  background: #0b1428;
+}
+.nf-room {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 342 / 310;
+  background: linear-gradient(108.94deg, #182f56 0%, #10213d 61.864%, #0c182e 84.746%);
+}
+.nf-room > * { position: absolute; margin: 0; }
+.nf-scene .nf-only-d { display: none; }
+
+/* Phone composition (342 × 310) */
+.nf-grid { left: -0.25%; width: 100.5%; top: 87.9%; height: 17.1%; }
+.nf-fox { left: -3.801%; top: 17.097%; width: 80.994%; height: auto; }
+.nf-rack { left: 66.959%; top: 40.968%; width: 26.023%; height: 41.613%; }
+.nf-rack svg { display: block; width: 100%; height: 100%; }
+.nf-routes { inset: 0; width: 100%; height: 100%; }
+.nf-connector { left: 80.117%; top: 93.548%; width: 13.45%; height: 6.452%; --plug: translate(-136.96%, -270%); }
+.nf-ember { left: 69.591%; top: 71.29%; width: 28.07%; height: 19.355%; overflow: hidden; }
+.nf-status { left: 69.591%; top: 33.548%; }
+.nf-tail { left: 55.848%; top: 23.548%; width: 5.263%; height: 5.161%; }
+.nf-bubble { left: 52.339%; top: 12.258%; }
+
+.nf-ember__p { position: absolute; display: block; }
+.nf-ember__p img { position: absolute; display: block; inset: 0; width: 100%; height: 100%; }
+/* A replaced image does not stretch between insets, so the two oversized parts get
+   explicit boxes (Figma: inset -1.53% -1.36% and -2.98% -0.82%). */
+.nf-ember__p1 img { top: -1.53%; left: -1.36%; width: 102.72%; height: 103.06%; }
+.nf-ember__p5 img { top: -2.98%; left: -0.82%; width: 101.64%; height: 105.96%; }
+.nf-only-m .nf-ember__p1 { inset: 6.38% 24% 41.49% 39.3%; }
+.nf-only-m .nf-ember__p2 { inset: 36.17% 7.24% 2.13% 5.73%; }
+.nf-only-m .nf-ember__p3 { inset: 67.02% 13.36% 2.13% 11.81%; }
+.nf-only-m .nf-ember__p4 { inset: 22.82% 3.99% 34.89% 9.77%; }
+.nf-only-m .nf-ember__p5 { inset: 18.09% 17.42% 54.26% 19.41%; }
+.nf-only-d .nf-ember__p1 { inset: 6.57% 23.93% 41.53% 39.28%; }
+.nf-only-d .nf-ember__p2 { inset: 36.23% 7.13% 2.33% 5.61%; }
+.nf-only-d .nf-ember__p3 { inset: 66.95% 13.26% 2.33% 11.7%; }
+.nf-only-d .nf-ember__p4 { inset: 22.94% 3.87% 34.96% 9.67%; }
+.nf-only-d .nf-ember__p5 { inset: 18.22% 17.33% 54.24% 19.33%; }
+
+/* Bubble and route status: sizes in cqi of the 342 px scene */
+.nf-bubble {
+  padding: 2.339cqi 3.801cqi;
+  border-radius: 4.094cqi;
+  background: #f3f8ff;
+  color: #102447;
+  font-size: 4.678cqi;
+  line-height: 5.848cqi;
+  font-weight: 800;
+  white-space: nowrap;
+  transform-origin: 20% 100%;
+}
+.nf-status {
+  display: flex;
+  align-items: center;
+  gap: 1.754cqi;
+  padding: 0.877cqi 2.339cqi;
+  border-radius: 1.462cqi;
+  background: #3b2a31;
+  color: #ffd2a0;
+  font-size: 3.509cqi;
+  line-height: 4.678cqi;
+  font-weight: 800;
+  white-space: nowrap;
+}
+.nf-status__light { flex: none; width: 1.754cqi; height: 1.754cqi; border-radius: 50%; background: #ffb05d; }
+
+/* Desktop composition (680 × 412) */
+@media (min-width: 600px) {
+  .nf-scene { border-radius: 24px; }
+  .nf-room { aspect-ratio: 680 / 412; background: linear-gradient(117.18deg, #182f56 0%, #10213d 61.864%, #0c182e 84.746%); }
+  .nf-scene .nf-only-d { display: block; }
+  .nf-scene .nf-only-m { display: none; }
+  .nf-grid { top: 84.35%; height: 15.75%; }
+  .nf-fox { left: 2.941%; top: 6.068%; width: 67.941%; }
+  .nf-rack { left: 70.735%; top: 32.524%; width: 20.441%; height: 47.33%; }
+  .nf-connector { left: 81.765%; top: 91.262%; width: 6.765%; height: 4.854%; --plug: translate(-195.65%, -395%); }
+  .nf-ember { left: 73.971%; top: 65.534%; width: 21.029%; height: 21.845%; }
+  .nf-status { left: 72.353%; top: 25%; gap: 0.882cqi; padding: 0.441cqi 1.176cqi; border-radius: 0.735cqi; font-size: 1.765cqi; line-height: 2.353cqi; }
+  .nf-status__light { width: 0.882cqi; height: 0.882cqi; }
+  .nf-tail { left: 58.676%; top: 22.816%; width: 2.647%; height: 3.883%; }
+  .nf-bubble { left: 56.912%; top: 12.864%; padding: 1.176cqi 2.794cqi; border-radius: 2.059cqi; font-size: 3.088cqi; line-height: 3.824cqi; }
+}
+
+/* Two texts in one slot; the state shows one of them */
+.nf-swap__up { display: none; }
+.nf-scene[data-state="backup"] .nf-swap__down { display: none; }
+.nf-scene[data-state="backup"] .nf-swap__up { display: inline; }
+
+/* ---- Route bar ---------------------------------------------------------- */
+.nf-bar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 68px;
+  padding: 12px;
+  background: #12223d;
+}
+.nf-routes-list { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
+.nf-routes-list[hidden], .nf-route[hidden] { display: none; }
+.nf-route {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 0 11px;
+  border: 1px solid #405d84;
+  border-radius: 10px;
+  background: #172c49;
+  color: #f2f7ff;
+  font: inherit;
+  font-size: var(--fs-button);
+  line-height: 20px;
+  font-weight: 800;
+  white-space: nowrap;
+  text-decoration: none;
+  cursor: pointer;
+  transition:
+    background-color var(--dur-fast) var(--ease-out),
+    border-color var(--dur-fast) var(--ease-out),
+    transform var(--dur-press) var(--ease-out);
+  -webkit-tap-highlight-color: transparent;
+}
+.nf-route--find { background: #203651; }
+.nf-route img { flex: none; width: 17px; height: 17px; transition: transform var(--dur-fast) var(--ease-out); }
+.nf-route:hover { background: #24406a; border-color: #5a7fae; color: #f2f7ff; }
+.nf-route:hover img { transform: translateX(3px); }
+.nf-route:active { transform: scale(0.97); }
+.nf-route:focus-visible { outline: 2px solid #75b4ff; outline-offset: 3px; }
+@media (min-width: 600px) {
+  .nf-bar { min-height: 80px; }
+  .nf-routes-list { gap: 11px; }
+  .nf-route { padding-inline: 15px; }
+}
+
+/* ---- Backup state: what "Find another route" changes --------------------- */
+.nf-cable-failed { transition: opacity 420ms var(--ease-out); }
+.nf-cable-backup { opacity: 0; stroke-dasharray: 1; stroke-dashoffset: 1; }
+.nf-connector { transition: transform 620ms var(--ease-out-expo); }
+.nf-ember { transition: opacity 360ms var(--ease-out), transform 360ms var(--ease-out); transform-origin: 50% 100%; }
+.nf-led { fill: #ffb05d; transition: fill 300ms var(--ease-out) 640ms; }
+.nf-status, .nf-status__light { transition: background-color 300ms var(--ease-out) 640ms, color 300ms var(--ease-out) 640ms; }
+
+.nf-scene[data-state="backup"] .nf-cable-failed { opacity: 0.32; }
+.nf-scene[data-state="backup"] .nf-cable-backup {
+  opacity: 1;
+  stroke-dashoffset: 0;
+  transition: stroke-dashoffset 700ms var(--ease-out-expo) 120ms;
+}
+.nf-scene[data-state="backup"] .nf-connector { transform: var(--plug); }
+.nf-scene[data-state="backup"] .nf-ember { opacity: 0; transform: scale(0.85) translateY(6%); }
+.nf-scene[data-state="backup"] .nf-led { fill: #5cc8ff; }
+.nf-scene[data-state="backup"] .nf-status { background: #1c3954; color: #abdeff; }
+.nf-scene[data-state="backup"] .nf-status__light { background: #5cc8ff; }
+
+@media (prefers-reduced-motion: no-preference) {
+  /* The fire is alive until the reroute */
+  .nf-ember__p2 img { transform-origin: 50% 100%; animation: nf-flicker 1.4s ease-in-out infinite alternate; }
+  .nf-ember__p3 img { transform-origin: 50% 100%; animation: nf-flicker 0.9s ease-in-out -0.3s infinite alternate; }
+  .nf-ember__p4 img, .nf-ember__p5 img { animation: nf-spark 1.1s ease-in-out infinite alternate; }
+  .nf-ember__p5 img { animation-delay: -0.5s; }
+  .nf-ember__p1 img { animation: nf-smoke 3.2s ease-in-out infinite; }
+
+  .nf-scene[data-state="backup"] .nf-bubble { animation: nf-pop 520ms var(--ease-out-expo) 700ms both; }
+  .nf-scene[data-state="backup"] .nf-swap__up { animation: nf-fade 300ms var(--ease-out) 640ms both; }
+  .nf-scene[data-state="backup"] .nf-route { animation: reveal-rise 480ms var(--ease-out-expo) both; }
+  .nf-scene[data-state="backup"] .nf-route:nth-child(2) { animation-delay: 60ms; }
+  .nf-scene[data-state="backup"] .nf-route:nth-child(3) { animation-delay: 120ms; }
+}
+@keyframes nf-flicker {
+  0%   { transform: scaleY(1) skewX(0deg); }
+  50%  { transform: scaleY(1.08) skewX(-2deg); }
+  100% { transform: scaleY(0.95) skewX(1.5deg); }
+}
+@keyframes nf-spark {
+  from { opacity: 0.45; }
+  to   { opacity: 1; }
+}
+@keyframes nf-smoke {
+  0%   { transform: translateY(0); opacity: 0.9; }
+  50%  { transform: translateY(-8%); opacity: 1; }
+  100% { transform: translateY(0); opacity: 0.9; }
+}
+@keyframes nf-pop {
+  0%   { transform: scale(0.86); }
+  100% { transform: none; }
+}
+@keyframes nf-fade {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .nf-cable-failed, .nf-cable-backup, .nf-connector, .nf-ember, .nf-led,
+  .nf-status, .nf-status__light, .nf-route, .nf-route img { transition: none !important; }
+}

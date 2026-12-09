@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+{{- /* Section overviews, 2026 theme: /resources/ (Figma "15", 447:7048) and
+       /solutions/ (Figma "14", 405:3719). Page map 2026-12-04 (kvaps): an
+       overview lists the same items as its header menu, so each group's links
+       come from data/v2/nav.yaml (menu group with the same title); the copy
+       is Figma's, in data/v2/overview.yaml. Styles: v2/css/overview.css.
+       /resources/: gradient H1, one card per menu group with its links.
+       /solutions/: split hero with the foundation diagram, one column per
+       audience with a card per solution, then the Cozystack and contact bands. */ -}}
+{{- $key := .Params.overview -}}
+{{- $o := index site.Data.v2.overview $key -}}
+{{- $texts := site.Data.v2.overview.texts -}}
+{{- $menu := index site.Data.v2.nav $key -}}
+{{- $groups := slice -}}
+{{- range $o.groups }}
+  {{- $g := . -}}
+  {{- $links := slice -}}
+  {{- $icon := .icon -}}
+  {{- range first 1 (where $menu.groups "title" .title) }}
+    {{- $links = .links -}}
+    {{- if not $icon }}{{ $icon = .icon }}{{ end -}}
+  {{- end }}
+  {{- $groups = $groups | append (dict "id" (replaceRE `-+` "-" (anchorize $g.title)) "title" $g.title "text" $g.text "icon" $icon "links" $links) -}}
+{{- end -}}
+<html lang="{{ site.LanguageCode | default "en" }}" data-theme="dark">
+<head>
+  {{ partial "v2/head.html" . }}
+</head>
+<body class="v2 v2-overview v2-overview--{{ $key }}">
+  <a class="skip-link" href="#content">Skip to content</a>
+  {{ partial "v2/header.html" . }}
+  <main id="content" class="ov-main" data-pagefind-body data-pagefind-meta="title:{{ $o.title }}{{ with $o.accent }} {{ . }}{{ end }}">
+  {{- if $o.diagram }}
+    {{- /* ---- /solutions/ ------------------------------------------------ */}}
+    <section class="ov-hero ov-hero--split" aria-labelledby="page-title">
+      <div class="container ov-hero__grid">
+        <div class="ov-hero__intro">
+          {{- with $o.kicker }}
+          <p class="ov-kicker">{{ . }}</p>
+          {{- end }}
+          <h1 class="ov-hero__title" id="page-title">
+            <span class="ov-line">{{ partial "v2/nobr.html" $o.title }}</span>
+            {{- with $o.accent }}
+            <span class="ov-line ov-line--link">{{ partial "v2/nobr.html" . }}</span>
+            {{- end }}
+          </h1>
+          <p class="ov-hero__lead">{{ partial "v2/nobr.html" $o.lead }}</p>
+          <div class="ov-actions">
+            {{- with $o.primary }}
+            <a class="btn btn--primary" href="{{ .url }}">{{ .label }}</a>
+            {{- end }}
+            {{- with $o.secondary }}
+            <a class="ov-more" href="{{ .url }}">{{ .label }}{{ partial "v2/icon.html" (dict "name" "arrow-right" "size" 20) }}</a>
+            {{- end }}
+          </div>
+        </div>
+        <ol class="ov-stack" role="list">
+          {{- range $i, $d := $o.diagram }}
+          <li class="ov-stack__step">
+            <div class="ov-stack__box{{ if $d.accent }} ov-stack__box--accent{{ end }}">
+              <span class="ov-glyph" aria-hidden="true">{{ partial "v2/icon.html" (dict "name" $d.icon "size" 23) }}</span>
+              <span class="ov-stack__labels">
+                <span class="ov-stack__title">{{ $d.title }}</span>
+                <span class="ov-stack__text">{{ partial "v2/nobr.html" $d.text }}</span>
+              </span>
+            </div>
+            {{- if lt (add $i 1) (len $o.diagram) }}
+            <span class="ov-stack__dir" aria-hidden="true">{{ partial "v2/icon.html" (dict "name" "chevron-down" "size" 20) }}</span>
+            {{- end }}
+          </li>
+          {{- end }}
+        </ol>
+      </div>
+    </section>
+
+    {{- with $o.catalogue }}
+    {{- $c := . }}
+    <section class="ov-catalogue" id="{{ $c.id }}" aria-labelledby="{{ $c.id }}-title">
+      <div class="container">
+        <h2 class="ov-catalogue__title" id="{{ $c.id }}-title">{{ $c.title }}</h2>
+        <div class="ov-audiences">
+          {{- range $groups }}
+          <section class="ov-audience" aria-labelledby="{{ .id }}-title">
+            <div class="ov-audience__head">
+              <span class="ov-glyph" aria-hidden="true">{{ partial "v2/icon.html" (dict "name" .icon "size" 23) }}</span>
+              <h3 class="ov-audience__title" id="{{ .id }}-title">{{ .title }}</h3>
+              <p class="ov-audience__text">{{ partial "v2/nobr.html" .text }}</p>
+            </div>
+            <ul class="ov-solutions" role="list" data-reveal>
+              {{- range .links }}
+              <li class="card ov-solution" data-spotlight>
+                <div class="ov-solution__copy">
+                  <h4 class="ov-solution__title">{{ partial "v2/nobr.html" .label }}</h4>
+                  {{- with index $texts .url }}
+                  <p class="ov-solution__text">{{ partial "v2/nobr.html" . }}</p>
+                  {{- end }}
+                </div>
+                <a class="ov-more card__stretch" href="{{ .url }}">{{ $c.link_label }}<span class="sr-only">: {{ .label }}</span>{{ partial "v2/icon.html" (dict "name" "arrow-right" "size" 20) }}</a>
+              </li>
+              {{- end }}
+            </ul>
+          </section>
+          {{- end }}
+        </div>
+      </div>
+    </section>
+    {{- end }}
+
+    {{- if or $o.featured $o.cta }}
+    <section class="ov-foundation" aria-label="{{ $o.section_label }}">
+      <div class="container ov-foundation__stack">
+        {{- range $band := slice (dict "d" $o.featured "mod" "featured") (dict "d" $o.cta "mod" "cta") }}
+        {{- with $band.d }}
+        <div class="ov-band ov-band--{{ $band.mod }}">
+          <div class="ov-band__copy">
+            <h2 class="ov-band__title">{{ partial "v2/nobr.html" .title }}</h2>
+            <p class="ov-band__text">{{ partial "v2/nobr.html" .text }}</p>
+          </div>
+          <a class="btn btn--primary ov-band__action" href="{{ .cta.url }}">{{ .cta.label }}</a>
+        </div>
+        {{- end }}
+        {{- end }}
+      </div>
+    </section>
+    {{- end }}
+  {{- else }}
+    {{- /* ---- /resources/ ------------------------------------------------ */}}
+    <section class="ov-hero" aria-labelledby="page-title">
+      <div class="container">
+        <div class="ov-hero__intro ov-hero__intro--wide">
+          <h1 class="ov-hero__title ov-hero__title--accent" id="page-title">{{ partial "v2/nobr.html" $o.title }}</h1>
+          <p class="ov-hero__lead">{{ partial "v2/nobr.html" $o.lead }}</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="ov-categories" aria-label="{{ $o.section_label }}">
+      <div class="container ov-cats" data-reveal>
+        {{- range $groups }}
+        <section class="ov-cat" id="{{ .id }}" aria-labelledby="{{ .id }}-title">
+          <div class="ov-cat__intro">
+            <span class="ov-cat__tile" aria-hidden="true">{{ partial "v2/icon.html" (dict "name" .icon "size" 20) }}</span>
+            <h2 class="ov-cat__title" id="{{ .id }}-title">{{ .title }}</h2>
+            <p class="ov-cat__text">{{ partial "v2/nobr.html" .text }}</p>
+          </div>
+          <hr class="ov-cat__rule">
+          <ul class="ov-cat__links" role="list">
+            {{- range .links }}
+            <li><a class="ov-cat__link" href="{{ .url }}"{{ if .external }} target="_blank" rel="noopener"{{ end }}><span>{{ partial "v2/nobr.html" .label }}{{ if .external }}<span class="sr-only"> (opens in a new tab)</span>{{ end }}</span>{{ partial "v2/icon.html" (dict "name" (cond (eq .external true) "external" "chevron-right") "size" 20) }}</a></li>
+            {{- end }}
+          </ul>
+        </section>
+        {{- end }}
+      </div>
+    </section>
+  {{- end }}
+  </main>
+  {{ partial "v2/footer.html" . }}
+  {{ partial "v2/scripts.html" . }}
+</body>
+</html>

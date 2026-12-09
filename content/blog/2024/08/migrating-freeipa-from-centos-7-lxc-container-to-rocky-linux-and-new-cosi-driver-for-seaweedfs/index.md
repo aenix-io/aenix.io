@@ -5,7 +5,6 @@ description: "Two updates from Ænix: a write-up on moving FreeIPA from a CentOS
 date: "2024-08-01"
 cover_image: "/img/blog/covers/migrating-freeipa-from-centos-7-lxc-container-to-rocky-linux-and-new-cosi-driver-for-seaweedfs.jpg"
 author: "Timur Tukaev"
-hreflang_de: "/de/blog/2024/08/freeipa-migration-rocky-linux-cosi-treiber-seaweedfs/"
 type: "article"
 topics: ["Kubernetes", "Cozystack", "Migration", "Storage", "FreeIPA"]
 language: "en"
@@ -43,6 +42,12 @@ quiz:
         - { text: "The Cozystack v1.0 release notes and feature highlights", correct: false }
         - { text: "FreeIPA migration from CentOS 7 LXC to Rocky Linux", correct: true }
       explanation: "The first part of the post points readers to a long-form FreeIPA migration article by Andrei Kvapil — covering an LXC container on CentOS 7 that had been non-functional for several months, debugging certificates, and migration to Rocky Linux."
+primary_topic: "networking-storage"
+blog_topics: ["networking-storage", "open-source-research"]
+cover_title: "FreeIPA on Rocky Linux and a COSI driver for SeaweedFS"
+# dateModified as before the 2026 redesign (front-matter-only edits on
+# 2026-12-03 are not content changes).
+lastmod: "2026-10-09T11:44:29+05:00"
 ---
 
 

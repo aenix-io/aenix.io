@@ -4,14 +4,22 @@ seo_title: "Cozystack 0.24–0.29: PXE provisioning and VM IPs"
 description: "Six Cozystack releases in six weeks: PXE machine provisioning, RTT monitoring between data centres, dedicated IP addresses for VMs and more."
 date: "2025-04-10"
 author: "Timur Tukaev"
-hreflang_de: "/de/blog/2025/04/cozystack-0-24-0-29-pxe-provisionierung-rtt-monitoring-ip-adressen-vms/"
 type: "announcement"
 topics: ["Kubernetes", "Cozystack", "KubeVirt", "Cilium", "Talos", "LINSTOR"]
 language: "en"
 cover_image: "/img/blog/medium/updates-to-the-open-source-platform-cozystack-0-24-0-29/cover.png"
 source_url: "https://medium.com/@tym83/updates-to-the-open-source-platform-cozystack-0-24-0-29-d47788ab7ebe"
-companion_landing: "/products/cozystack-enterprise-support/"
+companion_landing: "/pricing/"
 companion_label: "Need SLA-backed support for Cozystack? See enterprise support →"
+primary_topic: "platform-operations"
+blog_topics: ["platform-operations", "networking-storage"]
+cover_title: "Cozystack 0.24–0.29"
+# The cover_image is a screenshot/diagram/scan, kept in the body; until the
+# cover is redrawn the card shows the generated Figma-template cover.jpg.
+cover_placeholder: true
+# dateModified as before the 2026 redesign (front-matter-only edits on
+# 2026-12-03 are not content changes).
+lastmod: "2026-10-09T11:41:00+05:00"
 ---
 
 
@@ -74,7 +82,7 @@ This release focused on platform stabilization and introduced linstor-plunger sc
 - Increased maxLabelsTimeseries from 30 to 60.
 - Fixed the Goldfinger dashboard for tracking network latency in multi-datacenter clusters.
 
-**Details: **[v0.27.0](https://github.com/cozystack/cozystack/releases/tag/v0.27.0).
+**Details:** [v0.27.0](https://github.com/cozystack/cozystack/releases/tag/v0.27.0).
 
 ## Cozystack v0.26
 
@@ -88,7 +96,7 @@ This release improved stability for multi-datacenter configurations and added ne
 - Introduced LINSTOR volume snapshots (a step toward a full backup system).
 - Fixed TLS handling in etcd helm chart to prevent issues with expired root certificates (previously valid for 90 days).
 
-**Details: **[v0.26.0](https://github.com/cozystack/cozystack/releases/tag/v0.26.0), [v0.26.1](https://github.com/cozystack/cozystack/releases/tag/v0.26.1).
+**Details:** [v0.26.0](https://github.com/cozystack/cozystack/releases/tag/v0.26.0), [v0.26.1](https://github.com/cozystack/cozystack/releases/tag/v0.26.1).
 
 ## Cozystack v0.25
 
@@ -100,7 +108,7 @@ This release introduced cozy-proxy, a standalone tool for assigning dedicated IP
 - Updated Talos Linux to v1.9.3.
 - Tenant-specific users can now download kubeconfig.
 
-**Details: **[v0.25.0](https://github.com/cozystack/cozystack/releases/tag/v0.25.0), [v0.25.1](https://github.com/cozystack/cozystack/releases/tag/v0.25.1), [v0.25.2](https://github.com/cozystack/cozystack/releases/tag/v0.25.2), [v0.25.3](https://github.com/cozystack/cozystack/releases/tag/v0.25.3).
+**Details:** [v0.25.0](https://github.com/cozystack/cozystack/releases/tag/v0.25.0), [v0.25.1](https://github.com/cozystack/cozystack/releases/tag/v0.25.1), [v0.25.2](https://github.com/cozystack/cozystack/releases/tag/v0.25.2), [v0.25.3](https://github.com/cozystack/cozystack/releases/tag/v0.25.3).
 
 ![Cozystack v0.25 feature illustration](/img/blog/medium/updates-to-the-open-source-platform-cozystack-0-24-0-29/02.png)
 
@@ -114,7 +122,7 @@ This release added PXE provisioning for nodes to automatically deploy Talos Linu
 - Replaced darkhttp with the custom cozystack-assets-server.
 - Pre-installed Grafana plugins for faster startup.
 
-**Details: **[v0.24.0](https://github.com/cozystack/cozystack/releases/tag/v0.24.0), [v0.24.1](https://github.com/cozystack/cozystack/releases/tag/v0.24.1).
+**Details:** [v0.24.0](https://github.com/cozystack/cozystack/releases/tag/v0.24.0), [v0.24.1](https://github.com/cozystack/cozystack/releases/tag/v0.24.1).
 
 ![Cozystack v0.24 feature illustration](/img/blog/medium/updates-to-the-open-source-platform-cozystack-0-24-0-29/03.png)
 

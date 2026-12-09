@@ -1,9 +1,12 @@
 ---
-title: "How it all actually works"
+# Figma 447:8310 / 447:8464 name the lesson; before the 2026 redesign it was
+# titled "How it all actually works".
+title: "Cloud-native foundations"
 description: "Desired state, operators and GitOps — the four ideas everything else rests on."
 lesson: 7
 weight: 7
-layout: "cert-lesson"
+layout: "v2-cert-lesson"
+card_text: "Review the Kubernetes terms used in the exam."
 language: "en"
 url: "/certification/materials/cloud-native/"
 hreflang_ru: "/ru/certification/materials/cloud-native/"

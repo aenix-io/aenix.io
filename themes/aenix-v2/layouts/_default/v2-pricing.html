@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+{{- /* /pricing/ = Enterprise Support, 2026 theme (Figma "04 · Pricing ·
+       Enterprise Support"). Copy: data/v2/pricing.yaml; FAQ: front matter. */ -}}
+{{- $d := site.Data.v2.pricing -}}
+<html lang="{{ site.LanguageCode | default "en" }}" data-theme="dark">
+<head>
+  {{ partial "v2/head.html" . }}
+</head>
+<body class="v2 v2-pricing">
+  <a class="skip-link" href="#content">Skip to content</a>
+  {{ partial "v2/header.html" . }}
+  <main id="content" data-pagefind-body data-pagefind-meta="title:Pricing · Enterprise Support">
+
+    {{- with $d.intro }}
+    <section class="price-intro" aria-labelledby="price-title">
+      <div class="container price-intro__grid">
+        <div class="price-intro__copy">
+          <h1 class="price-intro__title" id="price-title">{{ .title }}</h1>
+          <p class="t-lead">{{ .lead }}</p>
+          <div class="offer-hero__actions price-intro__actions">
+            <a class="btn btn--primary btn--signal" href="{{ .primary.url }}">{{ .primary.label }}</a>
+            <a class="btn btn--secondary" href="{{ .secondary.url }}">{{ .secondary.label }}</a>
+          </div>
+        </div>
+        <aside class="tier-hint" aria-labelledby="tier-hint-title">
+          <h2 class="tier-hint__title" id="tier-hint-title">{{ .card.title }}</h2>
+          <p class="tier-hint__text">{{ .card.text }}</p>
+          <a class="tier-hint__link" href="{{ .card.link.url }}">{{ .card.link.label }}{{ partial "v2/icon.html" (dict "name" "arrow-right" "size" 15) }}</a>
+        </aside>
+      </div>
+    </section>
+    {{- end }}
+
+    {{- with $d.plans }}
+    <section class="section--subtle price-plans" id="support-plans" aria-labelledby="plans-title">
+      <div class="container">
+        <div class="price-head price-head--split">
+          <div>
+            <h2 class="t-section" id="plans-title">{{ .title }}</h2>
+            <p class="t-lead">{{ .lead }}</p>
+          </div>
+          <a class="link-arrow price-head__jump" href="{{ .compare_link.url }}">{{ .compare_link.label }}{{ partial "v2/icon.html" (dict "name" "arrow-down" "size" 16 "stroke" 2) }}</a>
+        </div>
+        <ul class="plan-cards" role="list" data-reveal>
+          {{- range .items }}
+          <li class="card plan-card{{ if .primary }} plan-card--top{{ end }}" data-spotlight>
+            <div class="plan-card__head">
+              <span class="t-label">{{ .kicker }}</span>
+              <h3 class="plan-card__name">{{ .name }}</h3>
+            </div>
+            <ul class="plan-card__lines" role="list">
+              {{- $fn := .footnote_line }}
+              {{- range $i, $line := .lines }}
+              <li>{{ $line }}{{ if eq (add $i 1) $fn }}<sup><a href="#fn-incidents" aria-label="Footnote 1">1</a></sup>{{ end }}</li>
+              {{- end }}
+            </ul>
+            <a class="btn {{ if .primary }}btn--primary{{ else }}btn--secondary{{ end }} plan-card__btn" href="{{ .button.url }}">{{ .button.label }}</a>
+          </li>
+          {{- end }}
+        </ul>
+        {{- with .customers }}
+        <div class="price-customers">
+          <div class="price-customers__copy">
+            <p class="price-customers__title">{{ .title }}</p>
+            <p class="price-customers__text">{{ .text }}</p>
+          </div>
+          <ul class="price-customers__logos" role="list">
+            {{- range .logos }}
+            <li class="logo-tile">
+              <img class="logo-tile__dark" src="/images/clients/{{ .file }}.svg" width="330" height="160" alt="{{ .name }}" loading="lazy" decoding="async">
+              <img class="logo-tile__light" src="/v2/img/logo-{{ .file }}-light.png" width="122" height="42" alt="" aria-hidden="true" loading="lazy" decoding="async">
+            </li>
+            {{- end }}
+          </ul>
+        </div>
+        {{- end }}
+      </div>
+    </section>
+    {{- end }}
+
+    {{- with $d.compare }}
+    <section class="price-compare" id="compare-support" aria-labelledby="compare-title">
+      <div class="container">
+        <div class="price-head">
+          <h2 class="t-section" id="compare-title">{{ .title }}</h2>
+          <p class="t-lead">{{ .lead }}</p>
+        </div>
+        {{ partial "v2/product/tiers.html" .tiers }}
+        <div class="price-notes">
+          <p id="fn-incidents">{{ .footnote }}</p>
+          {{- range .notes }}<p>{{ . }}</p>{{ end }}
+        </div>
+      </div>
+    </section>
+    {{- end }}
+
+    {{- with $d.extensions }}
+    <section class="price-ext" aria-labelledby="ext-title">
+      <div class="container">
+        <div class="price-ext__panel">
+          <div class="price-ext__copy">
+            <h2 class="price-ext__title" id="ext-title">{{ .title }}</h2>
+            <p>{{ .text }}</p>
+          </div>
+          <a class="btn btn--secondary" href="{{ .button.url }}">{{ .button.label }}</a>
+        </div>
+      </div>
+    </section>
+    {{- end }}
+
+    {{- with .Params.faq }}
+    <section class="price-faq" id="faq" aria-labelledby="pfaq-title">
+      <div class="container">
+        <h2 class="t-section price-faq__title" id="pfaq-title">{{ $d.faq.title }}</h2>
+        <dl class="price-faq__grid">
+          {{- range . }}
+          <div class="price-faq__item"><dt>{{ .q }}</dt><dd>{{ .a | markdownify }}</dd></div>
+          {{- end }}
+        </dl>
+        <a class="link-arrow price-faq__link" href="{{ $d.faq.link.url }}" rel="noopener">{{ $d.faq.link.label }}{{ partial "v2/icon.html" (dict "name" "arrow-up-right" "size" 16) }}</a>
+      </div>
+    </section>
+    {{- end }}
+
+    {{- with $d.paths }}
+    <section class="section--subtle price-paths" aria-labelledby="paths-title">
+      <div class="container">
+        <div class="price-head">
+          <h2 class="t-section" id="paths-title">{{ .title }}</h2>
+          <p class="t-lead">{{ .lead }}</p>
+        </div>
+        <ul class="path-cards" role="list" data-reveal>
+          {{- range .items }}
+          <li class="card path-card{{ if .accent }} path-card--accent{{ end }}" data-spotlight>
+            <div class="path-card__copy">
+              <h3 class="path-card__title">{{ .title }}</h3>
+              <p>{{ .text }}</p>
+            </div>
+            <div class="path-card__actions">
+              <a class="btn {{ if .accent }}btn--secondary{{ else }}btn--primary{{ end }}" href="{{ .button.url }}">{{ .button.label }}</a>
+              {{- with .link }}<a class="link-arrow" href="{{ .url }}">{{ .label }}</a>{{ end }}
+            </div>
+          </li>
+          {{- end }}
+        </ul>
+      </div>
+    </section>
+    {{- end }}
+
+    {{ partial "v2/home/cta.html" $d.cta }}
+  </main>
+  {{ partial "v2/footer.html" . }}
+  {{ partial "v2/scripts.html" . }}
+</body>
+</html>

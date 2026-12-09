@@ -2,7 +2,14 @@
 title: "Пробные вопросы"
 description: "Двадцать вопросов из открытого набора, с разбором каждого ответа. Без регистрации и сколько угодно раз."
 eyebrow: "Подготовка к экзамену"
-layout: "cert-practice"
+layout: "v2-cert-practice"
+# 2026 design: the layout of the English page (Figma 447:8574). The details
+# card shows the body below.
+actions:
+  - { label: "Начать", type: "button", id: "practice-go", attrs: "hidden" }
+  - { label: "Материалы к экзамену", url: "/ru/certification/materials/" }
+details:
+  title: "Готовьтесь в своём темпе"
 language: "ru"
 url: "/ru/certification/practice/"
 hreflang_en: "/certification/practice/"

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+{{- /* /certification/materials/ and the Russian edition, 2026 theme (Figma
+       "Certification · study and assessment", "CCF study materials": light
+       447:7187, dark 447:8310, 390 447:9444 / 447:10388).
+       Copy from the front matter: lead and actions (the Figma copy for
+       English). Each lesson card takes its kicker, title, summary and link
+       label from the lesson's own front matter (card_kicker, title,
+       card_text, card_link); the Russian cards fall back to the lesson
+       description. The page text from before the redesign (reading time,
+       PDF and print links, Kubernetes basics) is kept below the cards,
+       collapsed, as on /certification/ (owner, 2026-12-04). */ -}}
+{{- $t := partial "v2/cert/t.html" . -}}
+{{- $lessons := (where .Pages "Params.lesson" "!=" nil).ByParam "lesson" -}}
+<html lang="{{ $t.lang }}" data-theme="dark">
+<head>
+  {{ partial "v2/head.html" . }}
+</head>
+<body class="v2 v2-cert v2-cert-materials">
+  <a class="skip-link" href="#content">{{ $t.skip }}</a>
+  {{ partial "v2/header.html" . }}
+  <main id="content" class="cert-main" data-tpl="cert-materials" data-pagefind-body data-pagefind-meta="title:{{ .Title }}">
+    {{ partial "v2/cert/hero.html" (dict
+        "page" .
+        "back" (dict "label" $t.certification "url" $t.base)
+        "title" .Title
+        "lead" (.Params.lead | default .Description)
+        "actions" .Params.actions) }}
+
+    <section class="cert-band cert-band--subtle" aria-label="{{ $t.lessons_label }}">
+      <div class="container">
+        <ul class="cert-lessons" role="list" data-reveal>
+          {{- range $lessons }}
+          {{- $title := .Title }}
+          <li class="card cert-lesson-card" data-spotlight>
+            <p class="cert-kicker">{{ .Params.card_kicker | default (printf "%s %d" $t.lesson (int .Params.lesson)) }}</p>
+            <h2 class="cert-lesson-card__title">{{ partial "v2/nobr.html" $title }}</h2>
+            <p class="cert-lesson-card__text">{{ partial "v2/nobr.html" (.Params.card_text | default .Description) }}</p>
+            <a class="cert-linkrow card__stretch" href="{{ .RelPermalink }}"><span>{{ .Params.card_link | default $t.read_lesson }}<span class="sr-only">: {{ $title }}</span></span>{{ partial "v2/icon.html" (dict "name" "chevron-right" "size" 20) }}</a>
+          </li>
+          {{- end }}
+        </ul>
+        {{- with .Content }}
+        <div class="faq-list faq-list--cards cert-more">
+          <details class="faq-item faq-item--card">
+            <summary class="faq-item__q"><span>{{ $t.about_materials }}</span><span class="faq-item__icon" aria-hidden="true"></span></summary>
+            <div class="faq-item__a cert-prose cert-prose--compact">{{ . }}</div>
+          </details>
+        </div>
+        {{- end }}
+      </div>
+    </section>
+  </main>
+  {{ partial "v2/footer.html" . }}
+  {{ partial "v2/scripts.html" . }}
+</body>
+</html>

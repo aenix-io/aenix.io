@@ -22,9 +22,8 @@
   {{- if ge (len $parts) 2 }}{{ $sec = index $parts 1 }}{{ end -}}
 {{- end -}}
 {{- $sections := slice
-    "solutions" "services" "industries" "alternatives" "migration" "compare" "products" "for" "case-studies"
-    "loesungen" "dienstleistungen" "branchen" "alternativen" "vergleichen" "produkte" "fuer"
-    "tco-calculator" "roi-calculator" "roi-rechner" -}}
+    "solutions" "services" "industries" "alternatives" "migration" "compare" "products" "for" "case-studies" "cases"
+    "loesungen" "dienstleistungen" "branchen" "alternativen" "vergleichen" "produkte" "fuer" -}}
 {{- if and (in $sections $sec) (not .Params.hide_closing_cta) -}}
   {{- $de := eq (.Params.language | default "en") "de" -}}
   {{- $contact := cond $de "/de/kontakt/" "/contact/" -}}

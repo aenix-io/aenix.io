@@ -213,12 +213,12 @@ other people — listing, not editing:
   VMs, billing) and `/idp/` for the internal developer platform (catalog,
   topology, template builder). This is the highest-value placement; today
   neither demo is linked from the homepage.
-- `/products/public-cloud-platform/` and `/products/private-cloud-platform/` —
+- `/solutions/public-cloud-platform/` and `/solutions/enterprise-cloud-platform/` —
   `/demo/` as the secondary hero CTA next to "Talk to us". The demo *is* that
   product's console.
-- `/products/ai-platform/` — `/demo/`, same slot.
+- `/solutions/ai-cloud-platform/` — `/demo/`, same slot.
 - `/solutions/developer-self-service/` and
-  `/services/internal-developer-platform/` — `/idp/` as the secondary hero CTA.
+  `/solutions/internal-developer-platform/` — `/idp/` as the secondary hero CTA.
   These two pages describe exactly what the IDP demo shows.
 - `/pricing/` — one line under the plan table: "Try the console before you
   talk to us" → `/demo/`.

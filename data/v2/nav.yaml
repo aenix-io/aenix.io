@@ -1,0 +1,134 @@
+# Navigation for the 2026 theme (header, mobile menu, footer).
+# Structure follows the 2026-11-27 team call and the Figma redesign.
+
+main:
+  - label: Solutions
+    menu: solutions
+  - label: Cases
+    url: /cases/
+  - label: Pricing
+    url: /pricing/
+  - label: Resources
+    menu: resources
+  - label: Company
+    menu: company
+  - label: Contact
+    url: /contact/
+
+demo:
+  label: Live demo
+  url: /demo/
+
+solutions:
+  groups:
+    - title: Cloud Providers
+      icon: cloud
+      text: Run a commercial cloud with billing and tenant management.
+      links:
+        - label: Public Cloud Platform
+          url: /solutions/public-cloud-platform/
+        - label: WHMCS-backed Public Cloud
+          url: /solutions/whmcs-public-cloud/
+    - title: Enterprises
+      icon: shield-check
+      text: Run a private cloud and give teams self-service access to infrastructure.
+      links:
+        - label: Enterprise Cloud Platform
+          url: /solutions/enterprise-cloud-platform/
+        - label: Internal Developer Platform
+          url: /solutions/internal-developer-platform/
+    - title: AI
+      icon: cpu
+      text: Offer models, AI applications and GPU compute from your own cloud.
+      links:
+        - label: AI Cloud Platform
+          url: /solutions/ai-cloud-platform/
+  foundation:
+    text: The open-source foundation of all solutions
+    links:
+      - label: Cozystack
+        url: /products/cozystack/
+      - label: Enterprise Support
+        url: /pricing/
+  foot:
+    text: Not sure which fits? Tell us what you run today.
+    cta:
+      label: Request a quote
+      url: /contact/
+
+# Figma "Panel · Resources" (449:8611 light / 449:8643 dark, page 15): three
+# groups, link rows as in Solutions, then "All resources" (the /resources/
+# overview, which shows the same groups and links).
+resources:
+  all: { label: All resources, url: /resources/ }
+  groups:
+    - title: Community
+      icon: globe
+      text: Follow the people and projects behind Cozystack.
+      links:
+        - { label: Blog, url: /blog/ }
+        - { label: Events, url: /events/ }
+        - { label: Open-source contributions, url: /oss-contribution/ }
+    - title: Docs & guides
+      icon: book-open
+      text: Plan, install and operate your cloud.
+      links:
+        - { label: Cozystack documentation, url: "https://cozystack.io/docs/", external: true }
+        - { label: Guides and checklists, url: /resources/guides/ }
+    - title: Training & certification
+      icon: shield-check
+      text: Build hands-on skills and demonstrate them.
+      links:
+        - { label: Kubernetes Deep Dive, url: /products/kubernetes-deep-dive/ }
+        - { label: Certification, url: /certification/ }
+        - { label: Security & compliance, url: /certification/#security-compliance }   # Figma 362:3617; anchor on the Certification page
+
+company:
+  links:
+    - label: About Ænix
+      url: /about/
+      text: Meet the company behind Cozystack.
+    - label: Partners
+      url: /partners/
+      text: Find out how to work with Ænix.
+
+footer:
+  tagline: Turnkey cloud infrastructure built on Cozystack.
+  columns:
+    - title: Solutions
+      links:
+        - { label: Cozystack, url: /products/cozystack/ }
+        - { label: Public Cloud, url: /solutions/public-cloud-platform/ }
+        - { label: Enterprise Cloud, url: /solutions/enterprise-cloud-platform/ }
+        - { label: AI Platform, url: /solutions/ai-cloud-platform/ }
+    - title: Support
+      links:
+        # Page map 2026-12-04 (kvaps): migration and services pages withdrawn
+        - { label: Enterprise support, url: /pricing/ }
+        - { label: VMware migration checklist, url: /resources/vmware-migration-checklist/ }
+        - { label: Kubernetes Deep Dive, url: /products/kubernetes-deep-dive/ }
+        - { label: Request a quote, url: /contact/ }
+    - title: Resources
+      links:
+        - { label: Case Studies, url: /cases/ }
+        - { label: Guides and checklists, url: /resources/guides/ }
+        - { label: Cozystack docs, url: "https://cozystack.io/docs/", external: true }
+        - { label: Certification, url: /certification/ }
+    - title: Company
+      links:
+        - { label: About Ænix, url: /about/ }
+        - { label: Partners, url: /partners/ }
+        - { label: Contact, url: /contact/ }
+  legal:
+    - { label: Privacy policy, url: /privacy-policy/ }
+
+# Header search dialog (Figma "Search · Pricing" 294:5109 / 294:5207).
+search:
+  title: Search Ænix
+  placeholder: Search products, docs, or guides
+  popular_label: Popular searches
+  popular: [VMware migration]
+  links:
+    - { label: Public Cloud Platform, url: /solutions/public-cloud-platform/ }
+    - { label: Cozystack documentation, url: "https://cozystack.io/docs/", external: true }
+  empty: No results for

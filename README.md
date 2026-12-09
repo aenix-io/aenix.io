@@ -6,7 +6,7 @@ The official website for **Aenix**, the open-core company behind [Cozystack](htt
 
 - **5 product editions** under `/products/aenix-platform/` — Public Cloud, ISP, Enterprise, IDP, AI/ML
 - **8 solutions, 15 services, 12 industries, 7 alternatives, 4 compare, 4 migration hubs, 6 lead-magnet resources**
-- **Bilingual** — EN + DE locale at `/de/`
+- **English only** — the German locale at `/de/` was withdrawn on 2026-12-03; its URLs redirect to the English pages (`data/redirects/de.yaml`)
 - **Blog** at `/blog/` — 108 posts, native Hugo blog with filters, share bar, end-of-post quizzes, JSON-LD `BlogPosting` schema
 
 ## Local development
@@ -42,7 +42,7 @@ Pushing to `main` deploys production to GitHub Pages through `.github/workflows/
 ## Key conventions
 
 - **Customer evidence requires permission.** Tier-1 European bank engagements NDA-protected until mid-2027. Hosting customer logos (GoHost.kz, HDReady, Beby Cloud, HiKube, UseTech, Cloupard, Cloudsy) need per-use Timur sign-off for new content. Do not invent quotes.
-- **DE locale uses DE slugs.** See DE slug map in `docs/CONTENT_OPERATIONS.md`.
+- **No German pages.** The DE locale was withdrawn on 2026-12-03 (`CLAUDE.md`, Rule 4); former `/de/` URLs are redirect stubs generated from `data/redirects/de.yaml`.
 - **Cannibalization-safe pairs.** Landing + companion blog post must use shifted parent_topic. Verify via Ahrefs `keywords-explorer-overview` before publishing.
 - **No emoji in B2B content** (enterprise / regulated buyers).
 - **English only** for commit messages, PRs, content frontmatter, code comments. Bilingual `content/` (EN + DE) is the only place German appears.

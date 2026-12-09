@@ -1,0 +1,87 @@
+# /events/ — Figma page "11 · Events": dark 322:4135, light 322:3993,
+# mobile 322:4279 / 322:4400.
+#
+# The schedule is not typed here. It is read from the `cities:` list of each
+# page in `upcoming.sources` (the same list that drives that page's
+# registration tabs and Event JSON-LD), so a date changes in one place only.
+# A city needs date_iso + end_iso; past dates drop out at build time and, as
+# the site is not rebuilt daily, again in the browser (site.js initEvents).
+title: Events
+lead: Join the engineers behind Cozystack for hands-on workshops, live webinars and conference talks.
+cta: { label: See upcoming events, url: "#upcoming" }
+
+# Shown while its source page still has a date ahead.
+feature:
+  label: Cozystack Tour 2026 · USA
+  title: Your AI. Your GPUs.
+  accent: Your Cloud.
+  text: Bring a SaaS stack onto infrastructure you control and run an AI feature on your own GPU.
+  button: { label: View workshop programme, url: /workshops/cozystack-tour-2026-usa/#program, new_tab: true }
+  source: /workshops/cozystack-tour-2026-usa
+
+upcoming:
+  title: Upcoming events
+  details: Free, hands-on workshops
+  register: Register
+  sources:
+    - /workshops/cozystack-tour-2026-usa
+    - /workshops/cozystack-tour-2026-europe
+  empty:
+    title: No dates announced right now
+    text: New workshops and talks appear here once their dates are set. Want us at your event?
+    link: { label: Invite us, url: /contact/ }
+
+# Figma "Workshops, past events and recordings": dark 382:4845,
+# light 381:4797, mobile 382:4952 / 381:4928.
+websites:
+  title: Workshops and AenixCon
+  cards:
+    - icon: calendar
+      meta: Hands-on workshops
+      title: Cozystack workshops
+      text: Work through cloud migration and AI infrastructure with Cozystack engineers.
+      link: { label: Explore workshops, url: /workshops/ }
+    - icon: globe
+      # Moved from 10–11 December 2026 to one day, 24 February 2027 (owner,
+      # 2026-12-07). After it runs, drop this card and keep only the
+      # recording, if there is one.
+      meta: February 24, 2027 · Online
+      title: AenixCon 2027
+      text: A free conference with cloud native engineering talks and real-world case studies.
+      link: { label: Visit AenixCon, url: /con/ }
+
+past:
+  title: Where we’ve been
+  items:
+    - meta: August 2026 · Central Asia
+      title: VMware migration workshops
+      text: Hands-on sessions in Tashkent, Bishkek, Almaty and Astana.
+      link: { label: View workshop, url: /workshops/vmware-to-cozystack/ }
+    - meta: March 2026 · Rust, Germany
+      title: CloudFest 2026
+      text: We introduced the Ænix Partner Program and demoed our cloud platforms.
+    - meta: March 2026 · Amsterdam, Netherlands
+      title: KubeCon + CloudNativeCon Europe
+      text: We met the Cozystack community at the CNCF Project Pavilion.
+    - meta: Europe and Central Asia
+      title: Kubernetes Community Days
+      text: We joined regional cloud native community events.
+
+# YouTube ids. A featured talk needs its thumbnail at
+# themes/aenix-v2/assets/v2/img/events/<id>.jpg (1280×720).
+talks:
+  title: Talk recordings
+  lead: Watch Ænix talks on building cloud infrastructure, from Kubernetes and GitOps to GPU-powered AI.
+  watch: Watch on YouTube
+  featured:
+    - { id: 7sx7oV25zYc, title: "Platformize It! Building a Unified and Extensible Platform Framework" }
+    - { id: S__h_QaoYEk, title: "GPU-powered AI on VMs, Kubernetes & Bare Metal with Cozystack" }
+    - { id: wBKrGVWbdcI, title: "Kubernetes is the new Skynet, or the rise of Kubernetes automation" }
+  more:
+    - { id: 7m1NOp2sUXQ, title: "Kubernetes-in-Kubernetes with Kamaji, KubeVirt, and the Cluster API" }
+    - { id: HDnndikFZ04, title: "LINSTOR: Kubernetes-Like Open-Source Storage" }
+    - { id: JaQySmJsmrU, title: "LINSTOR on Talos Linux: A Robust Base for Cozystack" }
+    - { id: 4RVe32xRITo, title: "Comparing GitOps: Argo CD vs Flux CD, with Andrei Kvapil" }
+    - { id: s79VqXu-eG4, title: "Cozystack on Talos Linux" }
+    - { id: 9CIMTum9bTA, title: "Talos Linux: You don't need an operating system, you only need Kubernetes" }
+    - { id: 24i9wIsJHGE, title: "Introducing Cozystack: Free PaaS platform and framework for building clouds" }

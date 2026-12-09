@@ -9,7 +9,7 @@ author: "Timur Tukaev"
 type: "article"
 topics: ["Kubernetes", "Cozystack", "Sovereignty", "AI and ML", "Multi-tenancy", "Compliance"]
 language: "en"
-companion_landing: "/industries/education-k12/"
+companion_landing: "/#solutions"
 quiz:
   title: "Test yourself: K-12 cloud infrastructure"
   questions:
@@ -53,8 +53,10 @@ faq:
   - q: "Does the platform take care of GDPR or FERPA for the district?"
     a: "No. The obligations stay with the district or authority. The architecture is built to support them: student data on hardware the authority controls, opt-in volume encryption with a passphrase the authority holds, audit logs with configurable retention that can be shipped to the authority's own archive, and backups pointed at storage it controls."
   - q: "What does it cost and how long does it take?"
-    a: "Cozystack is Apache 2.0 with no per-core licence. Ænix Private Cloud Platform is quoted per RFP after a fixed-price Platform Readiness Assessment of 14 or 28 days, followed by a 3–12 month build depending on scope. Ænix Public Cloud Platform subscriptions, for providers selling an education cloud, start at $1,250 per 10 nodes per month on annual billing."
-hreflang_de: /de/blog/2026/05/k12-schultraeger-cloud-infrastruktur/
+    a: "Cozystack is Apache 2.0 with no per-core licence. Ænix Enterprise Cloud Platform is quoted per RFP after a fixed-price Platform Readiness Assessment of 14 or 28 days, followed by a 3–12 month build depending on scope. Ænix Public Cloud Platform subscriptions, for providers selling an education cloud, start at $1,250 per 10 nodes per month on annual billing."
+primary_topic: "compliance-sovereignty"
+blog_topics: ["compliance-sovereignty", "platform-operations"]
+cover_title: "K-12 school district cloud infrastructure"
 ---
 
 Most school districts should not build a cloud. They should buy managed SaaS and spend scarce IT budget on classrooms. This article is about the exceptions — the districts, consortia and education authorities for which running their own platform is the right answer — and about a question that usually gets skipped: if a school cloud is warranted, who actually builds and runs it?
@@ -67,7 +69,7 @@ A university runs research computing, GPU labs for faculty and, more and more of
 
 What a district does have is student data, and a lot of it: enrolment, grades, attendance, special-needs records — about minors. A large district or a regional authority serves somewhere between 10,000 and well over 100,000 students across dozens or hundreds of schools. Each school has little or no IT staff of its own. And the money arrives on three-to-five-year procurement cycles, so a platform decision has to survive several budget rounds without being re-bought.
 
-Privacy first, many small sites, long cycles: a different architecture than research computing.
+Privacy first, many small sites, long cycles: a different architecture from research computing.
 
 ## When a sovereign platform is warranted
 
@@ -87,15 +89,15 @@ Procurement documents are often written as if each district will operate its own
 
 ### Public-sector IT and shared-service centres
 
-Municipal IT departments, county or regional education authorities, ministries of education and the shared-service centres that serve several of them already run infrastructure for many schools. For them a school cloud is an internal platform: they run it for their own districts and schools, not for sale. That is the profile of [Ænix Private Cloud Platform](/products/private-cloud-platform/) — a private cloud for organisations that run cloud for themselves, quoted per RFP. The procurement side of these programmes, from RFI to tender, is covered in [sovereign cloud procurement for the public sector](/blog/2026/05/public-sector-sovereign-cloud-procurement/).
+Municipal IT departments, county or regional education authorities, ministries of education and the shared-service centres that serve several of them already run infrastructure for many schools. For them a school cloud is an internal platform: they run it for their own districts and schools, not for sale. That is the profile of [Ænix Enterprise Cloud Platform](/solutions/enterprise-cloud-platform/) — a private cloud for organisations that run cloud for themselves, quoted per RFP. The procurement side of these programmes, from RFI to tender, is covered in [sovereign cloud procurement for the public sector](/blog/2026/05/public-sector-sovereign-cloud-procurement/).
 
 ### Regional cloud and hosting providers
 
-A regional provider can offer an education cloud to many districts at once, in the country and under the jurisdiction those districts need. Here the districts are customers, so the provider needs what a commercial cloud needs: a branded self-service portal, billing, and a catalogue of services it can actually support. That is [Ænix Public Cloud Platform](/products/public-cloud-platform/), and the branded-portal model is described in [white-label cloud](/services/white-label-cloud/). White-labeling itself is an open-source Cozystack feature; the subscription decides how much of it Ænix supports.
+A regional provider can offer an education cloud to many districts at once, in the country and under the jurisdiction those districts need. Here the districts are customers, so the provider needs what a commercial cloud needs: a branded self-service portal, billing, and a catalogue of services it can actually support. That is [Ænix Public Cloud Platform](/solutions/public-cloud-platform/), and the branded-portal model is described in [white-label cloud](/solutions/public-cloud-platform/). White-labelling itself is an open-source Cozystack feature; the subscription decides how much of it Ænix supports.
 
 ### System integrators
 
-Integrators often hold the authority's framework contract and need a platform they can deploy into its environment, build their services on, and hand over. A published case shows exactly that pattern: an integrator [built a corporate AI platform on Cozystack and shipped the same distribution into a state-owned customer's environment](/case-studies/ai-universal-installer/), with data staying inside the customer's boundary. The customer there is not a school system, but the delivery model is the same.
+Integrators often hold the authority's framework contract and need a platform they can deploy into its environment, build their services on, and hand over. A published case shows exactly that pattern: an integrator [built a corporate AI platform on Cozystack and shipped the same distribution into a state-owned customer's environment](/cases/ai-universal-installer/), with data staying inside the customer's boundary. The customer there is not a school system, but the delivery model is the same.
 
 All three run the same engine — [Cozystack](/products/cozystack/), the CNCF Sandbox project Ænix created and co-maintains, whose Incubation application is in due diligence. What differs is who consumes the capacity.
 
@@ -103,7 +105,7 @@ All three run the same engine — [Cozystack](/products/cozystack/), the CNCF Sa
 
 The core design decision is to run one platform for the whole authority and use tenancy, not separate clusters, to keep districts, schools and classes apart. Separate clusters per school multiply the operational load; one shared namespace gives no real isolation.
 
-In Cozystack a tenant is a boundary for quotas, RBAC, network policy, storage and monitoring, and tenants nest. An authority sits at the root. Each district, or each school in a single district, gets its own tenant. Below a school, a class, a pilot project or an in-house EdTech team can get a tenant of its own. A school administrator manages what is inside the school's tenant without seeing the school next door, and central IT keeps control of the boundaries. That is the same split that made self-service acceptable in a regulated organisation in [a private cloud inside a bank](/case-studies/private-cloud-in-a-bank/): freedom inside the tenant, control at the boundary. In that case the platform also integrated with the identity system the organisation already ran instead of creating a second one, which is what a school system needs as well.
+In Cozystack a tenant is a boundary for quotas, RBAC, network policy, storage and monitoring, and tenants nest. An authority sits at the root. Each district, or each school in a single district, gets its own tenant. Below a school, a class, a pilot project or an in-house EdTech team can get a tenant of its own. A school administrator manages what is inside the school's tenant without seeing the school next door, and central IT keeps control of the boundaries. That is the same split that made self-service acceptable in a regulated organisation in [a private cloud inside a bank](/cases/private-cloud-in-a-bank/): freedom inside the tenant, control at the boundary. In that case the platform also integrated with the identity system the organisation already ran instead of creating a second one, which is what a school system needs as well.
 
 ### What runs inside the tenants
 
@@ -115,17 +117,17 @@ Configuration can be declared and reconciled through GitOps, so a hundred school
 
 The platform runs on hardware the authority or its provider controls, in the jurisdiction the procurement requires, and it can be installed and updated fully air-gapped when a ministry needs that.
 
-Volume encryption at rest is opt-in per storage class, using LUKS on LINSTOR with a passphrase the authority holds. Decide it at design time: converting a populated volume later means migrating the data. Audit logs have configurable retention (30 days by default) and can be shipped to the authority's SIEM or to an immutable archive it controls. The [GDPR evidence page](/compliance/gdpr/) states plainly what the platform provides and what stays with you — erasure from backups, for example, is a retention policy you document, not a switch.
+Volume encryption at rest is opt-in per storage class, using LUKS on LINSTOR with a passphrase the authority holds. Decide it at design time: converting a populated volume later means migrating the data. Audit logs have configurable retention (30 days by default) and can be shipped to the authority's SIEM or to an immutable archive it controls. The [GDPR evidence page](/certification/#security-compliance) states plainly what the platform provides and what stays with you — erasure from backups, for example, is a retention policy you document, not a switch.
 
 GDPR and FERPA obligations stay with the district or authority; the platform is built to support them, not to discharge them.
 
 ### AI and analytics on student data
 
-Learning analytics and AI assistants are where student data most easily drifts to an external endpoint; running them locally keeps it in place. In tenant Kubernetes clusters, the NVIDIA GPU Operator exposes MIG partitions on MIG-capable cards and HAMi provides time-sliced sharing. Virtual machines get whole GPUs through passthrough, or NVIDIA vGPU with the authority's own NVIDIA vGPU licence. GPU usage is measured per tenant, which matters when several districts share the hardware. The [Ænix AI Platform](/products/ai-platform/) uses the same tenant boundaries.
+Learning analytics and AI assistants are where student data most easily drifts to an external endpoint; running them locally keeps it in place. In tenant Kubernetes clusters, the NVIDIA GPU Operator exposes MIG partitions on MIG-capable cards and HAMi provides time-sliced sharing. Virtual machines get whole GPUs through passthrough, or NVIDIA vGPU with the authority's own NVIDIA vGPU licence. GPU usage is measured per tenant, which matters when several districts share the hardware. The [Ænix AI Cloud Platform](/solutions/ai-cloud-platform/) uses the same tenant boundaries.
 
 ## Consortia: shared core, per-district isolation
 
-Small districts that cannot justify a platform alone can pool one. The pattern is a shared core run by a lead authority or a shared-service centre, with each district in its own tenant and its own sub-tenants for schools. Procurement is joint; operations are central; data control stays at district level, because the tenant boundary is where access, network policy and storage end.
+Small districts that cannot justify a platform alone can pool one. The pattern is a shared core run by a lead authority or a shared-service centre, with each district in its own tenant and its own sub-tenants for schools. Procurement is joint; operations are central; data control stays at the district level, because the tenant boundary is where access, network policy and storage end.
 
 The awkward part of a consortium is splitting the cost. Per-tenant usage reports give a basis for internal chargeback between districts, as they did between teams in the bank case; a provider-run consortium can invoice through its billing system instead.
 
@@ -133,7 +135,7 @@ The awkward part of a consortium is splitting the cost. Per-tenant usage reports
 
 A three-to-five-year cycle punishes per-core licences that grow with every server and platforms that must be replaced halfway through. Cozystack is Apache 2.0 with no per-core licensing, and it keeps running without Ænix, which gives procurement a documented exit path.
 
-What Ænix sells on top is a subscription — support, commercial modules and services — not a licence. For providers, [Public Cloud Platform subscriptions](/pricing/) start at $1,250 per 10 nodes per month on annual billing. For an authority running its own platform, Private Cloud Platform is quoted per RFP. The usual sequence is a free 30-minute discovery call, a fixed-price [Platform Readiness Assessment](/services/platform-readiness-assessment/) of 14 or 28 days, then a 3–12 month build depending on scope, often starting with one district or one workload class. A provider building an education cloud on Public Cloud Platform goes live in weeks once the hardware is ready.
+What Ænix sells on top is a subscription — support, commercial modules and services — not a licence. For providers, [Public Cloud Platform subscriptions](/pricing/) start at $1,250 per 10 nodes per month on annual billing. For an authority running its own platform, Enterprise Cloud Platform is quoted per RFP. The usual sequence is a free 30-minute discovery call, a fixed-price [Platform Readiness Assessment](/contact/) of 14 or 28 days, then a 3–12 month build depending on scope, often starting with one district or one workload class. A provider building an education cloud on Public Cloud Platform goes live in weeks once the hardware is ready.
 
 ## Common pitfalls
 
@@ -153,10 +155,9 @@ A single district with no residency mandate, no in-house development and nobody 
 
 ## Where to go next
 
-- [Cloud platform for K-12 education](/industries/education-k12/) — when the platform fits school districts, in brief
-- [Public sector](/industries/public-sector/) — procurement, NIS2 and air-gapped deployments
-- [Data sovereignty](/solutions/data-sovereignty/) — residency and key custody in detail
-- [Case studies](/case-studies/) — nine anonymised deployments with architecture and figures
+- [Ænix solutions](/#solutions) — when the platform fits school districts, in brief
+- [Enterprise Cloud Platform](/solutions/enterprise-cloud-platform/) — procurement, NIS2 and air-gapped deployments
+- [Case studies](/cases/) — nine anonymised deployments with architecture and figures
 
 ---
 

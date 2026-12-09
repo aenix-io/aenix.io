@@ -1,0 +1,7 @@
+{{- /* Before first paint on /blog/ and the topic pages: "blog-js" shows the
+       format chips, "blog-dialog" (only where <dialog>.showModal exists) folds
+       the topic chips into the "Topic: …" button on phones. The blog.js tag in
+       partials/v2/scripts.html removes both if the script fails to load, and
+       blog.js removes them if it fails to start, so the plain links come
+       back. */ -}}
+<script>(function(d){d.classList.add("blog-js");if(window.HTMLDialogElement&&"showModal"in HTMLDialogElement.prototype)d.classList.add("blog-dialog")})(document.documentElement)</script>

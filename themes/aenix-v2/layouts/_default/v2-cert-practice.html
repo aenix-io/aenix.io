@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+{{- /* /certification/practice/ and the Russian edition, 2026 theme (Figma
+       "Certification · practice": Start 447:7449 / 447:8574, Question
+       447:7537 / 447:8663, Answer feedback 447:7633 / 447:8760, Result
+       447:7732 / 447:8860; 390 frames beside them).
+       The start screen is rendered here (front matter: lead, actions,
+       details). "Start practice" (button#practice-go, shown once the script
+       runs) hands over to assets/js/cert-practice.js, which draws the
+       question, answer-feedback and result screens into #practice. The
+       details card takes front matter details.text, or the page body when
+       there is none (the Russian edition). */ -}}
+{{- $t := partial "v2/cert/t.html" . -}}
+{{- $d := .Params.details -}}
+{{- $materials := dict "label" $t.materials "url" (printf "%smaterials/" $t.base) -}}
+<html lang="{{ $t.lang }}" data-theme="dark">
+<head>
+  {{ partial "v2/head.html" . }}
+</head>
+<body class="v2 v2-cert v2-cert-practice">
+  <a class="skip-link" href="#content">{{ $t.skip }}</a>
+  {{ partial "v2/header.html" . }}
+  <main id="content" class="cert-main" data-tpl="cert-practice" data-pagefind-body data-pagefind-meta="title:{{ .Title }}">
+    <div id="practice-start">
+      {{ partial "v2/cert/hero.html" (dict
+          "page" .
+          "back" (dict "label" $t.certification "url" $t.base)
+          "title" .Title
+          "lead" (.Params.lead | default .Description)
+          "actions" .Params.actions) }}
+      {{- with $d }}
+      <section class="cert-band cert-band--subtle" aria-labelledby="practice-details-title">
+        <div class="container">
+          <div class="card cert-panel">
+            <h2 class="cert-panel__title" id="practice-details-title">{{ partial "v2/nobr.html" .title }}</h2>
+            {{- with .text }}
+            <p class="cert-panel__text">{{ partial "v2/nobr.html" . }}</p>
+            {{- else }}
+            <div class="cert-panel__text cert-prose cert-prose--compact">{{ $.Content }}</div>
+            {{- end }}
+          </div>
+        </div>
+      </section>
+      {{- end }}
+    </div>
+    <div id="practice" hidden data-page-url="{{ .RelPermalink }}" data-back-label="{{ .Title }}"
+         data-materials-url="{{ $materials.url }}" data-materials-label="{{ $materials.label }}"></div>
+  </main>
+  {{ partial "v2/footer.html" . }}
+  {{ partial "v2/scripts.html" . }}
+  {{- $pool := cond $t.ru site.Data.ccf_practice site.Data.ccf_practice_en }}
+  <script>window.__CCF_POOL__ = {{ $pool | jsonify | safeJS }};</script>
+  {{- $js := resources.Get "js/cert-practice.js" | minify | fingerprint }}
+  <script src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}" defer></script>
+</body>
+</html>

@@ -9,8 +9,7 @@ author: "Timur Tukaev"
 type: "article"
 topics: ["Cozystack", "Multi-tenancy", "Hosting", "Observability"]
 language: "en"
-hreflang_de: "/de/blog/2026/05/white-label-cloud-playbook-msp-reseller/"
-companion_landing: "/services/white-label-cloud/"
+companion_landing: "/solutions/public-cloud-platform/"
 faq:
   - q: "Is white-labeling a paid Ænix feature?"
     a: "No. White-labeling is an open-source Cozystack feature: logo, page title, footer, favicon and the name on the login pages are set in the platform configuration. What the Ænix subscription adds is support for configuring it, included from the Standard tier ($3,000 per 10 nodes per month on annual billing)."
@@ -57,11 +56,14 @@ quiz:
         - { text: "Cozystack keeps running; the commercial modules and Ænix support stop", correct: true }
         - { text: "Only the branding reverts, everything else keeps working unchanged", correct: false }
       explanation: "The ownership section: the open-source platform keeps running on your hardware with your tenants. Billing through the proprietary modules and Ænix support end, so billing has to move elsewhere."
+primary_topic: "cloud-providers"
+blog_topics: ["cloud-providers"]
+cover_title: "White-label cloud playbook"
 ---
 
 A managed service provider already has the hard part of a cloud business: customers who trust it, contracts, a support desk and an invoice they pay every month. What it usually lacks is a cloud product of its own to put on that invoice. Reselling a hyperscaler fills the gap on paper, but the account, the console, the quotas and the support path all live with someone else, and the margin is whatever the partner tier allows.
 
-A white-label cloud flips that. The customer logs into a portal with your name on it, orders virtual machines, Kubernetes clusters or a managed PostgreSQL, and gets an invoice from you. This playbook is about the mechanics of running that business: who owns which part, how branding actually works, how billing is wired, and how support is split between you and Ænix. Why MSPs are adding cloud in the first place, and how to sequence that change inside a managed-services business, is covered in the companion piece on [MSP cloud platform modernization](/blog/2026/05/msp-cloud-platform-modernization/).
+A white-label cloud flips that. The customer logs into a portal with your name on it, orders virtual machines, Kubernetes clusters or a managed PostgreSQL, and gets an invoice from you. This playbook is about the mechanics of running that business: who owns which part, how branding actually works, how billing is wired, and how support is split between you and Ænix. Why MSPs are adding cloud in the first place, and how to sequence that change inside a managed-services business, are covered in the companion piece on [MSP cloud platform modernization](/blog/2026/05/msp-cloud-platform-modernization/).
 
 ## Who owns what
 
@@ -69,7 +71,7 @@ It pays to settle ownership before the first line of architecture, because every
 
 You own the brand, the customer relationship, the contracts, the price list and the hardware, whether bought or leased. Your customers never sign anything with Ænix, and they don't need to know which platform runs underneath.
 
-The platform itself is [Cozystack](/products/cozystack/), an open-source project under Apache 2.0 in the CNCF Sandbox, which Ænix created and co-maintains with maintainers from other companies. There is no per-CPU or per-core fee, so your margin doesn't shrink as customer workloads grow. What Ænix sells on top is a subscription — the [Ænix Public Cloud Platform](/products/public-cloud-platform/) — which combines a support tier with proprietary commercial modules: the billing system and the WHMCS integration.
+The platform itself is [Cozystack](/products/cozystack/), an open-source project under Apache 2.0 in the CNCF Sandbox, which Ænix created and co-maintains with maintainers from other companies. There is no per-CPU or per-core fee, so your margin doesn't shrink as customer workloads grow. What Ænix sells on top is a subscription — the [Ænix Public Cloud Platform](/solutions/public-cloud-platform/) — which combines a support tier with proprietary commercial modules: the billing system and the WHMCS integration.
 
 That split also defines your exit. If the subscription ends, the open-source platform keeps running on your hardware with your tenants and workloads; the commercial modules and Ænix support stop. You would need to move billing elsewhere, but you would not need to migrate a single customer VM.
 
@@ -79,7 +81,7 @@ A reseller business needs at least three levels: the operator of the platform, t
 
 Each tenant has its own quotas, network isolation, access rights and monitoring scope. That gives you three things a reseller needs. You can cap what a customer consumes without touching anyone else. You can hand a customer administrator rights to their own tenant without exposing a neighbour. And you can see, per tenant, what is running and how it behaves, which is what per-customer SLA tracking is built on.
 
-If you sell through your own partners, the same nesting gives you sub-resellers: a partner gets a tenant, creates tenants for its customers inside it, and stays within the limits you set. The [anonymised sovereign public cloud case study](/case-studies/sovereign-public-cloud/) shows this operator model in production: an admin provisions tenants and sub-tenants with role separation, the way the big clouds do.
+If you sell through your own partners, the same nesting gives you sub-resellers: a partner gets a tenant, creates tenants for its customers inside it, and stays within the limits you set. The [anonymised sovereign public cloud case study](/cases/sovereign-public-cloud/) shows this operator model in production: an admin provisions tenants and sub-tenants with role separation, the way the big clouds do.
 
 ## Branding: what changes and what doesn't
 
@@ -99,7 +101,7 @@ Expose only what your team can stand behind at 3 am. If nobody on your side has 
 
 Billing is where white-label projects stall most often, because it touches finance, contracts and the customer portal at once. There are three workable paths, and the choice depends on what you already run.
 
-**The Ænix WHMCS integration.** If your customers already order and pay through WHMCS, the [WHMCS integration](/products/whmcs-integration/) adds cloud services to the panel you have. It works in two modes: WHMCS stays the customer-facing storefront and Cozystack provisions behind it, or the branded Cozystack Dashboard becomes the front and WHMCS acts as the billing back-end. Either way, usage is metered by the platform and invoiced from WHMCS, so there is no second billing system to reconcile.
+**The Ænix WHMCS integration.** If your customers already order and pay through WHMCS, the [WHMCS integration](/solutions/whmcs-public-cloud/) adds cloud services to the panel you have. It works in two modes: WHMCS stays the customer-facing storefront and Cozystack provisions behind it, or the branded Cozystack Dashboard becomes the front and WHMCS acts as the billing back-end. Either way, usage is metered by the platform and invoiced from WHMCS, so there is no second billing system to reconcile.
 
 **The Ænix billing system.** If you don't have a billing platform worth keeping, the Public Cloud Platform includes a full billing back-end and front-end: usage metering, invoicing, payment processing through Stripe and regional providers, pre-paid balances and post-paid invoices, channel-partner billing and reseller margin handling. Usage is reported per tenant, per workload and per resource, and a report can include all nested sub-tenants, which is what a reseller invoice needs. The [Ænix Billing announcement](/blog/2026/05/aenix-billing-per-minute-managed-services-cozystack/) walks through the usage API in detail.
 
@@ -113,7 +115,7 @@ Whichever path you choose, the tenant lifecycle stays on the platform: overdue a
 
 Your customers call you. That is the point of a white-label cloud, and it means you own first-line support: account questions, "my VM is slow", onboarding, and the triage that decides whether a problem sits in the customer's workload or in the platform.
 
-Ænix sits behind you on the platform. What that looks like depends on the tier you buy, and the [pricing page](/pricing/#support) is the single source for the details: incident coverage, service-desk hours, response times and the out-of-scope rate. From Standard, the subscription includes platform installation, supervised upgrades and remote access to your clusters with your approval. If you need round-the-clock coverage without staffing a full on-call rota yourself, Plus adds 24×7 support. Organisations that want even less operational load can choose a hybrid model in which Ænix operates the control plane under SLA while you own the data plane.
+Ænix sits behind you on the platform. What that looks like depends on the tier you buy, and the [pricing page](/pricing/#compare-support) is the single source for the details: incident coverage, service-desk hours, response times and the out-of-scope rate. From Standard, the subscription includes platform installation, supervised upgrades and remote access to your clusters with your approval. If you need round-the-clock coverage without staffing a full on-call rota yourself, Plus adds 24×7 support. Organisations that want even less operational load can choose a hybrid model in which Ænix operates the control plane under SLA while you own the data plane.
 
 Write the split down in your own customer contracts. Your SLA to customers should be one you can keep given the response times you have bought, plus the time your own team needs to triage.
 
@@ -121,7 +123,7 @@ Write the split down in your own customer contracts. Your SLA to customers shoul
 
 Your costs are the subscription (published per 10 nodes per month), hardware or leased bare metal, colocation, bandwidth and the people who run the service and talk to customers. Your revenue is what you charge per service, and the margin lives in managed services rather than in raw vCPU, where you would be competing with hyperscaler list prices.
 
-Rather than quote a rule-of-thumb markup that would not fit your cost base, model it with your own numbers in the [hosting-provider unit economics calculator](/isp-calculator/). The [Public Cloud Platform economics article](/blog/2026/05/isp-edition-economics-hosting-providers/) works through per-tenant cost, break-even and the failure modes in detail.
+Rather than quote a rule-of-thumb markup that would not fit your cost base, model it with your own numbers. The [Public Cloud Platform economics article](/blog/2026/05/isp-edition-economics-hosting-providers/) works through per-tenant cost, break-even and the failure modes in detail.
 
 ## When this doesn't fit
 
@@ -133,6 +135,6 @@ And if every sub-reseller needs a visually distinct portal on day one, check tha
 
 ## How an engagement runs
 
-It starts with a free 30-minute discovery call to check fit. Then comes the fixed-price [Platform Readiness Assessment](/services/platform-readiness-assessment/), 14 days focused or 28 days full, which covers the product, the reseller model and the architecture. Once your hardware is ready, the platform is live in weeks through the productized installer; branding, catalogue curation, billing integration and the operations workflow are set up in parallel. Optional managed services can carry you through the ramp-up.
+It starts with a free 30-minute discovery call to check fit. Then comes the fixed-price [Platform Readiness Assessment](/contact/), 14 days focused or 28 days full, which covers the product, the reseller model and the architecture. Once your hardware is ready, the platform is live in weeks through the productized installer; branding, catalogue curation, billing integration and the operations workflow are set up in parallel. Optional managed services can carry you through the ramp-up.
 
-You can see what your customers would see in the [live demo](/demo/), which runs the customer portal and the operator back-office on demo data in your browser. The [white-label cloud service page](/services/white-label-cloud/) summarises the engagement, and the [MSP industry page](/industries/msp/) explains why the tenancy model carries the whole argument.
+You can see what your customers would see in the [live demo](/demo/), which runs the customer portal and the operator back-office on demo data in your browser. The [Public Cloud Platform](/solutions/public-cloud-platform/) page summarises the engagement.

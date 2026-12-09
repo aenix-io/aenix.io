@@ -1,0 +1,279 @@
+/* ==========================================================================
+   About Ænix: /about/ (Figma page "09 · About, Partners, Company, Demo &
+   Certification", dark 1440 271:5247, dark 390 271:5643). Desktop sizes from
+   the 1440 frames, phone sizes from the 390 frames; clamp() runs between the
+   two. Reuses .rs-line / .rs-accent (resources.css), .icon-tile--lg
+   (home.css), .card / .btn / [data-reveal] (base.css), the FAQ (product.css).
+   ========================================================================== */
+
+.ab-main { --ab-y: clamp(52px, 42.34px + 2.476vw, 78px); }
+.ab-section { padding-block: var(--ab-y); }
+.ab-section--subtle { background: var(--surface-subtle); }
+.ab-section--page { background: var(--surface-page); }
+/* FAQ (front matter, not in the frame): its own band between the
+   champions and the closing panel. */
+.ab-main .offer-faq { padding-block: var(--ab-y); background: var(--surface-subtle); }
+
+/* ---- Hero ------------------------------------------------------------- */
+.ab-hero {
+  padding-block: clamp(48px, 36.86px + 2.857vw, 78px) clamp(54px, 42.86px + 2.857vw, 84px);
+  background: var(--surface-page);
+  overflow: clip;
+}
+.ab-hero__grid { display: grid; gap: 24px; align-items: center; }
+/* Columns keep the frame's 570 : 600 ratio, so the visual keeps its desktop
+   geometry from 1100 px up instead of shrinking beside a fixed text column. */
+@media (min-width: 1100px) {
+  .ab-hero__grid { grid-template-columns: minmax(0, 570fr) minmax(0, 600fr); column-gap: clamp(40px, 5.417vw, 78px); }
+}
+.ab-hero__intro { display: grid; gap: clamp(18px, 16.51px + 0.381vw, 22px); justify-items: start; }
+.ab-eyebrow {
+  color: var(--text-link);
+  font-size: var(--fs-label);
+  line-height: 17px;
+  letter-spacing: 0.0667em;               /* 0.8px */
+  font-weight: 800;
+  text-transform: uppercase;
+}
+.ab-hero__title {
+  /* 42/47 at 390 → 66/72 at 1440. Below 390 the size follows the viewport
+     (42/390 = 10.77vw), so "The team behind" keeps a clear margin and the H1
+     stays on two lines on 360 px phones. */
+  font-size: clamp(2.375rem, min(10.77vw, 2.068rem + 2.286vw), 4.125rem);
+  line-height: clamp(2.625rem, min(12.05vw, 2.357rem + 2.381vw), 4.5rem);
+  letter-spacing: -0.0294em;
+  font-weight: 800;
+}
+/* The gradient spans the accent word only, so its last (violet) stops show. */
+.ab-hero__line.rs-accent { width: fit-content; max-width: 100%; }
+.ab-hero__lead {
+  max-width: 570px;
+  font-size: clamp(1.0625rem, 0.993rem + 0.286vw, 1.25rem);         /* 17 → 20 */
+  line-height: clamp(1.5625rem, 1.446rem + 0.476vw, 1.875rem);      /* 25 → 30 */
+}
+.ab-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+.ab-actions .btn { padding-inline: 16px; }
+@media (max-width: 559px) {
+  .ab-actions { flex-direction: column; align-items: flex-start; gap: 9px; }
+}
+
+/* Visual panel: caption, the layered vector and the community link sit at
+   the frame's positions. The panel switches to the 390-frame geometry by
+   its own width, so it also fits the narrower desktop column. */
+.ab-visual {
+  container-type: inline-size;
+  width: 100%;
+  max-width: 600px;
+  border: 1px solid var(--border-default);
+  border-radius: 20px;
+  background: var(--surface-accent);
+  overflow: hidden;
+}
+.ab-visual__stage { position: relative; aspect-ratio: 600 / 372; }
+.ab-visual__caption {
+  position: absolute;
+  z-index: 1;
+  top: 17px;
+  inset-inline: 21px;
+  color: var(--text-heading);
+  font-size: 1.125rem;
+  line-height: 24px;
+  font-weight: 800;
+}
+.ab-art { position: absolute; left: 1.333%; top: 5.978%; width: 97%; height: auto; }
+.ab-visual__link {
+  position: absolute;
+  z-index: 1;
+  left: 21px;
+  bottom: 16px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--text-link);
+  font-size: var(--fs-small);
+  line-height: 20px;
+  font-weight: 800;
+}
+.ab-visual__link svg { flex: none; transition: transform var(--dur-fast) var(--ease-out); }
+.ab-visual__link:hover svg { transform: translateX(3px); }
+@container (max-width: 459px) {
+  .ab-visual__stage { aspect-ratio: 342 / 230; }
+  .ab-visual__caption { top: 12px; inset-inline: 15px; font-size: 0.9375rem; line-height: 21px; }
+  .ab-art { left: 3.442%; top: 11.087%; width: 92.53%; }
+  .ab-visual__link { left: 15px; bottom: 13px; }
+}
+
+/* Entrance: the copy rises in; then the stack assembles once — routes flow
+   in, the three plates settle top-down onto each other, routes flow out to
+   the nodes. Nothing loops. Static artwork under reduced motion. */
+@media (prefers-reduced-motion: no-preference) {
+  .ab-eyebrow, .ab-hero__line, .ab-hero__lead, .ab-actions, .ab-visual {
+    animation: hero-rise var(--dur-enter) var(--ease-out-expo) both;
+  }
+  .ab-hero__line:nth-child(1) { animation-delay: 50ms; }
+  .ab-hero__line:nth-child(2) { animation-delay: 120ms; }
+  .ab-hero__lead { animation-delay: 210ms; }
+  .ab-actions { animation-delay: 290ms; }
+  .ab-visual { animation-delay: 220ms; }
+
+  .ab-art__layer { transform-box: fill-box; transform-origin: center; }
+  .ab-art__margin-dots,
+  .ab-art__engineering-arcs { animation: ab-fade 900ms var(--ease-out) 420ms both; }
+  .ab-art__incoming-routes,
+  .ab-art__outgoing-routes { animation: ab-fade 300ms linear both; }
+  .ab-art__incoming-routes { animation-delay: 440ms; }
+  .ab-art__outgoing-routes { animation-delay: 940ms; }
+  .ab-art__incoming-routes path,
+  .ab-art__outgoing-routes path {
+    stroke-dasharray: 1 1.1;
+    animation: ab-draw 820ms var(--ease-in-out) both;
+  }
+  .ab-art__incoming-routes path { animation-delay: 440ms; }
+  .ab-art__incoming-routes path:nth-child(even) { animation-delay: 520ms; }
+  .ab-art__outgoing-routes path { animation-delay: 940ms; }
+  .ab-art__outgoing-routes path:nth-child(even) { animation-delay: 1020ms; }
+  .ab-art__bottom-plate { animation: ab-settle 760ms var(--ease-out-expo) 520ms both; }
+  .ab-art__middle-plate { animation: ab-settle 760ms var(--ease-out-expo) 620ms both; }
+  .ab-art__top-plate { animation: ab-settle 760ms var(--ease-out-expo) 720ms both; }
+  .ab-art__layer[class*="ab-art__node-"] { animation: ab-pop 460ms var(--ease-out-expo) 1500ms both; }
+  .ab-art__layer.ab-art__node-upper-right,
+  .ab-art__layer.ab-art__node-lower-right { animation-delay: 1580ms; }
+  .ab-art__layer.ab-art__node-right { animation-delay: 1640ms; }
+}
+@keyframes ab-fade { from { opacity: 0; } }
+@keyframes ab-draw { from { stroke-dashoffset: 1.05; } to { stroke-dashoffset: 0; } }
+@keyframes ab-settle { from { opacity: 0; transform: translateY(-22px); } }
+@keyframes ab-pop { from { opacity: 0; transform: scale(0.2); } }
+
+/* ---- Section heading ---------------------------------------------------- */
+.ab-head { display: grid; gap: 10px; margin-bottom: clamp(24px, 20.29px + 0.952vw, 34px); }
+.ab-head__title {
+  font-size: clamp(1.875rem, 1.55rem + 1.333vw, 2.75rem);           /* 30 → 44 */
+  line-height: clamp(2.1875rem, 1.839rem + 1.429vw, 3.125rem);      /* 35 → 50 */
+  letter-spacing: -0.0294em;
+  font-weight: 800;
+}
+.ab-head__intro {
+  max-width: 720px;
+  font-size: clamp(1rem, 0.954rem + 0.19vw, 1.125rem);              /* 16 → 18 */
+  line-height: clamp(1.5rem, 1.43rem + 0.286vw, 1.6875rem);         /* 24 → 27 */
+}
+
+/* ---- How we work -------------------------------------------------------- */
+.ab-pillars { display: grid; gap: 12px; margin: 0; padding: 0; list-style: none; }
+@media (min-width: 900px) { .ab-pillars { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; } }
+.ab-pillar {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 22px;
+  border-radius: 16px;
+}
+@media (min-width: 900px) { .ab-pillar { min-height: 249px; } }
+.ab-pillar:hover { border-color: var(--border-strong); }
+.ab-pillar:has(.card__stretch:focus-visible) { outline: 2px solid var(--focus-ring); outline-offset: 3px; }
+.ab-pillar .card__stretch:focus-visible { outline: none; }
+.ab-pillar__title {
+  font-size: clamp(1.3125rem, 1.243rem + 0.286vw, 1.5rem);          /* 21 → 24 */
+  line-height: clamp(1.6875rem, 1.618rem + 0.286vw, 1.875rem);      /* 27 → 30 */
+  font-weight: 800;
+}
+.ab-pillar__text { line-height: 24px; }
+.ab-pillar__link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--text-link);
+  font-size: var(--fs-button);
+  line-height: 20px;
+  font-weight: 800;
+}
+.ab-pillar__link svg { flex: none; transition: transform var(--dur-fast) var(--ease-out); }
+.ab-pillar:hover .ab-pillar__link { color: var(--text-link-hover); }
+.ab-pillar:hover .ab-pillar__link svg { transform: translateX(3px); }
+
+/* ---- Team and Community Champions ---------------------------------------- */
+.ab-people__title { margin-bottom: clamp(24px, 20.29px + 0.952vw, 34px); }
+.ab-people__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+@media (min-width: 640px) { .ab-people__grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (min-width: 1100px) { .ab-people__grid { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 16px; } }
+.ab-person {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  min-width: 0;
+  padding: 11px;
+  border-radius: 16px;
+}
+@media (min-width: 640px) { .ab-person { min-height: 211px; padding: 16px; } }
+.ab-person__photo {
+  width: 54px;
+  height: 54px;
+  border-radius: 50%;
+  object-fit: cover;
+  background: var(--surface-accent);
+}
+@media (min-width: 640px) { .ab-person__photo { width: 66px; height: 66px; } }
+.ab-person__name {
+  font-size: clamp(1rem, 0.907rem + 0.381vw, 1.25rem);              /* 16 → 20 */
+  line-height: clamp(1.3125rem, 1.22rem + 0.381vw, 1.5625rem);      /* 21 → 25 */
+  font-weight: 800;
+}
+.ab-person__role { font-size: var(--fs-small); line-height: 20px; }
+.ab-social { display: flex; flex-wrap: wrap; gap: 6px; margin: 0; padding: 0; list-style: none; }
+.ab-social__link {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  border: 1px solid var(--border-default);
+  border-radius: 11px;
+  background: var(--surface-subtle);
+  color: var(--text-link);
+  transition:
+    background-color var(--dur-fast) var(--ease-out),
+    border-color var(--dur-fast) var(--ease-out),
+    color var(--dur-fast) var(--ease-out),
+    transform var(--dur-press) var(--ease-out);
+  -webkit-tap-highlight-color: transparent;
+}
+.ab-social__link:active { transform: scale(0.94); }
+.ab-social__link:focus-visible { border-radius: 11px; }
+@media (hover: hover) and (pointer: fine) {
+  .ab-social__link:hover { border-color: var(--border-strong); background: var(--surface-accent); color: var(--text-link-hover); }
+}
+/* Three buttons stay on one row down to 360 px wide phones. */
+@media (max-width: 383px) { .ab-social__link { width: 38px; height: 38px; } }
+
+/* ---- Next step ------------------------------------------------------------ */
+.ab-cta {
+  display: grid;
+  gap: 20px;
+  justify-items: start;
+  align-items: center;
+  padding: clamp(20px, 14.43px + 1.4286vw, 35px);
+  border: 1px solid var(--border-default);
+  border-radius: 20px;
+  background: var(--surface-accent);
+}
+@media (min-width: 900px) {
+  .ab-cta { grid-template-columns: minmax(0, 760px) auto; justify-content: space-between; column-gap: 32px; }
+}
+.ab-cta__copy { display: grid; gap: 8px; }
+.ab-cta__title {
+  font-size: clamp(1.75rem, 1.471rem + 1.143vw, 2.5rem);            /* 28 → 40 */
+  line-height: clamp(2.125rem, 1.823rem + 1.238vw, 2.9375rem);      /* 34 → 47 */
+  letter-spacing: -0.0294em;
+  font-weight: 800;
+}
+.ab-cta__copy p { line-height: 25px; }
+.ab-cta .btn { padding-inline: 16px; }

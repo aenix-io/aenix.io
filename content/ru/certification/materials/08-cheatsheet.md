@@ -3,7 +3,9 @@ title: "Шпаргалка"
 description: "Одна страница на весь экзамен: кто за что отвечает, чем его подменяют в вариантах ответа и как готовиться по дням."
 lesson: 8
 weight: 8
-layout: "cert-lesson"
+layout: "v2-cert-lesson"
+card_kicker: "Быстрая справка"
+card_link: "Открыть шпаргалку"
 language: "ru"
 url: "/ru/certification/materials/cheatsheet/"
 hreflang_en: "/certification/materials/cheatsheet/"

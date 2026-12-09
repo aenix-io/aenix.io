@@ -1,9 +1,12 @@
 ---
-title: "What Cozystack is made of"
+# Figma 447:8310 / 447:8464 name the lesson; before the 2026 redesign it was
+# titled "What Cozystack is made of".
+title: "Cozystack architecture"
 description: "Three layers, four installation variants, and why the platform is just another set of Kubernetes objects."
 lesson: 1
 weight: 1
-layout: "cert-lesson"
+layout: "v2-cert-lesson"
+card_text: "How the platform’s layers fit together."
 language: "en"
 url: "/certification/materials/architecture/"
 hreflang_ru: "/ru/certification/materials/architecture/"

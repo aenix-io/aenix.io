@@ -1,0 +1,13 @@
+{{- /* Case card (Figma "Case card" 285:3970): category, title, summary and
+       a "Read case study" line. The title link stretches over the card.
+       Context: dict "card" (from data/v2/cases/hub.yaml cards) "level". */ -}}
+{{- $c := .card -}}
+{{- $h := .level | default "h3" -}}
+<article class="card study-card" data-spotlight>
+  <div class="study-card__body">
+    <p class="study-card__category">{{ $c.category }}</p>
+    {{ printf "<%s class=%q>" $h "study-card__title" | safeHTML }}<a class="card__stretch" href="{{ $c.url }}">{{ partial "v2/nobr.html" $c.title }}</a>{{ printf "</%s>" $h | safeHTML }}
+    <p class="study-card__text">{{ $c.text }}</p>
+  </div>
+  <span class="study-card__more" aria-hidden="true">Read case study {{ partial "v2/icon.html" (dict "name" "arrow-right" "size" 16) }}</span>
+</article>

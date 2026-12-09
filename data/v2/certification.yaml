@@ -1,0 +1,103 @@
+# /certification/ — Figma page "09 · About, Partners, Company, Demo &
+# Certification": light 271:6575, dark 271:6787, mobile 271:7000 / 271:7190.
+# Copy is the design's, verbatim, except the button labels marked below
+# (three words at most). Card links take "→" from the arrow icon.
+eyebrow: "Certification"
+title: "Validate your"
+accent: "Cozystack skills."
+lead: "Prepare for the Cozystack Fundamentals exam and find published security and compliance evidence for the platforms built on Cozystack."
+# Figma: "Explore the exam path" (four words).
+primary: { label: "Explore exam path", url: "#engineer-certification" }
+secondary: { label: "Security & compliance", url: "#security-compliance" }
+
+# Hero panel: in-page jumps to the two sections below.
+paths:
+  label: "Choose a certification path"
+  items:
+    - icon: "book-open"
+      title: "Engineer certification"
+      text: "Study, practise and take the Cozystack Fundamentals exam."
+      link: "Explore exam and training"
+      url: "#engineer-certification"
+    - icon: "shield-check"
+      title: "Security & compliance"
+      text: "Find certificate scope, conformance reports and framework evidence."
+      link: "Review published evidence"
+      url: "#security-compliance"
+
+exam:
+  id: "engineer-certification"
+  title: "Cozystack Fundamentals"
+  text: "The first level of engineer certification covers the platform architecture and its core workflows."
+  cards:
+    - icon: "book-open"
+      title: "Study materials"
+      text: "Work through the seven exam topics and use the cheat sheet for review."
+      link: "Open study materials"
+      url: "/certification/materials/"
+    - icon: "check"
+      title: "Practice questions"
+      text: "Try twenty sample questions and read the explanations."
+      link: "Start practice"
+      url: "/certification/practice/"
+    - icon: "receipt-text"
+      title: "CCF exam"
+      text: "The exam has 60 questions and a 90-minute time limit. Access is issued per candidate."
+      link: "Open the exam"
+      url: "/certification/exam/"
+    - icon: "layers"
+      title: "Labs and workshop"
+      text: "Use the hands-on migration labs for practice outside the exam."
+      link: "Open the labs"
+      url: "https://github.com/aenix-org/cozystack-migration-workshop"
+      new_tab: true
+  # Exam facts from the previous Certification page. Not in the Figma; the
+  # owner asked to keep them, shortened and collapsed (2026-12-04).
+  details:
+    summary: "What to expect from the exam"
+    facts:
+      - { term: "Preparation", text: "Seven lessons and a cheat sheet, about an hour and a half of reading. New to Kubernetes: about ten hours on its basics first." }
+      - { term: "Exam", text: "60 multiple-choice questions, 90 minutes, in English. If English is not your native language, ask for an extra 30 minutes." }
+      - { term: "Price", text: "Free." }
+      - { term: "Proctoring", text: "None. This is an entry level, and it is built as one." }
+      - { term: "Result", text: "Pass or fail with an overall score, plus how ready you are for each topic." }
+      - { term: "Attempts", text: "Two, a week apart. If neither works out, a three-month pause, then two more. A retake after a failure on our side is free and does not use an attempt." }
+      - { term: "Certificate", text: "Valid for 24 months, renewed by passing the next level." }
+      - { term: "Labs", text: "Separate from the exam. They earn a badge, not the certificate." }
+    note: "The program is in beta: the question bank is still growing and the passing score will be refined. A certificate issued during the beta is valid for the same 24 months."
+
+# id is the target of the header's Resources menu (nav.yaml).
+evidence:   # cards are plain text since /compliance/* was withdrawn (page map 2026-12-04)
+  id: "security-compliance"
+  title: "Security & compliance evidence"
+  text: "Find the certificate scope, published tests and control mappings. Results from Cozystack describe the tested setup. Your deployment has its own scope and controls."
+  label: "Compliance evidence library"
+  link: "Read the evidence"
+  cards:
+    - icon: "shield-check"
+      title: "ISO/IEC 27001:2022"
+      text: "Review the certificate holder, covered activities and scope."
+    - icon: "check"
+      title: "Kubernetes conformance"
+      text: "Review the published conformance runs for Cozystack tenant clusters."
+    - icon: "receipt-text"
+      title: "CIS Kubernetes Benchmark"
+      text: "See the benchmark reports and how to reproduce the measurements."
+    - icon: "server"
+      title: "DORA"
+      text: "Review platform evidence for resilience, incident handling and recovery."
+    - icon: "network"
+      title: "NIS2"
+      text: "Review the mapping of platform capabilities to risk-management measures."
+    - icon: "shield-check"
+      title: "GDPR"
+      text: "See where residency, encryption and access controls can help."
+    - icon: "receipt-text"
+      title: "PCI DSS"
+      text: "See available technical controls and the requirements you manage."
+
+next:
+  title: "Need evidence for an assessment?"
+  text: "Tell us which framework and deployment you’re reviewing so we can point you to the relevant material."
+  # Figma: "Talk to an engineer" (four words); the site's three-word form.
+  button: { label: "Ask an engineer", url: "/contact/" }

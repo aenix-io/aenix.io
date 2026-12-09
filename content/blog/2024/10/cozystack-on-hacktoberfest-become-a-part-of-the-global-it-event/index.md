@@ -4,12 +4,18 @@ seo_title: "Cozystack joins Hacktoberfest 2024"
 description: "Cozystack takes part in Hacktoberfest 2024. Pick an issue in the Cozystack GitHub repository, send a pull request and ask the maintainers for help."
 date: "2024-10-04"
 author: "Timur Tukaev"
-hreflang_de: "/de/blog/2024/10/cozystack-hacktoberfest-2024/"
 type: "news"
 topics: ["Cozystack", "Open Source"]
 language: "en"
 cover_image: "/img/blog/medium/cozystack-on-hacktoberfest-become-a-part-of-the-global-it-event/cover.jpg"
+hide_body_cover: true
 source_url: "https://medium.com/@tym83/cozystack-on-hacktoberfest-become-a-part-of-the-global-it-event-e288144861eb"
+primary_topic: "open-source-research"
+blog_topics: ["open-source-research"]
+cover_title: "Cozystack on Hacktoberfest"
+# dateModified as before the 2026 redesign (front-matter-only edits on
+# 2026-12-03 are not content changes).
+lastmod: "2026-10-09T11:44:29+05:00"
 ---
 
 

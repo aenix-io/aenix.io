@@ -1,0 +1,247 @@
+/* ==========================================================================
+   Resource download pages /resources/<slug>/ (layout v2-resource)
+   Figma "12 · Resources": six resource sections (light, dark, 390) and the
+   shared "Resource download form" (415:7011). Sizes scale 390 → 1440.
+   ========================================================================== */
+
+/* ---- Shared bits --------------------------------------------------------- */
+/* Card glyphs: the Figma vectors (static/v2/img/resource/), tinted with the
+   link colour like every Figma card glyph (#8fc8ff dark / #075dbf light). */
+.dl-glyph {
+  display: block;
+  flex: none;
+  width: 23px;
+  height: 23px;
+  background-color: var(--text-link);
+  -webkit-mask: var(--glyph) center / 23px 23px no-repeat;
+  mask: var(--glyph) center / 23px 23px no-repeat;
+}
+.dl-glyph--book { --glyph: url("/v2/img/resource/glyph-book.svg"); }
+.dl-glyph--network { --glyph: url("/v2/img/resource/glyph-network.svg"); }
+.dl-glyph--check { --glyph: url("/v2/img/resource/glyph-check.svg"); }
+.dl-glyph--download { --glyph: url("/v2/img/resource/glyph-download.svg"); }
+@media (forced-colors: active) { .dl-glyph { forced-color-adjust: none; background-color: CanvasText; } }
+
+/* Text link with a 20 px icon (back, arrow, external). */
+.dl-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 44px;
+  color: var(--text-link);
+  font-size: var(--fs-nav);
+  line-height: 22px;
+  font-weight: 800;
+}
+.dl-link svg {
+  flex: none;
+  width: 20px;
+  height: 20px;
+  color: var(--icon-default);
+  transition: transform var(--dur-fast) var(--ease-out);
+}
+.dl-link:hover { color: var(--text-link-hover); }
+@media (hover: hover) and (pointer: fine) {
+  .dl-link:hover svg { transform: translateX(3px); }
+  .dl-link--back:hover svg { transform: translateX(-3px); }
+  .dl-form__privacy:hover svg { transform: translate(2px, -2px); }
+}
+
+/* ---- Hero ----------------------------------------------------------------- */
+.dl-hero {
+  padding-block: clamp(26px, 9.29px + 4.286vw, 64px) clamp(40px, 34.06px + 1.524vw, 56px);
+  background: var(--surface-subtle);
+}
+.dl-hero__grid { display: grid; gap: 22px; align-items: start; }
+@media (min-width: 1000px) {
+  .dl-hero { padding-block: 64px; }
+  .dl-hero__grid {
+    grid-template-columns: minmax(0, 680px) minmax(380px, 456px);
+    justify-content: space-between;
+    column-gap: 48px;
+  }
+}
+.dl-hero__intro {
+  display: grid;
+  justify-items: start;
+  align-content: start;
+  gap: clamp(10px, 7.4px + 0.667vw, 17px);
+  min-width: 0;
+}
+.dl-kicker {
+  color: var(--text-link);
+  font-size: var(--fs-caption);
+  line-height: 18px;
+  font-weight: 800;
+  letter-spacing: 0.3px;
+}
+.dl-hero__title {
+  font-size: clamp(2.4375rem, 1.904rem + 2.19vw, 3.875rem);          /* 39 → 62 */
+  line-height: calc(1em + 5px);                                        /* 44 → 67 */
+  letter-spacing: -0.034em;                                            /* −1.35 → −2.1 px */
+  font-weight: 800;
+  text-wrap: balance;
+}
+.dl-hero__lead {
+  max-width: 680px;
+  color: var(--text-body);
+  font-size: clamp(1.0625rem, 0.992rem + 0.286vw, 1.25rem);           /* 17 → 20 */
+  line-height: calc(1.6667em - 3.33px);                                /* 25 → 30 */
+}
+@media (prefers-reduced-motion: no-preference) {
+  .dl-hero__intro > *, .dl-form { animation: hero-rise var(--dur-enter) var(--ease-out-expo) both; }
+  .dl-hero__intro > :nth-child(2) { animation-delay: 40ms; }
+  .dl-hero__intro > :nth-child(3) { animation-delay: 80ms; }
+  .dl-hero__intro > :nth-child(4) { animation-delay: 120ms; }
+  .dl-form { animation-delay: 160ms; }
+}
+
+/* ---- Download card (Default / Invalid email / Confirmation) --------------- */
+.dl-form {
+  min-width: 0;
+  padding: clamp(20px, 17.03px + 0.762vw, 28px);
+  border-radius: 18px;
+  box-shadow: none;
+}
+@media (max-width: 999px) { .dl-form { max-width: 600px; } }
+.dl-form__step,
+.dl-form__done {
+  display: grid;
+  justify-items: start;
+  gap: clamp(12px, 11.26px + 0.19vw, 14px);
+}
+.dl-form__title {
+  font-size: clamp(1.5625rem, 1.446rem + 0.476vw, 1.875rem);           /* 25 → 30 */
+  line-height: 1.27;                                                   /* 32 → 38 */
+  font-weight: 800;
+}
+.dl-form__text { color: var(--text-body); font-size: var(--fs-nav); line-height: 22px; }
+
+.dl-form__form { display: grid; justify-items: start; gap: inherit; width: 100%; }
+.dl-field { display: grid; gap: 6px; width: 100%; }
+.dl-field__label { color: var(--text-heading); font-size: var(--fs-nav); line-height: 21px; font-weight: 700; }
+.dl-field__control {
+  width: 100%;
+  height: 48px;
+  padding: 0 14px;
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-control);
+  background: var(--surface-page);
+  color: var(--text-heading);
+  font-size: var(--fs-nav);
+  line-height: 22px;
+  transition: border-color var(--dur-fast) var(--ease-out), box-shadow var(--dur-fast) var(--ease-out);
+}
+.dl-field__control::placeholder { color: var(--text-body); opacity: 1; }
+.dl-field__control:hover { border-color: var(--border-strong); }
+.dl-field__control:focus {
+  outline: none;
+  border-color: var(--focus-ring);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--focus-ring) 22%, transparent);
+}
+/* Invalid email: the message under the field, as in Figma. */
+.dl-field__error { color: var(--text-heading); font-size: var(--fs-small); line-height: 20px; font-weight: 700; }
+.dl-field__error:empty { display: none; }
+@media (prefers-reduced-motion: no-preference) {
+  .dl-field.is-invalid .dl-field__control { animation: dl-nudge 260ms var(--ease-out); }
+}
+@keyframes dl-nudge { 25% { transform: translateX(-3px); } 75% { transform: translateX(3px); } }
+
+.dl-form__submit { gap: 10px; padding-inline: 16px; }
+.dl-form__submit[disabled] { cursor: progress; opacity: 0.85; }
+.dl-form__spinner { display: none; width: 16px; height: 16px; border: 2px solid rgb(255 255 255 / 0.35); border-top-color: #fff; border-radius: 50%; }
+.dl-form__form.is-sending .dl-form__spinner { display: inline-block; }
+@media (prefers-reduced-motion: no-preference) {
+  .dl-form__form.is-sending .dl-form__spinner { animation: dl-spin 800ms linear infinite; }
+}
+@keyframes dl-spin { to { transform: rotate(360deg); } }
+.dl-form__status { color: var(--text-heading); font-size: var(--fs-small); line-height: 20px; font-weight: 700; }
+.dl-form__trap { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+
+.dl-form__done { opacity: 0; transform: translateY(6px); transition: opacity var(--dur-base) var(--ease-out), transform var(--dur-base) var(--ease-out); }
+.dl-form__done.is-in { opacity: 1; transform: none; }
+.dl-form__done:focus { outline: none; }
+.dl-form__preview {
+  padding: 8px 10px;
+  border-radius: 8px;
+  background: var(--surface-accent);
+  color: var(--text-link);
+  font-size: var(--fs-caption);
+  line-height: 19px;
+  font-weight: 700;
+}
+
+/* The resource's Pipedrive form (until the site's own form is live). It is
+   styled in Pipedrive for a dark page, so we only frame it. */
+.dl-form__embed { width: 100%; }
+.dl-form__embed .pipedrive-form { display: grid; gap: 12px; }
+.dl-form__embed .pipedriveWebForms { min-height: 560px; }
+.dl-form__embed iframe { color-scheme: light; }   /* see contact.css: no opaque canvas */
+.dl-form__embed .pipedrive-form__fallback {
+  margin: 0;
+  padding-top: 12px;
+  border-top: 1px solid var(--border-default);
+  color: var(--text-body);
+  font-size: var(--fs-caption);
+  line-height: 19px;
+  font-weight: 700;
+}
+/* Its light labels need a dark card: in the light theme the card switches to
+   the dark tokens (as the contact page does). The site's own form
+   (.dl-form--native) follows the theme. */
+:root[data-theme="light"] .dl-form:not(.dl-form--native) {
+  color-scheme: dark;
+  --surface-page: #0b1020;
+  --surface-card: #151d30;
+  --surface-subtle: #101729;
+  --surface-accent: #18314e;
+  --border-default: #2a3750;
+  --border-strong: #3a4a68;
+  --text-heading: #f1f5ff;
+  --text-body: #b7c4dc;
+  --text-muted: #8f9db8;
+  --text-link: #8fc8ff;
+  --text-link-hover: #c2e0ff;
+  --icon-default: #dee9fc;
+  --text-accent: #3b9bff;
+  background: #151d30;
+  border-color: #2a3750;
+  color: var(--text-body);
+}
+
+/* ---- What's inside ---------------------------------------------------- */
+.dl-inside { padding-block: clamp(44px, 37.31px + 1.714vw, 62px); }
+.dl-inside__title {
+  margin-bottom: clamp(20px, 17.03px + 0.762vw, 28px);
+  font-size: clamp(1.875rem, 1.596rem + 1.143vw, 2.625rem);           /* 30 → 42 */
+  line-height: calc(1em + 7px);                                        /* 37 → 49 */
+  font-weight: 800;
+}
+.dl-cards { display: grid; gap: 12px; }
+@media (min-width: 900px) {
+  .dl-cards { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+  .dl-card { min-height: 172px; }
+}
+.dl-card {
+  display: grid;
+  align-content: start;
+  justify-items: start;
+  gap: 9px;
+  padding: clamp(18px, 16.51px + 0.381vw, 22px);
+  border-radius: 18px;
+  box-shadow: none;
+}
+.dl-card__title {
+  font-size: clamp(1.375rem, 1.329rem + 0.19vw, 1.5rem);              /* 22 → 24 */
+  line-height: 1.28;                                                   /* 28 → 31 */
+  font-weight: 800;
+}
+.dl-card__text { color: var(--text-body); font-size: var(--fs-nav); line-height: 22px; }
+
+/* ---- Related links ------------------------------------------------------ */
+.dl-related { padding-block: clamp(28px, 25.03px + 0.762vw, 36px); }
+.dl-related__inner {
+  padding-top: clamp(20px, 17.03px + 0.762vw, 28px);
+  border-top: 1px solid var(--border-default);
+}
+.dl-related__list { display: grid; justify-items: start; gap: clamp(20px, 17.03px + 0.762vw, 28px); }

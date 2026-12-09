@@ -1,6 +1,7 @@
 ---
+layout: "v2-resource"   # 2026 design (Figma 12 · Resources): copy in `resource:` below + data/v2/resources/download.yaml; the markdown body is not rendered
 title: "NIS2 Compliance Cloud Architecture Checklist — download free"
-seo_title: "NIS2 Compliance Checklist for Cloud Architecture"
+seo_title: "NIS2 Compliance Checklist"   # = the Figma H1 (owner's rule)
 primary_keyword: "NIS2 compliance checklist"
 secondary_keywords:
   - "NIS2 checklist"
@@ -9,10 +10,8 @@ secondary_keywords:
 description: "A free 35-point checklist for essential and important entities subject to NIS2. Covers Article 21 risk-management measures, Article 23 reporting, and more."
 type: "page"
 related_pages:
-  - /solutions/nis2-compliance/
+  - /solutions/enterprise-cloud-platform/
   - /resources/dora-compliance-checklist/
-  - /products/private-cloud-platform/
-hreflang_de: /de/ressourcen/nis2-compliance-checkliste/
 language: "en"
 quick_facts_style: "rows"
 faq_style: "rows"
@@ -42,11 +41,28 @@ faq:
     a: "Ænix uses this checklist during NIS2-aligned readiness engagements and offers NIS2 compliance services for deeper work. The platform supplies controls, not compliance: NIS2 obligations sit with the essential or important entity, and no platform can hold them. Ænix Private Cloud Platform, built on the CNCF Sandbox project Cozystack, supports relevant controls through Tenant CRD segmentation with Cilium NetworkPolicy, opt-in volume encryption, and API audit logging with configurable retention (30 days by default) that you can ship to your own immutable store."
   - q: "What is Cozystack and how does it relate to this checklist?"
     a: "Cozystack is an open-source, Apache 2.0 cloud platform and CNCF Sandbox project that runs VMs and containers on one Kubernetes API via KubeVirt, with Cilium (eBPF) networking and LINSTOR/DRBD storage. Ænix created it and co-maintains it with maintainers from other companies; Ænix Private Cloud Platform is built on it. The checklist itself is platform-neutral."
+
+# v2-resource copy (Figma). `form` is the lead-magnet key of the pipedrive-form shortcode.
+resource:
+  form: nis2-compliance-checklist
+  kicker: "Compliance & sovereignty · PDF"
+  title: "NIS2 Compliance Checklist"
+  lead: "Use 35 checkpoints to review how your cloud architecture supports NIS2 risk management, incident reporting and business continuity."
+  inside:
+    - icon: book
+      title: "Risk management"
+      text: "Review access controls, vulnerability management, encryption and audit evidence."
+    - icon: network
+      title: "Incident response"
+      text: "Check how incident handling and reporting are built into day-to-day operations."
+    - icon: check
+      title: "Continuity and suppliers"
+      text: "Review backups, recovery objectives and supplier security."
 ---
 
 **A 35-point checklist for essential and important entities subject to NIS2. Covers Article 21 risk management measures (10 areas), Article 23 incident reporting timelines, supply-chain transparency, business continuity, MFA, encryption, and architecture-level controls. Used by Ænix during NIS2-aligned readiness engagements.**
 
-> **Pairs with:** **[Ænix Private Cloud Platform](/products/private-cloud-platform/)** — built to supply the platform-side controls NIS2 work draws on: Tenant CRD with Cilium NetworkPolicy for segmentation, opt-in volume encryption (LUKS on LINSTOR), and audit logging with configurable retention that you can ship to your own immutable store.
+> **Pairs with:** **[Ænix Private Cloud Platform](/solutions/enterprise-cloud-platform/)** — built to supply the platform-side controls NIS2 work draws on: Tenant CRD with Cilium NetworkPolicy for segmentation, opt-in volume encryption (LUKS on LINSTOR), and audit logging with configurable retention that you can ship to your own immutable store.
 
 <div class="lead-magnet-form">
 {{< pipedrive-form type="lead-magnet" resource="nis2-compliance-checklist" >}}
@@ -65,7 +81,7 @@ Five sections, 35 architectural control points:
 4. **Supply chain and cryptography** (6 points) — Article 21(2)(d) supplier security to the second hop, Article 21(2)(h) cryptography and encryption posture
 5. **Access control and audit** (6 points) — Article 21(2)(i)-(j) access control and MFA, plus Article 21(2)(f) effectiveness assessment
 
-The PDF closes with architecture-level recommendations and a generic reference pattern; they describe what the Ænix platforms actually provide: volume encryption at rest is opt-in (LINSTOR and LUKS) with a passphrase you hold, and the key-management process is designed with you; audit logs have configurable retention (default 30 days) and can be shipped to your own immutable store; DR is backup and restore with Velero plus rehearsed runbooks, with no SRM-style orchestrated cross-site failover. The next step it offers is the [Platform Readiness Assessment](/services/platform-readiness-assessment/) of 14 or 28 days.
+The PDF closes with architecture-level recommendations and a generic reference pattern; they describe what the Ænix platforms actually provide: volume encryption at rest is opt-in (LINSTOR and LUKS) with a passphrase you hold, and the key-management process is designed with you; audit logs have configurable retention (default 30 days) and can be shipped to your own immutable store; DR is backup and restore with Velero plus rehearsed runbooks, with no SRM-style orchestrated cross-site failover. The next step it offers is the [Platform Readiness Assessment](/contact/) of 14 or 28 days.
 
 ---
 
@@ -79,16 +95,15 @@ The PDF closes with architecture-level recommendations and a generic reference p
 
 ## After downloading
 
-The checklist gives you the working surface to assess your architecture against NIS2. For deeper engagement see **[NIS2 compliance services](/solutions/nis2-compliance/)**.
+The checklist gives you the working surface to assess your architecture against NIS2. For deeper engagement see **[Enterprise Cloud Platform](/solutions/enterprise-cloud-platform/)**.
 
 ---
 
 ## Related resources
 
-- **[NIS2 compliance services](/solutions/nis2-compliance/)** — full engagement
-- **[NIS2 platform evidence](/compliance/nis2/)** — Article 21(2)(a)–(j) mapped to what the platform provides and what stays with you
+- **[Enterprise Cloud Platform](/solutions/enterprise-cloud-platform/)** — full engagement
+- **[Security & compliance](/certification/#security-compliance)** — Article 21(2)(a)–(j) mapped to what the platform provides and what stays with you
 - **[DORA compliance checklist](/resources/dora-compliance-checklist/)** — for financial services
-- **[Data sovereignty services](/solutions/data-sovereignty/)** — adjacent
 
 ---
 

@@ -4,12 +4,18 @@ seo_title: "Join Ænix at CloudFest 2026 — booth Z22"
 description: "Meet the Ænix team at CloudFest 2026, booth Z22: talk to us about building a cloud platform for hosting providers with Cozystack."
 date: "2026-02-27"
 author: "Timur Tukaev"
-hreflang_de: "/de/blog/2026/02/aenix-cloudfest-2026/"
 type: "news"
 topics: ["Cozystack", "Hosting"]
 language: "en"
 cover_image: "/img/blog/medium/join-aenix-at-cloudfest-2026/cover.jpg"
+hide_body_cover: true
 source_url: "https://medium.com/@tym83/join-%C3%A6nix-at-cloudfest-2026-26ca996d344c"
+primary_topic: "cloud-providers"
+blog_topics: ["cloud-providers"]
+cover_title: "Join Ænix at CloudFest 2026"
+# dateModified as before the 2026 redesign (front-matter-only edits on
+# 2026-12-03 are not content changes).
+lastmod: "2026-10-09T12:45:29+05:00"
 ---
 
 

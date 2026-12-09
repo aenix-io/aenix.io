@@ -8,8 +8,7 @@ author: "Timur Tukaev"
 type: "article"
 topics: ["Backstage", "Kubernetes", "Platform Engineering", "Compliance", "Observability"]
 language: "en"
-hreflang_de: "/de/blog/2026/05/internal-developer-portal-vs-plattform/"
-companion_landing: "/alternatives/backstage-alternative/"
+companion_landing: "/solutions/internal-developer-platform/"
 quiz:
   title: "Test yourself: portal vs platform (and Backstage)"
   questions:
@@ -43,6 +42,12 @@ quiz:
         - { text: "Portal is content, and platform is form", correct: false }
         - { text: "Both layers are equal and interchangeable", correct: false }
       explanation: "The article's memorable framing: \"A platform without a portal still works. A portal without a platform is wallpaper.\" Capability stack vs UI/catalog layer — confusing them is why so many Backstage-first projects stall."
+primary_topic: "platform-operations"
+blog_topics: ["platform-operations"]
+cover_title: "Internal developer portal vs internal developer platform"
+# dateModified as before the 2026 redesign (front-matter-only edits on
+# 2026-12-03 are not content changes).
+lastmod: "2026-10-09T07:27:00+05:00"
 ---
 
 
@@ -79,7 +84,7 @@ A portal becomes valuable when:
 - **Service count is large** — 50+ services where engineers can't navigate all of them.
 - **Team size is large** — many engineers, many of whom aren't yet platform-fluent.
 - **Cross-team service discovery is real** — engineers from team A consume services from team B.
-- **Compliance / audit requires service catalog** — regulator-ready service inventory.
+- **Compliance / audit requires a service catalog** — regulator-ready service inventory.
 
 When none of these hold (small org, small service count, fluent platform team), a portal adds maintenance cost without much benefit.
 
@@ -87,7 +92,7 @@ When none of these hold (small org, small service count, fluent platform team), 
 
 ### Backstage (CNCF Incubating)
 
-**What:** Open-source service catalog + plugin ecosystem. Originally built by Spotify, now CNCF.
+**What:** Open-source service catalog + plugin ecosystem. Originally built by Spotify, now a CNCF project.
 
 **Strengths:** Mature, broad plugin ecosystem, customizable, strong community.
 
@@ -103,7 +108,7 @@ When none of these hold (small org, small service count, fluent platform team), 
 
 **Weaknesses:** SaaS dependency (sovereignty implications); less customizable than Backstage.
 
-**Best for:** Mid-size orgs willing to use SaaS, wanting to skip Backstage's operational cost.
+**Best for:** Mid-size orgs willing to use SaaS that want to skip Backstage's operational cost.
 
 ### Cortex / Compass / custom variants
 
@@ -128,7 +133,7 @@ Backstage works well when:
 - Plugin ecosystem matches your tooling
 - Customization is a priority (you'll write or extend plugins)
 
-When those don't hold — the operational cost overshoots the value, and a lighter-weight option fits better.
+When those don't hold, the operational cost overshoots the value, and a lighter-weight option fits better.
 
 ## CNOE — the open-source platform-engineering reference
 
@@ -140,10 +145,10 @@ CNOE is complementary to Cozystack: CNOE focuses on the developer portal + tooli
 
 A practical decision tree:
 
-1. **Do you have a working platform underneath?** If no, build that first. Portal adoption assumes platform exists.
-2. **Service count over 50? Engineering org over 100?** If yes, a portal helps. If no, a portal is over-engineering.
-3. **Backstage operational cost realistic?** If yes (large team, plugin-friendly culture), Backstage. If no, Port or Cortex.
-4. **SaaS acceptable?** If yes, Port or Cortex. If no, Backstage or custom.
-5. **Will you actually customize?** If yes, Backstage. If no, Port.
+1. **Do you have a working platform underneath?** If not, build that first. Portal adoption assumes a platform exists.
+2. **Service count over 50? Engineering org over 100?** If yes, a portal helps. If not, a portal is over-engineering.
+3. **Backstage operational cost realistic?** If yes (large team, plugin-friendly culture), Backstage. If not, Port or Cortex.
+4. **SaaS acceptable?** If yes, Port or Cortex. If not, Backstage or custom.
+5. **Will you actually customize?** If yes, Backstage. If not, Port.
 
 The decision is smaller than vendors make it sound. The bigger architectural decision is the platform underneath.

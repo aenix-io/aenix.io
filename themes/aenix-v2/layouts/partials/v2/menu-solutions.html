@@ -1,0 +1,33 @@
+{{- /* Solutions panel: three audiences + the open-source foundation. */ -}}
+<div class="nav-panel nav-panel--wide" id="menu-solutions" data-open="false">
+  <div class="nav-panel__head">
+    <p class="nav-panel__heading">Solutions</p>
+    <button class="icon-btn nav-panel__close" type="button" data-menu-close aria-label="Close Solutions menu">{{ partial "v2/icon.html" (dict "name" "x" "size" 18) }}</button>
+  </div>
+  <div class="solutions-menu">
+    {{- range .groups }}
+    <section class="solutions-menu__group">
+      <h2 class="solutions-menu__title">{{ partial "v2/icon.html" (dict "name" .icon "size" 16) }}{{ .title }}</h2>
+      <p class="solutions-menu__text">{{ .text }}</p>
+      <ul class="solutions-menu__links" role="list">
+        {{- range .links }}
+        <li><a class="solutions-menu__link" href="{{ .url }}">{{ .label }}{{ partial "v2/icon.html" (dict "name" "chevron-right" "size" 16) }}</a></li>
+        {{- end }}
+      </ul>
+    </section>
+    {{- end }}
+    <section class="solutions-menu__foundation">
+      <img class="solutions-menu__mark" src="/v2/img/logo-cozystack-horizontal-dark.svg" alt="Cozystack" width="110" height="22" loading="lazy">
+      <p class="solutions-menu__foundation-text">{{ .foundation.text }}</p>
+      <ul class="solutions-menu__links" role="list">
+        {{- range .foundation.links }}
+        <li><a class="solutions-menu__link" href="{{ .url }}">{{ .label }}{{ partial "v2/icon.html" (dict "name" "chevron-right" "size" 16) }}</a></li>
+        {{- end }}
+      </ul>
+    </section>
+  </div>
+  <div class="nav-panel__foot">
+    <p>{{ .foot.text }}</p>
+    <a class="btn btn--primary btn--sm" href="{{ .foot.cta.url }}">{{ .foot.cta.label }}</a>
+  </div>
+</div>

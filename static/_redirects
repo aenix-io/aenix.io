@@ -16,7 +16,7 @@
 /kubernetes-deep-dive-course/       /kubernetes-deep-dive/                301
 
 # ─── Legacy product / service stubs (folded into platforms / case studies) ─────
-/managed-kubernetes/                /products/public-cloud-platform/   301
+/managed-kubernetes/                /solutions/public-cloud-platform/  301
 /kubefarm/                          /case-studies/                        301
 
 # ─── External app redirect (existing — preserved) ────────────────────────────
@@ -24,6 +24,16 @@
 # ─── Removed Deckhouse case studies (Aenix did the work, no longer published) ──
 /case-studies/prototype-a-virtualization-subsystem-for-deckhouse-kubernetes-platform/    /case-studies/  410
 /case-studies/research-and-integration-of-fast-and-reliable-block-storage-for-deckhouse-kubernetes-platform/  /case-studies/  410
+
+# ─── /oss-contribution/ on Netlify ───────────────────────────────────────────
+# The page keeps its pre-Hugo URL /oss-contribution.html as an alias, so the
+# build has both oss-contribution.html (a redirect stub) and
+# oss-contribution/index.html. Netlify then sends /oss-contribution/ to
+# /oss-contribution, serves the stub there, and the stub sends the visitor
+# back: an endless loop in deploy previews. GitHub Pages serves the folder
+# and has no loop. These forced rewrites serve the page at both spellings.
+/oss-contribution/                  /oss-contribution/index.html          200!
+/oss-contribution                   /oss-contribution/index.html          200!
 
 # ─── Catch-all 404 (Netlify default behavior; kept explicit) ─────────────────
 /*                                  /404.html                             404

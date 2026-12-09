@@ -1,9 +1,12 @@
 ---
-title: "Tenants and access"
+# Figma 447:8310 / 447:8464 name the lesson; before the 2026 redesign it was
+# titled "Tenants and access".
+title: "Tenants"
 description: "How the platform divides itself among tenants, where quotas come from, and why a tenant is more than just a namespace."
 lesson: 2
 weight: 2
-layout: "cert-lesson"
+layout: "v2-cert-lesson"
+card_text: "Understand tenant hierarchy and resource isolation."
 language: "en"
 url: "/certification/materials/tenants/"
 hreflang_ru: "/ru/certification/materials/tenants/"

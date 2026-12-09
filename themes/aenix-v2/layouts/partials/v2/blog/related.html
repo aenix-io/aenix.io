@@ -1,0 +1,27 @@
+{{- /* "Keep reading" (Figma "02 · Blog" §4.3): three posts. related_posts
+       first, then the latest posts with the same primary topic, then the
+       latest posts. Never the post itself. Context: the post. */ -}}
+{{- $self := . -}}
+{{- $posts := partialCached "v2/blog/posts.html" "posts" -}}
+{{- $picked := slice -}}
+{{- $urls := slice $self.RelPermalink -}}
+{{- range .Params.related_posts -}}
+  {{- with site.GetPage (strings.TrimSuffix "/" .) -}}
+    {{- if and (lt (len $picked) 3) (not (in $urls .RelPermalink)) -}}
+      {{- $picked = $picked | append . }}{{ $urls = $urls | append .RelPermalink -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- with .Params.primary_topic -}}
+  {{- range where $posts "Params.primary_topic" . -}}
+    {{- if and (lt (len $picked) 3) (not (in $urls .RelPermalink)) -}}
+      {{- $picked = $picked | append . }}{{ $urls = $urls | append .RelPermalink -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- range $posts -}}
+  {{- if and (lt (len $picked) 3) (not (in $urls .RelPermalink)) -}}
+    {{- $picked = $picked | append . }}{{ $urls = $urls | append .RelPermalink -}}
+  {{- end -}}
+{{- end -}}
+{{- return $picked -}}

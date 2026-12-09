@@ -1,0 +1,44 @@
+# /cases/private-cloud-in-a-bank/ — Figma 306:5969
+industry: Banking · Eastern Europe
+title: A private cloud
+accent: inside a bank
+lead: A bank gave engineering, data and product teams on-demand access to cloud services using its existing identity, storage and security controls.
+outcome: { value: "3", label: Months to production, scope: From the start of integration }
+stats: [ { value: Keycloak, label: Existing identity provider }, { value: Ceph, label: Existing storage cluster } ]
+challenge:
+  title: Let teams provision their own environments.
+  paragraphs:
+    - New environments and services required a manual request. Each order passed through the infrastructure team, delaying day-to-day engineering work.
+    - "The cloud had to run inside the bank and use its existing controls for identity, storage, audit and backups."
+  panel: Project requirements
+  needs:
+    - { title: On-demand services, text: Create environments and order managed services through a console or API. }
+    - { title: Tenant controls, text: Give teams control over their own resources within quotas and access policies. }
+    - { title: Governed operations, text: "Keep usage reporting, backup policies and monitoring in place." }
+architecture:
+  title: "Self-service with the bank’s existing controls."
+  text: Teams enter through the console or the platform API. Tenant policies govern what each team can do.
+  diagram: Bank infrastructure
+  rows:
+    - { type: cards, items: [ { icon: cloud, title: Web console, text: Provision environments and services. }, { icon: network, title: Platform API, text: Automate provisioning and reporting. } ] }
+    - { type: join, cols: 2 }
+    - { type: band, tone: page, title: Tenant controls, text: "Per-tenant roles, quotas, network policies, backups and threshold alerts." }
+  support: [ { icon: shield-check, title: Keycloak, text: Existing groups and roles map to platform access. }, { icon: server, title: Ceph, text: The existing external cluster remains the storage backend. } ]
+implementation:
+  title: Who controls what?
+  items:
+    - { icon: layers, title: Tenant teams, text: "Manage firewall rules, load balancers, access lists, backup settings and alert thresholds inside their tenant." }
+    - { icon: shield-check, title: Central engineering, text: Sets tenant boundaries and global policy. Audit and usage reports stay available for review and internal chargeback. }
+results:
+  title: What changed for the bank
+  items:
+    - { icon: cloud, title: Self-service in production, text: "Three months after integration began, teams could request services and environments directly." }
+    - { icon: server, title: Existing systems stayed in service, text: The bank kept its existing access review process and storage operations with Keycloak and Ceph. }
+    - { icon: receipt-text, title: Usage and operations became visible, text: "The platform reports usage per user and service, with audit trails, tenant monitoring and L3 support." }
+  disclosure: The bank is described anonymously. Ask about a reference call under NDA.
+related:
+  cards: [swiss, portal]
+cta:
+  title: Planning a private cloud?
+  text: Discuss your existing identity and storage, and which services your teams need to provision on demand.
+  secondary: { label: Explore Enterprise Cloud, url: /solutions/enterprise-cloud-platform/ }

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+{{- /* /certification/exam/ and the Russian edition, 2026 theme (Figma
+       "Certification · exam", "CCF exam · Overview": light 447:7820, dark
+       447:8949, 390 447:9978 / 447:10928). Copy from the front matter:
+       lead, actions, overview (facts, text, links), signin (the sign-in
+       dialog, styled after the Figma "CCF exam · Sign in" card 447:9095).
+       "Start the exam" is button#exam-open; it opens the sign-in dialog of
+       partial v2/cert/exam-signin.html, which logs in at the exam service
+       and hands over to it (unchanged flow). The exam instructions from the
+       page body follow the overview in the lesson reading layout; they are
+       not in the mockup and are kept as they were. */ -}}
+{{- $t := partial "v2/cert/t.html" . -}}
+{{- $o := .Params.overview -}}
+<html lang="{{ $t.lang }}" data-theme="dark">
+<head>
+  {{ partial "v2/head.html" . }}
+</head>
+<body class="v2 v2-cert v2-cert-exam">
+  <a class="skip-link" href="#content">{{ $t.skip }}</a>
+  {{ partial "v2/header.html" . }}
+  <main id="content" class="cert-main" data-tpl="cert-exam" data-pagefind-body data-pagefind-meta="title:{{ .Title }}">
+    {{ partial "v2/cert/hero.html" (dict
+        "page" .
+        "back" (dict "label" $t.certification "url" $t.base)
+        "title" .Title
+        "lead" (.Params.lead | default .Description)
+        "actions" .Params.actions) }}
+
+    {{- with $o }}
+    <section class="cert-band cert-band--subtle" aria-label="{{ .label }}">
+      <div class="container">
+        <div class="card cert-panel">
+          {{- with .facts }}
+          <dl class="cert-stats">
+            {{- range . }}
+            <div class="cert-stat"><dt>{{ .label }}</dt><dd>{{ .value }}</dd></div>
+            {{- end }}
+          </dl>
+          {{- end }}
+          {{- with .text }}<p class="cert-panel__text">{{ partial "v2/nobr.html" . }}</p>{{ end }}
+          {{- with .links }}
+          <ul class="cert-panel__links" role="list">
+            {{- range . }}
+            <li>
+              {{- if .external }}
+              <a class="cert-linkrow" href="{{ .url }}" target="_blank" rel="noopener"><span>{{ .label }}<span class="sr-only"> {{ $t.new_tab }}</span></span>{{ partial "v2/icon.html" (dict "name" "external" "size" 20) }}</a>
+              {{- else }}
+              <a class="cert-linkrow" href="{{ .url }}"><span>{{ .label }}</span>{{ partial "v2/icon.html" (dict "name" "chevron-right" "size" 20) }}</a>
+              {{- end }}
+            </li>
+            {{- end }}
+          </ul>
+          {{- end }}
+        </div>
+      </div>
+    </section>
+    {{- end }}
+
+    {{- with .Content }}
+    {{ partial "v2/cert/prose.html" (dict "html" . "t" $t "id" "exam-guide") }}
+    {{- end }}
+  </main>
+  {{ partial "v2/cert/exam-signin.html" . }}
+  {{ partial "v2/footer.html" . }}
+  {{ partial "v2/scripts.html" . }}
+</body>
+</html>

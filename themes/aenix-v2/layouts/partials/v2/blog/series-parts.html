@@ -1,0 +1,8 @@
+{{- /* Posts of a series page (series_name: "Paleocomputing"), oldest first:
+       the part order. Context: the series page. */ -}}
+{{- $name := lower (string .Params.series_name) -}}
+{{- $parts := slice -}}
+{{- range (partialCached "v2/blog/posts.html" "posts").ByDate -}}
+  {{- if and $name (eq (lower (string .Params.series)) $name) }}{{ $parts = $parts | append . }}{{ end -}}
+{{- end -}}
+{{- return $parts -}}

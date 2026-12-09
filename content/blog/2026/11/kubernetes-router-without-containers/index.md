@@ -5,7 +5,6 @@ description: "kuberoot router runs routing, NAT, firewall, DHCP and BGP from the
 date: "2026-11-28"
 cover_image: "/img/blog/covers/kubernetes-router-without-containers-phoenix.jpg"
 author: "Timur Tukaev"
-hreflang_de: "/de/blog/2026/11/kubernetes-router-ohne-container/"
 type: "article"
 topics: ["Kubernetes", "Open Source", "Networking", "Edge", "Platform Engineering"]
 language: "en"
@@ -24,6 +23,12 @@ quick_facts:
     value: "VyOS, OpenWrt 24.10 and Debian 12 with FRR, nftables and dnsmasq, in the same QEMU test bed"
   - label: "Bugs found and fixed"
     value: "Thirteen, each re-measured with the scenario that found it"
+primary_topic: "networking-storage"
+blog_topics: ["networking-storage", "open-source-research"]
+cover_title: "A router on Kubernetes without a single container"
+# dateModified as before the 2026 redesign (front-matter-only edits on
+# 2026-12-03 are not content changes).
+lastmod: "2026-11-30T02:08:58-06:00"
 ---
 
 In [the first part of this series](/blog/2026/10/kubernetes-as-the-linux-kernel/) I called kuberoot's router distribution the clearest proof that the Kubernetes API can serve as a convenient control panel for a machine, and I promised each distribution a post of its own. There is another reason to start with the router: of all the distributions, it has strayed furthest from Kubernetes as we know it. It runs no containers and has no scheduler or kubelet. Yet it is a full Kubernetes API server, with RBAC, audit, watch and everything kubectl and GitOps tools can do with one. This post covers how it is built and what it can do, how we tested it against scenarios drawn from post-mortems of real outages, how it stacks up against VyOS, OpenWrt and plain Linux with FRR and nftables, and where the tests say a router like this makes sense and where something else serves you better.

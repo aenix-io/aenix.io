@@ -1,0 +1,30 @@
+{{- /* Table render hook for blog posts (see hooks/heading.html for why it
+       lives under layouts/<type>/_markup/). Renders the table as Hugo does
+       by default. On the 2026 article template it sits in a box that scrolls
+       sideways and can take keyboard focus, so a wide table is readable with
+       and without JavaScript; blog.js keeps the box focusable only while the
+       table is wider than it. */ -}}
+{{- $v2 := eq .Page.Layout "v2-article" -}}
+{{- if $v2 }}<div class="blog-table" tabindex="0" role="region" aria-label="Table {{ add .Ordinal 1 }}">{{ end -}}
+<table
+  {{- range $k, $v := .Attributes }}{{ if $v }}{{ printf " %s=%q" $k (string $v) | safeHTMLAttr }}{{ end }}{{ end }}>
+  <thead>
+    {{- range .THead }}
+    <tr>
+      {{- range . }}
+      <th{{ with .Alignment }}{{ printf " style=%q" (printf "text-align: %s" .) | safeHTMLAttr }}{{ end }}>{{ .Text }}</th>
+      {{- end }}
+    </tr>
+    {{- end }}
+  </thead>
+  <tbody>
+    {{- range .TBody }}
+    <tr>
+      {{- range . }}
+      <td{{ with .Alignment }}{{ printf " style=%q" (printf "text-align: %s" .) | safeHTMLAttr }}{{ end }}>{{ .Text }}</td>
+      {{- end }}
+    </tr>
+    {{- end }}
+  </tbody>
+</table>
+{{- if $v2 }}</div>{{ end }}

@@ -1,0 +1,44 @@
+{{- /* Page introduction of the certification sub-pages (Figma 447:3719,
+       "Page introduction"): back link, H1, one-line introduction, actions.
+       dict:
+         page     the page (language switch)
+         back     dict label url — the link above the H1
+         title    H1 text
+         lead     introduction (optional)
+         meta     small line under the introduction (optional)
+         actions  list of dict label url [id type attrs download secondary];
+                  the first is the primary button unless marked secondary
+         lead_attr  extra attribute on the introduction (optional)
+         id       section id (optional) */ -}}
+{{- $p := .page -}}
+<section class="cert-intro-band"{{ with .id }} id="{{ . }}"{{ end }} aria-labelledby="page-title">
+  <div class="container">
+    <div class="cert-intro">
+      <div class="cert-intro__top">
+        {{- with .back }}
+        <a class="cert-back" href="{{ .url }}">{{ partial "v2/icon.html" (dict "name" "arrow-left" "size" 20) }}<span>{{ .label }}</span></a>
+        {{- end }}
+        {{ partial "lang-switch.html" $p }}
+      </div>
+      <h1 class="cert-intro__title" id="page-title">{{ partial "v2/nobr.html" .title }}</h1>
+      {{- with .lead }}
+      <p class="cert-intro__lead"{{ with $.lead_attr }} {{ . | safeHTMLAttr }}{{ end }}>{{ partial "v2/nobr.html" . }}</p>
+      {{- end }}
+      {{- with .meta }}
+      <p class="cert-intro__meta">{{ . }}</p>
+      {{- end }}
+      {{- with .actions }}
+      <div class="cert-intro__actions">
+        {{- range $i, $a := . }}
+        {{- $cls := cond (and (eq $i 0) (not $a.secondary)) "btn btn--primary btn--signal" "btn btn--secondary" }}
+        {{- if eq $a.type "button" }}
+        <button class="{{ $cls }}" type="button"{{ with $a.id }} id="{{ . }}"{{ end }}{{ with $a.attrs }} {{ . | safeHTMLAttr }}{{ end }}>{{ $a.label }}</button>
+        {{- else }}
+        <a class="{{ $cls }}" href="{{ $a.url }}"{{ with $a.id }} id="{{ . }}"{{ end }}{{ if $a.download }} download{{ end }}>{{ $a.label }}</a>
+        {{- end }}
+        {{- end }}
+      </div>
+      {{- end }}
+    </div>
+  </div>
+</section>

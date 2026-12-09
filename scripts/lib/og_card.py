@@ -52,8 +52,8 @@ TEMPLATE = """<!doctype html><html lang="{lang}"><head><meta charset="utf-8">
     font-family:'Inter','Inter Local',system-ui,'Helvetica Neue',Arial,sans-serif;}}
   .card::before{{content:"";position:absolute;inset:0;
     background:
-      radial-gradient(44% 58% at 80% 26%, rgba(71,150,234,.32), transparent 70%),
-      radial-gradient(52% 55% at 4% 106%, rgba(60,27,191,.34), transparent 66%);}}
+      radial-gradient(44% 58% at 80% 26%, rgba(60,27,191,.34), transparent 70%),
+      radial-gradient(52% 55% at 4% 106%, rgba(71,150,234,.32), transparent 66%);}}
   .card::after{{content:"";position:absolute;left:0;right:0;bottom:0;height:6px;
     background:linear-gradient(90deg,#4796EA,#3C1BBF);}}
   .logo{{position:relative;z-index:1}}

@@ -5,12 +5,17 @@ description: "Running Niklaus Wirth's RISC5 processor in a browser, in QEMU and 
 date: "2026-09-30"
 cover_image: "/img/blog/covers/nine-days-of-paleocomputing.jpg"
 author: "Timur Tukaev"
-hreflang_de: "/de/blog/2026/09/paleocomputing-teil-1-wirth-oberon-qemu-kubevirt/"
 type: "article"
 topics: ["Cozystack", "KubeVirt", "Kubernetes", "Open Source", "CHERI", "Retrocomputing"]
 language: "en"
 series: "Paleocomputing"
 related_posts: ["/blog/2026/10/kubernetes-over-wirths-radio/", "/blog/2026/10/two-adas-red-and-green/"]
+primary_topic: "open-source-research"
+blog_topics: ["open-source-research", "virtual-machines"]
+cover_title: "Paleocomputing 1 · Wirth's processor"
+# dateModified as before the 2026 redesign (front-matter-only edits on
+# 2026-12-03 are not content changes).
+lastmod: "2026-10-31T17:16:37+01:00"
 ---
 
 

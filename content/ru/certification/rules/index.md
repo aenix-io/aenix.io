@@ -2,7 +2,7 @@
 title: "Правила экзамена"
 description: "Что можно, чего нельзя, сколько попыток и что делать, если всё сломалось посреди сдачи."
 eyebrow: "Экзамен CCF"
-layout: "cert-page"
+layout: "v2-cert-page"
 language: "ru"
 url: "/ru/certification/rules/"
 hreflang_en: "/certification/rules/"

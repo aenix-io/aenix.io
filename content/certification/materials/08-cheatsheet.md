@@ -1,9 +1,14 @@
 ---
-title: "Cheat sheet"
+# Figma 447:8310 / 447:8464 name the lesson; before the 2026 redesign it was
+# titled "Cheat sheet".
+title: "CCF cheat sheet"
 description: "One page for the whole exam: what is responsible for what, what it gets swapped for in the answer options, and how to prepare day by day."
 lesson: 8
 weight: 8
-layout: "cert-lesson"
+layout: "v2-cert-lesson"
+card_text: "Review the key concepts and prepare for the exam."
+card_kicker: "Quick reference"
+card_link: "Open cheat sheet"
 language: "en"
 url: "/certification/materials/cheatsheet/"
 hreflang_ru: "/ru/certification/materials/cheatsheet/"

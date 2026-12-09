@@ -13,8 +13,9 @@
   {{- range $rp -}}
     {{- $path := strings.TrimSuffix "/" . -}}
     {{- with site.GetPage $path -}}
-      {{- /* the same page listed twice, or the page itself, shows once / not at all */ -}}
-      {{- if not (in $seen .RelPermalink) -}}
+      {{- /* the same page listed twice, or the page itself, shows once / not at all;
+             a withdrawn page (redirect stub) would card as "Redirecting…", skip it */ -}}
+      {{- if and (not (in $seen .RelPermalink)) (ne .Layout "redirect") -}}
         {{- $cards = $cards | append . -}}
         {{- $seen = $seen | append .RelPermalink -}}
       {{- end -}}

@@ -4,14 +4,20 @@ seo_title: "Cozystack 1.2: OpenSearch and VPC peering"
 description: "The Cozystack 1.2 release line is now available. v1.2.0 was published on March 27, 2026, and v1.2.1 followed on March 31, 2026."
 date: "2026-04-03"
 author: "Timur Tukaev"
-hreflang_de: "/de/blog/2026/04/cozystack-1-2-opensearch-vpc-peering-tenant-scheduling/"
 type: "announcement"
 topics: ["Cozystack", "LINSTOR", "Multi-tenancy", "Observability"]
 language: "en"
 cover_image: "/img/blog/medium/cozystack-1-2-opensearch-vpc-peering-and-smarter-tenant-scheduling/cover.jpg"
+hide_body_cover: true
 source_url: "https://medium.com/@tym83/cozystack-1-2-opensearch-vpc-peering-and-smarter-tenant-scheduling-777a13bbe25c"
-companion_landing: "/products/cozystack-enterprise-support/"
+companion_landing: "/pricing/"
 companion_label: "Need SLA-backed support for Cozystack? See enterprise support →"
+primary_topic: "platform-operations"
+blog_topics: ["platform-operations", "networking-storage"]
+cover_title: "Cozystack 1.2: OpenSearch and VPC Peering"
+# dateModified as before the 2026 redesign (front-matter-only edits on
+# 2026-12-03 are not content changes).
+lastmod: "2026-10-09T11:42:43+05:00"
 ---
 
 

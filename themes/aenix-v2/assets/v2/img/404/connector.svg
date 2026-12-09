@@ -1,0 +1,11 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="46" height="20" viewBox="0 0 46 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Spare connector">
+<path id="Vector" d="M2 13H10C14 13 17.3333 12 20 10" stroke-width="1.8" stroke-linecap="round" stroke="#75CBFF"/>
+<path id="Vector_2" d="M34 5H23C21.3431 5 20 6.34315 20 8V12C20 13.6569 21.3431 15 23 15H34C35.6569 15 37 13.6569 37 12V8C37 6.34315 35.6569 5 34 5Z" fill="#284D6E" stroke-width="1.5" stroke="#75CBFF"/>
+<path id="Vector_3" d="M37 7H43V13H37" fill="#75CBFF"/>
+<g id="Vector_4">
+<path d="M40 8.5V11.5Z" fill="black"/>
+<path d="M40 8.5V11.5" stroke-width="0.8" stroke="#284D6E"/>
+</g>
+</g>
+</svg>

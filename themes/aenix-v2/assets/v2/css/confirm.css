@@ -1,0 +1,73 @@
+/* ==========================================================================
+   Form confirmations, layout v2-confirmation (Figma "Form confirmations ·
+   shared layout", 447:7050): the thank-you pages of the contact, partner,
+   demo, course and resource forms. Desktop sizes from the 1440 frames, phone
+   sizes from the 390 frames; clamp() runs between the two.
+   ========================================================================== */
+
+.confirm {
+  padding-block: clamp(50px, 38.1px + 3.05vw, 82px);         /* 50 → 82 */
+  background: var(--surface-subtle);
+}
+.confirm__panel {
+  display: grid;
+  justify-items: center;
+  gap: 16px;
+  max-width: 640px;
+}
+
+/* Card: icon tile, title, message (and the resource files). */
+.confirm__card {
+  display: grid;
+  justify-items: center;
+  gap: 14px;
+  width: 100%;
+  padding: clamp(22px, 13.83px + 2.095vw, 44px);            /* 22 → 44 */
+  border: 1px solid var(--border-default);
+  border-radius: 20px;
+  background: var(--surface-card);
+  text-align: center;
+}
+.confirm__icon {
+  width: 52px;
+  height: 52px;
+  border-radius: 11px;
+  color: var(--icon-default);
+}
+.confirm__icon svg { width: 20px; height: 20px; }
+.confirm__title {
+  font-size: clamp(2.0625rem, 1.7375rem + 1.333vw, 2.9375rem); /* 33 → 47 */
+  line-height: 1.16;
+  letter-spacing: -0.0192em;
+  font-weight: 800;
+}
+.confirm__lead {
+  max-width: 552px;
+  font-size: clamp(1.0625rem, 0.993rem + 0.286vw, 1.25rem);   /* 17 → 20 */
+  line-height: 1.5;
+}
+
+/* The files a resource page hands out (not in the mockup: the old page
+   offered them directly, and still does). */
+.confirm__files {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 6px;
+}
+.confirm__files .btn svg { flex: none; }
+
+.confirm__actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+.confirm__actions .btn svg { flex: none; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .confirm__card,
+  .confirm__actions { animation: hero-rise var(--dur-enter) var(--ease-out-expo) both; }
+  .confirm__actions { animation-delay: 120ms; }
+}

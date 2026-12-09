@@ -3,15 +3,19 @@
        sections have no feed (outputs in hugo.yaml). Every item carries the full
        text and the cover, so feed readers and AI crawlers get the article,
        not a teaser. Stubs that only point to Medium are left out. */ -}}
+{{- /* A page with `feed_of: <section>` (the /de/blog/ redirect stub) serves
+       that section's feed at its own URL. */ -}}
+{{- $src := . -}}
+{{- with .Params.feed_of }}{{ with site.GetPage . }}{{ $src = . }}{{ else }}{{ errorf "rss.xml: feed_of %q not found" . }}{{ end }}{{ end -}}
 {{- $posts := slice -}}
 {{- if .IsHome -}}
   {{- with site.GetPage "/blog" }}{{ $posts = .RegularPagesRecursive }}{{ end -}}
 {{- else -}}
-  {{- $posts = .RegularPagesRecursive -}}
+  {{- $posts = $src.RegularPagesRecursive -}}
 {{- end -}}
 {{- $posts = where $posts "Params.external_only" "!=" true -}}
 {{- $posts = first 50 $posts.ByDate.Reverse -}}
-{{- $feed := cond .IsHome (site.GetPage "/blog") . -}}
+{{- $feed := cond .IsHome (site.GetPage "/blog") $src -}}
 {{- $de := eq $feed.Params.language "de" -}}
 {{- printf "<?xml version=\"1.0\" encoding=\"utf-8\" standalone=\"yes\"?>" | safeHTML }}
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/">
@@ -23,7 +27,7 @@
     {{- with $posts }}
     <lastBuildDate>{{ (index . 0).Lastmod.Format "Mon, 02 Jan 2006 15:04:05 -0700" | safeHTML }}</lastBuildDate>
     {{- end }}
-    <atom:link href="{{ .Permalink }}" rel="self" type="application/rss+xml" />
+    <atom:link href="{{ with .OutputFormats.Get "rss" }}{{ .Permalink }}{{ end }}" rel="self" type="application/rss+xml" />
     {{- range $posts }}
     <item>
       <title>{{ .Title }}</title>

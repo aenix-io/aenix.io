@@ -9,8 +9,7 @@ author: "Timur Tukaev"
 type: "article"
 topics: ["NIS2", "Cozystack", "Sovereignty", "AI and ML", "Compliance"]
 language: "en"
-hreflang_de: "/de/blog/2026/05/industrie-4-0-plattform-cloud-edge-fertigung/"
-companion_landing: "/industries/manufacturing/"
+companion_landing: "/solutions/enterprise-cloud-platform/"
 faq:
   - q: "Who usually builds and runs a manufacturing cloud?"
     a: "Three kinds of operator: the group IT of a multi-site manufacturer running a private cloud for its own plants, a regional cloud or hosting provider selling capacity to industrial mid-market customers, and a system integrator delivering plant IT to many manufacturers. The same Cozystack engine serves all three; what changes is whether the commercial layer (billing, branded portal) is switched on."
@@ -57,6 +56,9 @@ quiz:
         - { text: "NIS2 does not apply to manufacturing at all", correct: false }
         - { text: "Built to support the Article 21 measures; the obligations stay with the manufacturer", correct: true }
       explanation: "Manufacturing of critical products is listed in Annex II (important entities). The platform supplies architectural controls — isolation, segmentation, opt-in encryption, audit logs with configurable retention, air-gap — but the obligations and the evidence remain the manufacturer's."
+primary_topic: "platform-operations"
+blog_topics: ["platform-operations", "compliance-sovereignty", "ai-gpu"]
+cover_title: "Industry 4.0 platform"
 ---
 
 Most Industry 4.0 diagrams start with the cloud and end at a sensor. That order hides the two questions that decide whether a manufacturing platform works: who will run it for the next ten years, and what the plant does when the link to headquarters goes dark. This article starts there.
@@ -71,11 +73,11 @@ So the infrastructure has to run old VMs and new containers side by side, keep l
 
 A single plant rarely builds a cloud. In practice, three kinds of operator do, and the architecture should fit the one you are.
 
-**Group IT of a multi-site manufacturer.** A central team runs a private cloud for its own plants, regional sites and headquarters. Its problem is consistency: twenty sites that drift apart become twenty platforms. This is the [Ænix Private Cloud Platform](/products/private-cloud-platform/) case — multi-site, air-gap-capable, with developer self-service for the teams building inspection models and data pipelines.
+**Group IT of a multi-site manufacturer.** A central team runs a private cloud for its own plants, regional sites and headquarters. Its problem is consistency: twenty sites that drift apart become twenty platforms. This is the [Ænix Enterprise Cloud Platform](/solutions/enterprise-cloud-platform/) case — multi-site, air-gap-capable, with developer self-service for the teams building inspection models and data pipelines.
 
-**A regional cloud or hosting provider.** Industrial mid-market companies often do not want to run infrastructure at all, but they also do not want their design data in a hyperscaler region. A regional provider can sell them a sovereign cloud with VMs, Kubernetes and managed databases, and place an edge cluster at the customer's plant. That is the [Ænix Public Cloud Platform](/products/public-cloud-platform/) case: the same engine plus billing, a branded customer portal and the WHMCS integration.
+**A regional cloud or hosting provider.** Industrial mid-market companies often do not want to run infrastructure at all, but they also do not want their design data in a hyperscaler region. A regional provider can sell them a sovereign cloud with VMs, Kubernetes and managed databases, and place an edge cluster at the customer's plant. That is the [Ænix Public Cloud Platform](/solutions/public-cloud-platform/) case: the same engine plus billing, a branded customer portal and the WHMCS integration.
 
-**A system integrator.** Integrators who already deliver MES and plant IT to many manufacturers can turn that delivery into a managed platform under their own brand. Nested tenants give each customer its own isolated space, and white-labeling — an open-source Cozystack feature — puts the integrator's identity on the portal. The [white-label cloud](/services/white-label-cloud/) service describes how that is set up.
+**A system integrator.** Integrators who already deliver MES and plant IT to many manufacturers can turn that delivery into a managed platform under their own brand. Nested tenants give each customer its own isolated space, and white-labeling — an open-source Cozystack feature — puts the integrator's identity on the portal. The [white-label cloud](/solutions/public-cloud-platform/) service describes how that is set up.
 
 The three share one engine because the technical problem is the same. What differs is whether the commercial layer is switched on and who holds the operational pager.
 
@@ -131,7 +133,7 @@ This is also why a hyperscaler edge service is a poor fit for a factory. If the 
 
 Visual inspection has a specific shape: many small models, each watching one station, running continuously. Giving each a whole GPU wastes most of the card.
 
-NVIDIA data-centre GPUs are supported through the NVIDIA GPU Operator. In tenant Kubernetes clusters, the operator exposes MIG partitions on MIG-capable cards as schedulable resources, which separates workloads in hardware, while HAMi provides time-sliced sharing with memory and compute limits per workload. Virtual machines take whole GPUs by passthrough, or NVIDIA vGPU with your own NVIDIA vGPU licence. Training for these models usually belongs at headquarters, where the GPUs can be pooled; the [Ænix AI Platform](/products/ai-platform/) covers that side. The [internal data and AI platform](/case-studies/internal-data-and-ai-platform/) case study shows GPU pools with per-tenant quotas and one scheduler for pods and VMs — not in manufacturing, but the same pattern.
+NVIDIA data-centre GPUs are supported through the NVIDIA GPU Operator. In tenant Kubernetes clusters, the operator exposes MIG partitions on MIG-capable cards as schedulable resources, which separates workloads in hardware, while HAMi provides time-sliced sharing with memory and compute limits per workload. Virtual machines take whole GPUs by passthrough, or NVIDIA vGPU with your own NVIDIA vGPU licence. Training for these models usually belongs at headquarters, where the GPUs can be pooled; the [Ænix AI Cloud Platform](/solutions/ai-cloud-platform/) covers that side. The [internal data and AI platform](/cases/internal-data-and-ai-platform/) case study shows GPU pools with per-tenant quotas and one scheduler for pods and VMs — not in manufacturing, but the same pattern.
 
 ## Sovereignty for industrial IP
 
@@ -143,11 +145,11 @@ The architectural answer has three parts. The platform runs on hardware and in a
 
 NIS2 lists manufacturing of critical products — medical devices, computers, electronic equipment, machinery, motor vehicles — among the important entities in Annex II. The Article 21 risk-management measures and the Article 23 reporting timelines therefore reach many plants that never thought of themselves as critical infrastructure.
 
-The platform is built to support those measures: tenant isolation, network segmentation, opt-in encryption, audit logs and air-gapped operation. The obligations, the risk register and the incident process stay with the manufacturer. The [NIS2 evidence page](/compliance/nis2/) maps each Article 21 area to what the platform provides and what it does not, and the [NIS2 checklist for cloud infrastructure](/blog/2026/05/nis2-requirements-cloud-infrastructure-checklist/) walks through the architecture work.
+The platform is built to support those measures: tenant isolation, network segmentation, opt-in encryption, audit logs and air-gapped operation. The obligations, the risk register and the incident process stay with the manufacturer. The [NIS2 evidence page](/certification/#security-compliance) maps each Article 21 area to what the platform provides and what it does not, and the [NIS2 checklist for cloud infrastructure](/blog/2026/05/nis2-requirements-cloud-infrastructure-checklist/) walks through the architecture work.
 
 ## What the evidence looks like today
 
-No manufacturing customer is named on this site. The closest published deployment with the same structural pattern — multi-site, tenant-isolated, operated by the customer — is the [sovereign public cloud](/case-studies/sovereign-public-cloud/) case: a provider running one compute cluster across three data centres with synchronous replication, tenants and sub-tenants, and volume encryption. The energy sector has a similar IT/OT split, described in [smart-grid platform architecture](/blog/2026/05/smart-grid-platform-architecture-it-ot/).
+No manufacturing customer is named on this site. The closest published deployment with the same structural pattern — multi-site, tenant-isolated, operated by the customer — is the [sovereign public cloud](/cases/sovereign-public-cloud/) case: a provider running one compute cluster across three data centres with synchronous replication, tenants and sub-tenants, and volume encryption. The energy sector has a similar IT/OT split, described in [smart-grid platform architecture](/blog/2026/05/smart-grid-platform-architecture-it-ot/).
 
 ## When this doesn't fit
 
@@ -161,6 +163,6 @@ No manufacturing customer is named on this site. The closest published deploymen
 
 ## How to start
 
-For group IT, the path is a free 30-minute discovery call, then the fixed-price [Platform Readiness Assessment](/services/platform-readiness-assessment/) of 14 or 28 days, then a build of 3–12 months depending on scope — often starting with one site or one workload class. Private Cloud Platform is quoted per RFP.
+For group IT, the path is a free 30-minute discovery call, then the fixed-price [Platform Readiness Assessment](/contact/) of 14 or 28 days, then a build of 3–12 months depending on scope — often starting with one site or one workload class. Enterprise Cloud Platform is quoted per RFP.
 
 For providers and integrators, Public Cloud Platform is a productized installer that goes live in weeks once the hardware is ready. Subscriptions start at $1,250 per 10 nodes per month on the Basic tier with annual billing; the full matrix is on the [pricing page](/pricing/). The open-source project documentation lives at [cozystack.io](https://cozystack.io).

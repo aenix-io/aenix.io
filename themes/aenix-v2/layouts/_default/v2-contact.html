@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+{{- /* /contact/, 2026 theme (Figma "03 · Contact"). Copy: data/v2/contact.yaml;
+       offices and FAQ: front matter. Booking = live zcal invite, form = the
+       existing Pipedrive "discovery" shortcode (same ids, UTM, lazy loader). */ -}}
+{{- $d := site.Data.v2.contact -}}
+<html lang="{{ site.LanguageCode | default "en" }}" data-theme="dark">
+<head>
+  {{ partial "v2/head.html" . }}
+</head>
+<body class="v2 v2-contact">
+  <a class="skip-link" href="#content">Skip to content</a>
+  {{ partial "v2/header.html" . }}
+  <main id="content" data-pagefind-body data-pagefind-meta="title:Contact">
+
+    <section class="contact-hero" aria-labelledby="contact-title">
+      <div class="container contact-hero__row">
+        <div class="contact-hero__intro">
+          <h1 class="t-display" id="contact-title">{{ $d.hero.title }}</h1>
+          <p class="t-lead">{{ $d.hero.lead }}</p>
+        </div>
+        <div class="contact-chip">
+          <span class="icon-tile icon-tile--40">{{ partial "v2/icon.html" (dict "name" "mail" "size" 20) }}</span>
+          <span class="contact-chip__text">
+            <span class="contact-chip__label">{{ $d.hero.direct.label }}</span>
+            <a class="contact-chip__link" href="mailto:{{ $d.hero.direct.email }}">{{ $d.hero.direct.email }}</a>
+          </span>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-main" aria-labelledby="schedule-a-discovery-call">
+      <div class="container">
+        <h2 class="sr-only" id="schedule-a-discovery-call">Book a call or send a message</h2>
+        <a class="link-arrow contact-main__jump" href="#contact-form">{{ $d.form.jump }}{{ partial "v2/icon.html" (dict "name" "arrow-down" "size" 16 "stroke" 2) }}</a>
+        <div class="contact-main__grid">
+          {{- with $d.booking }}
+          <article class="card contact-card booking{{ if ne .endpoint "" }} booking--own{{ end }}" aria-labelledby="booking-title" data-booking-card>
+            <div class="contact-card__head">
+              <span class="icon-tile icon-tile--40">{{ partial "v2/icon.html" (dict "name" "calendar" "size" 20) }}</span>
+              <div><h3 class="contact-card__title" id="booking-title">{{ .title }}</h3><p>{{ .text }}</p></div>
+            </div>
+            {{- $own := ne .endpoint "" }}
+            {{- if not $own }}
+            {{- /* Until the booking Worker is live, zcal keeps taking bookings. */}}
+            <div class="booking__frame" data-booking data-src="{{ .invite }}">
+              <div class="booking__placeholder" aria-hidden="true">
+                <span class="booking__pulse"></span><span>{{ .loading }}</span>
+              </div>
+            </div>
+            {{- end }}
+            <div class="booking__own" data-booking-own data-turnstile="{{ $d.form.turnstile_sitekey }}"{{ if not $own }} hidden{{ end }}>{{ partial "v2/booking.html" . }}</div>
+            {{- if $own }}
+            <a class="link-arrow booking__link" href="{{ .email_fallback.url }}">{{ .email_fallback.label }}</a>
+            {{- else }}
+            <a class="link-arrow booking__link" data-zcal-link href="{{ .invite }}" target="_blank" rel="noopener">{{ .link }}{{ partial "v2/icon.html" (dict "name" "external" "size" 18) }}</a>
+            {{- end }}
+          </article>
+          {{- end }}
+          {{- with $d.form }}
+          {{- $native := ne .endpoint "" }}
+          <article class="card contact-card contact-form{{ if $native }} contact-form--native{{ end }}" id="contact-form" aria-labelledby="form-title" data-contact-form>
+            <div class="contact-card__head">
+              <span class="icon-tile icon-tile--40">{{ partial "v2/icon.html" (dict "name" "mail" "size" 20) }}</span>
+              <div><h3 class="contact-card__title" id="form-title">{{ .title }}</h3><p>{{ .text }}</p></div>
+            </div>
+            {{- if not $native }}
+            {{- /* Until the Worker is live, Pipedrive keeps taking leads. */}}
+            <div class="contact-form__embed" data-form-embed>{{ "{{< pipedrive-form type=\"discovery\" >}}" | $.RenderString }}</div>
+            {{- end }}
+            <div class="contact-form__native" data-form-native{{ if not $native }} hidden{{ end }}>
+              {{ partial "v2/lead-form.html" . }}
+            </div>
+          </article>
+          {{- end }}
+        </div>
+      </div>
+    </section>
+
+    {{- with $d.call }}
+    <section class="section--subtle contact-call" aria-labelledby="call-title">
+      <div class="container contact-call__row">
+        <div class="contact-call__intro">
+          <h2 class="contact-call__title" id="call-title">{{ .title }}</h2>
+          <p>{{ .text }}</p>
+        </div>
+        <div class="contact-call__agenda">
+          <ul class="contact-call__items" role="list" data-reveal>
+            {{- range .items }}<li><strong>{{ .title }}</strong><span>{{ .text }}</span></li>{{ end }}
+          </ul>
+          <p>{{ .note }}</p>
+        </div>
+      </div>
+    </section>
+    {{- end }}
+
+    {{- with $d.paths }}
+    <section class="contact-paths" aria-labelledby="paths-title">
+      <div class="container">
+        <h2 class="t-section contact-paths__title" id="paths-title">{{ .title }}</h2>
+        <ul class="contact-paths__grid" role="list" data-reveal>
+          {{- range .items }}
+          <li class="card path-route" data-spotlight>
+            <span class="icon-tile icon-tile--40">{{ partial "v2/icon.html" (dict "name" .icon "size" 20) }}</span>
+            <h3 class="contact-card__title">{{ .title }}</h3>
+            <p>{{ .text }}</p>
+            <div class="path-route__links">
+              {{- range .links }}{{ partial "v2/contact-link.html" . }}{{ end }}
+              {{- with .row }}<div class="path-route__row">{{ range . }}{{ partial "v2/contact-link.html" . }}{{ end }}</div>{{ end }}
+            </div>
+          </li>
+          {{- end }}
+        </ul>
+      </div>
+    </section>
+    {{- end }}
+
+    <section class="section--subtle contact-offices" id="offices" aria-labelledby="offices-title">
+      <div class="container">
+        <div class="contact-offices__head">
+          <h2 class="t-section" id="offices-title">{{ $d.offices.title }}</h2>
+          <p>{{ $d.offices.text }}</p>
+        </div>
+        <div class="contact-offices__grid">
+          {{- range .Params.offices }}
+          <article class="card office">
+            <p class="office__region"><span class="icon-tile icon-tile--40">{{ partial "v2/icon.html" (dict "name" "globe" "size" 20) }}</span>{{ .name }}</p>
+            <h3 class="contact-card__title">{{ .company }}</h3>
+            <address>{{ replace .address "\n" "<br>" | safeHTML }}</address>
+            {{- $ids := slice }}{{ $notes := slice }}
+            {{- /* "Label: value" lines become identifier rows, the rest notes. */}}
+            {{- range .details }}{{ $m := findRESubmatch `^([^:]+):\s*(.+)$` . 1 }}{{ if $m }}{{ $g := index $m 0 }}{{ $ids = $ids | append (dict "k" (index $g 1) "v" (index $g 2)) }}{{ else }}{{ $notes = $notes | append . }}{{ end }}{{ end }}
+            <dl class="office__ids">
+              {{- range $ids }}<div><dt>{{ .k }}</dt><dd>{{ .v }}</dd></div>{{ end }}
+            </dl>
+            {{- range $notes }}<p class="office__note">{{ . }}{{ if not (hasSuffix . ".") }}.{{ end }}</p>{{ end }}
+          </article>
+          {{- end }}
+        </div>
+        {{- with $d.offices.certification }}
+        <div class="contact-cert">
+          <span class="icon-tile icon-tile--40">{{ partial "v2/icon.html" (dict "name" "shield-check" "size" 20) }}</span>
+          <div class="contact-cert__copy"><strong>{{ .title }}</strong><span>{{ .text }}</span></div>
+          <a class="link-arrow link-arrow--forward" href="{{ .link.url }}">{{ .link.label }}{{ partial "v2/icon.html" (dict "name" "arrow-right" "size" 16) }}</a>
+        </div>
+        {{- end }}
+      </div>
+    </section>
+
+    {{- with .Params.faq }}
+    <section class="contact-faq" id="faq" aria-labelledby="cfaq-title">
+      <div class="container contact-faq__row">
+        <h2 class="t-section contact-faq__title" id="cfaq-title">Frequently asked questions</h2>
+        <div class="faq-list faq-list--cards">
+          {{- range . }}
+          <details class="faq-item faq-item--card">
+            <summary class="faq-item__q"><span>{{ .q }}</span><span class="faq-item__icon" aria-hidden="true"></span></summary>
+            <div class="faq-item__a">{{ .a | markdownify }}</div>
+          </details>
+          {{- end }}
+        </div>
+      </div>
+    </section>
+    {{- end }}
+  </main>
+  {{ partial "v2/footer.html" . }}
+  {{ partial "v2/scripts.html" . }}
+</body>
+</html>

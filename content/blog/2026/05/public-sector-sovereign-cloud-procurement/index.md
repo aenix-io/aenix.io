@@ -8,9 +8,8 @@ author: "Timur Tukaev"
 type: "article"
 topics: ["Public Sector", "Sovereignty", "Compliance", "NIS2", "Cozystack"]
 language: "en"
-hreflang_de: "/de/blog/2026/05/oeffentlicher-sektor-souveraene-cloud-vergabe/"
-companion_landing: "/industries/public-sector/"
-companion_label: "See public-sector industry page →"
+companion_landing: "/solutions/enterprise-cloud-platform/"
+companion_label: "See Enterprise Cloud Platform →"
 quiz:
   title: "Test yourself: public-sector sovereign cloud"
   questions:
@@ -44,6 +43,12 @@ quiz:
         - { text: "Certification is granted automatically once the platform is live", correct: false }
         - { text: "Public-sector workloads need no certification at all", correct: false }
       explanation: "The post describes a certification cycle of 6-12 months running in parallel with the platform build, followed by annual recertification. Certified production therefore comes later than the platform itself, but the certification then carries forward."
+primary_topic: "compliance-sovereignty"
+blog_topics: ["compliance-sovereignty"]
+cover_title: "Public-sector sovereign cloud"
+# dateModified as before the 2026 redesign (front-matter-only edits on
+# 2026-12-03 are not content changes).
+lastmod: "2026-10-09T07:27:00+05:00"
 ---
 
 
@@ -61,7 +66,7 @@ simultaneously.
 
 - **EUCS (EU Cybersecurity Certification Scheme for Cloud Services)** —
   proposed EU-wide scheme (adoption still pending). Three assurance levels
-  (Basic, Substantial, High). High level requires substantive
+  (Basic, Substantial, High). The High level requires substantive
   sovereignty controls.
 - **NIS2** — public administration is an Annex I sector; central-government
   entities are essential entities (Article 3). Article 21 + Article 23 obligations.
@@ -77,7 +82,7 @@ simultaneously.
   referenced beyond Germany for DACH operations.
 - **Italy: ACN** — National Cybersecurity Agency frameworks; Polo
   Strategico Nazionale infrastructure rules.
-- **Spain: ENS High** — Esquema Nacional de Seguridad highest level.
+- **Spain: ENS High** — Esquema Nacional de Seguridad, highest level.
 
 Other member states have variations.
 
@@ -85,8 +90,8 @@ Other member states have variations.
 
 - **Kazakhstan** — procurement-mandated sovereignty for public-sector
   workloads via goszakup.gov.kz / mitwork.kz / zakup.sk.kz.
-- **Singapore: IM8** — Government IT security standards.
-- **India: MeitY** — Ministry of Electronics IT, including STQC
+- **Singapore: IM8** — government IT security standards.
+- **India: MeitY** — Ministry of Electronics and IT, including STQC
   Empanelled CSP framework.
 - **Australia: IRAP** — Information Security Registered Assessors
   Program; Protected / Secret levels for government workloads.
@@ -96,7 +101,7 @@ Other member states have variations.
 - Classified workloads (most jurisdictions): national
   classification overlay
 - Healthcare: national health-data sovereignty rules
-- Critical-infrastructure: sectoral cybersecurity overlays
+- Critical infrastructure: sectoral cybersecurity overlays
 
 ## What "substantively sovereign" means
 
@@ -112,8 +117,8 @@ processing — every layer must respect the residency requirement.
 
 ### 2. Customer-controlled encryption keys
 
-HSM-backed for sensitive data classes. Documented rotation. Emergency-
-access procedures. Provider personnel cannot extract or copy keys
+HSM-backed for sensitive data classes. Documented rotation.
+Emergency-access procedures. Provider personnel cannot extract or copy keys
 under any circumstances. This is the most common point where
 hyperscaler "sovereign" offerings fall short — the provider retains
 operational access to keys, which fails the substantive condition.
@@ -138,7 +143,7 @@ hyperscaler-based sovereign-cloud arrangements stop at the first hop
 For the most sensitive workloads — classified,
 healthcare-with-strict-residency. Updates flow through controlled
 channels (customer-side artefact registry, manual approval). Most
-sovereign-cloud frameworks at High level require air-gap support as
+sovereign-cloud frameworks at the High level require air-gap support as
 an architectural option even if not used by every workload.
 
 ### 6. Audit-trail completeness in standard formats
@@ -164,12 +169,12 @@ workloads.
 
 ## What Cozystack-based architecture delivers across frameworks
 
-The architectural pattern that satisfies all major frameworks
+The architectural pattern built to support all major frameworks
 simultaneously:
 
-- **Open-source platform** — Cozystack under Apache 2.0, CNCF Project,
-  vendor-neutral substrate. Customer can audit, modify, or replace
-  the platform vendor.
+- **Open-source platform** — Cozystack under Apache 2.0, a CNCF Sandbox
+  project, vendor-neutral substrate. Customers can audit or modify the
+  platform, or replace the vendor.
 - **Customer-held keys** — volume encryption is opt-in per storage
   class and key management is designed with you; Ænix never holds keys.
 - **Air-gap support** — documented air-gapped install workflow for
@@ -187,7 +192,7 @@ simultaneously:
 The architectural pattern is the same; the certification work is
 framework-specific. For SecNumCloud-tier engagements, the customer
 typically engages a certified auditor; Ænix provides the architecture
-and documentation deliverables, the customer runs the audit cycle.
+and documentation deliverables, and the customer runs the audit cycle.
 
 ## Procurement realities
 
@@ -199,32 +204,31 @@ that private-sector engagements are not. A few practical realities:
 Public-sector RFPs typically specify which frameworks must be
 satisfied (SecNumCloud High, BSI C5, EUCS Substantial, etc.). The
 response must demonstrate substantive compliance, not just intent.
-Ænix engagement model includes tender-response support; references
+The Ænix engagement model includes tender-response support; references
 can be shared under NDA where the customer allows it.
 
 ### Multi-year framework agreements
 
 Many public-sector engagements run through framework agreements with
-specific compliance and exit clauses. Ænix's commercial entity
-(AENIX s.r.o. in Czechia for EU; AENIX INC in Delaware for US) is
-the contracting entity; engagement structure adapts to framework-
-agreement requirements.
+specific compliance and exit clauses. Ænix's commercial entities
+(AENIX s.r.o. in Czechia for the EU; AENIX INC in Delaware for the US)
+are the contracting entities; the engagement structure adapts to
+framework-agreement requirements.
 
 ### Ænix is not a hyperscaler — that's the point
 
 Several public-sector mandates explicitly require non-hyperscaler
 sovereign provision. Ænix's open-core model — customer hardware,
 customer-held keys where encryption is enabled, customer operational
-control, optional Ænix support
-— fits these mandates structurally rather than via contractual
-workarounds.
+control, optional Ænix support — fits these mandates structurally
+rather than via contractual workarounds.
 
-## Engagement phases for public-sector
+## Engagement phases for the public sector
 
 ### Phase 0 — Framework scoping
 
 Confirm applicable frameworks. Identify the highest-bar one (usually
-SecNumCloud High for French, BSI C5 for German, EUCS High where
+SecNumCloud High for French workloads, BSI C5 for German ones, EUCS High where
 EU-wide requirements apply, national procurement rules elsewhere). Design the
 architecture against the highest bar; map down to the others.
 
@@ -234,8 +238,7 @@ Produce procurement-response artefacts: technical proposal, framework
 compliance mapping, reference architecture, sample evidence catalogue.
 Typical duration: 2-4 months.
 
-### Phase 2 — Phase-1 platform build (per Public Cloud Platform /
-Private Cloud Platform models)
+### Phase 2 — Initial platform build (per Public Cloud Platform / Enterprise Cloud Platform models)
 
 Multi-DC deployment, air-gap option enabled if applicable, sovereign
 identity integration, audit-isolated environments. A national
@@ -245,10 +248,10 @@ build after a 14- or 28-day assessment.
 
 ### Phase 3 — Certification cycle
 
-Customer engages accredited auditor; Ænix provides architecture
-documentation, control mapping, evidence catalogue. Ænix engineers
+The customer engages an accredited auditor; Ænix provides architecture
+documentation, control mapping, and an evidence catalogue. Ænix engineers
 participate in technical interviews with the auditor where allowed.
-Typical certification cycle: 6-12 months parallel to Phase 2.
+Typical certification cycle: 6-12 months, in parallel with Phase 2.
 
 ### Phase 4 — Production operations
 
@@ -259,7 +262,7 @@ recertification cycle (most frameworks).
 Certified production comes later than in private-sector engagements
 because of the certification cycle, but the certification value compounds —
 once certified, the platform retains certification with annual
-recertification rather than per-engagement.
+recertification rather than per engagement.
 
 ## Ænix's existing public-sector posture
 
@@ -281,24 +284,20 @@ Strong fit:
 Marginal fit:
 
 - Single ministry / agency procurement with smaller scope — may fit
-  Private Cloud Platform rather than Public Cloud Platform
+  the Enterprise Cloud Platform rather than the Public Cloud Platform
 
 Poor fit:
 
-- Workloads where hyperscaler-managed cloud is already framework-
-  compliant (some specific procurement frameworks)
+- Workloads where hyperscaler-managed cloud is already
+  framework-compliant (some specific procurement frameworks)
 - Organisations without sovereignty pressure (use the private-sector
   product matching the workload profile)
 
 ## Where to dig deeper
 
-- **[Public-sector industry page](/industries/public-sector/)** — the
+- **[Enterprise Cloud Platform](/solutions/enterprise-cloud-platform/)** — the
   commercial landing
-- **[Data sovereignty services](/solutions/data-sovereignty/)** —
-  buyer-trigger sovereignty landing
-- **[NIS2 compliance services](/solutions/nis2-compliance/)** —
-  for the NIS2 overlay (public administration is Annex I)
-- **[Sovereign Cloud Builder services](/services/sovereign-cloud-builder/)** —
+- **[Public Cloud Platform](/solutions/public-cloud-platform/)** —
   the engagement type
 - **[Build sovereign cloud — playbook for EU and Central Asia](/blog/2026/05/build-sovereign-cloud-eu-and-central-asia/)** —
   EU and Central Asia sovereign cloud playbook

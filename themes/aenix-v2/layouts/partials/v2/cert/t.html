@@ -1,0 +1,40 @@
+{{- /* Interface strings of the certification sub-pages (/certification/**
+       and /ru/certification/**), 2026 theme. English is the Figma copy
+       (page 447:3719); Russian reuses the wording of the previous pages
+       where it existed and translates the Figma labels where it did not.
+       Usage: {{ $t := partial "v2/cert/t.html" . }} … {{ $t.lesson }}
+       Returns the strings plus: ru (bool), lang ("en"/"ru"), base (URL of
+       the edition's /certification/ root). */ -}}
+{{- $ru := eq (.Params.language | default "en") "ru" -}}
+{{- $en := dict
+  "skip" "Skip to content"
+  "certification" "Certification"
+  "materials" "Study materials"
+  "lesson" "Lesson"
+  "read_lesson" "Read lesson"
+  "next_lesson" "Next lesson"
+  "on_this_page" "On this page"
+  "about_materials" "About these materials"
+  "practice" "Practice questions"
+  "exam" "CCF exam"
+  "version" "Version"
+  "new_tab" "(opens in a new tab)"
+  "lessons_label" "Lessons"
+-}}
+{{- $rus := dict
+  "skip" "Перейти к содержанию"
+  "certification" "Сертификация"
+  "materials" "Материалы к экзамену"
+  "lesson" "Урок"
+  "read_lesson" "Читать урок"
+  "next_lesson" "Следующий урок"
+  "on_this_page" "На этой странице"
+  "about_materials" "Об этих материалах"
+  "practice" "Пробные вопросы"
+  "exam" "Экзамен CCF"
+  "version" "Версия"
+  "new_tab" "(откроется в новой вкладке)"
+  "lessons_label" "Уроки"
+-}}
+{{- $t := cond $ru $rus $en -}}
+{{- return (merge $t (dict "ru" $ru "lang" (cond $ru "ru" "en") "base" (cond $ru "/ru/certification/" "/certification/"))) -}}

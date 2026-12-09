@@ -1,9 +1,12 @@
 ---
-title: "Virtual machines"
+# Figma 447:8310 / 447:8464 name the lesson; before the 2026 redesign it was
+# titled "Virtual machines".
+title: "Virtualization"
 description: "How a virtual machine becomes an ordinary Kubernetes workload, why the disk is separate from the machine, and where the honest limits are."
 lesson: 4
 weight: 4
-layout: "cert-lesson"
+layout: "v2-cert-lesson"
+card_text: "Run and manage virtual machines alongside containers."
 language: "en"
 url: "/certification/materials/virtualization/"
 hreflang_ru: "/ru/certification/materials/virtualization/"

@@ -1,6 +1,8 @@
 # German translations — aenix.io
 
-How to write the German version of an English page or blog post. Every new page or post ships in English and German in the same pull request (see "Content rules" in `CLAUDE.md`); `scripts/check-content-rules.py` fails the PR otherwise.
+> **Archived: the German site was withdrawn on 2026-12-03.** Do not write German versions; every former `/de/` URL is a redirect stub generated from `data/redirects/de.yaml` (see `CLAUDE.md`, Rule 4). This guide is kept for reference only, and `scripts/check-content-rules.py` no longer requires German pages.
+
+How to write the German version of an English page or blog post.
 
 Read first: `CLAUDE.md`, `docs/BLOG_AUTHORING.md`, the "DE slug map" and "Cross-locale linking" sections of `docs/CONTENT_OPERATIONS.md`, and `docs/CANONICAL_FACTS.md` (the German text must follow it as closely as the English one — "konform", "vorvalidiert", "NVIDIA-validiert" are rejected by CI).
 

@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+{{- /* /certification/, 2026 theme (Figma "09 · About, Partners, Company,
+       Demo & Certification": dark 271:6787, light 271:6575, mobile
+       271:7190 / 271:7000). Copy: data/v2/certification.yaml.
+       The Russian edition (/ru/certification/, no mockup of its own) uses
+       this layout too, with its copy in its front matter "hub" (the same
+       keys as the data file) instead of data/v2/certification.yaml.
+       The sub-pages have their own v2-cert-* layouts.
+       #security-compliance is linked from the header's Resources menu.
+       Card links: the visible "… →" label is the stretched link, so its
+       accessible name starts with what voice-control users see (WCAG 2.5.3)
+       and the card headings stay plain text. The seven identical evidence
+       labels get the card title as hidden context. */ -}}
+{{- $d := .Params.hub | default site.Data.v2.certification -}}
+{{- $ru := eq (.Params.language | default "en") "ru" -}}
+<html lang="{{ cond $ru "ru" (site.LanguageCode | default "en") }}" data-theme="dark">
+<head>
+  {{ partial "v2/head.html" . }}
+</head>
+<body class="v2 v2-certification">
+  <a class="skip-link" href="#content">{{ cond $ru "Перейти к содержанию" "Skip to content" }}</a>
+  {{ partial "v2/header.html" . }}
+  <main id="content" class="cert-main" data-pagefind-body data-pagefind-meta="title:{{ $d.title }} {{ $d.accent }}">
+    <section class="cert-hero" aria-labelledby="page-title">
+      <div class="container cert-hero__grid">
+        <div class="cert-hero__intro">
+          {{ partial "lang-switch.html" . }}
+          <p class="cert-eyebrow">{{ $d.eyebrow }}</p>
+          <h1 class="cert-hero__title" id="page-title">
+            <span class="rs-line">{{ partial "v2/nobr.html" $d.title }}</span>
+            <span class="rs-line rs-accent">{{ partial "v2/nobr.html" $d.accent }}</span>
+          </h1>
+          <p class="cert-hero__lead">{{ partial "v2/nobr.html" $d.lead }}</p>
+          <div class="cert-actions">
+            <a class="btn btn--primary btn--signal" href="{{ $d.primary.url }}">{{ $d.primary.label }}</a>
+            <a class="btn btn--secondary" href="{{ $d.secondary.url }}">{{ $d.secondary.label }}</a>
+          </div>
+        </div>
+        {{- with $d.paths }}
+        <nav class="cert-paths" aria-label="{{ .label }}">
+          <ul class="cert-paths__list" role="list">
+            {{- range .items }}
+            <li class="card cert-card cert-card--path" data-spotlight>
+              <span class="icon-tile icon-tile--lg" aria-hidden="true">{{ partial "v2/icon.html" (dict "name" .icon "size" 23 "stroke" 1.58) }}</span>
+              <p class="cert-card__title">{{ partial "v2/nobr.html" .title }}</p>
+              <p class="cert-card__text">{{ partial "v2/nobr.html" .text }}</p>
+              <a class="cert-card__more card__stretch" href="{{ .url }}">{{ .link }}{{ partial "v2/icon.html" (dict "name" "arrow-right" "size" 16) }}</a>
+            </li>
+            {{- end }}
+          </ul>
+        </nav>
+        {{- end }}
+      </div>
+    </section>
+
+    {{- with $d.exam }}
+    <section class="cert-section cert-section--subtle" id="{{ .id }}" aria-labelledby="{{ .id }}-title">
+      <div class="container">
+        <div class="cert-head">
+          <h2 class="cert-head__title" id="{{ .id }}-title">{{ partial "v2/nobr.html" .title }}</h2>
+          <p class="cert-head__text">{{ partial "v2/nobr.html" .text }}</p>
+        </div>
+        <ul class="cert-grid" role="list" data-reveal>
+          {{- range .cards }}
+          <li class="card cert-card" data-spotlight>
+            <span class="icon-tile icon-tile--lg" aria-hidden="true">{{ partial "v2/icon.html" (dict "name" .icon "size" 23 "stroke" 1.58) }}</span>
+            <h3 class="cert-card__title">{{ partial "v2/nobr.html" .title }}</h3>
+            <p class="cert-card__text">{{ partial "v2/nobr.html" .text }}</p>
+            <a class="cert-card__more card__stretch" href="{{ .url }}"{{ if .new_tab }} target="_blank" rel="noopener"{{ end }}>{{ .link }}{{ if .new_tab }}<span class="sr-only"> {{ cond $ru "(откроется в новой вкладке)" "(opens in a new tab)" }}</span>{{ end }}{{ partial "v2/icon.html" (dict "name" "arrow-right" "size" 16) }}</a>
+          </li>
+          {{- end }}
+        </ul>
+        {{- with .details }}
+        <div class="faq-list faq-list--cards cert-facts">
+          <details class="faq-item faq-item--card">
+            <summary class="faq-item__q"><span>{{ .summary }}</span><span class="faq-item__icon" aria-hidden="true"></span></summary>
+            <div class="faq-item__a">
+              <dl class="cert-facts__list">
+                {{- range .facts }}
+                <div class="cert-facts__row"><dt>{{ .term }}</dt><dd>{{ .text }}</dd></div>
+                {{- end }}
+              </dl>
+              {{- with .note }}
+              <p class="cert-facts__note">{{ . }}</p>
+              {{- end }}
+            </div>
+          </details>
+        </div>
+        {{- end }}
+      </div>
+    </section>
+    {{- end }}
+
+    {{- with $d.evidence }}
+    {{- $link := .link }}
+    <section class="cert-section" id="{{ .id }}" aria-labelledby="{{ .id }}-title">
+      <div class="container">
+        <div class="cert-head">
+          <h2 class="cert-head__title" id="{{ .id }}-title">{{ partial "v2/nobr.html" .title }}</h2>
+          <p class="cert-head__text">{{ partial "v2/nobr.html" .text }}</p>
+        </div>
+        <ul class="cert-grid cert-grid--evidence" role="list" aria-label="{{ .label }}" data-reveal>
+          {{- range .cards }}
+          <li class="card cert-card cert-card--evidence" data-spotlight>
+            <span class="icon-tile icon-tile--lg" aria-hidden="true">{{ partial "v2/icon.html" (dict "name" .icon "size" 23 "stroke" 1.58) }}</span>
+            <h3 class="cert-card__title">{{ partial "v2/nobr.html" .title }}</h3>
+            <p class="cert-card__text">{{ partial "v2/nobr.html" .text }}</p>
+            {{- if .url }}
+            <a class="cert-card__more card__stretch" href="{{ .url }}">{{ $link }}<span class="sr-only">: {{ .title }}</span>{{ partial "v2/icon.html" (dict "name" "arrow-right" "size" 16) }}</a>
+            {{- end }}
+          </li>
+          {{- end }}
+        </ul>
+      </div>
+    </section>
+    {{- end }}
+
+    {{ partial "v2/product/faq.html" . }}
+
+    {{- with $d.next }}
+    <section class="cert-section cert-next" aria-labelledby="next-title">
+      <div class="container">
+        <div class="cert-cta">
+          <div class="cert-cta__copy">
+            <h2 class="cert-cta__title" id="next-title">{{ partial "v2/nobr.html" .title }}</h2>
+            <p>{{ partial "v2/nobr.html" .text }}</p>
+          </div>
+          <a class="btn btn--primary btn--signal" href="{{ .button.url }}">{{ .button.label }}</a>
+        </div>
+      </div>
+    </section>
+    {{- end }}
+  </main>
+  {{ partial "v2/footer.html" . }}
+  {{ partial "v2/scripts.html" . }}
+</body>
+</html>

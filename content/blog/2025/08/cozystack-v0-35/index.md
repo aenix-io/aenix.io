@@ -4,14 +4,22 @@ seo_title: "Cozystack v0.35: external apps and dedicated S3"
 description: "Cozystack v0.35 adds external application sources for its modular architecture, dedicated S3 clusters with monitoring and Hetzner RobotLB support."
 date: "2025-08-21"
 author: "Timur Tukaev"
-hreflang_de: "/de/blog/2025/08/cozystack-v0-35-externe-anwendungen-s3-cluster/"
 type: "announcement"
 topics: ["Kubernetes", "Cozystack", "KubeVirt", "AI and ML", "GPU", "Multi-tenancy"]
 language: "en"
 cover_image: "/img/blog/medium/cozystack-v0-35/cover.png"
 source_url: "https://medium.com/@tym83/cozystack-v0-35-b65472b2cdf8"
-companion_landing: "/products/cozystack-enterprise-support/"
+companion_landing: "/pricing/"
 companion_label: "Need SLA-backed support for Cozystack? See enterprise support →"
+primary_topic: "platform-operations"
+blog_topics: ["platform-operations", "networking-storage"]
+cover_title: "Cozystack v0.35"
+# The cover_image is a screenshot/diagram/scan, kept in the body; until the
+# cover is redrawn the card shows the generated Figma-template cover.jpg.
+cover_placeholder: true
+# dateModified as before the 2026 redesign (front-matter-only edits on
+# 2026-12-03 are not content changes).
+lastmod: "2026-10-09T11:44:28+05:00"
 ---
 
 

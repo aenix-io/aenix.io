@@ -1,0 +1,1 @@
+<a class="path-route__link" href="{{ .url }}"{{ if .external }} target="_blank" rel="noopener"{{ end }}>{{ .label }}{{ if .external }}{{ partial "v2/icon.html" (dict "name" "external" "size" 16) }}{{ end }}</a>

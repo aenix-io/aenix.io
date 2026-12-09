@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+{{- /* Form confirmation ("thank you") pages, 2026 theme. Figma "Form
+       confirmations · shared layout" (447:7050), one layout for /contact/,
+       /partners/, /demo/, /products/kubernetes-deep-dive/ and the six
+       /resources/<slug>/ thank-you pages.
+       Copy: data/v2/confirmations.yaml, picked by the page's `confirmation`
+       param. The H1 is the page title, so <title> and og:title equal it.
+       Kept from the old pages: robots noindex (front matter, read by the SEO
+       partial), the generate_lead event (aenix-events.js fires it on any
+       /thank-you/ URL), cta_click via data-cta, the zcal booking link and the
+       resource files (`downloads` in front matter). Noindex pages stay out of
+       the site search, as on the legacy template. */ -}}
+{{- $key := .Params.confirmation -}}
+{{- $c := index site.Data.v2.confirmations $key -}}
+{{- if not $c }}{{ errorf "v2-confirmation: %q names confirmation %q, which data/v2/confirmations.yaml does not define" .File.Path $key }}{{ end -}}
+{{- $searchable := not (partial "seo/noindex.html" .).noindex -}}
+<html lang="{{ site.LanguageCode | default "en" }}" data-theme="dark">
+<head>
+  {{ partial "v2/head.html" . }}
+</head>
+<body class="v2 v2-confirm">
+  <a class="skip-link" href="#content">Skip to content</a>
+  {{ partial "v2/header.html" . }}
+  <main id="content" class="confirm-main"{{ if $searchable }} data-pagefind-body{{ end }}>
+    <section class="confirm" aria-labelledby="page-title">
+      <div class="container confirm__panel">
+        <div class="confirm__card">
+          <span class="icon-tile confirm__icon">{{ partial "v2/icon.html" (dict "name" "check" "size" 20) }}</span>
+          <h1 class="confirm__title" id="page-title">{{ partial "v2/nobr.html" .Title }}</h1>
+          <p class="confirm__lead">{{ $c.lead }}</p>
+          {{- with .Params.downloads }}
+          <ul class="confirm__files" role="list">
+            {{- range . }}
+            <li><a class="btn btn--secondary" href="{{ .url }}" download data-cta="download">{{ $c.download_label }} {{ .format }}{{ with $.Params.file_title }}<span class="sr-only">: {{ . }}</span>{{ end }}{{ partial "v2/icon.html" (dict "name" "download" "size" 18) }}</a></li>
+            {{- end }}
+          </ul>
+          {{- end }}
+        </div>
+        <div class="confirm__actions">
+          {{- with $c.primary }}
+          <a class="btn btn--primary" href="{{ .url }}" data-cta="confirmation">{{ .label }}</a>
+          {{- end }}
+          {{- with $c.secondary }}
+          <a class="btn btn--secondary" href="{{ .url }}" data-cta="booking"{{ if .external }} target="_blank" rel="noopener"{{ end }}>{{ .label }}{{ if .external }}<span class="sr-only"> (opens in a new tab)</span>{{ partial "v2/icon.html" (dict "name" "external" "size" 16) }}{{ end }}</a>
+          {{- end }}
+        </div>
+      </div>
+    </section>
+  </main>
+  {{ partial "v2/footer.html" . }}
+  {{ partial "v2/scripts.html" . }}
+</body>
+</html>

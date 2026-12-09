@@ -7,7 +7,6 @@ cover_image: "/img/blog/covers/two-adas-red-and-green.jpg"
 lastmod: "2026-10-31"
 series: "Paleocomputing"
 author: "Timur Tukaev"
-hreflang_de: "/de/blog/2026/10/paleocomputing-teil-3-zwei-adas-pentagon-programmiersprachen/"
 type: "article"
 topics: ["Kubernetes", "Cozystack", "Open Source", "Retrocomputing", "Distributed Systems", "Programming Languages"]
 language: "en"
@@ -75,6 +74,12 @@ quiz:
         - { text: "Stopping evictions when every node goes quiet at once, as Kubernetes does in FullDisruption", correct: true }
         - { text: "Making the kubelets retry every write", correct: false }
       explanation: "If all nodes go quiet at once, it was the control plane that was missing. The second fix measured lease freshness by the time the controller saw the change and drained the mailbox before deciding."
+primary_topic: "open-source-research"
+blog_topics: ["open-source-research"]
+cover_title: "Paleocomputing 3 · Red and Green"
+# The cover_image is a screenshot/diagram/scan, kept in the body; until the
+# cover is redrawn the card shows the generated Figma-template cover.jpg.
+cover_placeholder: true
 ---
 
 On May 2, 1979, a small working group at the US Department of Defense voted for a language that was named Ada that same evening. The tender itself had run for four years and drawn some fifteen proposals, but only two made it to the final, and right up until the winner was announced they went by code names: Green and Red. Green won; its specification came from Jean Ichbiah's French-American team, and it is GREEN that became known as Ada. Red, the work of the Boston company Intermetrics, lost and was all but forgotten. And yet Red already had a working translator, which, as its authors remember, was ready on time. Under the terms of the contract it was not taken into account in the selection, and apart from its authors nobody has ever laid eyes on it.

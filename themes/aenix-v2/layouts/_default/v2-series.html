@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+{{- /* Series page, 2026 theme (Figma "02 · Blog", Paleocomputing 113:51008 /
+       113:51093): the posts whose `series:` equals this page's series_name,
+       in part order (oldest first). Content: content/blog/series/<slug>/_index.md. */ -}}
+{{- $parts := partialCached "v2/blog/series-parts.html" . .RelPermalink -}}
+{{- $topic := site.GetPage (printf "/blog_topics/%s" (.Params.series_topic | default "open-source-research")) -}}
+<html lang="{{ site.LanguageCode | default "en" }}" data-theme="dark">
+<head>
+  {{ partial "v2/head.html" . }}
+</head>
+<body class="v2 v2-blog v2-blog-series">
+  <a class="skip-link" href="#content">Skip to content</a>
+  {{ partial "v2/header.html" . }}
+  <main id="content" class="blog-main" data-pagefind-body data-pagefind-meta="title:{{ .Title }}">
+    <section class="blog-intro blog-intro--topic" aria-labelledby="series-title">
+      <div class="container blog-intro__inner">
+        {{- with $topic }}
+        <a class="blog-back" href="{{ .RelPermalink }}">{{ partial "v2/icon.html" (dict "name" "arrow-left" "size" 16) }}<span>{{ .Title }}</span></a>
+        {{- end }}
+        <h1 class="blog-intro__title blog-intro__title--topic blog-intro__title--series" id="series-title">{{ partial "v2/nobr.html" .Title }}</h1>
+        {{ with .Description }}<p class="blog-intro__lead blog-intro__lead--topic">{{ partial "v2/nobr.html" . }}</p>{{ end }}
+      </div>
+    </section>
+
+    <section class="blog-parts" aria-label="{{ len $parts }} parts">
+      <div class="container blog-parts__inner">
+        <ol class="blog-grid blog-grid--parts" role="list" data-reveal>
+          {{- range $parts }}
+          <li>{{ partial "v2/blog/card.html" (dict "page" . "label" (partialCached "v2/blog/topic-label.html" .Params.primary_topic (string .Params.primary_topic)) "level" 2) }}</li>
+          {{- end }}
+        </ol>
+        <a class="blog-forward" href="{{ "blog/" | relURL }}"><span>Back to blog</span>{{ partial "v2/icon.html" (dict "name" "arrow-right" "size" 16) }}</a>
+      </div>
+    </section>
+  </main>
+  {{ partial "v2/footer.html" . }}
+  {{ partial "v2/scripts.html" . }}
+</body>
+</html>

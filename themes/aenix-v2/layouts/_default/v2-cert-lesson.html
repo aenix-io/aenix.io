@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+{{- /* A CCF lesson, /certification/materials/<lesson>/ and the Russian
+       edition, 2026 theme (Figma "Certification · study and assessment",
+       "CCF lesson · Architecture": light 447:7340, dark 447:8464, 390 447:9578 /
+       447:10523; it is the template for every lesson). Back link to the
+       study materials, H1 = the lesson title, the introduction names the
+       edition and the lesson number ("CCF study materials · Lesson 1"); the
+       lesson text keeps its own markdown and diagrams (partial
+       v2/cert/prose.html). After the text: the next lesson; after the cheat
+       sheet, which is last, the practice questions. */ -}}
+{{- $t := partial "v2/cert/t.html" . -}}
+{{- $sec := .CurrentSection -}}
+{{- $lessons := (where $sec.RegularPages "Params.lesson" "!=" nil).ByParam "lesson" -}}
+{{- $n := int (.Params.lesson | default 0) -}}
+{{- $kicker := .Params.card_kicker | default (printf "%s %d" $t.lesson $n) -}}
+{{- $next := dict -}}
+{{- range $lessons -}}
+  {{- if and (not $next.url) (gt (int .Params.lesson) $n) -}}
+    {{- $label := cond (isset .Params "card_kicker") (printf "%s · %s" .Params.card_kicker .Title) (printf "%s · %s" $t.next_lesson .Title) -}}
+    {{- $next = dict "url" .RelPermalink "label" $label -}}
+  {{- end -}}
+{{- end -}}
+{{- if not $next.url }}{{ $next = dict "url" (printf "%spractice/" $t.base) "label" $t.practice }}{{ end -}}
+<html lang="{{ $t.lang }}" data-theme="dark">
+<head>
+  {{ partial "v2/head.html" . }}
+</head>
+<body class="v2 v2-cert v2-cert-lesson">
+  <a class="skip-link" href="#content">{{ $t.skip }}</a>
+  {{ partial "v2/header.html" . }}
+  <main id="content" class="cert-main" data-tpl="cert-lesson" data-pagefind-body data-pagefind-meta="title:{{ .Title }}">
+    {{ partial "v2/cert/hero.html" (dict
+        "page" .
+        "back" (dict "label" $t.materials "url" $sec.RelPermalink)
+        "title" .Title
+        "lead" (printf "%s · %s" $sec.Title $kicker)) }}
+    {{ partial "v2/cert/prose.html" (dict "html" .Content "t" $t "next" $next) }}
+  </main>
+  {{ partial "v2/footer.html" . }}
+  {{ partial "v2/scripts.html" . }}
+</body>
+</html>

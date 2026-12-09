@@ -1,0 +1,7 @@
+<header class="lineup-panel__head">
+  <span class="icon-tile icon-tile--lg">{{ partial "v2/icon.html" (dict "name" .icon "size" 23) }}</span>
+  <div>
+    <h2 class="lineup-panel__title"><a class="lineup-panel__link" href="{{ .url }}">{{ .title }}{{ partial "v2/icon.html" (dict "name" "arrow-up-right" "size" 18) }}</a></h2>
+    <p>{{ .text }}</p>
+  </div>
+</header>

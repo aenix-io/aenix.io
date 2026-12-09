@@ -1,0 +1,951 @@
+/* certification page (Figma page "09 · About, Partners, Company, Demo & Certification"). */
+/* ==========================================================================
+   /certification/ (Figma 271:6787 dark 1440, 271:7190 dark 390). Desktop
+   sizes from the 1440 frames, phone sizes from the 390 frames; clamp() runs
+   between the two. The two-line accent H1 reuses .rs-line / .rs-accent
+   (resources.css); cards, buttons and icon tiles come from base.css.
+   ========================================================================== */
+
+.cert-hero,
+.cert-section { background: var(--surface-page); }
+.cert-section--subtle { background: var(--surface-subtle); }
+.cert-section { padding-block: clamp(52px, 42.34px + 2.476vw, 78px); }   /* 52 → 78 */
+/* In-page jumps (#engineer-certification, #security-compliance) land flush
+   under the sticky header (84px bar + 1px border) instead of the global 96px,
+   which left an 11px band of the previous section showing. */
+html:has(body.v2-certification) { scroll-padding-top: 85px; }
+
+/* ---- Hero --------------------------------------------------------------- */
+.cert-hero {
+  padding-block: clamp(48px, 36.86px + 2.857vw, 78px) clamp(54px, 42.86px + 2.857vw, 84px);
+  overflow: clip;
+}
+.cert-hero__grid { display: grid; gap: 24px 78px; align-items: center; }
+@media (min-width: 1100px) {
+  .cert-hero__grid { grid-template-columns: minmax(0, 570px) minmax(0, 600px); justify-content: space-between; }
+}
+.cert-hero__intro { display: grid; gap: clamp(18px, 16.51px + 0.381vw, 22px); justify-items: start; }
+.cert-eyebrow {
+  color: var(--text-link);
+  font-size: var(--fs-label);
+  line-height: 17px;
+  letter-spacing: 0.8px;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+.cert-hero__title {
+  font-size: clamp(2.625rem, 2.068rem + 2.286vw, 4.125rem);          /* 42 → 66 */
+  line-height: clamp(2.9375rem, 2.357rem + 2.381vw, 4.5rem);          /* 47 → 72 */
+  letter-spacing: -0.0294em;
+  font-weight: 800;
+}
+.cert-hero__lead {
+  max-width: 570px;
+  font-size: clamp(1.0625rem, 0.993rem + 0.286vw, 1.25rem);           /* 17 → 20 */
+  line-height: 1.5;
+}
+.cert-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+@media (max-width: 559px) {
+  .cert-actions { flex-direction: column; align-items: flex-start; gap: 9px; }
+}
+
+/* Path panel: two cards that jump to the sections below. */
+.cert-paths {
+  padding: 20px;
+  border: 1px solid var(--border-default);
+  border-radius: 20px;
+  background: var(--surface-accent);
+}
+.cert-paths__list { display: grid; gap: 12px; margin: 0; padding: 0; list-style: none; }
+
+/* ---- Section heading ---------------------------------------------------- */
+.cert-head { display: grid; gap: 10px; margin-bottom: clamp(24px, 20.29px + 0.952vw, 34px); }
+.cert-head__title {
+  font-size: clamp(1.875rem, 1.55rem + 1.333vw, 2.75rem);            /* 30 → 44 */
+  line-height: 1.14;
+  letter-spacing: -0.0294em;
+  font-weight: 800;
+}
+.cert-head__text {
+  max-width: 720px;
+  font-size: clamp(1rem, 0.953rem + 0.19vw, 1.125rem);               /* 16 → 18 */
+  line-height: 1.5;
+}
+
+/* ---- Cards -------------------------------------------------------------- */
+.cert-grid { display: grid; gap: 12px; margin: 0; padding: 0; list-style: none; }
+@media (min-width: 760px) {
+  .cert-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(12px, 9.23px + 0.476vw, 18px); }
+}
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    /* Two columns: each row enters left to right (base.css staggers by
+       index, which would lag the second row behind the first). */
+    .cert-grid > *:nth-child(odd) { animation-range: entry 0% entry 55%; }
+    .cert-grid > *:nth-child(even) { animation-range: entry 6% entry 61%; }
+  }
+}
+
+.cert-card {
+  display: grid;
+  align-content: start;
+  justify-items: start;
+  gap: 12px;
+  padding: 22px;
+  border-radius: 16px;
+}
+.cert-card--path,
+.cert-card--evidence { gap: 9px; padding: 15px; }
+.cert-card__title {
+  color: var(--text-heading);
+  font-size: clamp(1.3125rem, 1.243rem + 0.286vw, 1.5rem);           /* 21 → 24 */
+  line-height: 1.25;
+  font-weight: 800;
+}
+/* Figma glyphs are --text-link (#8fc8ff / #075dbf), not base --text-accent. */
+.cert-card .icon-tile { color: var(--text-link); }
+.cert-card__text { line-height: 1.5; }
+.cert-card__more {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  color: var(--text-link);
+  font-size: var(--fs-button);
+  line-height: 20px;
+  font-weight: 800;
+}
+.cert-card__more svg { flex: none; transition: transform var(--dur-fast) var(--ease-out); }
+
+/* The stretched title link carries focus; ring the whole card. */
+.cert-card .card__stretch:focus-visible { outline: none; }
+.cert-card:has(.card__stretch:focus-visible) { outline: 2px solid var(--focus-ring); outline-offset: 3px; }
+@media (hover: hover) and (pointer: fine) {
+  .cert-card:hover { border-color: var(--border-strong); }
+  .cert-card:hover .cert-card__more { color: var(--text-link-hover); }
+  .cert-card:hover .cert-card__more svg { transform: translateX(3px); }
+}
+
+/* ---- Next step ---------------------------------------------------------- */
+.cert-cta {
+  display: grid;
+  gap: 20px 32px;
+  align-items: center;
+  justify-items: start;
+  padding: clamp(20px, 14.43px + 1.429vw, 35px);
+  border: 1px solid var(--border-default);
+  border-radius: 20px;
+  background: var(--surface-accent);
+}
+@media (min-width: 900px) {
+  .cert-cta { grid-template-columns: minmax(0, 760px) auto; justify-content: space-between; }
+}
+.cert-cta__copy { display: grid; gap: 8px; }
+.cert-cta__title {
+  font-size: clamp(1.75rem, 1.471rem + 1.143vw, 2.5rem);             /* 28 → 40 */
+  line-height: 1.18;
+  letter-spacing: -0.0294em;
+  font-weight: 800;
+}
+.cert-cta__copy p { line-height: 25px; }
+
+/* ---- Motion ------------------------------------------------------------- */
+/* The proposition rises in, then the two paths settle into the panel. */
+@media (prefers-reduced-motion: no-preference) {
+  .cert-hero__intro > *,
+  .cert-paths,
+  .cert-paths__list > li { animation: hero-rise var(--dur-enter) var(--ease-out-expo) both; }
+  .cert-hero__title { animation-delay: 60ms; }
+  .cert-hero__lead { animation-delay: 140ms; }
+  .cert-actions { animation-delay: 220ms; }
+  .cert-paths { animation-delay: 180ms; }
+  .cert-paths__list > li:nth-child(1) { animation-delay: 280ms; }
+  .cert-paths__list > li:nth-child(2) { animation-delay: 360ms; }
+}
+
+/* ---- Exam facts (collapsed; text from the previous page) ---------------- */
+.cert-facts { margin-top: 16px; }
+.cert-facts .faq-item__a { max-width: none; padding-right: 0; }
+.cert-facts__list { display: grid; gap: 12px; margin: 0; }
+.cert-facts__row { display: grid; gap: 2px 24px; }
+.cert-facts__row dt { color: var(--text-heading); font-weight: 700; }
+.cert-facts__row dd { margin: 0; max-width: 72ch; line-height: 1.5; }
+@media (min-width: 760px) {
+  .cert-facts__row { grid-template-columns: 150px minmax(0, 1fr); }
+}
+.cert-facts__note {
+  margin-top: 18px;
+  max-width: 80ch;
+  font-size: 0.9375rem;
+  line-height: 1.5;
+}
+
+/* ==========================================================================
+   Certification sub-pages (Figma page 447:3719): study materials, lessons,
+   all lessons on one page, practice, exam, rules, agreement, verify — and
+   their Russian editions. Desktop sizes from the 1440 frames, phone sizes
+   from the 390 frames; clamp() runs between the two. Buttons, cards and the
+   accordion come from base.css / contact.css / product.css.
+   ========================================================================== */
+
+:root, :root[data-theme="dark"] {
+  --cert-ok: #34d399;
+  --cert-ok-bg: rgb(16 185 129 / 0.14);
+  --cert-no: #fca5a5;
+  --cert-no-bg: rgb(220 38 38 / 0.14);
+  --cert-code-bg: #0d1426;
+  --cert-code-border: #222e46;
+}
+:root[data-theme="light"] {
+  --cert-ok: #047857;
+  --cert-ok-bg: rgb(16 185 129 / 0.12);
+  --cert-no: #b91c1c;
+  --cert-no-bg: rgb(220 38 38 / 0.08);
+  --cert-code-bg: #f6f8fb;
+  --cert-code-border: #dce5f1;
+}
+
+/* In-page jumps (lesson panel, contents) clear the sticky header. */
+html:has(body.v2-cert) { scroll-padding-top: 108px; }
+
+/* ---- Bands -------------------------------------------------------------- */
+.cert-intro-band { background: var(--surface-page); padding-block: clamp(32px, 23.46px + 2.19vw, 55px); }
+.cert-band { background: var(--surface-page); padding-block: clamp(38px, 28.34px + 2.476vw, 64px); }
+.cert-band--subtle { background: var(--surface-subtle); }
+
+/* ---- Page introduction (back link, H1, introduction, actions) ---------- */
+.cert-intro { display: grid; gap: 10px; justify-items: start; }
+.cert-intro > :not(.cert-intro__top) { max-width: 764px; }
+.cert-intro__top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 16px;
+  width: 100%;
+}
+.cert-intro__title {
+  font-size: clamp(2.625rem, 2.068rem + 2.286vw, 4.125rem);          /* 42 → 66 */
+  line-height: clamp(2.9375rem, 2.357rem + 2.381vw, 4.5rem);          /* 47 → 72 */
+  letter-spacing: -0.0192em;
+  font-weight: 800;
+}
+.cert-intro__title:focus { outline: none; }
+.cert-intro__lead {
+  font-size: clamp(1.0625rem, 0.993rem + 0.286vw, 1.25rem);           /* 17 → 20 */
+  line-height: 1.5;
+}
+.cert-intro__meta { color: var(--text-muted); font-size: var(--fs-small); line-height: 21px; }
+.cert-intro__actions { display: flex; flex-wrap: wrap; gap: 10px; }
+@media (max-width: 559px) {
+  .cert-intro__actions { flex-direction: column; align-items: flex-start; }
+}
+
+/* Back link: Figma "Link · Certification" — 20 px back icon in the icon
+   colour, 15/22 extrabold label in the link colour. */
+.cert-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding-block: 8px;
+  color: var(--text-link);
+  font-size: var(--fs-button);
+  line-height: 22px;
+  letter-spacing: -0.0192em;
+  font-weight: 800;
+}
+.cert-back svg { flex: none; color: var(--icon-default); transition: transform var(--dur-fast) var(--ease-out); }
+.cert-back:hover svg { transform: translateX(-3px); }
+
+/* Kicker ("LESSON 1", "QUESTION 20 OF 20"). */
+.cert-kicker {
+  color: var(--text-link);
+  font-size: var(--fs-label);
+  line-height: 17px;
+  letter-spacing: 0.8px;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+/* A full-width link row: label left, 20 px icon right (Figma "Link · …"). */
+.cert-linkrow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding-block: 8px;
+  color: var(--text-link);
+  font-size: var(--fs-button);
+  line-height: 22px;
+  letter-spacing: -0.0192em;
+  font-weight: 800;
+}
+.cert-linkrow > span { min-width: 0; }
+.cert-linkrow svg { flex: none; color: var(--icon-default); transition: transform var(--dur-fast) var(--ease-out); }
+.cert-linkrow:hover { color: var(--text-link-hover); }
+.cert-linkrow:hover .icon--chevron-right { transform: translateX(3px); }
+.cert-linkrow:hover .icon--external { transform: translate(2px, -2px); }
+
+/* Language switch (EN ↔ RU), the pill of the previous pages. */
+.v2 .lang-switch {
+  display: inline-flex;
+  gap: 2px;
+  padding: 3px;
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-pill);
+  background: var(--surface-card);
+}
+.v2 .lang-switch__item {
+  padding: 3px 11px;
+  border-radius: var(--radius-pill);
+  color: var(--text-body);
+  font-size: var(--fs-caption);
+  line-height: 19px;
+  font-weight: 700;
+}
+.v2 a.lang-switch__item:hover { background: var(--action-secondary-hover); color: var(--text-heading); }
+.v2 .lang-switch__item--active { background: var(--surface-accent); color: var(--text-link); }
+.cert-hero__intro .lang-switch { margin-bottom: 4px; }
+
+/* ---- Study materials: lesson cards (Figma 447:8363) --------------------- */
+.cert-lessons { display: grid; gap: 12px; margin: 0; padding: 0; list-style: none; }
+@media (min-width: 640px) {
+  .cert-lessons { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 15px 24px; }
+}
+@media (min-width: 1024px) {
+  .cert-lessons { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+.cert-lesson-card {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 18px;
+  border-radius: 16px;
+}
+@media (min-width: 640px) {
+  /* Desktop cards are 210 tall with the four lines spread over the height. */
+  .cert-lesson-card { min-height: 210px; justify-content: space-between; gap: 10px; }
+}
+.cert-lesson-card__title {
+  font-size: 1.4375rem;                                                /* 23/29 */
+  line-height: 29px;
+  letter-spacing: -0.0192em;
+  font-weight: 800;
+}
+.cert-lesson-card__text { font-size: var(--fs-button); line-height: 23px; }
+.cert-lesson-card .cert-linkrow { width: 100%; }
+.cert-lesson-card .card__stretch:focus-visible { outline: none; }
+.cert-lesson-card:has(.card__stretch:focus-visible) { outline: 2px solid var(--focus-ring); outline-offset: 3px; }
+@media (hover: hover) and (pointer: fine) {
+  .cert-lesson-card:hover { border-color: var(--border-strong); }
+  .cert-lesson-card:hover .cert-linkrow { color: var(--text-link-hover); }
+  .cert-lesson-card:hover .cert-linkrow svg { transform: translateX(3px); }
+}
+/* The page text from before the redesign, collapsed under the cards. */
+.cert-more { margin-top: clamp(24px, 20.29px + 0.952vw, 34px); max-width: 764px; }
+.cert-more .faq-item__a { max-width: none; padding-right: 0; }
+
+/* ---- Panels (practice details, result, exam overview, verify) ---------- */
+.cert-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  max-width: 764px;
+  padding: clamp(18px, 15.77px + 0.571vw, 24px);
+  border-radius: 16px;
+}
+.cert-panel__title {
+  font-size: clamp(1.75rem, 1.611rem + 0.571vw, 2.125rem);           /* 28 → 34 */
+  line-height: clamp(34px, 31.03px + 0.762vw, 42px);
+  letter-spacing: -0.0192em;
+  font-weight: 800;
+}
+.cert-panel__text { line-height: 25px; }
+.cert-panel__actions { display: flex; flex-wrap: wrap; gap: 10px; }
+.cert-panel__links { display: grid; gap: 14px; margin: 0; padding: 0; list-style: none; }
+
+/* Exam facts: three tiles (Figma "Exam facts"). Value above, label below;
+   the label is the <dt>, so the tiles reverse the visual order. */
+.cert-stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin: 0; }
+.cert-stat {
+  display: flex;
+  flex-direction: column-reverse;
+  justify-content: flex-end;
+  gap: 2px;
+  min-width: 0;
+  padding: 14px;
+  border: 1px solid var(--border-default);
+  border-radius: 10px;
+  background: var(--surface-subtle);
+}
+.cert-stat dd {
+  margin: 0;
+  color: var(--text-heading);
+  font-size: 1.6875rem;                                               /* 27/33 */
+  line-height: 33px;
+  letter-spacing: -0.0192em;
+  font-weight: 800;
+  overflow-wrap: anywhere;
+}
+.cert-stat dt { font-size: var(--fs-small); line-height: 21px; overflow-wrap: anywhere; }
+@media (max-width: 479px) {
+  /* Three 90 px tiles would break "English" mid-word: on phones each fact
+     is a row, value left, label right. */
+  .cert-stats { grid-template-columns: 1fr; gap: 8px; }
+  .cert-stat { flex-direction: row-reverse; justify-content: space-between; align-items: baseline; gap: 12px; padding: 10px 14px; }
+  .cert-stat dd { font-size: 1.375rem; line-height: 28px; overflow-wrap: normal; }
+  .cert-stat dt { text-align: right; }
+}
+
+/* ---- Lesson reading layout (Figma 447:8511) ---------------------------- */
+.cert-read {
+  background: var(--surface-page);
+  padding-block: clamp(12px, 7.54px + 1.143vw, 24px) clamp(40px, 30.71px + 2.381vw, 65px);
+}
+.cert-band + .cert-read { padding-top: clamp(38px, 28.34px + 2.476vw, 64px); }
+.cert-read__grid { display: grid; gap: 32px; align-items: start; }
+@media (min-width: 1100px) {
+  .cert-read__grid { grid-template-columns: minmax(0, 764px) 300px; }
+  .cert-read__grid--single { grid-template-columns: minmax(0, 764px); }
+}
+.cert-read__main { display: grid; gap: 29px; min-width: 0; }
+/* Grid items size to their content by default: a wide diagram or code line
+   would stretch the column past the screen. */
+.cert-read__main > *,
+.cert-all__lesson > * { min-width: 0; }
+.cert-read__next { justify-self: start; min-width: min(310px, 100%); max-width: 100%; }
+
+/* "On this page" (Figma 447:8527): stays in view beside the text. */
+.cert-toc {
+  display: grid;
+  gap: 14px;
+  padding: 18px;
+  border: 1px solid var(--border-default);
+  border-radius: 16px;
+  background: var(--surface-subtle);
+}
+@media (min-width: 1100px) {
+  .cert-toc { position: sticky; top: 108px; max-height: calc(100dvh - 132px); overflow-y: auto; scrollbar-width: thin; }
+}
+.cert-toc__title {
+  font-size: 1.25rem;                                                 /* 20/27 */
+  line-height: 27px;
+  letter-spacing: -0.0192em;
+  font-weight: 800;
+}
+.cert-toc__list { display: grid; gap: 14px; margin: 0; padding: 0; list-style: none; }
+
+/* ---- Lesson text ---------------------------------------------------------
+   Figma: H2 34/42 (28/34 on phones), paragraph 17/27, 10 px under a heading,
+   29 px between sections. The rest covers what the lessons contain: H3,
+   lists, tables, code, the diagrams, the "What the exam will ask" box and
+   the documentation links. */
+.cert-prose {
+  color: var(--text-body);
+  font-size: 1.0625rem;
+  line-height: 27px;
+  overflow-wrap: break-word;
+}
+.cert-prose > * { margin-block: 0; }
+.cert-prose > * + * { margin-top: 16px; }
+.cert-prose > :first-child { margin-top: 0; }
+.cert-prose h2 {
+  margin-top: 29px;
+  font-size: clamp(1.75rem, 1.611rem + 0.571vw, 2.125rem);           /* 28 → 34 */
+  line-height: clamp(34px, 31.03px + 0.762vw, 42px);
+  letter-spacing: -0.0192em;
+  font-weight: 800;
+  scroll-margin-top: 108px;
+}
+.cert-prose h3 {
+  margin-top: 26px;
+  font-size: 1.375rem;
+  line-height: 28px;
+  letter-spacing: -0.0192em;
+  font-weight: 800;
+}
+.cert-prose h4 { font-size: 1.125rem; line-height: 24px; font-weight: 800; }
+.cert-prose :is(h2, h3) + * { margin-top: 10px; }
+.cert-prose :is(strong, b) { color: var(--text-heading); font-weight: 800; }
+.cert-prose em { font-style: italic; }
+.cert-prose a:not(.btn) {
+  color: var(--text-link);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+  text-decoration-color: color-mix(in srgb, var(--text-link) 45%, transparent);
+  transition: text-decoration-color var(--dur-fast) var(--ease-out), color var(--dur-fast) var(--ease-out);
+}
+.cert-prose a:not(.btn):hover { color: var(--text-link-hover); text-decoration-color: currentColor; }
+.cert-prose :is(ul, ol) { padding-left: 1.35em; }
+.cert-prose li + li { margin-top: 8px; }
+.cert-prose li > :is(ul, ol) { margin-top: 8px; }
+.cert-prose ul > li::marker { color: var(--text-link); }
+.cert-prose ol > li::marker { color: var(--text-heading); font-weight: 800; font-variant-numeric: tabular-nums; }
+.cert-prose :not(pre) > code {
+  padding: 0.12em 0.36em;
+  border-radius: 5px;
+  background: color-mix(in srgb, var(--text-link) 13%, transparent);
+  color: var(--text-heading);
+  font-family: var(--font-mono);
+  font-size: 0.84em;
+  overflow-wrap: anywhere;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+.cert-prose [style*="monospace"] { font-family: var(--font-mono) !important; }
+.cert-prose .highlight { min-width: 0; }
+.cert-prose pre {
+  margin: 0;
+  max-width: 100%;
+  overflow-x: auto;
+  padding: 14px 18px;
+  border: 1px solid var(--cert-code-border);
+  border-radius: 12px;
+  background: var(--cert-code-bg);
+  color: var(--chroma-text, var(--text-heading));
+  font-family: var(--font-mono);
+  font-size: 0.875rem;
+  line-height: 1.65;
+  tab-size: 2;
+  scrollbar-width: thin;
+}
+.cert-prose pre code { display: block; width: max-content; min-width: 100%; white-space: pre; }
+.cert-table {
+  max-width: 100%;
+  overflow-x: auto;
+  border: 1px solid var(--border-default);
+  border-radius: 12px;
+  scrollbar-width: thin;
+}
+.cert-prose table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--fs-button);
+  line-height: 1.5;
+}
+.cert-prose :is(th, td) {
+  padding: 10px 14px;
+  border-bottom: 1px solid var(--border-subtle);
+  text-align: left;
+  vertical-align: top;
+}
+.cert-prose thead th {
+  background: var(--surface-subtle);
+  color: var(--text-heading);
+  font-weight: 800;
+  border-bottom-color: var(--border-default);
+}
+.cert-prose tbody tr:last-child > * { border-bottom: 0; }
+.cert-prose td code { font-size: 0.86em; }
+.cert-prose figure {
+  margin-inline: 0;
+  padding: clamp(14px, 11.03px + 0.762vw, 22px);
+  border: 1px solid var(--border-default);
+  border-radius: 16px;
+  background: var(--surface-subtle);
+  text-align: center;
+}
+.cert-prose figure svg { width: 100%; max-width: 640px; height: auto; margin-inline: auto; }
+.cert-prose figcaption { margin-top: 12px; color: var(--text-muted); font-size: var(--fs-small); line-height: 21px; }
+@media (max-width: 639px) {
+  /* Diagrams keep a readable size and scroll sideways inside the frame. */
+  .cert-prose figure { overflow-x: auto; scrollbar-width: thin; }
+  .cert-prose figure svg { min-width: 520px; }
+}
+/* "What the exam will ask" (the lesson's self-check): the answer-explanation
+   box of the practice mockup (surface accent, 16 px corners). */
+.cert-prose .exam-box {
+  margin-top: 29px;
+  padding: 16px 18px;
+  border: 1px solid var(--border-default);
+  border-radius: 16px;
+  background: var(--surface-accent);
+  scroll-margin-top: 108px;
+}
+.cert-prose .exam-box h4 { margin: 0 0 10px; color: var(--text-heading); }
+.cert-prose .exam-box ul { margin: 0; }
+.cert-prose .exam-box li + li { margin-top: 6px; }
+.cert-prose .doclink { color: var(--text-muted); font-size: var(--fs-button); line-height: 23px; }
+/* A note inside a page (exam: "Get your login and password first"). */
+.cert-prose .cert-note {
+  padding: 14px 16px;
+  border: 1px solid var(--border-default);
+  border-radius: 12px;
+  background: var(--surface-accent);
+}
+.cert-prose--compact { font-size: var(--fs-body); line-height: 25px; }
+.cert-prose--compact > * + * { margin-top: 12px; }
+.cert-panel .cert-prose--compact { color: var(--text-body); }
+
+/* Diagrams: the lessons draw them for a light page. On the dark theme the
+   same roles move to dark fills and light ink; the one amber box takes the
+   brand violet on both themes (no orange accents). */
+.cert-prose svg [stroke="#d97706"] { stroke: #7c3aed; }
+.cert-prose svg [fill="#fef3c7"] { fill: #ede9fe; }
+.cert-prose svg [fill="#92400e"] { fill: #5b21b6; }
+.cert-prose svg [fill="#78350f"] { fill: #4c1d95; }
+@media screen {
+  :root[data-theme="dark"] .cert-prose svg [fill="#dbeafe"] { fill: #122d4d; }
+  :root[data-theme="dark"] .cert-prose svg [stroke="#2563eb"] { stroke: #4b8ff0; }
+  :root[data-theme="dark"] .cert-prose svg [fill="#2563eb"] { fill: #6aa8ff; }
+  :root[data-theme="dark"] .cert-prose svg [fill="#1e3a8a"] { fill: #d6e8ff; }
+  :root[data-theme="dark"] .cert-prose svg [fill="#1e40af"] { fill: #9cc7ff; }
+  :root[data-theme="dark"] .cert-prose svg [fill="#e0e7ff"] { fill: #1e2150; }
+  :root[data-theme="dark"] .cert-prose svg [stroke="#4f46e5"] { stroke: #7c78f0; }
+  :root[data-theme="dark"] .cert-prose svg [fill="#312e81"] { fill: #e0e0ff; }
+  :root[data-theme="dark"] .cert-prose svg [fill="#3730a3"] { fill: #b9b6ff; }
+  :root[data-theme="dark"] .cert-prose svg [fill="#f1f5f9"] { fill: #151d30; }
+  :root[data-theme="dark"] .cert-prose svg [stroke="#64748b"] { stroke: #6b7c99; }
+  :root[data-theme="dark"] .cert-prose svg [fill="#64748b"] { fill: #8f9db8; }
+  :root[data-theme="dark"] .cert-prose svg [fill="#0f172a"] { fill: #f1f5ff; }
+  :root[data-theme="dark"] .cert-prose svg [fill="#475569"] { fill: #b7c4dc; }
+  :root[data-theme="dark"] .cert-prose svg [stroke="#94a3b8"] { stroke: #5d6f8f; }
+  :root[data-theme="dark"] .cert-prose svg [stroke="#cbd5e1"] { stroke: #3a4a68; }
+  :root[data-theme="dark"] .cert-prose svg [fill="#dcfce7"] { fill: #0f2e22; }
+  :root[data-theme="dark"] .cert-prose svg [stroke="#16a34a"] { stroke: #34d399; }
+  :root[data-theme="dark"] .cert-prose svg [fill="#14532d"] { fill: #c8f7dc; }
+  :root[data-theme="dark"] .cert-prose svg [fill="#166534"] { fill: #86efac; }
+  :root[data-theme="dark"] .cert-prose svg [fill="#fef3c7"] { fill: #261a4d; }
+  :root[data-theme="dark"] .cert-prose svg [stroke="#d97706"] { stroke: #9d7bff; }
+  :root[data-theme="dark"] .cert-prose svg [fill="#92400e"] { fill: #ddd0ff; }
+  :root[data-theme="dark"] .cert-prose svg [fill="#78350f"] { fill: #c4b0ff; }
+}
+
+/* ---- All lessons on one page ------------------------------------------- */
+.cert-all__lesson { display: grid; gap: 10px; min-width: 0; scroll-margin-top: 108px; }
+.cert-all__lesson + .cert-all__lesson {
+  margin-top: clamp(24px, 17.31px + 1.714vw, 42px);
+  padding-top: clamp(40px, 30.71px + 2.381vw, 65px);
+  border-top: 1px solid var(--border-default);
+}
+.cert-all__title {
+  font-size: clamp(2rem, 1.721rem + 1.143vw, 2.75rem);                /* 32 → 44 */
+  line-height: 1.14;
+  letter-spacing: -0.0192em;
+  font-weight: 800;
+}
+.cert-all__lead { font-size: clamp(1.0625rem, 0.993rem + 0.286vw, 1.25rem); line-height: 1.5; }
+.cert-all__lead + .cert-prose { margin-top: 18px; }
+.cert-pcover { display: none; }
+
+/* ---- Practice (Figma 447:8663 question, 447:8760 answer feedback) ------ */
+.cert-quiz__inner { display: grid; gap: clamp(22px, 19.03px + 0.762vw, 30px); justify-items: start; }
+.cert-q {
+  width: 100%;
+  max-width: 764px;
+  display: grid;
+  gap: 14px;
+  padding: clamp(18px, 15.77px + 0.571vw, 24px);
+  border-radius: 16px;
+}
+.cert-q__set { display: grid; gap: 14px; min-width: 0; margin: 0; padding: 0; border: 0; }
+.cert-q__legend { float: left; width: 100%; padding: 0; }
+.cert-q__legend .cert-kicker { display: block; }
+.cert-q__stem {
+  display: block;
+  margin-top: 14px;
+  color: var(--text-heading);
+  font-size: clamp(1.625rem, 1.509rem + 0.476vw, 1.9375rem);         /* 26 → 31 */
+  line-height: clamp(31px, 28.4px + 0.667vw, 38px);
+  letter-spacing: -0.0192em;
+  font-weight: 800;
+  text-wrap: pretty;
+}
+.cert-q__hint { clear: both; font-size: var(--fs-small); line-height: 21px; }
+.cert-q__opts { display: grid; gap: 14px; }
+.cert-q :not(pre) > code {
+  padding: 0.08em 0.34em;
+  border-radius: 5px;
+  background: color-mix(in srgb, var(--text-link) 13%, transparent);
+  font-family: var(--font-mono);
+  font-size: 0.86em;
+  overflow-wrap: anywhere;
+}
+.cert-opt {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  min-height: 55px;
+  padding: 13px;
+  border: 1px solid var(--border-default);
+  border-radius: 9px;
+  background: var(--surface-page);
+  color: var(--text-heading);
+  cursor: pointer;
+  transition: background-color var(--dur-fast) var(--ease-out), border-color var(--dur-fast) var(--ease-out);
+  -webkit-tap-highlight-color: transparent;
+}
+.cert-opt__input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: inherit; }
+.cert-opt__mark { position: relative; display: grid; place-items: center; flex: none; width: 20px; height: 20px; color: var(--icon-default); }
+.cert-opt__letter { font-size: var(--fs-small); line-height: 20px; letter-spacing: -0.0192em; font-weight: 800; }
+.cert-opt__mark > * { grid-area: 1 / 1; }
+.cert-opt__mark svg { display: none; }
+.cert-opt__text { min-width: 0; font-size: var(--fs-body); line-height: 24px; overflow-wrap: anywhere; }
+@media (hover: hover) and (pointer: fine) {
+  .cert-q:not(.is-checked) .cert-opt:hover { border-color: var(--border-strong); }
+}
+.cert-opt:has(.cert-opt__input:focus-visible) { outline: 2px solid var(--focus-ring); outline-offset: 2px; }
+/* Selected: accent fill, a check in place of the letter (Figma "Selected answer"). */
+.cert-opt:has(.cert-opt__input:checked) { background: var(--surface-accent); }
+.cert-opt:has(.cert-opt__input:checked) .cert-opt__letter { display: none; }
+.cert-opt:has(.cert-opt__input:checked) .cert-opt__check { display: block; }
+/* Checked: the right answer is marked the same way; a wrong pick gets a cross. */
+.cert-q.is-checked .cert-opt { cursor: default; }
+.cert-opt.is-correct { background: var(--surface-accent); }
+.cert-opt.is-correct .cert-opt__letter { display: none; }
+.cert-opt.is-correct .cert-opt__check { display: block; }
+.cert-q.is-checked .cert-opt.is-wrong { background: var(--cert-no-bg); border-color: color-mix(in srgb, var(--cert-no) 55%, transparent); }
+.cert-q.is-checked .cert-opt.is-wrong .cert-opt__check { display: none; }
+.cert-opt.is-wrong .cert-opt__x { display: block; color: var(--cert-no); }
+.cert-q.is-checked .cert-opt:not(.is-correct):not(.is-wrong) { color: var(--text-body); }
+/* Answer explanation (Figma 447:8821). */
+.cert-q__why:empty { display: none; }
+.cert-q__why {
+  display: grid;
+  gap: 14px;
+  padding: 14px;
+  border: 1px solid var(--border-default);
+  border-radius: 16px;
+  background: var(--surface-accent);
+}
+.cert-q__status { color: var(--text-heading); font-size: 1.125rem; line-height: 24px; letter-spacing: -0.0192em; font-weight: 800; }
+.cert-q__why.is-no .cert-q__status { color: var(--cert-no); }
+.cert-q__rationale { font-size: var(--fs-button); line-height: 23px; }
+.cert-q__actions { display: flex; flex-wrap: wrap; gap: 10px; }
+.cert-q__actions .btn:disabled { opacity: 0.55; cursor: not-allowed; box-shadow: none; }
+.cert-q__actions .btn:disabled:active { transform: none; }
+@media (prefers-reduced-motion: no-preference) {
+  .cert-q__why:not(:empty) { animation: hero-rise var(--dur-base) var(--ease-out) both; }
+}
+/* Result: score per topic, under the "Keep practising" text. */
+.cert-scores { display: grid; margin: 0; border-top: 1px solid var(--border-subtle); }
+.cert-score {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding-block: 9px;
+  border-bottom: 1px solid var(--border-subtle);
+  font-size: var(--fs-button);
+  line-height: 22px;
+}
+.cert-score dd { margin: 0; color: var(--text-heading); font-weight: 800; font-variant-numeric: tabular-nums; white-space: nowrap; }
+
+/* ---- Exam sign-in dialog (Figma 447:9095) ------------------------------ */
+.cert-dialog {
+  width: min(764px, 100% - 32px);
+  max-width: none;
+  max-height: calc(100dvh - 32px);
+  margin: auto;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--text-body);
+  overflow: visible;
+}
+.cert-dialog::backdrop { background: rgb(5 8 18 / 0.66); -webkit-backdrop-filter: blur(3px); backdrop-filter: blur(3px); }
+.cert-dialog__card {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  max-height: calc(100dvh - 32px);
+  overflow-y: auto;
+  padding: clamp(18px, 15.77px + 0.571vw, 24px);
+  border: 1px solid var(--border-default);
+  border-radius: 16px;
+  background: var(--surface-card);
+  box-shadow: var(--shadow-float);
+}
+.cert-dialog__title {
+  font-size: clamp(1.75rem, 1.611rem + 0.571vw, 2.125rem);           /* 28 → 34 */
+  line-height: clamp(34px, 31.03px + 0.762vw, 42px);
+  letter-spacing: -0.0192em;
+  font-weight: 800;
+}
+.cert-dialog__text { line-height: 24px; }
+.cert-dialog__err { color: var(--cert-no); font-size: var(--fs-small); line-height: 20px; }
+.cert-dialog__err:empty { display: none; }
+.cert-dialog__actions { display: flex; flex-wrap: wrap; gap: 10px; }
+@media (prefers-reduced-motion: no-preference) {
+  .cert-dialog[open] .cert-dialog__card { animation: cert-pop var(--dur-base) var(--ease-out) both; }
+  .cert-dialog[open]::backdrop { animation: cert-fade var(--dur-base) var(--ease-out) both; }
+}
+@keyframes cert-pop { from { opacity: 0; transform: translateY(8px) scale(0.98); } }
+@keyframes cert-fade { from { opacity: 0; } }
+.cert-field { display: grid; gap: 5px; }
+.cert-field__label {
+  color: var(--text-heading);
+  font-size: var(--fs-small);
+  line-height: 20px;
+  letter-spacing: -0.0192em;
+  font-weight: 800;
+}
+.cert-field__input {
+  width: 100%;
+  min-height: 50px;
+  padding: 13px 14px;
+  border: 1px solid var(--border-default);
+  border-radius: 8px;
+  background: var(--surface-page);
+  color: var(--text-heading);
+  font-size: var(--fs-nav);
+  line-height: 22px;
+  transition: border-color var(--dur-fast) var(--ease-out);
+}
+.cert-field__input::placeholder { color: var(--text-muted); opacity: 1; }
+.cert-field__input:hover { border-color: var(--border-strong); }
+.cert-field__input:focus-visible { border-color: var(--focus-ring); outline: 2px solid var(--focus-ring); outline-offset: 1px; border-radius: 8px; }
+@media (max-width: 559px) {
+  .cert-field__input { font-size: 1rem; }   /* no zoom-in on focus in iOS Safari */
+}
+
+/* ---- Certificate check (/certification/verify/) ------------------------ */
+.cert-verify { display: grid; gap: 16px; justify-items: start; }
+.cert-verify > * { width: 100%; max-width: 764px; }
+.cert-verify__title { display: flex; align-items: center; gap: 10px; }
+.cert-verify__result[data-tone] .cert-verify__title::before {
+  content: "";
+  flex: none;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+}
+.cert-verify__result[data-tone="ok"] .cert-verify__title::before { background: var(--cert-ok); box-shadow: 0 0 0 4px var(--cert-ok-bg); }
+.cert-verify__result[data-tone="no"] .cert-verify__title::before { background: var(--cert-no); box-shadow: 0 0 0 4px var(--cert-no-bg); }
+.cert-kv { width: 100%; border-collapse: collapse; font-size: var(--fs-button); line-height: 22px; }
+.cert-kv td { padding: 9px 0; border-bottom: 1px solid var(--border-subtle); vertical-align: top; overflow-wrap: anywhere; }
+.cert-kv td:first-child { width: 42%; padding-right: 16px; color: var(--text-muted); }
+.cert-kv td:last-child { color: var(--text-heading); }
+.cert-kv tr:last-child td { border-bottom: 0; }
+.cert-verify__note { padding: 12px 14px; border-radius: 10px; background: var(--surface-subtle); font-size: var(--fs-button); line-height: 23px; }
+.cert-verify__download { align-self: flex-start; }
+.cert-verify__privacy { color: var(--text-muted); font-size: var(--fs-small); line-height: 21px; max-width: 72ch; }
+.cert-lookup__title { font-size: clamp(1.375rem, 1.282rem + 0.381vw, 1.625rem); line-height: 1.25; }
+.cert-lookup code {
+  padding: 0.1em 0.4em;
+  border-radius: 5px;
+  background: color-mix(in srgb, var(--text-link) 13%, transparent);
+  color: var(--text-heading);
+  font-family: var(--font-mono);
+  font-size: 0.88em;
+}
+.cert-lookup__row { display: flex; flex-wrap: wrap; gap: 10px; }
+.cert-lookup__row .cert-field__input { flex: 1 1 220px; width: auto; }
+.cert-lookup__row .btn:disabled { opacity: 0.6; cursor: default; }
+.cert-lookup__err { color: var(--cert-no); font-size: var(--fs-small); line-height: 20px; }
+.cert-lookup__err:empty { display: none; }
+.cert-verify-header { border-bottom-color: var(--border-subtle); background: var(--surface-header); }
+.cert-verify-header .site-header__bar { display: flex; }   /* no nav: logo left, actions right */
+.cert-verify-header .site-header__actions { gap: 10px; }
+.cert-verify-footer {
+  padding-block: 32px 48px;
+  border-top: 1px solid var(--border-default);
+  background: var(--surface-page);
+  color: var(--text-muted);
+  font-size: var(--fs-small);
+  line-height: 21px;
+}
+.cert-verify-footer .container { display: grid; gap: 10px; }
+.cert-verify-footer p { max-width: 80ch; }
+
+/* ---- Motion ------------------------------------------------------------- */
+@media (prefers-reduced-motion: no-preference) {
+  .cert-intro > * { animation: hero-rise var(--dur-enter) var(--ease-out-expo) both; }
+  .cert-intro > :nth-child(2) { animation-delay: 60ms; }
+  .cert-intro > :nth-child(3) { animation-delay: 120ms; }
+  .cert-intro > :nth-child(n + 4) { animation-delay: 180ms; }
+  @supports (animation-timeline: view()) {
+    /* Three columns: each row enters left to right. */
+    .cert-lessons > * { animation-range: entry 0% entry 55%; }
+    .cert-lessons > :nth-child(3n + 2) { animation-range: entry 6% entry 61%; }
+    .cert-lessons > :nth-child(3n) { animation-range: entry 12% entry 67%; }
+  }
+}
+
+/* ==========================================================================
+   Print: the all-lessons page is the source of the downloadable PDF
+   (scripts/build-ccf-pdf.py); any lesson prints cleanly too. Paper is light
+   whatever the screen theme, the site chrome drops out, the all-lessons page
+   opens with a cover and contents and starts every lesson on a new page.
+   ========================================================================== */
+@page { size: A4; margin: 18mm 16mm; }
+@page { @bottom-center { content: counter(page); font: 9pt sans-serif; color: #64748b; } }
+@page :first { @bottom-center { content: none; } }
+@media print {
+  /* The page margins take the canvas colour, which follows color-scheme. */
+  :root[data-theme]:has(body.v2-cert) { color-scheme: light; background: #fff !important; }
+  body.v2-cert {
+    --surface-page: #ffffff;
+    --surface-subtle: #f5f7fa;
+    --surface-card: #ffffff;
+    --surface-accent: #eef5ff;
+    --border-default: #cbd5e1;
+    --border-subtle: #e2e8f0;
+    --text-heading: #0f172a;
+    --text-body: #1f2a3d;
+    --text-muted: #475569;
+    --text-link: #1d4ed8;
+    --icon-default: #1f2a3d;
+    --cert-code-bg: #f6f8fb;
+    --cert-code-border: #dce5f1;
+    --chroma-text: #24292f;
+    --chroma-comment: #57606a;
+    --chroma-keyword: #0b6e7a;
+    --chroma-string: #116329;
+    --chroma-number: #0550ae;
+    --chroma-name: #6639ba;
+    background: #fff !important;
+    color: var(--text-body);
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  .v2-cert :is(.site-header, .site-footer, .mobile-menu, .search-dialog, .skip-link, #aenix-consent-root, .lang-switch, .cert-toc, .cert-read__next, .cert-intro__actions) { display: none !important; }
+  .v2-cert .cert-intro-band,
+  .v2-cert .cert-read { padding: 0; background: none; }
+  .v2-cert .container { width: 100%; max-width: none; }
+  .v2-cert .cert-read__grid { display: block; }
+  .v2-cert .cert-intro > * { animation: none !important; }
+  .v2-cert .cert-back { display: none; }
+  .v2-cert .cert-intro { max-width: none; margin-bottom: 8mm; }
+  .v2-cert .cert-intro__title { font-size: 24pt; line-height: 1.2; }
+  .cert-prose { font-size: 10.5pt; line-height: 1.55; color: var(--text-body); }
+  .cert-prose > * + * { margin-top: 3mm; }
+  .cert-prose h2 { margin-top: 7mm; font-size: 15pt; line-height: 1.25; break-after: avoid; page-break-after: avoid; }
+  .cert-prose h3 { margin-top: 5mm; font-size: 12.5pt; line-height: 1.3; break-after: avoid; page-break-after: avoid; }
+  .cert-prose :is(h2, h3) + * { margin-top: 2mm; }
+  .cert-prose p, .cert-prose li { orphans: 3; widows: 3; }
+  .cert-prose li { break-inside: avoid; }
+  .cert-prose figure { padding: 4mm; break-inside: avoid; page-break-inside: avoid; background: #fff; }
+  .cert-prose figure svg { max-height: 200mm; min-width: 0; }
+  .cert-prose figcaption, .cert-prose .doclink { font-size: 9.5pt; }
+  .cert-table { overflow: visible; }
+  .cert-prose table { font-size: 9.5pt; }
+  .cert-prose thead th { background: #f1f5f9; }
+  .cert-prose td code, .cert-prose th code { overflow-wrap: normal; word-break: keep-all; white-space: nowrap; }
+  .cert-prose .highlight { break-inside: avoid; }
+  .cert-prose pre { font-size: 8.6pt; line-height: 1.45; white-space: pre-wrap; overflow-wrap: anywhere; overflow: visible; padding: 3mm 4mm; }
+  .cert-prose pre code { width: auto; white-space: pre-wrap; }
+  .cert-prose .exam-box { -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+  .cert-prose a:not(.btn) { text-decoration: none; }
+
+  /* All lessons: cover, contents, one lesson per page run. */
+  .v2-cert-all .cert-intro-band { display: none; }
+  .v2-cert-all .cert-pcover { display: flex; flex-direction: column; height: 259mm; break-after: page; page-break-after: always; }
+  .cert-pcover__logo { width: 44mm; height: auto; margin: 0 0 30mm; }
+  .cert-pcover__eyebrow { margin: 0 0 4mm; color: var(--text-muted); font-size: 10.5pt; letter-spacing: 0.08em; text-transform: uppercase; }
+  .cert-pcover__title { margin: 0 0 6mm; color: var(--text-heading); font-size: 30pt; line-height: 1.15; font-weight: 800; }
+  .cert-pcover__lead { margin: 0 0 16mm; color: var(--text-muted); font-size: 13pt; line-height: 1.5; }
+  .cert-pcover__toc { margin: 0; padding: 0; list-style: none; border-top: 1px solid var(--border-default); }
+  .cert-pcover__toc li { display: flex; gap: 6mm; margin: 0; padding: 3mm 0; border-bottom: 1px solid var(--border-default); color: var(--text-heading); font-size: 12pt; line-height: 1.4; }
+  .cert-pcover__toc span { min-width: 6mm; color: var(--text-link); font-weight: 800; }
+  .cert-pcover__meta { margin-top: auto; color: var(--text-muted); font-size: 9.5pt; line-height: 1.6; }
+  .cert-all__lesson { break-before: page; page-break-before: always; gap: 2mm; }
+  .cert-all__lesson + .cert-all__lesson { margin-top: 0; padding-top: 0; border-top: 0; }
+  .cert-all__title { font-size: 22pt; line-height: 1.2; }
+  .cert-all__lead { margin-bottom: 6mm; font-size: 12pt; color: var(--text-muted); }
+  .cert-all__lead + .cert-prose { margin-top: 0; }
+  /* Long tables and exam boxes may run onto the next page; keeping them whole
+     left half-empty pages. */
+  .v2-cert-all .cert-prose :is(.exam-box, .cert-table, table) { break-inside: auto; page-break-inside: auto; }
+  .cert-prose tr { break-inside: avoid; }
+}

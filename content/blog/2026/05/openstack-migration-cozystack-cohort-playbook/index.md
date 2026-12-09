@@ -8,9 +8,6 @@ author: "Timur Tukaev"
 type: "tutorial"
 topics: ["OpenStack", "Cozystack", "Migration", "Multi-tenancy", "Kubernetes"]
 language: "en"
-hreflang_de: "/de/blog/2026/05/openstack-migration-cozystack-kohorten-playbook/"
-companion_landing: "/migration/openstack/"
-companion_label: "See OpenStack migration hub →"
 quiz:
   title: "Test yourself: OpenStack-to-Cozystack migration"
   questions:
@@ -44,6 +41,12 @@ quiz:
         - { text: "Learning the Cozystack CLI (commands, flags, plugin model)", correct: false }
         - { text: "Reading Kubernetes RBAC docs (Roles and ClusterRoles)", correct: false }
       explanation: "OpenStack operators are used to imperative APIs. Cozystack expects GitOps for production changes — a culture shift, not just a tool shift. Engineers need 4-8 weeks focused training plus 3-6 months practice to internalise GitOps discipline."
+primary_topic: "migration"
+blog_topics: ["migration", "virtual-machines"]
+cover_title: "OpenStack migration playbook"
+# dateModified as before the 2026 redesign (front-matter-only edits on
+# 2026-12-03 are not content changes).
+lastmod: "2026-10-09T07:27:00+05:00"
 ---
 
 
@@ -56,17 +59,17 @@ phasing and risk profile differ substantially.
 
 ## Where OpenStack still works (and we'll say so)
 
-Before discussing migration, the honest reverse case. OpenStack remains
+Before discussing migration, here is the honest reverse case. OpenStack remains
 the right answer for:
 
-- **Tier-1 telco NFV environments** where vendor distro (Red Hat OSP,
+- **Tier-1 telco NFV environments** where the vendor distro (Red Hat OSP,
   Mirantis, Canonical, Wind River) still has support runway and VNF
   certification is OpenStack-specific
 - **Very large estates (>1,000 nodes)** with deep OpenStack expertise
   where operational complexity is already amortised
 - **Government clouds** where OpenStack is the procurement-mandated
   platform (some EU member-state and APAC public-sector tenders)
-- **Existing investments at year 2-3 of a 5-year deployment** where
+- **Existing investments at year 2–3 of a 5-year deployment** where
   migration cost would exceed continuing operations cost
 
 For everyone else, modernization typically warrants serious evaluation.
@@ -95,8 +98,8 @@ to other roles. Hiring is harder; retention is harder.
 
 OpenStack's primary scope is IaaS (compute, network, storage). Managed
 databases (Trove), container orchestration (Magnum), and modern
-service families (managed Kafka, S3-equivalent at scale, GPU-as-a-
-service, AI inference) either bolt on awkwardly or live outside the
+service families (managed Kafka, S3-equivalent at scale,
+GPU-as-a-service, AI inference) either bolt on awkwardly or live outside the
 platform entirely. For operators whose customers or internal teams
 increasingly expect platform-grade services, OpenStack falls behind
 without significant additional engineering.
@@ -113,7 +116,7 @@ For OpenStack operators evaluating Cozystack, the canonical translation:
 | **Swift** (object storage) | SeaweedFS (S3-compatible, managed Bucket service) |
 | **Keystone** (identity) | Kubernetes RBAC + workforce IdP federation (Keycloak / Okta / AD) |
 | **Glance** (image registry) | KubeVirt CDI + container image registry |
-| **Magnum** (managed Kubernetes) | Native — Kubernetes IS the platform |
+| **Magnum** (managed Kubernetes) | Native — Kubernetes *is* the platform |
 | **Heat** (orchestration) | Kubernetes operators + GitOps (Flux / Argo CD) |
 | **Horizon** (UI) | Cozystack Dashboard |
 | **Ceilometer / Telemetry** | VictoriaMetrics + VictoriaLogs |
@@ -126,7 +129,7 @@ For OpenStack operators evaluating Cozystack, the canonical translation:
 Most OpenStack engineers find Cozystack's operational model simpler
 once they cross the Kubernetes learning curve — fewer moving parts,
 more declarative, integrated observability. The learning curve itself
-is real: 4-8 weeks per engineer for focused training, longer for
+is real: 4–8 weeks per engineer for focused training, longer for
 domain depth.
 
 ## Cohort-based migration phases
@@ -149,19 +152,19 @@ Inventory the OpenStack deployment:
 - **Integrations** — vendor VNF certifications, observability hooks,
   CI/CD pipelines, ITSM tooling
 
-Output: migration plan with workload buckets (migrate-now /
+Output: a migration plan with workload buckets (migrate-now /
 migrate-later / stay / re-architect), risk flags, phasing options.
 
 ### Phase 1 — Cozystack foundation
 
-Hardware procurement (or repurpose of OpenStack-freed capacity in
+Hardware procurement (or repurposing of OpenStack-freed capacity in
 later phases). Cozystack platform deployed on new hardware in parallel
-to existing OpenStack. Cilium networking validated against OpenStack
+with the existing OpenStack. Cilium networking validated against OpenStack
 network configurations expected to translate. LINSTOR storage
 operationalised at scale. Federated identity (Keycloak + customer
 IdP).
 
-Tenant CRD model designed to map cleanly from OpenStack project /
+Tenant CRD model designed to map cleanly from the OpenStack project /
 domain hierarchy. Each top-level OpenStack project typically becomes
 a Cozystack Tenant; nested projects become nested Tenants.
 
@@ -173,14 +176,14 @@ workload onboarding.
 Observability stack (VictoriaMetrics + VictoriaLogs) integrated with
 customer SIEM. Backup/DR with Velero + per-app patterns. Runbook
 library. On-call rotation. Incident response process. GitOps
-deployment workflow (Flux default; Argo CD if customer prefers).
+deployment workflow (Flux default; Argo CD if the customer prefers).
 
 End state: production-operations-grade tooling in place; team
 training in progress.
 
 ### Phase 3 — Workload migration cohorts
 
-Cohorts of 50-200 instances migrating at a time. Per cohort:
+Cohorts of 50–200 instances migrate at a time. Per cohort:
 
 1. **Image conversion** — OpenStack Glance images converted to
    KubeVirt-compatible format. Most KVM-based OpenStack images
@@ -193,11 +196,11 @@ Cohorts of 50-200 instances migrating at a time. Per cohort:
    Snapshot history preserved or pruned per retention policy.
    For Swift-stored data, S3 API compatibility allows direct
    migration to SeaweedFS.
-4. **Validation window** — workload runs in parallel on Cozystack
-   for typically 7-14 days. Application owner sign-off required
+4. **Validation window** — workload runs in parallel on Cozystack,
+   typically for 7–14 days. Application owner sign-off required
    before final cutover.
-5. **Final cutover** — DNS / load balancer flip to Cozystack
-   endpoint. OpenStack instance kept available for 7-30 days
+5. **Final cutover** — DNS / load balancer flip to the Cozystack
+   endpoint. The OpenStack instance is kept available for a 7–30-day
    rollback window.
 
 ### Phase 4 — Operational handover (parallel to Phase 3)
@@ -210,8 +213,8 @@ sessions.
 ### Phase 5 — OpenStack decommission
 
 As migration cohorts complete, OpenStack capacity is repurposed into
-the Cozystack cluster. Hardware is the same commodity x86; OpenStack
-software stack is retired. Vendor distro contracts wound down per
+the Cozystack cluster. Hardware is the same commodity x86; the OpenStack
+software stack is retired. Vendor distro contracts are wound down per
 their lifecycle.
 
 ## Where OpenStack-to-Cozystack migrations stumble
@@ -221,11 +224,11 @@ their lifecycle.
 OpenStack Neutron's network model has historically been highly
 configurable — provider networks, tenant networks, security groups,
 floating IPs, FWaaS, VPNaaS, complex routing topologies. Cilium's
-eBPF model is fundamentally different: L4/L7 NetworkPolicies, eBPF-
-based routing, Hubble for observability.
+eBPF model is fundamentally different: L4/L7 NetworkPolicies,
+eBPF-based routing, Hubble for observability.
 
 Translating elaborate Neutron configurations to Cilium requires
-careful architecture work in Phase 0-1. Skipping this produces
+careful architecture work in Phases 0–1. Skipping this produces
 production incidents in Phase 3 where customer workloads expected
 specific network behaviour that doesn't translate directly.
 
@@ -251,49 +254,49 @@ not on Cozystack. Three approaches:
   on Cozystack.
 - **Negotiate cloud-native equivalent** — many VNF vendors are
   migrating toward Cloud-Native Network Functions (CNFs) on
-  Kubernetes; the migration may align with vendor's own CNF
+  Kubernetes; the migration may align with the vendor's own CNF
   modernization.
 
-In practice all three patterns appear, often in the same operator,
-depending on which VNF vendor and which generation.
+In practice, all three patterns appear, often at the same operator,
+depending on the VNF vendor and its generation.
 
 ### 4. Operational culture shift
 
 OpenStack operators are used to imperative APIs (CLI commands, REST
 calls, console actions). Cozystack expects GitOps for production
 changes. This is a culture shift, not just a tool shift. Engineers
-who built OpenStack expertise around imperative workflows need 4-8
-weeks of focused training plus 3-6 months of practice to internalise
+who built OpenStack expertise around imperative workflows need 4–8
+weeks of focused training plus 3–6 months of practice to internalise
 the GitOps discipline.
 
-Ænix engagement includes training as a workstream; customer
+An Ænix engagement includes training as a workstream; customer
 investment in the cultural transition is also required.
 
 ## Timeline realities
 
-Mid-size enterprise (200-500 nodes, simple multi-tenancy, mostly
+Mid-size enterprise (200–500 nodes, simple multi-tenancy, mostly
 default networking):
 
 - Phase 0: 14 or 28 days
-- Phases 1-2: foundation and tooling, overlapping the first cohorts
+- Phases 1–2: foundation and tooling, overlapping the first cohorts
 - Phase 3: the bulk of the elapsed time
-- Phases 4-5: alongside the last cohorts
+- Phases 4–5: alongside the last cohorts
 
-**Total: 4-12 months for a mid-size deployment; 12-18 months with
+**Total: 4–12 months for a mid-size deployment; 12–18 months with
 complex provider networks or tenant-facing OpenStack APIs**
 
-Tier-1 telco (1,000-5,000 nodes, complex multi-tenancy, certified VNF
+Tier-1 telco (1,000–5,000 nodes, complex multi-tenancy, certified VNF
 environments, NFV-specific networking):
 
-- Phase 0: 2-3 months
-- Phase 1: 4-6 months
-- Phase 2: 2-3 months
-- Phase 3: 12-24 months (multiple parallel cohorts)
-- Phase 4-5: 6-12 months
-- VNF modernization track: 18-36 months in parallel
+- Phase 0: 2–3 months
+- Phase 1: 4–6 months
+- Phase 2: 2–3 months
+- Phase 3: 12–24 months (multiple parallel cohorts)
+- Phases 4–5: 6–12 months
+- VNF modernization track: 18–36 months in parallel
 
-**Total: 24-48 months for full modernization; first production
-workloads on Cozystack within 12-18 months**
+**Total: 24–48 months for full modernization; first production
+workloads on Cozystack within 12–18 months**
 
 ## When OpenStack-to-Cozystack migration is the right answer
 
@@ -303,34 +306,34 @@ Strong fit:
 - Engineer scarcity is starting to hurt operational quality
 - Customer demand for managed databases / S3 / containers / GPU
   services exceeds what OpenStack natively handles
-- Modernisation budget is available across 2-4 years
+- Modernization budget is available across 2–4 years
 
 Marginal fit:
 
 - Stable, mature OpenStack deployment with deep team expertise and
-  no service-catalog pressure — modernisation can wait for vendor
+  no service-catalog pressure — modernization can wait for the vendor
   lifecycle
-- Very large estates (>5,000 nodes) where modernisation cost is in
-  the multi-tens-of-millions range — phased multi-year programme
+- Very large estates (>5,000 nodes) where modernization cost is in
+  the tens of millions — phased multi-year programme
   required
 
 Poor fit:
 
-- Recently-deployed OpenStack at year 1 of a 5-year programme —
-  finish what you started; modernise at lifecycle
-- OpenStack-on-government-procurement-mandate without flexibility to
+- Recently deployed OpenStack at year 1 of a 5-year programme —
+  finish what you started; modernize at the end of its lifecycle
+- OpenStack mandated by government procurement, without flexibility to
   change platforms
 
 ## Engagement structure
 
 - **Discovery call** (30 min, free)
-- **[Platform Readiness Assessment](/services/platform-readiness-assessment/)**
+- **[Platform Readiness Assessment](/contact/)**
   (fixed price, 14 days focused or 28 days full) — workload buckets,
   phasing options, risk flags
-- **Pilot deployment** (2-3 months) — Cozystack stood up, 50-100
+- **Pilot deployment** (2–3 months) — Cozystack stood up, 50–100
   workloads migrated, billing / operational workflows validated
-- **Cohort migration** — workload migration in cohorts; 4-12 months
-  in total for a mid-size deployment, 12-18 months with complex
+- **Cohort migration** — workload migration in cohorts; 4–12 months
+  in total for a mid-size deployment, 12–18 months with complex
   provider networks or tenant-facing OpenStack APIs, longer at
   telco scale
 - **OpenStack decommission** (parallel to cohort migration) — staged
@@ -340,11 +343,7 @@ Poor fit:
 
 ## Where to dig deeper
 
-- **[OpenStack migration hub](/migration/openstack/)** — commercial
-  landing
 - **[OpenStack vs Cozystack modernization](/blog/2026/05/openstack-vs-cozystack-modernization/)** —
   the modernization path analysis
-- **[OpenStack alternative](/alternatives/openstack-alternative/)** —
-  alternative-focused commercial landing
-- **[Public Cloud Platform product page](/products/public-cloud-platform/)** —
+- **[Public Cloud Platform product page](/solutions/public-cloud-platform/)** —
   common target product for hosting-provider OpenStack migrations

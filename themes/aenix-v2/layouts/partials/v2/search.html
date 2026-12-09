@@ -1,0 +1,44 @@
+{{- /* Header search (Pagefind). The index lives at /pagefind/ and is built
+       after Hugo (netlify.toml, .github/workflows/hugo.yaml). Header-menu
+       pages whose names match the query are listed first, then Pagefind's
+       full-text hits. Results are titles only, as in the Figma design. */ -}}
+{{- $nav := site.Data.v2.nav -}}
+{{- $s := $nav.search -}}
+{{- $pages := slice -}}
+{{- range $nav.solutions.groups }}{{ range .links }}{{ $pages = $pages | append (dict "t" .label "u" .url) }}{{ end }}{{ end -}}
+{{- range $nav.solutions.foundation.links }}{{ $pages = $pages | append (dict "t" .label "u" .url) }}{{ end -}}
+{{- range $nav.main }}{{ if .url }}{{ $pages = $pages | append (dict "t" .label "u" .url) }}{{ end }}{{ end -}}
+{{- range $nav.company.links }}{{ $pages = $pages | append (dict "t" .label "u" .url) }}{{ end -}}
+{{- range $nav.resources.groups }}{{ range .links }}{{ $pages = $pages | append (dict "t" .label "u" .url) }}{{ end }}{{ end -}}
+{{- range $nav.footer.columns }}{{ range .links }}{{ $pages = $pages | append (dict "t" .label "u" .url) }}{{ end }}{{ end -}}
+<dialog class="search" id="site-search" data-search aria-labelledby="search-title">
+  <div class="search__panel">
+    <div class="search__head">
+      <h2 class="search__title" id="search-title">{{ $s.title }}</h2>
+      <button class="icon-btn search__close" type="button" data-search-close aria-label="Close search">{{ partial "v2/icon.html" (dict "name" "x" "size" 18) }}</button>
+    </div>
+    <label class="search__field">
+      {{ partial "v2/icon.html" (dict "name" "search" "size" 21) }}
+      <span class="sr-only">Search the site</span>
+      <input class="search__input" type="search" placeholder="{{ $s.placeholder }}" autocomplete="off" spellcheck="false" enterkeyhint="go" data-search-input aria-controls="search-results" aria-autocomplete="list">
+      <kbd class="search__hint" data-search-hint aria-hidden="true">⌘ K</kbd>
+    </label>
+    <div class="search__idle" data-search-idle>
+      <p class="t-label">{{ $s.popular_label }}</p>
+      <div class="search__chips">
+        {{- range $s.popular }}<button class="search__chip" type="button" data-search-chip>{{ . }}</button>{{ end }}
+      </div>
+      <ul class="search__rows" role="list">
+        {{- range $s.links }}
+        <li><a class="search__row" href="{{ .url }}"{{ if .external }} rel="noopener"{{ end }}><span>{{ .label }}</span>{{ partial "v2/icon.html" (dict "name" "arrow-up-right" "size" 15) }}</a></li>
+        {{- end }}
+      </ul>
+    </div>
+    <div class="search__results" data-search-results hidden>
+      <p class="t-label" data-search-count aria-live="polite"></p>
+      <ul class="search__rows" id="search-results" role="listbox" aria-label="Results" data-search-list></ul>
+      <p class="search__empty" data-search-empty hidden>{{ $s.empty }} “<span data-search-term></span>”.</p>
+    </div>
+  </div>
+  <script type="application/json" data-search-pages>{{ $pages | jsonify | safeJS }}</script>
+</dialog>

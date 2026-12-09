@@ -1,0 +1,76 @@
+{{- /* Exam sign-in dialog of /certification/exam/ (and /ru/…), opened by
+       button#exam-open. Styled after the Figma "CCF exam · Sign in" card
+       (447:9095); copy from the page's front matter "signin".
+       Flow kept from the previous page: POST login and password to the exam
+       service, then go to the service with the account in the URL fragment
+       (the password never travels in a URL). The ids exam-modal, exam-login,
+       exam-pass, exam-err, exam-go and exam-close are the ones the previous
+       markup used. */ -}}
+{{- $t := partial "v2/cert/t.html" . -}}
+{{- with .Params.signin }}
+<dialog class="cert-dialog" id="exam-modal" aria-labelledby="exam-modal-title"
+        data-msg-empty="{{ .errors.empty }}" data-msg-wrong="{{ .errors.wrong }}" data-msg-down="{{ .errors.down }}">
+  <form class="cert-dialog__card" novalidate>
+    <h2 class="cert-dialog__title" id="exam-modal-title">{{ .title }}</h2>
+    <p class="cert-dialog__text">{{ .text }}</p>
+    <div class="cert-field">
+      <label class="cert-field__label" for="exam-login">{{ .login }}</label>
+      <input class="cert-field__input" id="exam-login" name="login" type="text" autocomplete="username" autocapitalize="none" spellcheck="false" placeholder="{{ .login_placeholder }}">
+    </div>
+    <div class="cert-field">
+      <label class="cert-field__label" for="exam-pass">{{ .password }}</label>
+      <input class="cert-field__input" id="exam-pass" name="password" type="password" autocomplete="current-password" placeholder="{{ .password_placeholder }}">
+    </div>
+    <p class="cert-dialog__err" id="exam-err" role="alert"></p>
+    <div class="cert-dialog__actions">
+      <button class="btn btn--primary" type="submit" id="exam-go">{{ .submit }}</button>
+      <button class="btn btn--secondary" type="button" id="exam-close">{{ .close }}</button>
+    </div>
+    {{- with .request }}
+    <a class="cert-linkrow" href="{{ .url }}" target="_blank" rel="noopener"><span>{{ .label }}<span class="sr-only"> {{ $t.new_tab }}</span></span>{{ partial "v2/icon.html" (dict "name" "external" "size" 20) }}</a>
+    {{- end }}
+  </form>
+</dialog>
+<script>
+(function () {
+  var EXAM = "https://exam.cert.workshop.aenix.io";
+  var $ = function (id) { return document.getElementById(id); };
+  var modal = $("exam-modal"), open = $("exam-open");
+  if (!modal || !open) return;
+  var msg = modal.dataset, err = $("exam-err"), goBtn = $("exam-go");
+  function openM() {
+    if (typeof modal.showModal === "function") modal.showModal(); else modal.setAttribute("open", "");
+    setTimeout(function () { $("exam-login").focus(); }, 50);
+  }
+  function closeM() {
+    if (typeof modal.close === "function") modal.close(); else modal.removeAttribute("open");
+    err.textContent = "";
+  }
+  open.addEventListener("click", openM);
+  $("exam-close").addEventListener("click", closeM);
+  // A click on the backdrop (outside the card) closes the dialog.
+  modal.addEventListener("click", function (e) { if (e.target === modal) closeM(); });
+  modal.addEventListener("close", function () { err.textContent = ""; });
+  async function go(e) {
+    if (e) e.preventDefault();
+    err.textContent = "";
+    var login = $("exam-login").value.trim(), password = $("exam-pass").value;
+    if (!login || !password) { err.textContent = msg.msgEmpty; return; }
+    goBtn.disabled = true;
+    try {
+      var r = await fetch(EXAM + "/login", { method: "POST", headers: { "content-type": "application/json" },
+        body: JSON.stringify({ login: login, password: password }) });
+      var d = await r.json().catch(function () { return {}; });
+      if (!r.ok) { err.textContent = d.error || msg.msgWrong; goBtn.disabled = false; return; }
+      // The service no longer needs the password: send the user to the exam with the account in the fragment.
+      var frag = "#a=" + encodeURIComponent(d.account) + (d.name ? "&n=" + encodeURIComponent(d.name) : "");
+      window.location.href = EXAM + "/" + frag;
+    } catch (x) {
+      err.textContent = msg.msgDown;
+      goBtn.disabled = false;
+    }
+  }
+  modal.querySelector("form").addEventListener("submit", go);
+})();
+</script>
+{{- end }}
