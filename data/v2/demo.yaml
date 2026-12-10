@@ -14,7 +14,7 @@ lead: "Explore cloud services. The demo uses sample data."
 # cta: GA4 cta_click position (static/js/aenix-events.js tracks [data-cta]);
 # /demo-app/ has no analytics of its own.
 actions:
-  - label: "Open Marketplace"
+  - label: "Explore Platform"
     url: "/demo-app/"
     style: "primary"
     cta: "demo-hero-marketplace"
