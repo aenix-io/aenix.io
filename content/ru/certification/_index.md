@@ -40,7 +40,7 @@ hub:
         title: "Лаборатории и воркшоп"
         text: "Пятнадцать работ по переезду с VMware: от первого кластера до своего приложения в каталоге платформы."
         link: "Открыть лабы"
-        url: "https://github.com/aenix-org/cozystack-migration-workshop"
+        url: "https://github.com/aenix-org/cozystack-workshop/blob/master/README.ru.md"
         new_tab: true
     details:
       summary: "Что вас ждёт"
