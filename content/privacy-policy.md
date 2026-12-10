@@ -1,7 +1,7 @@
 ---
 layout: "v2-legal"   # 2026 design: Figma "Privacy policy · /privacy-policy/" (447:7049); the legal text below is unchanged
 title: "Privacy Policy"
-description: "How AENIX s.r.o. collects and uses personal data on aenix.io: analytics, forms, cookies, processors, retention, transfers and your rights under the GDPR."
+description: "How AENIX INC and its subsidiary AENIX s.r.o. collect and use personal data on aenix.io: analytics, forms, cookies, processors, retention, transfers and your rights under the GDPR."
 # Shown under the introduction as "Effective date: 8 October 2026". Update it
 # whenever the policy changes (see "Changes to this policy").
 effective_date: "2026-10-08"
@@ -13,15 +13,22 @@ This policy explains what personal data we collect on [aenix.io](https://aenix.i
 
 ## Who is responsible {#controller}
 
-The controller for personal data processed through this website is:
+Ænix is **AENIX INC** and its subsidiary in the Czech Republic, **AENIX s.r.o.**
 
-**AENIX s.r.o.**  
+**AENIX INC**  
+131 Continental Drive, Suite 301  
+Newark, Delaware 19713, USA  
+Email: [privacy@aenix.io](mailto:privacy@aenix.io)
+
+For contracts with US customers, AENIX INC is the contracting party and controls the data it needs for that contract.
+
+**AENIX s.r.o.**, a subsidiary of AENIX INC  
 U Trojice 2661/1e, České Budějovice 3  
 370 04 České Budějovice, Czech Republic  
 IČO 21493871, DIČ CZ21493871  
 Email: [privacy@aenix.io](mailto:privacy@aenix.io)
 
-For contracts with US customers, **AENIX INC** (131 Continental Drive, Suite 301, Newark, Delaware 19713, USA) is the contracting party and controls the data it needs for that contract. Questions about either company go to the same address: [privacy@aenix.io](mailto:privacy@aenix.io).
+AENIX s.r.o. is the controller for personal data processed through this website. Questions about either company go to the same address: [privacy@aenix.io](mailto:privacy@aenix.io).
 
 We have not appointed a data protection officer.
 
