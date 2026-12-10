@@ -2,12 +2,38 @@
    the v2-resource layout only. Figma "Resource download form" states:
    Default, Invalid email, Confirmation.
 
-   With no endpoint configured (data/v2/resources/download.yaml → form.endpoint)
-   the Pipedrive form keeps taking requests and this script does nothing,
-   except on ?form=preview: then the site's own form replaces the embed,
-   validates and shows the confirmation without sending anything. */
+   With an endpoint (data/v2/resources/download.yaml → form.endpoint) the
+   e-mail goes to the booking service, POST /api/v1/downloads of
+   book.aenix.io (aenix-io/book, docs/api.md): it records the Pipedrive lead
+   and answers with status.url, the /resources/<slug>/thank-you/ page with
+   the file, where the visitor is sent. With no endpoint the Pipedrive embed
+   keeps taking requests and this script does nothing, except on
+   ?form=preview: then the site's own form replaces the embed, validates and
+   shows the confirmation without sending anything. */
 
 const EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+
+/* Cloudflare Turnstile, loaded once and only on pages that ask for it. */
+let turnstileReady = null;
+function loadTurnstile() {
+  if (window.turnstile) return Promise.resolve(window.turnstile);
+  if (!turnstileReady) {
+    turnstileReady = new Promise((resolve) => {
+      window.__aenixDlTs = () => resolve(window.turnstile);
+      const sc = document.createElement("script");
+      sc.src = "https://challenges.cloudflare.com/turnstile/v0/api.js?onload=__aenixDlTs&render=explicit";
+      sc.async = true;
+      sc.defer = true;
+      document.head.append(sc);
+    });
+  }
+  return turnstileReady;
+}
+
+/* A same-site path only (the thank-you page), never an arbitrary URL. */
+function sitePath(u) {
+  return typeof u === "string" && u.charAt(0) === "/" && u.charAt(1) !== "/" ? u : "";
+}
 
 function initDownload() {
   const card = document.querySelector("[data-dl-card]");
@@ -35,13 +61,35 @@ function initDownload() {
   const label = form.querySelector("[data-dl-label]");
   const idle = label.textContent;
   let tried = false;
+  let token = "";
 
-  function check() {
-    const ok = EMAIL.test(input.value.trim());
+  const slot = form.querySelector("[data-dl-turnstile]");
+  if (endpoint && slot && form.dataset.turnstile) {
+    loadTurnstile().then((ts) => ts.render(slot, {
+      sitekey: form.dataset.turnstile,
+      appearance: "interaction-only",
+      theme: document.documentElement.getAttribute("data-theme") === "light" ? "light" : "dark",
+      callback: (t) => { token = t; },
+      "expired-callback": () => { token = ""; },
+      "error-callback": () => { token = ""; },
+    })).catch(() => { /* the service answers 403 without a token; the form says so */ });
+  }
+
+  function resetChallenge() {
+    if (window.turnstile && slot) { try { window.turnstile.reset(slot); } catch (e) { /* ignore */ } }
+    token = "";
+  }
+
+  function mark(ok, text) {
     field.classList.toggle("is-invalid", !ok);
     if (ok) input.removeAttribute("aria-invalid");
     else input.setAttribute("aria-invalid", "true");
-    error.textContent = ok ? "" : form.dataset.msgInvalid || "";
+    error.textContent = ok ? "" : text || form.dataset.msgInvalid || "";
+  }
+
+  function check() {
+    const ok = EMAIL.test(input.value.trim());
+    mark(ok);
     return ok;
   }
 
@@ -90,33 +138,50 @@ function initDownload() {
     }
     const utm = window.aenixUTM || null;
     const fd = new FormData(form);
+    const resource = card.dataset.resource || "";
     const payload = {
-      email: input.value.trim(),
-      website: (fd.get("website") || "").toString(),
-      resource: card.dataset.resource || "",
-      page: location.pathname,
-      referrer: document.referrer || "",
-      utm: utm ? { first: utm.first(), last: utm.last() } : {},
+      kind: "Download",
+      spec: {
+        email: input.value.trim(),
+        resource,
+        website: (fd.get("website") || "").toString(),
+        source: {
+          page: location.pathname,
+          referrer: document.referrer || "",
+          utm: utm ? { first: utm.first(), last: utm.last() } : {},
+        },
+      },
     };
     try {
+      const headers = { "content-type": "application/json" };
+      if (token) headers["x-turnstile-token"] = token;
       const res = await fetch(endpoint, {
         method: "POST",
-        headers: { "content-type": "application/json" },
+        headers,
         body: JSON.stringify(payload),
         credentials: "omit",
       });
       const data = await res.json().catch(() => ({}));
-      if (!res.ok || !data.ok) throw new Error("send failed");
-      lead();
-      // Same-site redirect only (the thank-you page), never an arbitrary URL.
-      if (typeof data.redirect === "string" && data.redirect.charAt(0) === "/" && data.redirect.charAt(1) !== "/") {
-        location.assign(data.redirect);
+      if (res.ok) {
+        lead();
+        // The service answers with the thank-you page that holds the file.
+        const next = sitePath(data.status && data.status.url) || (resource ? `/resources/${resource}/thank-you/` : "");
+        if (next) { location.assign(next); return; }
+        busy(false);
+        showDone();
         return;
       }
-      busy(false);
-      showDone();
+      if (res.status === 422 && data.fields && data.fields.email) {
+        busy(false);
+        resetChallenge();
+        mark(false, data.fields.email);
+        input.focus();
+        return;
+      }
+      throw new Error("send failed");
     } catch (err) {
       busy(false);
+      resetChallenge();
       status.hidden = false;
     }
   });

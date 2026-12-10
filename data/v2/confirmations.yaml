@@ -32,7 +32,7 @@ course:
   primary: { label: Back to the course, url: /products/kubernetes-deep-dive/ }
 
 resource:
-  lead: We’ve sent a link to the resource to the email address you provided. If it hasn’t arrived, check your spam folder.
+  lead: Thanks! Download the file below.
   primary: { label: Browse more guides, url: /resources/guides/ }
   # Button text before each file's format: "Download PDF", "Download CSV".
   download_label: Download
