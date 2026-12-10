@@ -25,14 +25,19 @@ form:
   privacy:
     label: Privacy policy
     url: /privacy-policy/
-  # The site's own form (Figma Default / Invalid email / Confirmation).
-  # While `endpoint` is empty, the Pipedrive form for each resource keeps taking
-  # the requests (same form, UTM, redirect to /resources/<slug>/thank-you/ and
-  # analytics as before), and this form only shows with ?form=preview, where it
-  # validates and sends nothing. Set `endpoint` to a URL that accepts
-  # POST JSON {email, resource, page, referrer, utm, website} and answers
-  # {ok: true} (optionally {ok: true, redirect: "/resources/<slug>/thank-you/"}).
-  endpoint: ""
+  # The site's own form (Figma Default / Invalid email / Confirmation), sent
+  # to the booking service: POST {kind: "Download", spec: {email, resource,
+  # source}} to book.aenix.io/api/v1/downloads (aenix-io/book, docs/api.md).
+  # It creates the Pipedrive lead "Download: <title>" and answers with
+  # status.url, the /resources/<slug>/thank-you/ page with the file, where the
+  # visitor is sent. `resource` is the page's slug; it must be listed under
+  # `resources` in the service's config. Empty `endpoint` = the old Pipedrive
+  # embed per resource, and this form only shows with ?form=preview (it then
+  # validates and sends nothing).
+  endpoint: "https://book.aenix.io/api/v1/downloads"
+  # Cloudflare Turnstile site key (public), the same as the contact form's.
+  # Empty = no challenge widget.
+  turnstile_sitekey: "0x4AAAAAAGoWeFwdv-M7i6s6"
   label: Work email
   placeholder: you@company.com
   submit: Send download link
