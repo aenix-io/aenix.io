@@ -73,3 +73,11 @@
   from = "/*"
   to = "/404.html"
   status = 404
+
+# Match GitHub Pages, which allows any origin: book.aenix.io renders the
+# page template from this site and loads its SRI-tagged assets with
+# crossorigin="anonymous".
+[[headers]]
+  for = "/*"
+  [headers.values]
+    Access-Control-Allow-Origin = "*"

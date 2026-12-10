@@ -21,6 +21,9 @@
   // -------------------------------------------------------------------
   var root = document.getElementById('aenix-consent-root');
   if (!root) return;
+  // Inside an iframe (the booking widget embedded from book.aenix.io): the
+  // page around it asks for consent; no second banner, no trackers here.
+  try { if (window.self !== window.top) return; } catch (e) { return; }
 
   var LANG = root.getAttribute('data-lang') || 'en';
   var STORAGE_KEY = 'aenix-consent-v1';

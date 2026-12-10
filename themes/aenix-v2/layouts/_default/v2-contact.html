@@ -1,7 +1,9 @@
 <!DOCTYPE html>
 {{- /* /contact/, 2026 theme (Figma "03 · Contact"). Copy: data/v2/contact.yaml;
-       offices and FAQ: front matter. Booking = live zcal invite, form = the
-       existing Pipedrive "discovery" shortcode (same ids, UTM, lazy loader). */ -}}
+       offices and FAQ: front matter. Booking = the site's own calendar
+       (partials/v2/booking.html), form = the site's own lead form
+       (partials/v2/lead-form.html); both post to the endpoints in
+       data/v2/contact.yaml. */ -}}
 {{- $d := site.Data.v2.contact -}}
 <html lang="{{ site.LanguageCode | default "en" }}" data-theme="dark">
 <head>
@@ -34,40 +36,22 @@
         <a class="link-arrow contact-main__jump" href="#contact-form">{{ $d.form.jump }}{{ partial "v2/icon.html" (dict "name" "arrow-down" "size" 16 "stroke" 2) }}</a>
         <div class="contact-main__grid">
           {{- with $d.booking }}
-          <article class="card contact-card booking{{ if ne .endpoint "" }} booking--own{{ end }}" aria-labelledby="booking-title" data-booking-card>
+          <article class="card contact-card booking booking--own" id="book" aria-labelledby="booking-title" data-booking-card>
             <div class="contact-card__head">
               <span class="icon-tile icon-tile--40">{{ partial "v2/icon.html" (dict "name" "calendar" "size" 20) }}</span>
               <div><h3 class="contact-card__title" id="booking-title">{{ .title }}</h3><p>{{ .text }}</p></div>
             </div>
-            {{- $own := ne .endpoint "" }}
-            {{- if not $own }}
-            {{- /* Until the booking Worker is live, zcal keeps taking bookings. */}}
-            <div class="booking__frame" data-booking data-src="{{ .invite }}">
-              <div class="booking__placeholder" aria-hidden="true">
-                <span class="booking__pulse"></span><span>{{ .loading }}</span>
-              </div>
-            </div>
-            {{- end }}
-            <div class="booking__own" data-booking-own data-turnstile="{{ $d.form.turnstile_sitekey }}"{{ if not $own }} hidden{{ end }}>{{ partial "v2/booking.html" . }}</div>
-            {{- if $own }}
+            <div class="booking__own" data-booking-own data-turnstile="{{ $d.form.turnstile_sitekey }}">{{ partial "v2/booking.html" . }}</div>
             <a class="link-arrow booking__link" href="{{ .email_fallback.url }}">{{ .email_fallback.label }}</a>
-            {{- else }}
-            <a class="link-arrow booking__link" data-zcal-link href="{{ .invite }}" target="_blank" rel="noopener">{{ .link }}{{ partial "v2/icon.html" (dict "name" "external" "size" 18) }}</a>
-            {{- end }}
           </article>
           {{- end }}
           {{- with $d.form }}
-          {{- $native := ne .endpoint "" }}
-          <article class="card contact-card contact-form{{ if $native }} contact-form--native{{ end }}" id="contact-form" aria-labelledby="form-title" data-contact-form>
+          <article class="card contact-card contact-form contact-form--native" id="contact-form" aria-labelledby="form-title" data-contact-form>
             <div class="contact-card__head">
               <span class="icon-tile icon-tile--40">{{ partial "v2/icon.html" (dict "name" "mail" "size" 20) }}</span>
               <div><h3 class="contact-card__title" id="form-title">{{ .title }}</h3><p>{{ .text }}</p></div>
             </div>
-            {{- if not $native }}
-            {{- /* Until the Worker is live, Pipedrive keeps taking leads. */}}
-            <div class="contact-form__embed" data-form-embed>{{ "{{< pipedrive-form type=\"discovery\" >}}" | $.RenderString }}</div>
-            {{- end }}
-            <div class="contact-form__native" data-form-native{{ if not $native }} hidden{{ end }}>
+            <div class="contact-form__native" data-form-native>
               {{ partial "v2/lead-form.html" . }}
             </div>
           </article>

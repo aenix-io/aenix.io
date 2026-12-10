@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+{{- /* Template of the book.aenix.io pages (content/book/template/). Hugo builds
+       the shell; the booking service (aenix-io/book) fetches the result and
+       fills in the [[= =]] actions with Go html/template, one page at a time:
+       .Mode "book" (book.aenix.io/discovery, /timur/30m) or "manage" (the
+       guest's change/cancel link). Fields: internal/pages View in that repo.
+       Copy: data/v2/book.yaml and the booking block of data/v2/contact.yaml.
+       Keep [[= =]] in text or inside quoted attribute values only. */ -}}
+{{- $d := site.Data.v2.book -}}
+{{- $c := site.Data.v2.contact -}}
+<html lang="{{ site.LanguageCode | default "en" }}" data-theme="dark">
+<head>
+  {{- /* Served from book.aenix.io: every root-relative link (styles, fonts,
+         scripts, the header and footer) must still point at the site. */}}
+  <base href="{{ site.BaseURL }}">
+  {{ partial "v2/head.html" . }}
+  [[= with .Theme =]]<script>document.documentElement.setAttribute("data-theme", "[[= . =]]");</script>[[= end =]]
+</head>
+<body class="v2 v2-contact v2-book[[= if .Embed =]] v2-book--embed[[= end =]]">
+  [[= if not .Embed =]]
+  <a class="skip-link" href="#content">Skip to content</a>
+  {{ partial "v2/header.html" . }}
+  [[= end =]]
+  [[= $av := dict {{ range $id, $p := $d.avatars }}{{ with resources.Get $p }}{{ with .Fill "160x160 Center webp" }}"{{ $id }}" "{{ .Permalink }}" {{ end }}{{ end }}{{ end }}=]]
+  <main id="content">
+    <section class="contact-main book" aria-labelledby="book-title">
+      <div class="container book__grid">
+        <div class="book__intro">
+          <ul class="book__hosts" role="list">
+            [[= range .Hosts =]]<li class="book__host">[[= with index $av .ID =]]<img class="book__avatar" src="[[= . =]]" alt="" width="64" height="64">[[= else =]]<span class="book__avatar book__avatar--initials" aria-hidden="true">[[= initials .Name =]]</span>[[= end =]]<span class="book__host-name">[[= .Name =]]</span></li>[[= end =]]
+          </ul>
+          <h1 class="t-h2 book__title" id="book-title">[[= .Title =]]</h1>
+          [[= with .Description =]]<p class="t-lead book__lead">[[= . =]]</p>[[= end =]]
+          [[= if eq .Mode "book" =]][[= if gt (len .Durations) 1 =]]
+          <nav class="book__durations" aria-label="{{ $d.durations_label }}">
+            [[= range .Durations =]][[= if .Active =]]<a class="book__duration is-active" href="[[= .URL =]]" aria-current="page">[[= .Label =]]</a>[[= else =]]<a class="book__duration" href="[[= .URL =]]">[[= .Label =]]</a>[[= end =]][[= end =]]
+          </nav>
+          [[= end =]][[= end =]]
+        </div>
+
+        <article class="card contact-card booking booking--own" data-booking-card>
+          [[= if eq .Mode "book" =]]
+          <div class="booking__own" data-booking-own data-turnstile="[[= .SiteKey =]]">
+            {{ partial "v2/booking.html" (merge $c.booking (dict "endpoint" "[[= .API =]]" "page" "[[= .Name =]]" "minutes" "[[= .Minutes =]]" "host" "[[= .HostNames =]]" "meeting" "[[= .Meeting =]]" "duration" "[[= .DurationLabel =]]")) }}
+          </div>
+          <a class="link-arrow booking__link" href="{{ $d.email_fallback.url }}">{{ $d.email_fallback.label }}</a>
+          [[= else =]][[= with .Booking =]]
+          {{- with $d.manage }}
+          <div class="book-manage" data-manage data-api="[[= $.API =]]" data-token="[[= .Token =]]" data-msg-error="{{ .error }}">
+            [[= if not .Found =]]
+            <h2 class="contact-card__title">{{ .not_found_title }}</h2>
+            <p>{{ .not_found_text }}</p>
+            <a class="link-arrow" href="/contact/">Contact us</a>
+            [[= else =]]
+            [[= if .Cancelled =]]
+            <div class="book-manage__cancelled" data-manage-cancelled>
+              <h2 class="contact-card__title">{{ .cancelled_title }}</h2>
+              <p>{{ .cancelled_text }}</p>
+              [[= if $.Name =]]<a class="btn btn--primary" href="[[= $.Base =]]/[[= $.Name =]]">{{ .book_again }}</a>[[= end =]]
+            </div>
+            [[= else =]]
+            <div class="book-manage__live" data-manage-live>
+              <p class="book-manage__label">{{ .when }}</p>
+              <p class="book-manage__when"><strong data-manage-when data-start="[[= .Start =]]" data-end="[[= .End =]]">[[= .When =]]</strong></p>
+              [[= with .MeetURL =]]<a class="link-arrow" href="[[= . =]]" target="_blank" rel="noopener">{{ .meet }}</a>[[= end =]]
+              [[= if .Changeable =]]
+              <div class="book-manage__actions" data-manage-actions>
+                [[= if .CanMove =]]<button class="btn btn--primary" type="button" data-manage-move>{{ .reschedule }}</button>[[= end =]]
+                <button class="btn btn--secondary" type="button" data-manage-cancel>{{ .cancel }}</button>
+              </div>
+              <div class="book-manage__confirm" data-manage-confirm hidden>
+                <p>{{ .confirm }}</p>
+                <div class="book-manage__actions">
+                  <button class="btn btn--primary" type="button" data-manage-cancel-yes>{{ .confirm_yes }}</button>
+                  <button class="btn btn--secondary" type="button" data-manage-keep>{{ .keep }}</button>
+                </div>
+              </div>
+              <p class="lead-form__status" role="alert" data-manage-status></p>
+              [[= else =]]
+              <p>{{ .locked }}</p>
+              [[= end =]]
+            </div>
+            <div class="book-manage__cancelled" data-manage-cancelled hidden>
+              <h2 class="contact-card__title">{{ .cancelled_title }}</h2>
+              <p>{{ .cancelled_text }}</p>
+              [[= if $.Name =]]<a class="btn btn--primary" href="[[= $.Base =]]/[[= $.Name =]]">{{ .book_again }}</a>[[= end =]]
+            </div>
+            [[= end =]]
+            [[= end =]]
+          </div>
+          {{- end }}
+          [[= if and .Found .CanMove =]]
+          <div class="booking__own" data-booking-own data-turnstile="" data-manage-picker hidden>
+            {{ partial "v2/booking.html" (merge $c.booking (dict "endpoint" "[[= $.API =]]" "page" "[[= $.Name =]]" "minutes" "[[= .Minutes =]]" "reschedule" "[[= .Token =]]" "host" "[[= $.HostNames =]]" "meeting" "[[= $.Meeting =]]" "duration" "[[= $.DurationLabel =]]" "move_submit" $d.manage.move_submit)) }}
+          </div>
+          [[= end =]]
+          [[= end =]][[= end =]]
+        </article>
+      </div>
+    </section>
+  </main>
+  [[= if .Embed =]]
+  {{- /* In an iframe on another aenix.io page (static/links/*): tell the
+         parent how tall the widget is. No footer, so no cookie banner. */}}
+  <script>
+    (function () {
+      var last = 0;
+      function send() {
+        var h = Math.ceil(document.querySelector("main").getBoundingClientRect().height);
+        if (h !== last) { last = h; parent.postMessage({ type: "aenix-book-height", height: h }, "*"); }
+      }
+      new ResizeObserver(send).observe(document.querySelector("main"));
+      addEventListener("load", send);
+    })();
+  </script>
+  [[= else =]]
+  {{ partial "v2/footer.html" . }}
+  [[= end =]]
+  {{ partial "v2/scripts.html" . }}
+</body>
+</html>
