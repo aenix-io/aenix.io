@@ -684,6 +684,84 @@ function loadTurnstile() {
    POST {endpoint}). ?booking=preview shows demo slots and books nothing,
    for deploy previews that have no API behind them.
    ------------------------------------------------------------------ */
+/* Time zone picker: a button with the zone and its current time; a popover
+   with a search field and every zone with its GMT offset and local time.
+   Opens upwards when there is no room below (the widget may be framed). */
+function tzPicker(host, value, onChange) {
+  const btn = host.querySelector(".tzp__btn"), pop = host.querySelector(".tzp__pop");
+  const input = host.querySelector(".tzp__search"), list = host.querySelector(".tzp__list");
+  const all = (Intl.supportedValuesOf && Intl.supportedValuesOf("timeZone")) || [];
+  if (!all.includes("UTC")) all.push("UTC");
+  if (value && !all.includes(value)) all.unshift(value);
+  const label = (z) => z.replace(/_/g, " ");
+  const norm = (s) => s.toLowerCase().replace(/[_\s/]+/g, "");
+  const clock = (z, ms) => new Intl.DateTimeFormat("en-GB", { timeZone: z, hour: "2-digit", minute: "2-digit", hourCycle: "h23" }).format(ms);
+  const offset = (z, ms) => {
+    const p = new Intl.DateTimeFormat("en-US", { timeZone: z, timeZoneName: "longOffset" }).formatToParts(ms).find((x) => x.type === "timeZoneName");
+    const o = p ? p.value : "GMT";
+    return o === "GMT" ? "GMT+00:00" : o;
+  };
+  let rows = [], active = -1;
+
+  function paint() {
+    btn.querySelector(".tzp__name").textContent = label(value);
+    btn.querySelector(".tzp__now").textContent = `(${clock(value, Date.now())})`;
+  }
+  function render(q) {
+    const ms = Date.now(), nq = norm(q || "");
+    rows = all.map((z) => ({ z, off: offset(z, ms) }))
+      .filter((r) => !nq || norm(r.z).includes(nq) || norm(r.off).includes(nq));
+    list.innerHTML = rows.map((r, i) => `<li role="option" id="tzp-${i}" data-i="${i}" aria-selected="${r.z === value}" class="tzp__opt${r.z === value ? " is-current" : ""}"><span class="tzp__z">${label(r.z)}<small>(${r.off})</small></span><span class="tzp__t">${clock(r.z, ms)}</span></li>`).join("")
+      || `<li class="tzp__empty">No matching time zone</li>`;
+    active = rows.findIndex((r) => r.z === value);
+    highlight();
+  }
+  function highlight() {
+    list.querySelectorAll(".is-active").forEach((el) => el.classList.remove("is-active"));
+    const el = active >= 0 && list.querySelector(`[data-i="${active}"]`);
+    if (el) { el.classList.add("is-active"); el.scrollIntoView({ block: "nearest" }); input.setAttribute("aria-activedescendant", el.id); }
+  }
+  function open() {
+    pop.hidden = false;
+    btn.setAttribute("aria-expanded", "true");
+    const below = window.innerHeight - btn.getBoundingClientRect().bottom;
+    host.classList.toggle("tzp--up", below < 340 && btn.getBoundingClientRect().top > below);
+    input.value = label(value);
+    render("");
+    const cur = list.querySelector(".is-current");
+    if (cur) cur.scrollIntoView({ block: "center" });
+    input.focus();
+    input.select();
+    document.addEventListener("pointerdown", outside, true);
+  }
+  function close(focus) {
+    pop.hidden = true;
+    btn.setAttribute("aria-expanded", "false");
+    document.removeEventListener("pointerdown", outside, true);
+    if (focus) btn.focus();
+  }
+  function outside(e) { if (!host.contains(e.target)) close(false); }
+  function choose(i) {
+    const r = rows[i];
+    if (!r) return;
+    close(true);
+    if (r.z !== value) { value = r.z; paint(); onChange(value); }
+  }
+  btn.addEventListener("click", () => (pop.hidden ? open() : close(true)));
+  input.addEventListener("input", () => render(input.value));
+  input.addEventListener("keydown", (e) => {
+    if (e.key === "ArrowDown" || e.key === "ArrowUp") {
+      e.preventDefault();
+      if (rows.length) { active = (active + (e.key === "ArrowDown" ? 1 : -1) + rows.length) % rows.length; highlight(); }
+    } else if (e.key === "Enter") { e.preventDefault(); choose(active < 0 ? 0 : active); }
+    else if (e.key === "Escape") { e.preventDefault(); close(true); }
+    else if (e.key === "Tab") close(false);
+  });
+  list.addEventListener("click", (e) => { const li = e.target.closest("[data-i]"); if (li) choose(+li.dataset.i); });
+  paint();
+  setInterval(paint, 30000);
+}
+
 const TEAM = { tz: "Europe/Prague", days: [1, 2, 3, 4, 5], start: 9 * 60, end: 18 * 60, slot: 30, noticeH: 12, horizonD: 30 };
 function tzParts(ms, tz) {
   const p = {};
@@ -737,9 +815,6 @@ function initOwnBooking() {
   const emailRe = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 
   let tz = Intl.DateTimeFormat().resolvedOptions().timeZone || TEAM.tz;
-  const zones = (Intl.supportedValuesOf && Intl.supportedValuesOf("timeZone")) || [tz, TEAM.tz, "UTC"];
-  if (!zones.includes(tz)) zones.unshift(tz);
-  tzSel.innerHTML = zones.map((z) => `<option value="${z}"${z === tz ? " selected" : ""}>${z.replace(/_/g, " ")}</option>`).join("");
 
   const now = Date.now();
   const today = tzParts(now, tz);
@@ -858,7 +933,7 @@ function initOwnBooking() {
   });
   prevBtn.addEventListener("click", () => { const p = view.m === 1 ? { y: view.y - 1, m: 12 } : { y: view.y, m: view.m - 1 }; show(p.y, p.m, true); });
   nextBtn.addEventListener("click", () => { const n = view.m === 12 ? { y: view.y + 1, m: 1 } : { y: view.y, m: view.m + 1 }; show(n.y, n.m, true); });
-  tzSel.addEventListener("change", () => { tz = tzSel.value; selectedDay = ""; show(view.y, view.m, true); });
+  tzPicker(tzSel, tz, (z) => { tz = z; selectedDay = ""; show(view.y, view.m, true); });
 
   const chosen = $("[data-bk-chosen]"), chosenTz = $("[data-bk-chosen-tz]");
   function whenText(ms) {

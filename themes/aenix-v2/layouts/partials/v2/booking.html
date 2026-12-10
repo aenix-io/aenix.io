@@ -19,7 +19,13 @@
       </div>
       <div class="bk__week" aria-hidden="true"><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span><span>Sun</span></div>
       <div class="bk__days" data-bk-days role="group" aria-label="{{ .pick_day }}"></div>
-      <label class="bk__tz">{{ partial "v2/icon.html" (dict "name" "globe" "size" 16) }}<span class="sr-only">Time zone</span><select data-bk-tz></select></label>
+      <div class="bk__tz tzp" data-bk-tz>
+        <button class="tzp__btn" type="button" aria-haspopup="listbox" aria-expanded="false">{{ partial "v2/icon.html" (dict "name" "globe" "size" 16) }}<span class="sr-only">Time zone: </span><span class="tzp__name"></span><span class="tzp__now"></span>{{ partial "v2/icon.html" (dict "name" "chevron-down" "size" 16) }}</button>
+        <div class="tzp__pop" hidden>
+          <input class="tzp__search" type="text" autocomplete="off" spellcheck="false" placeholder="Search time zone" aria-label="Search time zone" role="combobox" aria-expanded="true" aria-autocomplete="list">
+          <ul class="tzp__list" role="listbox" aria-label="Time zones"></ul>
+        </div>
+      </div>
     </div>
     <div class="bk__times">
       <p class="bk__day" data-bk-day></p>
