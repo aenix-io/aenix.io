@@ -4,7 +4,8 @@ seo_title: "Cozystack 1.6: Talos workers and tenant SSO"
 description: "Cozystack v1.6.0 moves tenant workers to Talos via Cluster API and adds tenant OIDC, a SecurityGroup firewall API, hierarchical quotas and etcd v1alpha2."
 slug: "cozystack-1-6-talos-workers-tenant-sso-and-hierarchical-quotas"
 date: "2026-07-22"
-cover_image: "/img/blog/covers/cozystack-1-6-talos-workers-tenant-sso-and-hierarchical-quotas.jpg"
+cover_image: "/img/blog/covers/cozystack-1-6-talos-workers-tenant-sso-and-hierarchical-quotas-2.jpg"
+images: ["/img/blog/covers/cozystack-1-6-talos-workers-tenant-sso-and-hierarchical-quotas-2.jpg"]
 hide_body_cover: true
 author: "Timur Tukaev"
 type: "announcement"
@@ -21,7 +22,7 @@ lastmod: "2026-10-08T10:49:44+05:00"
 ---
 
 
-![Cozystack 1.6: Talos tenant workers, tenant SSO, SecurityGroups, and hierarchical quotas](/img/blog/covers/cozystack-1-6-talos-workers-tenant-sso-and-hierarchical-quotas.jpg)
+![Cozystack 1.6: Talos tenant workers, tenant SSO, SecurityGroups, and hierarchical quotas](/img/blog/covers/cozystack-1-6-talos-workers-tenant-sso-and-hierarchical-quotas-2.jpg)
 
 Cozystack v1.6.0 was published on 22 July 2026. It replaces the Ubuntu and kubeadm bootstrap of tenant Kubernetes workers with Talos Linux driven by Cluster API, completes the etcd-operator `v1alpha2` migration with in-place adoption of live clusters, adds OIDC single sign-on for tenant kube-apiservers and per-instance Grafana, introduces a tenant-facing `SecurityGroup` firewall API, and makes tenant resource quotas hierarchical. It rolls up every fix from v1.5.1 and v1.5.2.
 

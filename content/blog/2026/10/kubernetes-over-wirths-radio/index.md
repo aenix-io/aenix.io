@@ -5,7 +5,8 @@ seo_title: "Kubernetes in Oberon over Wirth's radio"
 date: "2026-10-08"
 lastmod: "2026-10-08"
 series: "Paleocomputing"
-cover_image: "/img/blog/covers/kubernetes-over-wirths-radio.jpg"
+cover_image: "/img/blog/covers/kubernetes-over-wirths-radio-2.jpg"
+images: ["/img/blog/covers/kubernetes-over-wirths-radio-2.jpg"]
 author: "Timur Tukaev"
 type: "article"
 topics: ["Kubernetes", "Cozystack", "KubeVirt", "Open Source", "Retrocomputing", "Distributed Systems"]

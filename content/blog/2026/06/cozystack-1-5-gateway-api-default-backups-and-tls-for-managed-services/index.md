@@ -4,7 +4,8 @@ seo_title: "Cozystack 1.5: Gateway API and default backups"
 description: "Cozystack v1.5.0 adds opt-in Gateway API via Cilium, a default BackupClass, Flux v2.8 with sharding, TLS for managed databases, and GPU passthrough."
 slug: "cozystack-1-5-gateway-api-default-backups-and-tls-for-managed-services"
 date: "2026-06-22"
-cover_image: "/img/blog/covers/cozystack-1-5-gateway-api-default-backups-and-tls-for-managed-services.jpg"
+cover_image: "/img/blog/covers/cozystack-1-5-gateway-api-default-backups-and-tls-for-managed-services-2.jpg"
+images: ["/img/blog/covers/cozystack-1-5-gateway-api-default-backups-and-tls-for-managed-services-2.jpg"]
 hide_body_cover: true
 author: "Timur Tukaev"
 type: "announcement"
@@ -21,7 +22,7 @@ lastmod: "2026-10-08T10:49:44+05:00"
 ---
 
 
-![Cozystack 1.5: Gateway API, default backups, Flux sharding, and TLS for managed services](/img/blog/covers/cozystack-1-5-gateway-api-default-backups-and-tls-for-managed-services.jpg)
+![Cozystack 1.5: Gateway API, default backups, Flux sharding, and TLS for managed services](/img/blog/covers/cozystack-1-5-gateway-api-default-backups-and-tls-for-managed-services-2.jpg)
 
 Cozystack v1.5.0 was published on 22 June 2026. It rolls up every fix from the v1.4.1 to v1.4.4 patch line and pushes the platform in five directions: a second ingress path via Gateway API, backups that work without per-app S3 configuration, stricter and shardable Flux reconciliation, TLS on externally published managed services, and GPU passthrough that no longer needs a manual `kubectl patch`.
 

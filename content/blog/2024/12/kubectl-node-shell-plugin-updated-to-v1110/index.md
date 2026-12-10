@@ -3,7 +3,8 @@ title: "kubectl-node-shell plugin updated to v1.11.0"
 seo_title: "kubectl-node-shell plugin v1.11.0 released"
 description: "kubectl-node-shell v1.11.0 opens a shell on any cluster node through the Kubernetes API, with new namespace options, image pull secrets and volume mounts."
 date: "2024-12-02"
-cover_image: "/img/blog/covers/kubectl-node-shell-plugin-updated-to-v1110.jpg"
+cover_image: "/img/blog/covers/kubectl-node-shell-plugin-updated-to-v1110-2.jpg"
+images: ["/img/blog/covers/kubectl-node-shell-plugin-updated-to-v1110-2.jpg"]
 author: "Andrei Kvapil"
 type: "announcement"
 topics: ["Kubernetes", "DevOps", "Open Source", "Cloud"]

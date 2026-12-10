@@ -3,7 +3,8 @@ title: "New CNCF Webinar: Building Your Own Cloud Platform with Open Source"
 seo_title: "CNCF webinar: build your own cloud platform"
 description: "Andrei Kvapil's CNCF webinar on building your own cloud platform from open-source components: architecture, API design and choosing the components."
 date: "2025-09-05"
-cover_image: "/img/blog/covers/new-cncf-webinar-building-your-own-cloud-platform-with-open-source.jpg"
+cover_image: "/img/blog/covers/new-cncf-webinar-building-your-own-cloud-platform-with-open-source-2.jpg"
+images: ["/img/blog/covers/new-cncf-webinar-building-your-own-cloud-platform-with-open-source-2.jpg"]
 author: "Timur Tukaev"
 type: "news"
 topics: ["CNCF", "Migration"]
