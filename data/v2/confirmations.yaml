@@ -9,14 +9,15 @@
 # The download links of the six resource pages live in their front matter
 # (`downloads:`), next to the file they hand out.
 #
-# Not in the mockup, kept because the old pages had them: the zcal booking
-# link on Contact and Demo (same invite as data/v2/contact.yaml booking.invite)
-# and the PDF/CSV download buttons on the resource pages.
+# Not in the mockup, kept because the old pages had them: the "Book a call"
+# link on Contact and Demo, which opens the site's own booking on /contact/
+# (book.aenix.io; zcal was dropped on 2026-12-10), and the PDF/CSV download
+# buttons on the resource pages.
 
 contact:
   lead: The Ænix team has received your message. We’ll reply to the email address you provided.
   primary: { label: Explore solutions, url: /solutions/ }
-  secondary: { label: Book a call, url: "https://zcal.co/i/s5C4-cO1", external: true }
+  secondary: { label: Book a call, url: "/contact/#booking-title" }
 
 partners:
   lead: We’ve received your partner application. The partnerships team will get in touch by email.
@@ -25,7 +26,7 @@ partners:
 demo:
   lead: We’ll follow up at the email address you provided. You can explore the live platform while you wait.
   primary: { label: Explore live demo, url: /demo/ }
-  secondary: { label: Book a call, url: "https://zcal.co/i/s5C4-cO1", external: true }
+  secondary: { label: Book a call, url: "/contact/#booking-title" }
 
 course:
   lead: We’ve received your registration for Kubernetes Deep Dive. Look for an email from the course team about next steps.
