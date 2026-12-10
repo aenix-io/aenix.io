@@ -1,5 +1,5 @@
 ---
-title: "physis: a Kubernetes without nodes that decides for itself which physics to compute on, where and when"
+title: "physis: a Kubernetes without nodes that decides for itself which physics to compute on, where and when. Infrastructure of tomorrow, part 2"
 seo_title: "physis: a Kubernetes without nodes that picks the physics"
 description: "physis schedules outcomes instead of pods: it picks the physics, place and start time by energy, carbon and price, and signs a receipt for every result."
 date: "2026-12-10"
