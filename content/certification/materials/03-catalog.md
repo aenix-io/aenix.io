@@ -9,7 +9,6 @@ layout: "v2-cert-lesson"
 card_text: "Deploy managed applications from the catalog."
 language: "en"
 url: "/certification/materials/catalog/"
-hreflang_ru: "/ru/certification/materials/catalog/"
 page_type: "flag-page"
 ---
 

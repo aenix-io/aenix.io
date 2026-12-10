@@ -9,7 +9,6 @@ layout: "v2-cert-lesson"
 card_text: "Run and manage virtual machines alongside containers."
 language: "en"
 url: "/certification/materials/virtualization/"
-hreflang_ru: "/ru/certification/materials/virtualization/"
 page_type: "flag-page"
 ---
 

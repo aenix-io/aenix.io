@@ -113,8 +113,8 @@ Third, card data stays inside our cluster. Even the language model that writes e
 
 The full guide, with every command and file, is in the public [aenix-org/cozystack-workshop](https://github.com/aenix-org/cozystack-workshop) repository, in the [`fraud/`](https://github.com/aenix-org/cozystack-workshop/tree/master/fraud) folder. It is available [in English](https://github.com/aenix-org/cozystack-workshop/blob/master/fraud/README.md) and [in Russian](https://github.com/aenix-org/cozystack-workshop/blob/master/fraud/README.ru.md). The same repository has materials from our other workshops and labs:
 
-- [`en/laptop/`](https://github.com/aenix-org/cozystack-workshop/tree/master/en/laptop) is a workshop on moving a virtual machine from VMware to Cozystack;
-- [`en/laptop/labs/`](https://github.com/aenix-org/cozystack-workshop/tree/master/en/laptop/labs) has sixteen short labs, from ordering your own Kubernetes cluster from the catalog to OpenBao, ClickHouse, MongoDB and live migration of virtual machines;
+- [`vmware/`](https://github.com/aenix-org/cozystack-workshop/tree/master/vmware/en) is a workshop on moving a virtual machine from VMware to Cozystack;
+- [`labs/`](https://github.com/aenix-org/cozystack-workshop/tree/master/labs/en) has sixteen short labs, from ordering your own Kubernetes cluster from the catalog to OpenBao, ClickHouse, MongoDB and live migration of virtual machines;
 - [`fraud/app/`](https://github.com/aenix-org/cozystack-workshop/tree/master/fraud/app) holds the source code of every part of the fraud system, including the [scoring rules](https://github.com/aenix-org/cozystack-workshop/blob/master/fraud/app/internal/scoring/rules.go), which are the most fun to experiment with.
 
 Along the way we'll lean on the [Cozystack documentation](https://cozystack.io/docs/v1.7/).

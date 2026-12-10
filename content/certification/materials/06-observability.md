@@ -9,7 +9,6 @@ layout: "v2-cert-lesson"
 card_text: "Monitor workloads and plan recovery."
 language: "en"
 url: "/certification/materials/observability/"
-hreflang_ru: "/ru/certification/materials/observability/"
 page_type: "flag-page"
 ---
 

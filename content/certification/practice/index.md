@@ -15,7 +15,6 @@ details:
   text: "You can repeat the practice set without registering. The questions check your understanding of the lessons. The exam uses a different set, including scenarios and multiple-answer questions."
 language: "en"
 url: "/certification/practice/"
-hreflang_ru: "/ru/certification/practice/"
 page_type: "flag-page"
 ---
 

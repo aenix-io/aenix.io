@@ -7,6 +7,5 @@ layout: "v2-cert-verify"
 robots: "noindex, nofollow"
 language: "en"
 url: "/certification/verify/"
-hreflang_ru: "/ru/certification/verify/"
 page_type: "flag-page"
 ---

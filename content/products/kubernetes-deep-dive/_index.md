@@ -21,7 +21,7 @@ faq:
   - q: "Will I learn the Ænix platforms specifically?"
     a: "The course covers the open-source Cozystack stack, which is the foundation of the Ænix platforms. Platform-specific operational details (productized installer, commercial modules, support workflows) are covered separately during platform engagements with customer teams."
   - q: "Is there a certification?"
-    a: "Yes. The [Ænix Certification for Cozystack — Fundamentals](/certification/) exam is taken separately. The exam and the preparation materials are in English; a [Russian version](/ru/certification/) of the materials is available."
+    a: "Yes. The [Ænix Certification for Cozystack — Fundamentals](/certification/) exam is taken separately. The exam and the preparation materials are in English."
   - q: "What if I'm already a Cozystack contributor?"
     a: "This course is excellent for active contributors who want production-operations depth. Active contributors get priority cohort access and discount."
 ---
@@ -123,7 +123,7 @@ The course covers the open-source Cozystack stack, which is the foundation of th
 
 ### Is there a certification?
 
-Yes. The [Ænix Certification for Cozystack — Fundamentals](/certification/) exam is taken separately. The exam and the preparation materials are in English; a [Russian version](/ru/certification/) of the materials is available.
+Yes. The [Ænix Certification for Cozystack — Fundamentals](/certification/) exam is taken separately. The exam and the preparation materials are in English.
 
 ### What if I'm already a Cozystack contributor?
 

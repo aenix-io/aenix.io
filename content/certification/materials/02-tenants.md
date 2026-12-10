@@ -9,7 +9,6 @@ layout: "v2-cert-lesson"
 card_text: "Understand tenant hierarchy and resource isolation."
 language: "en"
 url: "/certification/materials/tenants/"
-hreflang_ru: "/ru/certification/materials/tenants/"
 page_type: "flag-page"
 ---
 

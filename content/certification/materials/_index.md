@@ -11,7 +11,6 @@ actions:
   - { label: "Try practice questions", url: "/certification/practice/" }
 language: "en"
 url: "/certification/materials/"
-hreflang_ru: "/ru/certification/materials/"
 page_type: "flag-page"
 ---
 
@@ -37,9 +36,6 @@ each lesson than to memorize in advance.
 **Download it all.** [A PDF with all the lessons](/certification/ccf-materials.pdf) — the same seven lessons
 and cheat sheet, the same layout, readable offline. Prefer the browser? The
 [print-friendly page with all lessons](/certification/materials/all/) prints to the same file.
-
-A Russian version of these materials is at [/ru/certification/materials/](/ru/certification/materials/), with
-[its own PDF](/ru/certification/ccf-materials.pdf).
 
 **Kubernetes fundamentals** are covered briefly in the last lesson: the exam asks about terms but does not
 require you to be able to administer a cluster. If you have never dealt with it, start with

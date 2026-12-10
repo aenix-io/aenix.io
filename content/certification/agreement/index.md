@@ -6,7 +6,6 @@ layout: "v2-cert-page"
 doc_version: "1.0"
 language: "en"
 url: "/certification/agreement/"
-hreflang_ru: "/ru/certification/agreement/"
 page_type: "flag-page"
 ---
 

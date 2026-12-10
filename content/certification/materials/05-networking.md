@@ -9,7 +9,6 @@ layout: "v2-cert-lesson"
 card_text: "Learn how workloads connect across a deployment."
 language: "en"
 url: "/certification/materials/networking/"
-hreflang_ru: "/ru/certification/materials/networking/"
 page_type: "flag-page"
 ---
 

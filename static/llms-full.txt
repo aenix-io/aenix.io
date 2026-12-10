@@ -123,7 +123,7 @@ A 14- or 28-day fixed-price engagement with four parallel workstreams: inventory
 - [Cozystack Tour 2026 Europe](https://aenix.io/workshops/cozystack-tour-2026-europe/): free hands-on VMware migration workshops in Paris, Berlin, Warsaw, Copenhagen, Amsterdam, Milan, Madrid and London, 19 October – 6 November 2026
 - [Your AI. Your GPUs. Your Cloud. (USA)](https://aenix.io/workshops/cozystack-tour-2026-usa/): free one-day, hands-on workshops for SaaS and product teams in six US cities (San Francisco Bay Area, Seattle, Austin, Washington, DC, Boston, New York), 17 November – 10 December 2026, six seats per city: off VMware and AWS, AI on your own GPU, cloud bursting for peaks
 - [Webinars](https://aenix.io/webinars/): recordings and summaries of past sessions with Andrei Kvapil (19 August, 10 September and 30 September 2026)
-- [Certification](https://aenix.io/certification/): Ænix Certification for Cozystack — Fundamentals; free exam, 60 questions, 90 minutes, in English; study materials in English, with a Russian version at https://aenix.io/ru/certification/; the certificate is earned by passing the exam, the workshop labs earn a separate badge
+- [Certification](https://aenix.io/certification/): Ænix Certification for Cozystack — Fundamentals; free exam, 60 questions, 90 minutes, in English; study materials in English; the certificate is earned by passing the exam, the workshop labs earn a separate badge
 - [Kubernetes Deep Dive course](https://aenix.io/kubernetes-deep-dive/)
 
 ## Related vendor-neutral resources
