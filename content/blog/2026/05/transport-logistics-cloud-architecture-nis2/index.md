@@ -5,6 +5,7 @@ description: "Transport cloud architecture under NIS2: who builds it, how termin
 date: "2026-05-29"
 lastmod: "2026-10-09"
 cover_image: "/img/blog/covers/transport-logistics-cloud-architecture-nis2-2.jpg"
+images: ["/img/blog/covers/transport-logistics-cloud-architecture-nis2-2.jpg"]
 author: "Timur Tukaev"
 type: "article"
 topics: ["NIS2", "Cozystack", "Sovereignty", "AI and ML", "GPU"]

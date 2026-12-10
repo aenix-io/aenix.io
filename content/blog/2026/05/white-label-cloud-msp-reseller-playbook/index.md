@@ -5,6 +5,7 @@ description: "How MSPs and resellers launch a cloud under their own brand: who o
 date: "2026-05-31"
 lastmod: "2026-10-09"
 cover_image: "/img/blog/covers/white-label-cloud-msp-reseller-playbook-2.jpg"
+images: ["/img/blog/covers/white-label-cloud-msp-reseller-playbook-2.jpg"]
 author: "Timur Tukaev"
 type: "article"
 topics: ["Cozystack", "Multi-tenancy", "Hosting", "Observability"]

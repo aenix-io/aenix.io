@@ -5,6 +5,7 @@ description: "How a hosting provider moves from VPS to a cloud product: the plat
 date: "2026-05-12"
 lastmod: "2026-10-09"
 cover_image: "/img/blog/covers/hosting-provider-platform-modernization-2.jpg"
+images: ["/img/blog/covers/hosting-provider-platform-modernization-2.jpg"]
 author: "Timur Tukaev"
 type: "article"
 topics: ["Kubernetes", "Cozystack", "Sovereignty", "AI and ML", "GPU", "Multi-tenancy"]

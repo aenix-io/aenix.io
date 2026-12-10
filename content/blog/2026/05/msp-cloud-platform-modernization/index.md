@@ -5,6 +5,7 @@ description: "How an MSP moves from managing each customer's infrastructure to r
 date: "2026-05-18"
 lastmod: "2026-10-09"
 cover_image: "/img/blog/covers/msp-cloud-platform-modernization-2.jpg"
+images: ["/img/blog/covers/msp-cloud-platform-modernization-2.jpg"]
 author: "Timur Tukaev"
 type: "article"
 topics: ["Cozystack", "Multi-tenancy", "Hosting", "Observability"]

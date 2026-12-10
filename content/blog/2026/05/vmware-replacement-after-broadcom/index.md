@@ -8,7 +8,7 @@ author: "Timur Tukaev"
 type: "tutorial"
 topics: ["VMware", "Kubernetes", "Cozystack", "Sovereignty", "AI and ML", "GPU"]
 language: "en"
-images: ["img/og/og-vmware-replacement-broadcom.jpg"]
+images: ["/img/blog/covers/vmware-replacement-after-broadcom-2.jpg"]
 quiz:
   title: "Test yourself: VMware replacement essentials"
   questions:

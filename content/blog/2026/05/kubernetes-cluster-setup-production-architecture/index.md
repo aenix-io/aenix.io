@@ -4,6 +4,7 @@ seo_title: "Production Kubernetes cluster setup and architecture"
 description: "Ten architecture decisions behind a production Kubernetes cluster — distribution, tenancy, CNI, storage, GitOps, DR — and the readiness failures that recur."
 date: "2026-05-16"
 cover_image: "/img/blog/covers/kubernetes-cluster-setup-production-architecture-2.jpg"
+images: ["/img/blog/covers/kubernetes-cluster-setup-production-architecture-2.jpg"]
 author: "Andrei Kvapil"
 type: "article"
 topics: ["OpenShift", "Kubernetes", "Cozystack", "KubeVirt", "Talos", "Sovereignty"]

@@ -4,6 +4,7 @@ seo_title: "Public-sector sovereign cloud: procurement to platform"
 description: "How public-sector procurement leads and IT directors turn sovereignty mandates (EUCS, SecNumCloud, BSI C5, NIS2) into a running, auditable cloud platform."
 date: "2026-05-25"
 cover_image: "/img/blog/covers/public-sector-sovereign-cloud-procurement-2.jpg"
+images: ["/img/blog/covers/public-sector-sovereign-cloud-procurement-2.jpg"]
 author: "Timur Tukaev"
 type: "article"
 topics: ["Public Sector", "Sovereignty", "Compliance", "NIS2", "Cozystack"]

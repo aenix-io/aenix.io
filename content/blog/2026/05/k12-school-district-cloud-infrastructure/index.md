@@ -5,6 +5,7 @@ description: "When a school district or education authority needs its own cloud,
 date: "2026-05-15"
 lastmod: "2026-10-09"
 cover_image: "/img/blog/covers/k12-school-district-cloud-infrastructure-2.jpg"
+images: ["/img/blog/covers/k12-school-district-cloud-infrastructure-2.jpg"]
 author: "Timur Tukaev"
 type: "article"
 topics: ["Kubernetes", "Cozystack", "Sovereignty", "AI and ML", "Multi-tenancy", "Compliance"]

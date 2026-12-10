@@ -4,6 +4,7 @@ description: "Seven architecture decisions behind a sovereign AI stack, how they
 date: "2026-05-27"
 lastmod: "2026-10-09"
 cover_image: "/img/blog/covers/sovereign-ai-architecture-decisions-2.jpg"
+images: ["/img/blog/covers/sovereign-ai-architecture-decisions-2.jpg"]
 author: "Timur Tukaev"
 type: "article"
 topics: ["DORA", "NIS2", "Sovereignty", "AI and ML", "Multi-tenancy", "Financial Services"]

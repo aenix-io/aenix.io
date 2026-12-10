@@ -5,6 +5,7 @@ description: "Nutanix HCI with AHV, VMware after Broadcom and Cozystack compared
 date: "2026-05-19"
 lastmod: "2026-10-09"
 cover_image: "/img/blog/covers/nutanix-vs-cozystack-vs-vmware-2.jpg"
+images: ["/img/blog/covers/nutanix-vs-cozystack-vs-vmware-2.jpg"]
 author: "Timur Tukaev"
 type: "article"
 topics: ["VMware", "Nutanix", "Kubernetes", "Cozystack", "KubeVirt", "Cilium"]

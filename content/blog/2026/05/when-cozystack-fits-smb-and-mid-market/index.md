@@ -5,6 +5,7 @@ description: "Most small companies do not need Cozystack. An honest test for whe
 date: "2026-05-30"
 lastmod: "2026-10-09"
 cover_image: "/img/blog/covers/when-cozystack-fits-smb-and-mid-market-2.jpg"
+images: ["/img/blog/covers/when-cozystack-fits-smb-and-mid-market-2.jpg"]
 author: "Timur Tukaev"
 type: "article"
 topics: ["DORA", "VMware", "Proxmox", "Kubernetes", "Cozystack", "Sovereignty"]

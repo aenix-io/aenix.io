@@ -5,6 +5,7 @@ description: "Industry 4.0 cloud and edge in 2026: who builds and runs it, where
 date: "2026-05-17"
 lastmod: "2026-10-09"
 cover_image: "/img/blog/covers/manufacturing-cloud-industry-40-edge-2.jpg"
+images: ["/img/blog/covers/manufacturing-cloud-industry-40-edge-2.jpg"]
 author: "Timur Tukaev"
 type: "article"
 topics: ["NIS2", "Cozystack", "Sovereignty", "AI and ML", "Compliance"]
