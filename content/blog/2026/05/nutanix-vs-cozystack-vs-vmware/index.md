@@ -4,7 +4,7 @@ seo_title: "Nutanix vs Cozystack vs VMware in 2026"
 description: "Nutanix HCI with AHV, VMware after Broadcom and Cozystack compared: architecture, where each one wins, and the migration economics between them."
 date: "2026-05-19"
 lastmod: "2026-10-09"
-cover_image: "/img/blog/covers/nutanix-vs-cozystack-vs-vmware.jpg"
+cover_image: "/img/blog/covers/nutanix-vs-cozystack-vs-vmware-2.jpg"
 author: "Timur Tukaev"
 type: "article"
 topics: ["VMware", "Nutanix", "Kubernetes", "Cozystack", "KubeVirt", "Cilium"]

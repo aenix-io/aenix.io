@@ -4,7 +4,7 @@ seo_title: "White-label cloud playbook for MSPs and resellers"
 description: "How MSPs and resellers launch a cloud under their own brand: who owns what, branding, billing through WHMCS or your own system, and the support split."
 date: "2026-05-31"
 lastmod: "2026-10-09"
-cover_image: "/img/blog/covers/white-label-cloud-msp-reseller-playbook.jpg"
+cover_image: "/img/blog/covers/white-label-cloud-msp-reseller-playbook-2.jpg"
 author: "Timur Tukaev"
 type: "article"
 topics: ["Cozystack", "Multi-tenancy", "Hosting", "Observability"]
