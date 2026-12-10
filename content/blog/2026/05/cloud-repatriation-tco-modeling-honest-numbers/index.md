@@ -4,7 +4,8 @@ seo_title: "Cloud repatriation TCO: which numbers to compare"
 description: "Why most cloud repatriation TCO models are wrong: the cost lines both sides hide, the assumptions to stress-test, and why the decision is made per workload."
 date: "2026-05-05"
 lastmod: "2026-10-09"
-cover_image: "/img/blog/covers/cloud-repatriation-tco-modeling-honest-numbers.jpg"
+cover_image: "/img/blog/covers/cloud-repatriation-tco-modeling-honest-numbers-2.jpg"
+images: ["/img/blog/covers/cloud-repatriation-tco-modeling-honest-numbers-2.jpg"]
 author: "Timur Tukaev"
 type: "article"
 topics: ["Cloud Repatriation", "Financial Services", "Platform Engineering", "Backup and DR", "Observability"]

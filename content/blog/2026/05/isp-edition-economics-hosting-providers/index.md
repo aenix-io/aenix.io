@@ -3,7 +3,8 @@ title: "When Public Cloud Platform pays back for hosting providers"
 seo_title: "Public Cloud Platform economics for hosting providers"
 description: "Unit economics of Ænix Public Cloud Platform for hosting providers: ARPU, infrastructure cost per tenant, platform-team capacity, payback, and where it breaks."
 date: "2026-05-15"
-cover_image: "/img/blog/covers/isp-edition-economics-hosting-providers.jpg"
+cover_image: "/img/blog/covers/isp-edition-economics-hosting-providers-2.jpg"
+images: ["/img/blog/covers/isp-edition-economics-hosting-providers-2.jpg"]
 author: "Timur Tukaev"
 type: "article"
 topics: ["Hosting", "Cozystack", "Multi-tenancy", "Platform Engineering", "Cloud"]

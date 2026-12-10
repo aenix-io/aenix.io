@@ -3,7 +3,8 @@ title: "Platform engineering vs DevOps vs SRE — a 2026 terminology guide"
 seo_title: "Platform engineering vs DevOps vs SRE explained"
 description: "Where platform engineering, DevOps and SRE overlap and where they do not, what each actually builds, and the metrics that separate them."
 date: "2026-05-21"
-cover_image: "/img/blog/covers/platform-engineering-vs-devops-vs-sre.jpg"
+cover_image: "/img/blog/covers/platform-engineering-vs-devops-vs-sre-2.jpg"
+images: ["/img/blog/covers/platform-engineering-vs-devops-vs-sre-2.jpg"]
 author: "Timur Tukaev"
 type: "tutorial"
 topics: ["DevOps", "Platform Engineering", "Observability"]

@@ -3,7 +3,8 @@ title: "AI Cloud Platform — when sustained-inference economics beat hyperscale
 seo_title: "AI Cloud Platform: when sustained inference beats cloud GPU"
 description: "GPU economics for sustained inference on the Ænix AI Cloud Platform: multi-tenant GPU scheduling, fractional sharing, and when dedicated AI infrastructure pays back."
 date: "2026-05-01"
-cover_image: "/img/blog/covers/ai-ml-edition-sustained-gpu-economics.jpg"
+cover_image: "/img/blog/covers/ai-ml-edition-sustained-gpu-economics-2.jpg"
+images: ["/img/blog/covers/ai-ml-edition-sustained-gpu-economics-2.jpg"]
 author: "Timur Tukaev"
 type: "article"
 topics: ["AI and ML", "GPU", "Cozystack", "Sovereignty", "Multi-tenancy", "KubeVirt"]

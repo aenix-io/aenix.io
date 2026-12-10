@@ -3,7 +3,8 @@ title: "Private LLM deployment — a practical guide to on-premise AI infrastruc
 seo_title: "Private LLM deployment: on-premise AI infrastructure guide"
 description: "The six layers of a real private LLM deployment — hardware, platform, serving, model, application, operations — with the pitfalls at each one."
 date: "2026-05-23"
-cover_image: "/img/blog/covers/private-llm-deployment-guide.jpg"
+cover_image: "/img/blog/covers/private-llm-deployment-guide-2.jpg"
+images: ["/img/blog/covers/private-llm-deployment-guide-2.jpg"]
 author: "Andrei Kvapil"
 type: "tutorial"
 topics: ["DORA", "Kubernetes", "Sovereignty", "AI and ML", "GPU", "Multi-tenancy"]

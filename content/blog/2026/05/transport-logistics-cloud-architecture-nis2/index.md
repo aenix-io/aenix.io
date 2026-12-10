@@ -4,7 +4,8 @@ seo_title: "Transport and logistics cloud architecture under NIS2"
 description: "Transport cloud architecture under NIS2: who builds it, how terminals and depots keep working when the link drops, and where the TOS and AI inference run."
 date: "2026-05-29"
 lastmod: "2026-10-09"
-cover_image: "/img/blog/covers/transport-logistics-cloud-architecture-nis2.jpg"
+cover_image: "/img/blog/covers/transport-logistics-cloud-architecture-nis2-2.jpg"
+images: ["/img/blog/covers/transport-logistics-cloud-architecture-nis2-2.jpg"]
 author: "Timur Tukaev"
 type: "article"
 topics: ["NIS2", "Cozystack", "Sovereignty", "AI and ML", "GPU"]
