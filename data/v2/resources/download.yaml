@@ -21,7 +21,10 @@ related:
 
 form:
   title: Get the download
-  text: Enter your work email and we’ll send you the download link.
+  # The service answers with the page that holds the file and sends no
+  # e-mail, so the copy promises an instant download (owner, 2026-12-10),
+  # not a link by e-mail as in the Figma mockup.
+  text: Enter your work email to get the download.
   privacy:
     label: Privacy policy
     url: /privacy-policy/
@@ -40,11 +43,11 @@ form:
   turnstile_sitekey: "0x4AAAAAAGoWeFwdv-M7i6s6"
   label: Work email
   placeholder: you@company.com
-  submit: Send download link
+  submit: Download now
   sending: Sending…
   invalid: Enter a valid email address.
   failed: The request did not go through. Try again, or email us.
   done:
-    title: Check your inbox
-    text: We’ve sent the download link to the email address you entered.
+    title: Your download is ready
+    text: Opening the page with your file.
     preview: "Preview: the form checked the address and sent nothing."
