@@ -3,7 +3,8 @@ title: "Migrating FreeIPA from CentOS 7 LXC container to Rocky Linux and new COS
 seo_title: "FreeIPA on Rocky Linux and a COSI driver for SeaweedFS"
 description: "Two updates from Ænix: a write-up on moving FreeIPA from a CentOS 7 LXC container to Rocky Linux, and a new open-source COSI driver for SeaweedFS."
 date: "2024-08-01"
-cover_image: "/img/blog/covers/migrating-freeipa-from-centos-7-lxc-container-to-rocky-linux-and-new-cosi-driver-for-seaweedfs.jpg"
+cover_image: "/img/blog/covers/migrating-freeipa-from-centos-7-lxc-container-to-rocky-linux-and-new-cosi-driver-for-seaweedfs-2.jpg"
+images: ["/img/blog/covers/migrating-freeipa-from-centos-7-lxc-container-to-rocky-linux-and-new-cosi-driver-for-seaweedfs-2.jpg"]
 author: "Timur Tukaev"
 type: "article"
 topics: ["Kubernetes", "Cozystack", "Migration", "Storage", "FreeIPA"]

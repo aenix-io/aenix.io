@@ -4,7 +4,8 @@ seo_title: "AENIX s.r.o. is ISO/IEC 27001:2022 certified"
 description: "AENIX s.r.o. holds an ISO/IEC 27001:2022 certificate for its information security management system. What it covers, what it does not, and how to verify it."
 slug: "aenix-iso-27001-certification"
 date: "2026-10-09"
-cover_image: "/img/blog/covers/aenix-iso-27001-certification.jpg"
+cover_image: "/img/blog/covers/aenix-iso-27001-certification-2.jpg"
+images: ["/img/blog/covers/aenix-iso-27001-certification-2.jpg"]
 author: "Timur Tukaev"
 type: "announcement"
 topics: ["Compliance", "Financial Services", "DORA", "NIS2", "Sovereignty"]

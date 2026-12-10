@@ -4,7 +4,8 @@ seo_title: "Ænix Billing: per-minute billing for managed services"
 description: "Ænix Billing brings AWS-style per-minute, usage-based billing to managed Postgres, Redis, Kafka and ClickHouse on Cozystack via a Kubernetes-native API."
 slug: "aenix-billing-per-minute-managed-services-cozystack"
 date: "2026-05-13"
-cover_image: "/img/blog/covers/aenix-billing-per-minute-managed-services-cozystack.jpg"
+cover_image: "/img/blog/covers/aenix-billing-per-minute-managed-services-cozystack-2.jpg"
+images: ["/img/blog/covers/aenix-billing-per-minute-managed-services-cozystack-2.jpg"]
 hide_body_cover: true
 author: "Timur Tukaev"
 type: "announcement"
@@ -21,7 +22,7 @@ lastmod: "2026-10-08T10:54:20+05:00"
 ---
 
 
-![Ænix Billing — per-minute usage-based billing for Managed PostgreSQL, Redis, Kafka and ClickHouse on Cozystack](/img/blog/covers/aenix-billing-per-minute-managed-services-cozystack.jpg)
+![Ænix Billing — per-minute usage-based billing for Managed PostgreSQL, Redis, Kafka and ClickHouse on Cozystack](/img/blog/covers/aenix-billing-per-minute-managed-services-cozystack-2.jpg)
 
 **You ship a managed Postgres or ClickHouse cluster to a tenant in two minutes. Now you need to charge them — by the minute, broken down by CPU, memory and disk, reconcilable to the cent. AWS RDS does this. GCP does this. On your own metal? Until now: a custom Prometheus script, a monthly spreadsheet export, and a sales call to explain "why is the number this big". Ænix Billing closes that gap.**
 

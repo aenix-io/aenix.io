@@ -4,7 +4,8 @@ seo_title: "Cozystack joins CNCF Kubernetes AI Conformance"
 description: "Cozystack v1.6.1 was accepted into CNCF Kubernetes AI Conformance for Kubernetes v1.35 with all 12 requirements met. What was tested and what it means."
 slug: "cozystack-cncf-kubernetes-ai-conformance"
 date: "2026-10-09"
-cover_image: "/img/blog/covers/cozystack-cncf-kubernetes-ai-conformance.jpg"
+cover_image: "/img/blog/covers/cozystack-cncf-kubernetes-ai-conformance-2.jpg"
+images: ["/img/blog/covers/cozystack-cncf-kubernetes-ai-conformance-2.jpg"]
 author: "Timur Tukaev"
 type: "announcement"
 topics: ["Cozystack", "CNCF", "AI and ML", "GPU", "Kubernetes"]
