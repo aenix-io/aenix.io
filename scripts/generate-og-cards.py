@@ -135,6 +135,7 @@ SECTIONS = {  # first path segment -> (EN label, DE label, motif of the old isom
     "quiz": ("Quiz", "Quiz", None), "demo": ("Demo", "Demo", None),
     "oss-contribution": ("Open source", "Open Source", "devx"),
     "privacy-policy": ("Legal", "Rechtliches", None), "impressum": ("Legal", "Rechtliches", None),
+    "brand": ("Brand", "Marke", None),
 }
 
 

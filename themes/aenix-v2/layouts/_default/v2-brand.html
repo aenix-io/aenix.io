@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+{{- /* /brand/ "Brand guide", 2026 theme. The public cut of the Ænix brand
+       book 2026 (company edition), laid out like a bank's logo guide: a
+       PDF guide, logo files in three formats, the logo family, usage rules,
+       colours and the typeface. Copy and values: data/v2/brand.yaml.
+       Files: static/downloads/brand/. Linked from the footer. */ -}}
+{{- $d := site.Data.v2.brand -}}
+{{- $files := $d.files -}}
+{{- $searchable := not (partial "seo/noindex.html" .).noindex -}}
+{{- /* Logo artwork: the wordmark path of partials/v2/logo.html and the Æ
+       mark of static/favicon.svg. */ -}}
+{{- $wm := `M213.445 188.426H198.415V143.066H213.445V188.426ZM135.87 112V112.182L142.146 118.693L135.87 125.207V125.389H93.0537L96.8252 142.786H135.763V156.282H99.7754L103.824 174.864H135.87V188.253H91.5195L91.4893 188.109L87.9688 171.783H54.7891L45.1006 188.163L45.0479 188.253H27L27.1748 187.974L74.8643 112.085L74.918 112H135.87ZM235.407 142.736L245 154.886L254.519 142.736L254.573 142.667H271.461L271.216 142.965L253.206 164.757L272.521 187.954L272.768 188.252H255.787L255.732 188.184L244.926 174.675L234.194 188.184L234.14 188.252H217.252L217.499 187.954L236.727 164.764L218.712 142.965L218.465 142.667H235.353L235.407 142.736ZM173.044 141.833C176.852 141.833 179.999 142.541 182.474 143.971C184.951 145.34 186.805 147.456 188.039 150.307C189.272 153.095 189.884 156.646 189.884 160.951V188.251H174.98V161.595C174.98 159.525 174.693 157.868 174.13 156.613L174.126 156.604C173.626 155.29 172.85 154.379 171.807 153.852L171.801 153.849L171.796 153.845C170.805 153.254 169.523 152.952 167.94 152.952C165.912 152.952 164.146 153.375 162.637 154.216L162.635 154.217C161.191 154.996 160.06 156.134 159.241 157.637C158.423 159.138 158.012 160.885 158.012 162.882V188.251H143.108V142.752H157.724V148.953C159.089 147.042 160.829 145.503 162.941 144.338C165.924 142.667 169.293 141.833 173.044 141.833ZM62.6602 158.395H85.0879L79.0703 130.707L62.6602 158.395ZM214.025 134.724H197.835V121.438H214.025V134.724Z` -}}
+{{- $wmBox := "27 112 245.768 76.426" -}}
+{{- $mk := `M57.5879 0V0.0957031L60.9072 3.54004L57.5879 6.98535V7.08203H34.9395L36.9346 16.2842H57.5303V23.4238H38.4951L40.6367 33.252H57.5879V40.334H34.1279L34.1123 40.2588L32.25 31.6221H14.6992L9.57422 40.2871L9.54688 40.334H0L0.0927734 40.1865L25.3184 0.0449219L25.3467 0H57.5879ZM18.8633 24.541H30.7266L27.543 9.89453L18.8633 24.541Z` -}}
+{{- $fills := dict "aenix-logo-cyan-gradient" "url(#brand-logo-gradient)" "aenix-logo-cyan" "#009DFF" "aenix-logo-white" "#FFFFFF" "aenix-logo-black" "#000000" -}}
+<html lang="{{ site.LanguageCode | default "en" }}" data-theme="dark">
+<head>
+  {{ partial "v2/head.html" . }}
+</head>
+<body class="v2 v2-brand">
+  <a class="skip-link" href="#content">Skip to content</a>
+  {{ partial "v2/header.html" . }}
+  {{- /* One shared gradient for every cyan-gradient wordmark on the page
+         (brand book 17: logo gradient #00A3FF → #00CCFF, left to right). */}}
+  <svg class="brand-defs" width="0" height="0" aria-hidden="true" focusable="false"><defs><linearGradient id="brand-logo-gradient" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#00A3FF"/><stop offset="1" stop-color="#00CCFF"/></linearGradient></defs></svg>
+  <main id="content" class="brand-main"{{ if $searchable }} data-pagefind-body data-pagefind-meta="title:{{ $d.title }}"{{ end }}>
+
+    {{- /* ---- Hero: the wordmark, the title and the PDF guide ---- */}}
+    <section class="brand-hero" aria-labelledby="page-title">
+      <div class="container brand-hero__inner">
+        <div class="brand-hero__intro">
+          <svg class="brand-hero__logo" viewBox="{{ $wmBox }}" role="img" aria-label="Ænix"><path d="{{ $wm }}" fill="url(#brand-logo-gradient)"/></svg>
+          <h1 class="brand-hero__title" id="page-title">{{ $d.title }}</h1>
+          <p class="brand-hero__lead">{{ partial "v2/nobr.html" $d.lead }}</p>
+        </div>
+        {{- with $d.guide }}
+        <div class="card brand-guide" data-spotlight>
+          <span class="brand-guide__file" aria-hidden="true">{{ partial "v2/icon.html" (dict "name" "file-text" "size" 28 "stroke" 1.5) }}<span>PDF</span></span>
+          <h2 class="brand-guide__title">{{ .title }}</h2>
+          <p class="brand-guide__meta">{{ .meta }}</p>
+          <a class="btn btn--primary" href="{{ $files }}{{ .file }}" download data-cta="brand-guide-pdf">{{ partial "v2/icon.html" (dict "name" "download" "size" 18 "stroke" 2) }}{{ .button }}</a>
+        </div>
+        {{- end }}
+      </div>
+    </section>
+
+    {{- /* ---- Logo: approved colour versions, each in three formats ---- */}}
+    {{- with $d.logo }}
+    {{- $formats := .formats }}
+    <section class="section brand-section" id="{{ .id }}" aria-labelledby="{{ .id }}-title">
+      <div class="container">
+        <div class="section-head section-head--split">
+          <h2 class="t-section" id="{{ .id }}-title">{{ .title }}</h2>
+          <p class="section-head__intro">{{ partial "v2/nobr.html" .intro }}</p>
+        </div>
+        <ul class="brand-versions" role="list" data-reveal>
+          {{- range .versions }}
+          {{- $file := .file }}
+          <li class="card brand-version" data-spotlight>
+            <div class="brand-ground brand-ground--{{ .ground }}">
+              <svg class="brand-ground__logo" viewBox="{{ $wmBox }}" role="img" aria-label="Ænix, {{ .name }}"><path d="{{ $wm }}" fill="{{ index $fills $file }}"/></svg>
+            </div>
+            <div class="brand-version__body">
+              <h3 class="brand-version__name">{{ .name }}</h3>
+              <p>{{ partial "v2/nobr.html" .text }}</p>
+              <p class="brand-formats" aria-label="Download {{ .name }}">
+                {{- range $formats }}
+                <a class="brand-format" href="{{ $files }}{{ $file }}.{{ . }}" download data-cta="brand-logo-{{ . }}">{{ upper . }}</a>
+                {{- end }}
+              </p>
+            </div>
+          </li>
+          {{- end }}
+        </ul>
+        {{- with .pack }}
+        <div class="brand-pack">
+          <a class="btn btn--primary btn--signal" href="{{ $files }}{{ .file }}" download data-cta="brand-logo-pack">{{ partial "v2/icon.html" (dict "name" "download" "size" 18 "stroke" 2) }}{{ .button }}</a>
+          <p>{{ partial "v2/nobr.html" .note }}</p>
+        </div>
+        {{- end }}
+      </div>
+    </section>
+    {{- end }}
+
+    {{- /* ---- Logo family: wordmark, Æ mark, gradient tile ---- */}}
+    {{- with $d.family }}
+    {{- $formats := $d.logo.formats }}
+    <section class="section section--subtle brand-section" id="{{ .id }}" aria-labelledby="{{ .id }}-title">
+      <div class="container">
+        <div class="section-head section-head--split">
+          <h2 class="t-section" id="{{ .id }}-title">{{ .title }}</h2>
+          <p class="section-head__intro">{{ partial "v2/nobr.html" .intro }}</p>
+        </div>
+        <ul class="brand-family" role="list" data-reveal>
+          {{- range .items }}
+          {{- $file := .file }}
+          <li class="card brand-member" data-spotlight>
+            <div class="brand-member__art brand-member__art--{{ .art }}">
+              {{- if eq .art "wordmark" }}
+              <svg viewBox="{{ $wmBox }}" role="img" aria-label="Ænix wordmark"><path d="{{ $wm }}" fill="currentColor"/></svg>
+              {{- else if eq .art "mark" }}
+              <svg viewBox="0 0 60.9072 40.334" role="img" aria-label="Æ mark"><path d="{{ $mk }}" fill="#009DFF"/></svg>
+              {{- else }}
+              <img src="{{ $files }}{{ $file }}.svg" width="240" height="240" alt="Ænix gradient tile" loading="lazy" decoding="async">
+              {{- end }}
+            </div>
+            <span class="chip">{{ .kind }}</span>
+            <h3 class="brand-member__name">{{ .name }}</h3>
+            <p>{{ partial "v2/nobr.html" .text }}</p>
+            <p class="brand-formats" aria-label="Download {{ .name }}">
+              {{- range $formats }}
+              <a class="brand-format" href="{{ $files }}{{ $file }}.{{ . }}" download data-cta="brand-logo-{{ . }}">{{ upper . }}</a>
+              {{- end }}
+            </p>
+          </li>
+          {{- end }}
+        </ul>
+      </div>
+    </section>
+    {{- end }}
+
+    {{- /* ---- Using the logo: clear space, minimum size, misuse, name ---- */}}
+    {{- with $d.usage }}
+    <section class="section brand-section" id="{{ .id }}" aria-labelledby="{{ .id }}-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="t-section" id="{{ .id }}-title">{{ .title }}</h2>
+        </div>
+        <div class="brand-usage">
+          <div class="card brand-clear">
+            {{- /* x = the height of the lowercase n (y 141.8 → 188.3 in the
+                   wordmark path, 46.4 units) on every side. */}}
+            <svg class="brand-clear__art" viewBox="-29.4 55.6 358.6 189.2" role="img" aria-label="Clear space: x on every side of the logo, where x is the height of the lowercase n">
+              <rect class="brand-clear__zone" x="-19.4" y="65.6" width="338.57" height="169.23" rx="2"/>
+              <rect class="brand-clear__box" x="27" y="112" width="245.77" height="76.43"/>
+              <g class="brand-clear__x">
+                <rect x="-19.4" y="127.01" width="46.4" height="46.4"/><text x="3.8" y="155.4">x</text>
+                <rect x="272.77" y="127.01" width="46.4" height="46.4"/><text x="295.97" y="155.4">x</text>
+                <rect x="126.68" y="65.6" width="46.4" height="46.4"/><text x="149.88" y="94">x</text>
+                <rect x="126.68" y="188.43" width="46.4" height="46.4"/><text x="149.88" y="216.8">x</text>
+              </g>
+              <path d="{{ $wm }}" fill="currentColor"/>
+              <path class="brand-clear__n" d="M195 141.83v46.42"/>
+            </svg>
+            <div class="brand-clear__copy">
+              <h3 class="brand-usage__title">{{ .clear.title }}</h3>
+              <p>{{ partial "v2/nobr.html" .clear.text }}</p>
+            </div>
+          </div>
+          <div class="card brand-sizes">
+            <h3 class="brand-usage__title">{{ .sizes.title }}</h3>
+            <dl class="brand-sizes__list">
+              {{- range .sizes.rows }}
+              <div><dt>{{ .label }}</dt><dd>{{ .value }}</dd></div>
+              {{- end }}
+            </dl>
+          </div>
+        </div>
+
+        {{- with .misuse }}
+        <div class="brand-misuse">
+          <div class="brand-misuse__head">
+            <h3 class="brand-usage__title">{{ .title }}</h3>
+            <p>{{ .intro }}</p>
+          </div>
+          <ul class="brand-misuse__grid" role="list" data-reveal>
+            {{- range .items }}
+            <li class="brand-misuse__item">
+              <div class="brand-misuse__art brand-misuse__art--{{ .art }}" aria-hidden="true">
+                {{- if eq .art "retype" }}<span>AENIX</span>
+                {{- else }}<svg viewBox="{{ $wmBox }}"><path d="{{ $wm }}"/></svg>{{ end -}}
+              </div>
+              <p class="brand-misuse__label">{{ partial "v2/icon.html" (dict "name" "x" "size" 14 "stroke" 2.5) }}{{ .label }}</p>
+            </li>
+            {{- end }}
+          </ul>
+        </div>
+        {{- end }}
+
+        {{- with .name }}
+        <div class="brand-name">
+          <h3 class="brand-usage__title">{{ .title }}</h3>
+          <p>{{ partial "v2/nobr.html" .text }}</p>
+        </div>
+        {{- end }}
+      </div>
+    </section>
+    {{- end }}
+
+    {{- /* ---- Colour: core palette, neutrals, gradients ---- */}}
+    {{- with $d.colour }}
+    {{- $copy := .copy }}
+    <section class="section section--subtle brand-section" id="{{ .id }}" aria-labelledby="{{ .id }}-title" data-copied="{{ .copied }}">
+      <div class="container">
+        <div class="section-head section-head--split">
+          <h2 class="t-section" id="{{ .id }}-title">{{ .title }}</h2>
+          <p class="section-head__intro">{{ partial "v2/nobr.html" .intro }}</p>
+        </div>
+        <ul class="brand-palette" role="list" data-reveal>
+          {{- range .core }}{{ partial "v2/brand-swatch.html" (dict "c" . "copy" $copy) }}{{ end }}
+        </ul>
+        <h3 class="brand-subhead">{{ .neutrals_title }}</h3>
+        <ul class="brand-palette brand-palette--neutrals" role="list" data-reveal>
+          {{- range .neutrals }}{{ partial "v2/brand-swatch.html" (dict "c" . "copy" $copy "small" true) }}{{ end }}
+        </ul>
+        <div class="brand-gradients-head">
+          <h3 class="brand-subhead">{{ .gradients_title }}</h3>
+          <p>{{ partial "v2/nobr.html" .gradients_intro }}</p>
+        </div>
+        <ul class="brand-gradients" role="list" data-reveal>
+          {{- range .gradients }}
+          <li class="brand-gradient">
+            <span class="brand-gradient__band" style="--stops: {{ delimit .stops ", " | safeCSS }}{{ with .angle }}; --angle: {{ . | safeCSS }}{{ end }}" aria-hidden="true"></span>
+            <p class="brand-gradient__name">{{ .name }}</p>
+            <p class="brand-gradient__stops">{{ delimit .stops " → " }}</p>
+            {{- with .note }}<p class="brand-gradient__note">{{ . }}</p>{{ end }}
+          </li>
+          {{- end }}
+        </ul>
+        <p class="brand-note">{{ partial "v2/nobr.html" .print_note }}</p>
+        <p class="sr-only" role="status" aria-live="polite" data-copy-status></p>
+      </div>
+    </section>
+    {{- end }}
+
+    {{- /* ---- Typeface ---- */}}
+    {{- with $d.type }}
+    <section class="section brand-section" id="{{ .id }}" aria-labelledby="{{ .id }}-title">
+      <div class="container">
+        <div class="section-head section-head--split">
+          <h2 class="t-section" id="{{ .id }}-title">{{ .title }}</h2>
+          <p class="section-head__intro">{{ partial "v2/nobr.html" .intro }}</p>
+        </div>
+        <div class="brand-type">
+          <div class="card brand-specimen">
+            <p class="brand-specimen__aa" aria-hidden="true">Aa</p>
+            <p class="brand-specimen__family">{{ .family }}</p>
+            <p class="brand-specimen__chars">{{ .specimen }}</p>
+          </div>
+          <div class="brand-type__side">
+            <ul class="brand-weights" role="list">
+              {{- range .weights }}
+              <li class="brand-weight">
+                <span class="brand-weight__sample" style="font-weight: {{ .weight }}" aria-hidden="true">Cloud</span>
+                <span class="brand-weight__meta"><strong>{{ .name }} · {{ .weight }}</strong>{{ .use }}</span>
+              </li>
+              {{- end }}
+            </ul>
+            <div class="brand-type__get">
+              <a class="btn btn--secondary" href="{{ .button.url }}" target="_blank" rel="noopener" data-cta="brand-font">{{ .button.label }}{{ partial "v2/icon.html" (dict "name" "arrow-up-right" "size" 16 "stroke" 2) }}<span class="sr-only"> (opens in a new tab)</span></a>
+              <p>{{ .note }}</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    {{- end }}
+  </main>
+  {{ partial "v2/footer.html" . }}
+  {{ partial "v2/scripts.html" . }}
+</body>
+</html>
+{{- /* One colour swatch; the chip copies the HEX value (initCopy in site.js). */ -}}
+{{- define "partials/v2/brand-swatch.html" }}
+        <li class="brand-swatch{{ if .small }} brand-swatch--small{{ end }}">
+          <button type="button" class="brand-swatch__chip" style="--swatch: {{ .c.hex | safeCSS }}" data-copy="{{ .c.hex }}" aria-label="{{ .copy }} {{ .c.name }}, {{ .c.hex }}">
+            <span class="brand-swatch__hint" aria-hidden="true">{{ partial "v2/icon.html" (dict "name" "copy" "size" 14 "stroke" 2) }}<span data-copy-label>{{ .copy }}</span></span>
+          </button>
+          <p class="brand-swatch__name">{{ .c.name }}</p>
+          <dl class="brand-swatch__values">
+            <div><dt>HEX</dt><dd>{{ .c.hex }}</dd></div>
+            <div><dt>RGB</dt><dd>{{ .c.rgb }}</dd></div>
+            <div><dt>CMYK</dt><dd>{{ .c.cmyk }}</dd></div>
+          </dl>
+          <p class="brand-swatch__role">{{ partial "v2/nobr.html" .c.role }}</p>
+        </li>
+{{- end }}

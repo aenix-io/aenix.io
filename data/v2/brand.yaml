@@ -1,0 +1,141 @@
+# /brand/ "Brand guide": the public cut of the Ænix brand book 2026
+# (company edition, Figma "Ænix & Cozystack — Brand books 2026",
+# 5SUH03ABzrRM4pkWLEcjOs, page 2:2). Every rule and value below comes from
+# that book: 09 The wordmark, 10 Logo family, 11 Clear space and minimum
+# size, 12 Colour versions, 13 Misuse, 16 Core palette, 17 Gradients,
+# 21 Nunito Sans. Change the book first, then this file.
+#
+# Files live in static/downloads/brand/ (logos as SVG, PNG and EPS, the PDF
+# guide and the ZIP pack). They are generated, not drawn, by
+# scripts/generate-brand-assets.py: the wordmark is the path of
+# partials/v2/logo.html, the Æ mark is static/favicon.svg, the gradient tile
+# is the book's frame 7:133 exported as SVG.
+#
+# Linked from the footer (Company → Brand guide), as on mbank.kg/en/guide_logo.
+
+title: "Brand guide"
+lead: "On this page you will find the official Ænix logo files, colours and typeface, and the rules for using them."
+files: "/downloads/brand/"
+
+guide:
+  title: "Logo usage guide"
+  meta: "PDF · 11 pages · 1.4 MB"
+  file: "aenix-logo-guide.pdf"
+  button: "Download PDF"
+
+logo:
+  id: "logo"
+  title: "Logo"
+  intro: "The logo is a drawn wordmark: the Æ ligature followed by a lowercase nix. It is artwork, not type, so never set it in a font."
+  formats: [svg, png, eps]
+  versions:
+    - name: "Cyan gradient"
+      file: "aenix-logo-cyan-gradient"
+      ground: "white"
+      text: "The colour version, on white or black. Gradient #00A3FF → #00CCFF."
+    - name: "Cyan"
+      file: "aenix-logo-cyan"
+      ground: "white"
+      text: "One solid colour, #009DFF, on white."
+    - name: "White"
+      file: "aenix-logo-white"
+      ground: "gradient"
+      text: "On black and on the brand gradient."
+    - name: "Black"
+      file: "aenix-logo-black"
+      ground: "white"
+      text: "On white, when colour is not available."
+  pack:
+    file: "aenix-logo-pack.zip"
+    button: "Download logos"
+    note: "All logo files and the PDF guide in one ZIP. SVG and EPS are vector; PNG is 2400 px wide with a transparent background."
+
+family:
+  id: "family"
+  title: "Logo family"
+  intro: "Three forms of one logo. Use the wordmark first. The Æ mark is for small or square spaces where the wordmark gets too small."
+  items:
+    - kind: "Primary"
+      name: "Wordmark"
+      art: "wordmark"
+      file: "aenix-logo-cyan-gradient"
+      text: "Site header, documents, slides, merch and booths."
+    - kind: "Secondary"
+      name: "Æ mark"
+      art: "mark"
+      file: "aenix-mark-cyan"
+      text: "Favicon, social avatars, stickers and small merch. Fill #009DFF. White and black versions are in the ZIP."
+    - kind: "Avatar"
+      name: "Gradient tile"
+      art: "tile"
+      file: "aenix-avatar"
+      text: "Social avatars and covers where the logo needs its own ground."
+
+usage:
+  id: "usage"
+  title: "Using the logo"
+  clear:
+    title: "Clear space"
+    text: "Give the logo room. On every side the clear space equals x, the height of the lowercase n. Nothing else enters this zone."
+  sizes:
+    title: "Minimum size"
+    rows:
+      - { label: "Screen · wordmark", value: "80 px" }
+      - { label: "Screen · Æ mark", value: "16 px" }
+      - { label: "Print · wordmark", value: "20 mm" }
+      - { label: "Print · Æ mark", value: "6 mm" }
+  misuse:
+    title: "Never"
+    intro: "The logo appears only in the approved versions."
+    items:
+      - { art: "recolour", label: "Recolour it. No orange, ever" }
+      - { art: "stretch", label: "Stretch or squeeze it" }
+      - { art: "rotate", label: "Rotate it" }
+      - { art: "outline", label: "Outline it" }
+      - { art: "shadow", label: "Add a drop shadow or glow" }
+      - { art: "retype", label: "Retype it in a font" }
+  name:
+    title: "Writing the name"
+    text: "Ænix in text. Aenix in URLs, e-mail and file names. AENIX INC and AENIX s.r.o. for the legal entities."
+
+colour:
+  id: "colour"
+  title: "Colour"
+  intro: "Blue is the one action colour. Cyan, violet and lime live in gradients and glows. Night navy and white carry the page."
+  copy: "Copy HEX"
+  copied: "Copied"
+  core:
+    - { name: "Blue", hex: "#0971EB", rgb: "9 / 113 / 235", cmyk: "83 / 56 / 0 / 0", role: "Action: buttons, links, focus. The one solid accent." }
+    - { name: "Cyan", hex: "#01A5FF", rgb: "1 / 165 / 255", cmyk: "70 / 26 / 0 / 0", role: "Gradients, glows, diagram light." }
+    - { name: "Violet", hex: "#661BE1", rgb: "102 / 27 / 225", cmyk: "82 / 81 / 0 / 0", role: "Gradient end stop and glows." }
+    - { name: "Lime", hex: "#D4F6B2", rgb: "212 / 246 / 178", cmyk: "22 / 0 / 41 / 0", role: "Gradient start stop only." }
+  neutrals_title: "Neutrals"
+  neutrals:
+    - { name: "Night navy", hex: "#0B1020", rgb: "11 / 16 / 32", cmyk: "70 / 55 / 15 / 93", role: "Dark page, covers, booths." }
+    - { name: "Charcoal", hex: "#1E1E1E", rgb: "30 / 30 / 30", cmyk: "73 / 66 / 61 / 81", role: "Dark neutrals, print." }
+    - { name: "Ink", hex: "#2E2E2E", rgb: "46 / 46 / 46", cmyk: "69 / 61 / 57 / 69", role: "Text on paper." }
+    - { name: "Canvas", hex: "#F5F7FA", rgb: "245 / 247 / 250", cmyk: "4 / 3 / 2 / 0", role: "Light sections, slides." }
+    - { name: "White", hex: "#FFFFFF", rgb: "255 / 255 / 255", cmyk: "0 / 0 / 0 / 0", role: "Light page, cards." }
+  gradients_title: "Gradients"
+  gradients_intro: "Gradients are the light of the brand: one accent phrase in a headline, glows behind product shots, covers and the gradient tile. Never on body text, buttons or icons."
+  gradients:
+    - { name: "Lime · Aqua · Violet", stops: ["#AFE07F", "#94DEE0", "#5DA4EF", "#591BBF"] }
+    - { name: "Ice · Blue · Violet", stops: ["#91DBEB", "#75BCE4", "#4796EA", "#3C1BBF"] }
+    - { name: "Logo gradient", stops: ["#00A3FF", "#00CCFF"], angle: "90deg", note: "Only for the cyan wordmark and the Æ mark." }
+  print_note: "CMYK: FOGRA39, converted with littleCMS and black point compensation. Night navy is re-solved under a 280% ink cap. Proof every print job."
+
+type:
+  id: "type"
+  title: "Typeface"
+  family: "Nunito Sans"
+  intro: "A rounded, friendly sans pushed to Black and ExtraBold with tight tracking. It reads as approachable engineering, not corporate."
+  specimen: "ABCDEFGHIJKLMNOPQRSTUVWXYZ abcdefghijklmnopqrstuvwxyz 0123456789 Æ æ & @ € →"
+  weights:
+    - { name: "Regular", weight: 400, use: "Body and lead text" }
+    - { name: "Bold", weight: 700, use: "Navigation and captions" }
+    - { name: "ExtraBold", weight: 800, use: "Headings, buttons, kickers" }
+    - { name: "Black", weight: 900, use: "Display headlines" }
+  note: "Free under the SIL Open Font License. Fallback: Arial."
+  button:
+    label: "Get Nunito Sans"
+    url: "https://fonts.google.com/specimen/Nunito+Sans"

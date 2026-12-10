@@ -119,6 +119,7 @@ footer:
         - { label: About Ænix, url: /about/ }
         - { label: Partners, url: /partners/ }
         - { label: Contact, url: /contact/ }
+        - { label: Brand guide, url: /brand/ }
   legal:
     - { label: Privacy policy, url: /privacy-policy/ }
 
