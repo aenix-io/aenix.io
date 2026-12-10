@@ -23,7 +23,7 @@ quick_facts:
   - label: "Resources at peak"
     value: "About 10 GiB of RAM and about 20 vCPU for the whole system"
   - label: "Materials"
-    value: "github.com/aenix-org/cozystack-workshop, folder fraud/, in English"
+    value: "github.com/aenix-org/cozystack-workshop, folder fraud/, in English and Russian"
 faq:
   - q: "What do I need to run this workshop myself?"
     a: "A Cozystack 1.7 or newer installation where you have platform admin rights, the replicated StorageClass and the ubuntu-24.04 VM image (both ship with a standard install), plus kubectl, virtctl, git and curl on your computer. Setup takes about half an hour, the workshop itself about two hours."
@@ -111,7 +111,7 @@ Third, card data stays inside our cluster. Even the language model that writes e
 
 ## Materials and documentation
 
-The full guide, with every command and file, is in the public [aenix-org/cozystack-workshop](https://github.com/aenix-org/cozystack-workshop) repository, in the [`fraud/`](https://github.com/aenix-org/cozystack-workshop/tree/master/fraud) folder. Start with its [README](https://github.com/aenix-org/cozystack-workshop/blob/master/fraud/README.md). The same repository has materials from our other workshops and labs:
+The full guide, with every command and file, is in the public [aenix-org/cozystack-workshop](https://github.com/aenix-org/cozystack-workshop) repository, in the [`fraud/`](https://github.com/aenix-org/cozystack-workshop/tree/master/fraud) folder. It is available [in English](https://github.com/aenix-org/cozystack-workshop/blob/master/fraud/README.md) and [in Russian](https://github.com/aenix-org/cozystack-workshop/blob/master/fraud/README.ru.md). The same repository has materials from our other workshops and labs:
 
 - [`vmware/`](https://github.com/aenix-org/cozystack-workshop/tree/master/vmware/en) is a workshop on moving a virtual machine from VMware to Cozystack;
 - [`labs/`](https://github.com/aenix-org/cozystack-workshop/tree/master/labs/en) has sixteen short labs, from ordering your own Kubernetes cluster from the catalog to OpenBao, ClickHouse, MongoDB and live migration of virtual machines;
