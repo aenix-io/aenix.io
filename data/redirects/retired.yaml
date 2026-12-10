@@ -158,8 +158,8 @@
 - { from: "/webinars/build-your-gpu-cloud/", to: "/events/", kind: page }
 - { from: "/webinars/distributed-cluster/", to: "/events/", kind: page }
 - { from: "/webinars/launch-public-cloud/", to: "/events/", kind: page }
-- { from: "/workshop/", to: "/ru/certification/", kind: section }
-- { from: "/workshop/labs/", to: "/ru/certification/", kind: page }
+- { from: "/workshop/", to: "/certification/", kind: section }
+- { from: "/workshop/labs/", to: "/certification/", kind: page }
 
 # IDP demo (team decision 2026-12-04)
 - { from: "/idp-app/", to: "/solutions/internal-developer-platform/", kind: page }
@@ -182,3 +182,25 @@
 - { from: "/compliance/pci-dss/", to: "/certification/", kind: page }
 
 # Aliases the withdrawn pages carried
+
+
+# Russian edition of the site withdrawn on 2026-12-10 (owner: remove
+# everything Russian from the site and the certification). /ru/ was a stub
+# to the home page; the certification pages go to their English editions.
+- { from: "/ru/", to: "/", kind: section }
+- { from: "/ru/certification/", to: "/certification/", kind: section }
+- { from: "/ru/certification/agreement/", to: "/certification/agreement/", kind: page }
+- { from: "/ru/certification/exam/", to: "/certification/exam/", kind: page }
+- { from: "/ru/certification/materials/", to: "/certification/materials/", kind: section }
+- { from: "/ru/certification/materials/all/", to: "/certification/materials/all/", kind: page }
+- { from: "/ru/certification/materials/architecture/", to: "/certification/materials/architecture/", kind: page }
+- { from: "/ru/certification/materials/catalog/", to: "/certification/materials/catalog/", kind: page }
+- { from: "/ru/certification/materials/cheatsheet/", to: "/certification/materials/cheatsheet/", kind: page }
+- { from: "/ru/certification/materials/cloud-native/", to: "/certification/materials/cloud-native/", kind: page }
+- { from: "/ru/certification/materials/networking/", to: "/certification/materials/networking/", kind: page }
+- { from: "/ru/certification/materials/observability/", to: "/certification/materials/observability/", kind: page }
+- { from: "/ru/certification/materials/tenants/", to: "/certification/materials/tenants/", kind: page }
+- { from: "/ru/certification/materials/virtualization/", to: "/certification/materials/virtualization/", kind: page }
+- { from: "/ru/certification/practice/", to: "/certification/practice/", kind: page }
+- { from: "/ru/certification/rules/", to: "/certification/rules/", kind: page }
+- { from: "/ru/certification/verify/", to: "/certification/verify/", kind: page }

@@ -9,7 +9,6 @@ layout: "v2-cert-lesson"
 card_text: "How the platform’s layers fit together."
 language: "en"
 url: "/certification/materials/architecture/"
-hreflang_ru: "/ru/certification/materials/architecture/"
 page_type: "flag-page"
 ---
 

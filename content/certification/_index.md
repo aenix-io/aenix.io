@@ -8,7 +8,6 @@ eyebrow: "Certification program · first level"
 layout: "v2-certification"
 language: "en"
 url: "/certification/"
-hreflang_ru: "/ru/certification/"
 page_type: "flag-page"
 ---
 

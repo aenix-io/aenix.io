@@ -9,7 +9,6 @@ layout: "v2-cert-lesson"
 card_text: "Review the Kubernetes terms used in the exam."
 language: "en"
 url: "/certification/materials/cloud-native/"
-hreflang_ru: "/ru/certification/materials/cloud-native/"
 page_type: "flag-page"
 ---
 

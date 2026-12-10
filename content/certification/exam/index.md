@@ -34,7 +34,6 @@ signin:
     down: "The service is unavailable. Try again later or message @tym83."
 language: "en"
 url: "/certification/exam/"
-hreflang_ru: "/ru/certification/exam/"
 page_type: "flag-page"
 ---
 

@@ -118,8 +118,8 @@ Browse all posts at [/blog/](https://aenix.io/blog/). Highlights of long-form te
 - [Cozystack Tour 2026 Europe](https://aenix.io/workshops/cozystack-tour-2026-europe/): free hands-on VMware migration workshops in Paris, Berlin, Warsaw, Copenhagen, Amsterdam, Milan, Madrid and London, 19 October – 6 November 2026, in English, in person or online
 - [Your AI. Your GPUs. Your Cloud. (USA)](https://aenix.io/workshops/cozystack-tour-2026-usa/): a free one-day, hands-on workshop for SaaS and product teams, six seats per city — move a legacy VM off VMware, storage, database and an AI feature off AWS onto your own GPU, burst to the public cloud for peaks; San Francisco Bay Area, Seattle, Austin, Washington, DC, Boston and New York, 17 November – 10 December 2026
 - [Webinars](https://aenix.io/webinars/): past sessions with Andrei Kvapil — [adding Kubernetes, databases and GPU to a provider's price list](https://aenix.io/webinars/launch-public-cloud/) (recording on YouTube), [building a GPU cloud](https://aenix.io/webinars/build-your-gpu-cloud/), [a cluster that survives a datacenter outage](https://aenix.io/webinars/distributed-cluster/)
-- [Certification](https://aenix.io/certification/): Ænix Certification for Cozystack — Fundamentals; free exam, 60 questions, 90 minutes, in English (study materials in English, with a Russian version at https://aenix.io/ru/certification/); the certificate is earned by passing the exam, workshop labs earn a separate badge
-- [Hands-on VMware migration workshop, August 2026](https://aenix.io/workshops/vmware-to-cozystack/): past workshops in Tashkent, Bishkek, Almaty and Astana, delivered in Russian
+- [Certification](https://aenix.io/certification/): Ænix Certification for Cozystack — Fundamentals; free exam, 60 questions, 90 minutes, in English (study materials in English); the certificate is earned by passing the exam, workshop labs earn a separate badge
+- [Hands-on VMware migration workshop, August 2026](https://aenix.io/workshops/vmware-to-cozystack/): past workshops in Tashkent, Bishkek, Almaty and Astana
 
 ## Authoritative facts (citation-ready)
 

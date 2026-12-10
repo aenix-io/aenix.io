@@ -11,7 +11,6 @@ card_kicker: "Quick reference"
 card_link: "Open cheat sheet"
 language: "en"
 url: "/certification/materials/cheatsheet/"
-hreflang_ru: "/ru/certification/materials/cheatsheet/"
 page_type: "flag-page"
 ---
 

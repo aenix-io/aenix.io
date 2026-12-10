@@ -9,6 +9,5 @@ robots: "noindex, follow"
 weight: 99
 language: "en"
 url: "/certification/materials/all/"
-hreflang_ru: "/ru/certification/materials/all/"
 page_type: "flag-page"
 ---

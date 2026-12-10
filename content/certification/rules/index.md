@@ -5,7 +5,6 @@ eyebrow: "CCF exam"
 layout: "v2-cert-page"
 language: "en"
 url: "/certification/rules/"
-hreflang_ru: "/ru/certification/rules/"
 page_type: "flag-page"
 ---
 

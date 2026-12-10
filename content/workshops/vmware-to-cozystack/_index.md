@@ -15,7 +15,6 @@ hero_tagline: "No theory for theory's sake: attendees migrated a real virtual ma
 hero_chips:
   - "Free of charge"
   - "Small groups"
-  - "Held in Russian"
 hero_primary: { text: "See the upcoming workshops", href: "#next" }
 hero_secondary: { text: "See the program", href: "#program" }
 speaker_photo: "images/workshops/timur-tukaev.png"
@@ -99,8 +98,6 @@ quick_facts:
     value: "Tashkent, Bishkek, Almaty, Astana — all four sessions took place in August 2026"
   - label: "Price"
     value: "Free; seats were limited"
-  - label: "Language"
-    value: "Russian; commands and materials are in English"
   - label: "Who it's for"
     value: "VMware administrators, sysadmins, infrastructure leads, technology executives, DevOps engineers"
   - label: "After the workshop"
@@ -113,8 +110,6 @@ faq:
     a: "Attendance was free. The August 2026 tour has finished, so there is nothing to register for on this page. The same workshop runs in English across [Europe in October–November 2026](/workshops/cozystack-tour-2026-europe/); in the [United States in November–December 2026](/workshops/cozystack-tour-2026-usa/) a new program adds moving off AWS and running AI on your own GPUs. Seats are deliberately limited: everyone gets real time at the terminal and an assistant's attention when needed."
   - q: "I run VMware but don't know Kubernetes. Will I keep up?"
     a: "Yes. The workshop is built for exactly your profile: everything is explained through VMware concepts you already know, and assistants are there whenever something doesn't work. Your experience is the foundation we build on."
-  - q: "What language is the workshop in?"
-    a: "Russian. Commands and materials are in English."
   - q: "What should I bring?"
     a: "A laptop with a browser — that's all. Your working environment is prepared in advance; there is nothing to install."
   - q: "Is this a sales presentation?"
@@ -122,7 +117,7 @@ faq:
   - q: "What exactly will I do with my own hands?"
     a: "Move a virtual machine off a running VMware server, deploy a database, publish a service to the network, see how monitoring and backups work — and, at the end, bring the whole setup back up from a single file."
   - q: "What happened after the workshop?"
-    a: "Each participant kept the test environment for another 30 days, received take-home lab exercises, and joined a chat where Cozystack maintainers answer questions. You can then take the free Ænix Certification for Cozystack — Fundamentals exam (60 questions, 90 minutes, in English); the certificate comes from passing the exam. Completing the labs earns a separate practice badge. The certification study materials are in English, with a Russian version at /ru/certification/."
+    a: "Each participant kept the test environment for another 30 days, received take-home lab exercises, and joined a chat where Cozystack maintainers answer questions. You can then take the free Ænix Certification for Cozystack — Fundamentals exam (60 questions, 90 minutes, in English); the certificate comes from passing the exam. Completing the labs earns a separate practice badge. The certification study materials are in English."
   - q: "We run Oracle, SAP, or specially licensed Windows. Will it migrate?"
     a: "Maybe not — and we will say so directly. Vendor licensing restrictions are one of the topics of the honest-limitations conversation. Bring your hardest case and get a straight answer."
   - q: "Can I bring my manager or a colleague?"
