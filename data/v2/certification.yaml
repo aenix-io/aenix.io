@@ -49,7 +49,7 @@ exam:
       title: "Labs and workshop"
       text: "Use the hands-on migration labs for practice outside the exam."
       link: "Open the labs"
-      url: "https://github.com/aenix-org/cozystack-migration-workshop"
+      url: "https://github.com/aenix-org/cozystack-workshop"
       new_tab: true
   # Exam facts from the previous Certification page. Not in the Figma; the
   # owner asked to keep them, shortened and collapsed (2026-12-04).
@@ -67,7 +67,8 @@ exam:
     note: "The program is in beta: the question bank is still growing and the passing score will be refined. A certificate issued during the beta is valid for the same 24 months."
 
 # id is the target of the header's Resources menu (nav.yaml).
-evidence:   # cards are plain text since /compliance/* was withdrawn (page map 2026-12-04)
+evidence:   # cards are plain text since /compliance/* was withdrawn (page map 2026-12-04);
+            # DORA and NIS2 link to their /resources/ checklists (2026-12-09)
   id: "security-compliance"
   title: "Security & compliance evidence"
   text: "Find the certificate scope, published tests and control mappings. Results from Cozystack describe the tested setup. Your deployment has its own scope and controls."
@@ -86,9 +87,13 @@ evidence:   # cards are plain text since /compliance/* was withdrawn (page map 2
     - icon: "server"
       title: "DORA"
       text: "Review platform evidence for resilience, incident handling and recovery."
+      link: "Open the checklist"
+      url: "/resources/dora-compliance-checklist/"
     - icon: "network"
       title: "NIS2"
       text: "Review the mapping of platform capabilities to risk-management measures."
+      link: "Open the checklist"
+      url: "/resources/nis2-compliance-checklist/"
     - icon: "shield-check"
       title: "GDPR"
       text: "See where residency, encryption and access controls can help."
