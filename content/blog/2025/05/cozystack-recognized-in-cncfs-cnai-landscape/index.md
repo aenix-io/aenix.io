@@ -7,14 +7,12 @@ author: "Timur Tukaev"
 type: "news"
 topics: ["Kubernetes", "Cozystack", "AI and ML", "GPU", "CNCF", "Platform Engineering"]
 language: "en"
-cover_image: "/img/blog/medium/cozystack-recognized-in-cncfs-cnai-landscape/cover.png"
+cover_image: "/img/blog/covers/cozystack-recognized-in-cncfs-cnai-landscape-2.jpg"
+images: ["/img/blog/covers/cozystack-recognized-in-cncfs-cnai-landscape-2.jpg"]
 source_url: "https://medium.com/@tym83/cozystack-recognized-in-cncfs-cnai-landscape-331f892b9639"
 primary_topic: "open-source-research"
 blog_topics: ["open-source-research", "ai-gpu"]
 cover_title: "Cozystack in the CNCF Cloud Native AI Landscape"
-# The cover_image is a screenshot/diagram/scan, kept in the body; until the
-# cover is redrawn the card shows the generated Figma-template cover.jpg.
-cover_placeholder: true
 # dateModified as before the 2026 redesign (front-matter-only edits on
 # 2026-12-03 are not content changes).
 lastmod: "2026-10-09T11:45:35+05:00"
