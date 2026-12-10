@@ -6,7 +6,8 @@ author: "Timur Tukaev"
 type: "article"
 topics: ["Open Source", "Kubernetes", "CNCF", "Cloud", "Game Servers", "Cozystack"]
 language: "en"
-cover_image: "/img/blog/medium/game-servers-on-cozystack-no-april-fools-joke/cover.png"
+cover_image: "/img/blog/covers/game-servers-on-cozystack-no-april-fools-joke-2.jpg"
+images: ["/img/blog/covers/game-servers-on-cozystack-no-april-fools-joke-2.jpg"]
 source_url: "https://blog.aenix.io/game-servers-on-cozystack-no-april-fools-joke-798704b32998"
 quiz:
   title: "Test yourself: Cozystack for game servers"
@@ -44,9 +45,6 @@ quiz:
 primary_topic: "cloud-providers"
 blog_topics: ["cloud-providers", "open-source-research"]
 cover_title: "Game Servers on Cozystack: No April Fools’ Joke"
-# The cover_image is a screenshot/diagram/scan, kept in the body; until the
-# cover is redrawn the card shows the generated Figma-template cover.jpg.
-cover_placeholder: true
 # dateModified as before the 2026 redesign (front-matter-only edits on
 # 2026-12-03 are not content changes).
 lastmod: "2026-10-08T12:35:22+05:00"
