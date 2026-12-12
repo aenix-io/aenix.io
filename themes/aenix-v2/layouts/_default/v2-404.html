@@ -20,6 +20,7 @@
 {{- end -}}
 <html lang="{{ site.LanguageCode | default "en" }}" data-theme="dark">
 <head>
+  {{ partial "app-route-redirect.html" . }}
   {{ partial "v2/head.html" . }}
 </head>
 <body class="v2 v2-404">
