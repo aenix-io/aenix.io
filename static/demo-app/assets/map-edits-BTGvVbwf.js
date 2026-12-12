@@ -1,0 +1,1 @@
+function e(e,n,r,i){let a=t(n),o=t(r),s={...e??{}};for(let e of new Set([...a.keys(),...o.keys()])){let t=o.get(e);t?JSON.stringify(a.get(e))!==JSON.stringify(t)&&(s[e]=i(t)):delete s[e]}return e===void 0&&Object.keys(s).length===0?void 0:s}function t(e){return new Map(e.filter(e=>e.name.trim()).map(e=>[e.name.trim(),e]))}export{e as t};
