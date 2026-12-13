@@ -157,6 +157,10 @@
 @keyframes dl-spin { to { transform: rotate(360deg); } }
 .dl-form__status { color: var(--text-heading); font-size: var(--fs-small); line-height: 20px; font-weight: 700; }
 .dl-form__trap { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+/* Cloudflare Turnstile runs "interaction-only": the slot stays empty unless
+   Cloudflare asks this visitor to confirm, so the Figma layout is kept. */
+.dl-form__turnstile { width: 100%; }
+.dl-form__turnstile:empty { position: absolute; }   /* out of the grid flow, no extra gap, still rendered */
 
 .dl-form__done { opacity: 0; transform: translateY(6px); transition: opacity var(--dur-base) var(--ease-out), transform var(--dur-base) var(--ease-out); }
 .dl-form__done.is-in { opacity: 1; transform: none; }

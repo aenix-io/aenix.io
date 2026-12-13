@@ -3,12 +3,11 @@
        Context: dict "page" (the page), "form" (data/v2/resources/download.yaml
        → form), "slug" (the lead-magnet key of the pipedrive-form shortcode).
 
-       While form.endpoint is empty the resource's own Pipedrive form stays,
-       unchanged: same form per resource, UTM restore, lazy loader, redirect to
-       /resources/<slug>/thank-you/ set in Pipedrive, and the generate_lead
-       event from /js/aenix-events.js (.pipedrive-form--lead-magnet). The
-       site's own form below then shows only with ?form=preview
-       (v2/js/download.js), where it validates and sends nothing. */ -}}
+       With form.endpoint set, the site's own form sends the e-mail to the
+       booking service (v2/js/download.js), which records the Pipedrive lead
+       and returns the /resources/<slug>/thank-you/ page with the file. With
+       it empty, the resource's own Pipedrive embed stays and the site's form
+       shows only with ?form=preview, where it validates and sends nothing. */ -}}
 {{- $f := .form -}}
 {{- $p := .page -}}
 {{- $native := ne ($f.endpoint | default "") "" -}}
@@ -20,7 +19,7 @@
     {{- if not $native }}
     <div class="dl-form__embed" data-dl-embed>{{ printf "{{< pipedrive-form type=\"lead-magnet\" resource=%q >}}" .slug | $p.RenderString }}</div>
     {{- end }}
-    <form class="dl-form__form" data-dl-form data-endpoint="{{ $f.endpoint }}" novalidate{{ if not $native }} hidden{{ end }}
+    <form class="dl-form__form" data-dl-form data-endpoint="{{ $f.endpoint }}"{{ if and $native $f.turnstile_sitekey }} data-turnstile="{{ $f.turnstile_sitekey }}"{{ end }} novalidate{{ if not $native }} hidden{{ end }}
           data-msg-invalid="{{ $f.invalid }}" data-msg-sending="{{ $f.sending }}">
       <div class="dl-field" data-dl-field>
         <label class="dl-field__label" for="dl-email">{{ $f.label }}</label>
@@ -29,6 +28,7 @@
       </div>
       {{- /* Honeypot: real people never see or fill it. */}}
       <div class="dl-form__trap" aria-hidden="true"><label>Website <input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+      {{- if and $native $f.turnstile_sitekey }}<div class="dl-form__turnstile" data-dl-turnstile></div>{{ end }}
       <button class="btn btn--primary dl-form__submit" type="submit"><span class="dl-form__spinner" aria-hidden="true"></span><span data-dl-label>{{ $f.submit }}</span></button>
       <p class="dl-form__status" role="alert" data-dl-status hidden>{{ $f.failed }} <a href="mailto:{{ site.Params.email }}">{{ site.Params.email }}</a></p>
     </form>
