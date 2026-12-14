@@ -1,0 +1,50 @@
+# /cases/ai-universal-installer/ — no Figma frame; built on the case template (285:4913).
+industry: Telecom · Systems integrator
+title: A portable AI platform
+accent: for a telecom operator
+lead: "A telecom operator and integrator built a corporate AI platform on Cozystack. It deploys the same distribution inside a state-owned customer’s environment, where the data stays."
+outcome: { value: "2", label: Delivery models, scope: "Its own cloud and the customer’s environment, from one distribution" }
+stats: [ { value: "141/141", label: Managed releases ready }, { value: "12–20 ms", label: Between the GPU and main sites } ]
+challenge:
+  title: Sell AI services, not hardware and licences.
+  paragraphs:
+    - The integrator was building a corporate AI platform for a large state-owned transport company. It wanted to move from selling hardware and licences to a long-term service contract.
+    - "Mixed legacy hardware and virtualisation slowed new services down. The same platform had to run in-house and inside the customer’s environment, with data kept within its boundary."
+  panel: Project requirements
+  needs:
+    - { title: One orchestrator, text: "Run on bare metal, existing virtualisation and third-party clouds." }
+    - { title: Self-service tenants, text: "Let each team order databases, Kubernetes, S3, vector databases and GPU VMs." }
+    - { title: One distribution, text: "Ship the platform and the integrator’s services into the customer’s environment." }
+architecture:
+  title: One distribution, two places to run it.
+  text: "Cozystack provides storage, networking, virtualisation, GPUs and a service catalogue. The integrator’s AI services run on top in isolated tenants."
+  diagram: AI platform distribution
+  rows:
+    - { type: band, tone: card, title: "The integrator’s AI services", text: "LLM assistants · RAG search over documents · ML and computer vision" }
+    - { type: vertical }
+    - { type: band, tone: card, title: Tenants, text: "Dev, staging and prod per tenant · Keycloak sign-in · RBAC and quotas" }
+    - { type: vertical }
+    - { type: band, tone: page, title: Cozystack, text: "LINSTOR · Cilium and Kube-OVN · KubeVirt · GPU passthrough · service catalogue" }
+    - { type: split, cols: 2 }
+    - { type: cards, items: [ { icon: server, title: Main data centre, text: Main cluster and managed services. }, { icon: cpu, title: GPU data centre, text: "GPU node 12–20 ms away, joined over WireGuard." } ] }
+  note: "A multi-cluster proxy republishes the remote GPU services every five minutes, so tenants reach the models as ordinary Kubernetes services."
+implementation:
+  title: What had to change
+  items:
+    - { icon: database, title: Vector search for RAG, text: Qdrant was packaged as a Cozystack app and deployed next to the GPU workloads in about a week. }
+    - { icon: cpu, title: NVIDIA Dynamo inference, text: "A platform package renders a full Dynamo stack, raising GPU utilisation with disaggregated serving and KV-cache-aware routing." }
+    - { icon: network, title: GPUs in another data centre, text: An encrypted WireGuard tunnel joins the GPU node to the main cluster 12–20 ms away. }
+results:
+  title: Where the project stands
+  items:
+    - { icon: check, title: Production cluster ready, text: "All 141 managed releases are ready, with every catalogue service type available." }
+    - { icon: sparkles, title: AI services on remote GPUs, text: "The Dynamo inference stack, an LLM gateway, Qdrant and speech recognition run on the GPU cluster." }
+    - { icon: cloud, title: Customer rollout under way, text: "The same distribution is moving into production on the customer’s infrastructure." }
+  roadmap: { title: Roadmap at publication, text: "Distributed training and serving, then MLOps and a data lake, plus token-based billing under a long-term service contract." }
+  disclosure: This case is published anonymously. The integrator and end customer are described by profile. A reference call is available under NDA.
+related:
+  cards: [hybrid, dataai]
+cta:
+  title: Shipping a platform to your customers?
+  text: "Tell us where your services need to run. We can walk through one distribution for your own cloud and your customers’ environments."
+  secondary: { label: Explore AI Cloud, url: /solutions/ai-cloud-platform/ }

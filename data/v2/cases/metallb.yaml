@@ -1,0 +1,48 @@
+# /cases/metallb-evpn-address-mobility/ — no Figma frame; built on the case template (285:4913).
+industry: Public cloud · Hosting provider
+title: Public IPs
+accent: that follow the workload
+lead: "A hosting provider made its Kubernetes nodes part of its EVPN fabric. Public addresses now move with tenant VMs and services, and replies leave through the right gateway."
+outcome: { value: "1", label: Configuration for every node, scope: Replaces six manual commands per subnet per node }
+stats: [ { value: EVPN, label: Routes announced by each node }, { value: "3", label: Network modes side by side } ]
+challenge:
+  title: Public addresses were tied to a rack.
+  paragraphs:
+    - "The provider runs tenant VMs, GPU machines, managed Kubernetes and LoadBalancer services on bare metal, all with public addresses from its own subnets. Its network is an EVPN fabric, and the nodes did not take part in it."
+    - "With MetalLB in L2 mode, replies left through the node’s default gateway, so connections failed in one direction. Addresses also lived on VLANs, so moving a VM or service to another rack broke its traffic."
+  panel: What the provider needed
+  needs:
+    - { title: Correct return path, text: Send replies through the gateway that received the traffic. }
+    - { title: Addresses that move, text: Keep a public IP when its VM or service moves to another node. }
+    - { title: Gradual migration, text: Keep existing VLAN segments running during the move. }
+architecture:
+  title: "Every node joins the provider’s fabric."
+  text: "vlan-router runs on each node. It builds interfaces, routing tables and policy rules from one configuration and announces local addresses to the fabric over BGP."
+  diagram: Hosting provider network
+  rows:
+    - { type: band, tone: card, title: Provider EVPN fabric, text: "VXLAN between racks · reachability carried by BGP" }
+    - { type: vertical }
+    - { type: band, tone: page, title: vlan-router on every node, text: "One DaemonSet · one configuration for all nodes" }
+    - { type: split, cols: 3 }
+    - { type: cards, items: [ { icon: network, title: Interfaces and tables, text: VLAN and VXLAN interfaces with a routing table per network. }, { icon: shield-check, title: Policy rules, text: "Replies use the subnet’s gateway; cluster traffic stays on the main table." }, { icon: globe, title: EVPN announcements, text: Type-2 and Type-3 routes for the addresses on each node. } ] }
+  support: [ { icon: server, title: MetalLB, text: Still decides which node owns each LoadBalancer address. }, { icon: cloud, title: Upstream gateway, text: "Gets periodic ARP from the owning node where the provider’s router needs it." } ]
+  note: "Three modes share one configuration format: VXLAN with EVPN, VXLAN without BGP, and plain VLAN for segments that stay as they are. They run side by side on the same nodes."
+implementation:
+  title: What the rollout uncovered
+  items:
+    - { icon: search, title: One address stopped working, text: "ARP for a tenant address answered, but traffic never arrived. The EVPN route, remote VTEP and forwarding entry were all in place." }
+    - { icon: network, title: The cause was upstream, text: The gateway kept a MAC binding from when an address could only live behind one port. }
+    - { icon: check, title: Removing it fixed the path, text: "Most of the migration was finding assumptions like this one, made years before addresses could move." }
+results:
+  title: What changed for the provider
+  items:
+    - { icon: globe, title: Addresses follow workloads, text: "Tenant VMs, including GPU machines moved to new hardware, keep their public IPs across nodes." }
+    - { icon: check, title: Replies take the right path, text: "Return traffic leaves through the gateway that received it, and traffic inside the cluster is unaffected." }
+    - { icon: code, title: One configuration for every node, text: "Six manual commands per subnet per node became a few lines of YAML, applied the same way on new and reinstalled nodes." }
+  disclosure: This case is published anonymously. A customer reference is available under NDA on request.
+related:
+  cards: [swiss, portal]
+cta:
+  title: Routing public IPs on bare metal?
+  text: "Tell us how your network is built. We can walk through how nodes, addresses and gateways would fit together."
+  secondary: { label: Explore Public Cloud, url: /solutions/public-cloud-platform/ }

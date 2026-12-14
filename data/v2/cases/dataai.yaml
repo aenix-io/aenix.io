@@ -1,0 +1,47 @@
+# /cases/internal-data-and-ai-platform/ — no Figma frame; built on the case template (285:4913).
+industry: Enterprise · Data and AI
+title: One platform
+accent: for internal data and AI
+lead: "An organisation is building one internal platform for analytics, data lakes, model training and AI services, with GPU pools shared between teams. GPU support is live and AI services are in rollout."
+outcome: { value: "1", label: Scheduler for pods and VMs, scope: Its usage metrics feed billing and analytics }
+stats: [ { value: Phase 1, label: GPU support complete }, { value: "~70%", label: AI-services MVP done } ]
+challenge:
+  title: Data and AI usually end up on two stacks.
+  paragraphs:
+    - "Analytics, data lakes, model training and model serving need the same storage, scheduling, quotas and pipelines. Built separately, they become two operating models and a copy of every dataset."
+    - The organisation also needed to share GPUs between teams without leaving cards idle and to measure usage closely enough to charge internal consumers.
+  panel: Project requirements
+  needs:
+    - { title: One platform, text: Serve data management and AI services from shared infrastructure. }
+    - { title: Shared GPU capacity, text: Pool GPUs with quotas per tenant and per project. }
+    - { title: Measured usage, text: Account for consumption precisely enough for chargeback. }
+architecture:
+  title: Shared GPU pools under one scheduler.
+  text: "GPU pools with quotas per tenant feed one scheduler that places both pods and virtual machines. Data services and pipelines run on top."
+  diagram: Internal data and AI platform
+  rows:
+    - { type: cards, items: [ { icon: database, title: Data services, text: "S3 storage, databases and model artefacts." }, { icon: code, title: GitOps pipelines, text: Automated data and model pipelines. }, { icon: sparkles, title: AI services, text: "Model development, training and serving." } ] }
+    - { type: join, cols: 3 }
+    - { type: band, tone: page, title: One scheduler for pods and VMs, text: "GPU pools · quotas per tenant and project · usage metrics" }
+  support: [ { icon: cpu, title: GPU lifecycle, text: "Provisioning, drivers, passthrough to VMs, upgrades and decommissioning." }, { icon: receipt-text, title: Billing and inventory, text: "Quotas, tariffs, consumption, and every card’s location and state." } ]
+  note: "Full automation covers NVIDIA cards. GPUs from other vendors are supported through passthrough, with automation for them on the roadmap."
+implementation:
+  title: What the platform already does
+  items:
+    - { icon: cpu, title: Fast GPU allocation, text: "Projects get a GPU or vGPU quickly, and released cards go back into the pool." }
+    - { icon: layers, title: Isolated team spaces, text: Each team works in its own tenant on shared hardware. }
+    - { icon: receipt-text, title: Usage you can bill, text: "Utilisation, load and idle capacity are reported per tenant, with limits and tariffs." }
+results:
+  title: Where the project stands
+  items:
+    - { icon: check, title: GPU support complete, text: "NVIDIA automation, passthrough for other vendors, monitoring and resource accounting are in place." }
+    - { icon: sparkles, title: AI-services MVP in progress, text: "About 70% through a two-month phase: AI services in the dashboard, more GPU vendors and popular self-hosted models." }
+    - { icon: layers, title: Expanded services next, text: "A three-month phase adds better orchestration of AI services, an enterprise GPU toolset and MIG support." }
+  roadmap: { title: After that, text: Fine-tuning in the AI platform and automation for GPUs from other vendors. }
+  disclosure: This case describes a project in rollout and is published anonymously. A customer reference is available under NDA on request.
+related:
+  cards: [hybrid, h100]
+cta:
+  title: Sharing GPUs across teams?
+  text: "Tell us how your teams use GPUs today. We can walk through pools, quotas and chargeback for your setup."
+  secondary: { label: Explore AI Cloud, url: /solutions/ai-cloud-platform/ }

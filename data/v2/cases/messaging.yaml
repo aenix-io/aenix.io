@@ -1,0 +1,46 @@
+# /cases/bare-metal-kubernetes-messaging-saas/ — no Figma frame; built on the case template (285:4913).
+industry: SaaS · Messaging API
+title: Bare-metal Kubernetes
+accent: for a messaging SaaS
+lead: "A messaging-API service moved about 25,000 customer instances from 13 Proxmox hosts to one GitOps-managed Cozystack cluster, without rewriting its application."
+outcome: { value: "13", label: Proxmox hosts retired, scope: Replaced by one bare-metal Cozystack cluster }
+stats: [ { value: "25,000+", label: Customer instances }, { value: "~1 week", label: To first production workloads } ]
+challenge:
+  title: Manual hosts could not keep up with growth.
+  paragraphs:
+    - "Each customer gets an isolated messenger instance, and the service was adding hundreds a day. About 13 Proxmox hosts carried the load, and adding a host was manual work that put the cluster at risk."
+    - "Data had to stay in the country, and an earlier self-managed Kubernetes attempt had failed on expired certificates. The team wanted Kubernetes without rewriting the application."
+  panel: Project requirements
+  needs:
+    - { title: Automated provisioning, text: Onboard hundreds of customers a day without manual hypervisor work. }
+    - { title: Managed data on owned hardware, text: "Run MongoDB, PostgreSQL and RabbitMQ without an external database service." }
+    - { title: No application rewrite, text: Keep the existing containers-in-VMs model. }
+architecture:
+  title: One declarative cluster on bare metal.
+  text: "Eight Talos nodes run Cozystack, with node configuration and encrypted secrets in Git. KubeVirt VMs host the existing customer containers unchanged."
+  diagram: Messaging SaaS platform
+  rows:
+    - { type: cards, items: [ { icon: server, title: Customer instances, text: "About 25,000 containers in KubeVirt VMs." }, { icon: database, title: Managed data, text: "MongoDB, PostgreSQL and RabbitMQ." }, { icon: code, title: API services, text: Nested Kubernetes deployed by ArgoCD. } ] }
+    - { type: join, cols: 3 }
+    - { type: band, tone: page, title: Cozystack on Talos, text: "8 bare-metal nodes · 3 control-plane nodes · LINSTOR / DRBD on ZFS" }
+  support: [ { icon: cloud, title: SeaweedFS S3, text: Object storage for media and backups. }, { icon: layers, title: Observability, text: "VictoriaMetrics, VictoriaLogs and Grafana from day one." } ]
+implementation:
+  title: Three phases
+  items:
+    - { icon: server, title: Platform stand-up, text: "The first server became the management cluster. A golden VM image and the team’s Ansible roles moved the first production containers." }
+    - { icon: code, title: API services into Kubernetes, text: "A separate workload cluster runs the Go API services, deployed from GitLab through ArgoCD." }
+    - { icon: layers, title: Host-by-host migration, text: "Each instance keeps its state in S3, so containers moved with seconds of interruption and every Proxmox host was retired." }
+results:
+  title: What changed for the SaaS team
+  items:
+    - { icon: check, title: One cluster for the whole service, text: "Customer instances, managed databases and API services run on one bare-metal cluster. The Proxmox fleet is retired." }
+    - { icon: code, title: A VM is one line in Git, text: "Nodes, VMs and services are declarative changes. One engineer operates the platform, backed by L3 support." }
+    - { icon: layers, title: Work went upstream, text: A MongoDB app and the RabbitMQ v4 chart landed in Cozystack. There is no private fork. }
+  roadmap: { title: Roadmap at publication, text: "Shard customer instances across a bounded set of pods, finish the internal developer platform and expand S3 storage." }
+  disclosure: This case is published anonymously. A customer reference is available under NDA on request.
+related:
+  cards: [bank, swiss]
+cta:
+  title: Moving off Proxmox?
+  text: Tell us how many hosts and workloads you run. We can walk through a host-by-host migration for your setup.
+  secondary: { label: Explore Enterprise Cloud, url: /solutions/enterprise-cloud-platform/ }
