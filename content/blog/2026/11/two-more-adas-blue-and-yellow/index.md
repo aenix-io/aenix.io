@@ -3,7 +3,8 @@ title: "Paleocomputing, part 4: Two more Adas — rebuilding the blue and yellow
 description: "BLUE and YELLOW, the designs dropped from the 1978 Pentagon language tender, rebuilt: self-hosting compilers, Dijkstra's THE and Kubernetes."
 seo_title: "Two more Adas: rebuilding BLUE and YELLOW from 1978"
 date: "2026-11-17"
-cover_image: "/img/blog/covers/two-more-adas-blue-and-yellow.jpg"
+cover_image: "/img/blog/covers/two-more-adas-blue-and-yellow-2.jpg"
+images: ["/img/blog/covers/two-more-adas-blue-and-yellow-2.jpg"]
 lastmod: "2026-11-17"
 series: "Paleocomputing"
 author: "Timur Tukaev"
@@ -71,9 +72,6 @@ quiz:
 primary_topic: "open-source-research"
 blog_topics: ["open-source-research"]
 cover_title: "Paleocomputing 4 · Blue and Yellow"
-# The cover_image is a screenshot/diagram/scan, kept in the body; until the
-# cover is redrawn the card shows the generated Figma-template cover.jpg.
-cover_placeholder: true
 ---
 
 In February 1978, four teams handed the US Department of Defense their preliminary designs for the language that, a year later, would be named Ada. The designs were anonymized, and instead of company names they carried colours. Green came from Jean Ichbiah's French-American team, Red from Intermetrics in Boston, Blue from SofTech, and Yellow from SRI International, a research institute in California. That spring, Green and Red went through to the second round, Blue and Yellow went into the archive, and a year after that Green won and became Ada.

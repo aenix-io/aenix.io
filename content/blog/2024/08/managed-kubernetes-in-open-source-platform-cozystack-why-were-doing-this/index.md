@@ -7,7 +7,8 @@ author: "Timur Tukaev"
 type: "article"
 topics: ["Kubernetes", "Cozystack", "Multi-tenancy", "Observability", "Terraform"]
 language: "en"
-cover_image: "/img/blog/medium/managed-kubernetes-in-open-source-platform-cozystack-why-were-doing-this/cover.png"
+cover_image: "/img/blog/covers/managed-kubernetes-in-open-source-platform-cozystack-why-were-doing-this-2.jpg"
+images: ["/img/blog/covers/managed-kubernetes-in-open-source-platform-cozystack-why-were-doing-this-2.jpg"]
 source_url: "https://medium.com/@tym83/managed-kubernetes-in-open-source-platform-cozystack-why-were-doing-this-94d42c7c48da"
 quiz:
   title: "Test yourself: managed Kubernetes in Cozystack"
@@ -45,9 +46,6 @@ quiz:
 primary_topic: "cloud-providers"
 blog_topics: ["cloud-providers", "platform-operations"]
 cover_title: "Managed Kubernetes in Cozystack: why we’re doing this"
-# The cover_image is a screenshot/diagram/scan, kept in the body; until the
-# cover is redrawn the card shows the generated Figma-template cover.jpg.
-cover_placeholder: true
 # dateModified as before the 2026 redesign (front-matter-only edits on
 # 2026-12-03 are not content changes).
 lastmod: "2026-10-09T11:44:28+05:00"

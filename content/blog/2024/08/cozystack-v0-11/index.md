@@ -3,7 +3,8 @@ title: "Cozystack v0.11: S3 Buckets, Better Tenant Isolation and UI Enhancements
 seo_title: "Cozystack v0.11: S3 buckets and tenant isolation"
 description: "The Cozystack v0.11 release is now available for download, installation, or updating current installations."
 date: "2024-08-15"
-cover_image: "/img/blog/medium/cozystack-v0-11/01.jpg"
+cover_image: "/img/blog/covers/cozystack-v0-11-2.jpg"
+images: ["/img/blog/covers/cozystack-v0-11-2.jpg"]
 author: "Timur Tukaev"
 type: "announcement"
 topics: ["Kubernetes", "Cozystack", "Cilium", "Talos", "LINSTOR", "Multi-tenancy"]
@@ -14,9 +15,6 @@ companion_label: "Need SLA-backed support for Cozystack? See enterprise support 
 primary_topic: "platform-operations"
 blog_topics: ["platform-operations", "networking-storage"]
 cover_title: "Cozystack v0.11: S3 Buckets and Better Tenant Isolation"
-# The cover_image is a screenshot/diagram/scan, kept in the body; until the
-# cover is redrawn the card shows the generated Figma-template cover.jpg.
-cover_placeholder: true
 # dateModified as before the 2026 redesign (front-matter-only edits on
 # 2026-12-03 are not content changes).
 lastmod: "2026-10-09T11:44:29+05:00"

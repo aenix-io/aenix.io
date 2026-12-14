@@ -3,7 +3,8 @@ title: "Build your own fraud detection on Cozystack: a legacy card switch, GitOp
 seo_title: "Hands-on Cozystack workshop: real-time card fraud detection"
 description: "A two-hour hands-on Cozystack workshop: real-time card fraud detection around a legacy switch with Kafka, Redis, PostgreSQL, Flux, ClickHouse and a local LLM."
 date: "2026-11-26"
-cover_image: "/img/blog/covers/cozystack-fraud-detection-workshop.jpg"
+cover_image: "/img/blog/covers/cozystack-fraud-detection-workshop-2.jpg"
+images: ["/img/blog/covers/cozystack-fraud-detection-workshop-2.jpg"]
 author: "Timur Tukaev"
 type: "tutorial"
 topics: ["Cozystack", "Kubernetes", "Financial Services", "KubeVirt", "Platform Engineering", "AI/ML"]
@@ -77,9 +78,6 @@ cover_title: "Build your own fraud detection on Cozystack"
 pinned: true
 title_accent: "fraud detection"
 featured_cta: "Read the workshop"   # button on the featured card (Figma)
-# The cover_image is a screenshot/diagram/scan, kept in the body; until the
-# cover is redrawn the card shows the generated Figma-template cover.jpg.
-cover_placeholder: true
 # dateModified as before the 2026 redesign (front-matter-only edits on
 # 2026-12-03 are not content changes).
 lastmod: "2026-11-26T04:53:38-06:00"

@@ -7,14 +7,12 @@ author: "Andrei Kvapil"
 type: "article"
 topics: ["Kubernetes", "DevOps", "Open Source", "Cozystack"]
 language: "en"
-cover_image: "/img/blog/medium/how-we-built-a-dynamic-kubernetes-api-server-for-the-api-aggregation-layer-in-cozystack/cover.png"
+cover_image: "/img/blog/covers/how-we-built-a-dynamic-kubernetes-api-server-for-the-api-aggregation-layer-in-cozystack-2.jpg"
+images: ["/img/blog/covers/how-we-built-a-dynamic-kubernetes-api-server-for-the-api-aggregation-layer-in-cozystack-2.jpg"]
 source_url: "https://medium.com/p/15709a183c86"
 primary_topic: "platform-operations"
 blog_topics: ["platform-operations", "open-source-research"]
 cover_title: "How we built a dynamic Kubernetes API Server"
-# The cover_image is a screenshot/diagram/scan, kept in the body; until the
-# cover is redrawn the card shows the generated Figma-template cover.jpg.
-cover_placeholder: true
 # dateModified as before the 2026 redesign (front-matter-only edits on
 # 2026-12-03 are not content changes).
 lastmod: "2026-10-08T10:49:50+05:00"

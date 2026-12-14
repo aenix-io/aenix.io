@@ -7,16 +7,14 @@ author: "Timur Tukaev"
 type: "announcement"
 topics: ["Cozystack", "Talos", "Multi-tenancy", "Observability", "Storage"]
 language: "en"
-cover_image: "/img/blog/medium/cozystack-v0-36/cover.png"
+cover_image: "/img/blog/covers/cozystack-v0-36-2.jpg"
+images: ["/img/blog/covers/cozystack-v0-36-2.jpg"]
 source_url: "https://medium.com/@tym83/cozystack-v0-36-dfa5a10bd86a"
 companion_landing: "/pricing/"
 companion_label: "Need SLA-backed support for Cozystack? See enterprise support →"
 primary_topic: "platform-operations"
 blog_topics: ["platform-operations", "networking-storage"]
 cover_title: "Cozystack v0.36: S3 Encryption and Kube-OVN Health"
-# The cover_image is a screenshot/diagram/scan, kept in the body; until the
-# cover is redrawn the card shows the generated Figma-template cover.jpg.
-cover_placeholder: true
 # dateModified as before the 2026 redesign (front-matter-only edits on
 # 2026-12-03 are not content changes).
 lastmod: "2026-10-09T11:45:21+05:00"

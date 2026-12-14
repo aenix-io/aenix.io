@@ -4,8 +4,8 @@ description: "How we will compute in 10–20 years, what in Kubernetes stands in
 seo_title: "Infrastructure of tomorrow: Kubernetes without nodes"
 date: "2026-11-09"
 lastmod: "2026-11-09"
-cover_image: "/img/blog/covers/infrastructure-of-tomorrow-kubernetes-without-nodes.jpg"
-images: ["/img/blog/covers/infrastructure-of-tomorrow-kubernetes-without-nodes.jpg"]
+cover_image: "/img/blog/covers/infrastructure-of-tomorrow-kubernetes-without-nodes-2.jpg"
+images: ["/img/blog/covers/infrastructure-of-tomorrow-kubernetes-without-nodes-2.jpg"]
 author: "Timur Tukaev"
 type: "article"
 topics: ["Kubernetes", "Cozystack", "Open Source", "Distributed Systems", "AI and ML", "GPU"]
@@ -75,9 +75,6 @@ quiz:
 primary_topic: "open-source-research"
 blog_topics: ["open-source-research"]
 cover_title: "Infrastructure of tomorrow: Kubernetes without nodes"
-# The cover_image is a screenshot/diagram/scan, kept in the body; until the
-# cover is redrawn the card shows the generated Figma-template cover.jpg.
-cover_placeholder: true
 ---
 
 

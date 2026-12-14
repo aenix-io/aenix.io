@@ -7,16 +7,14 @@ author: "Timur Tukaev"
 type: "announcement"
 topics: ["Kubernetes", "Cozystack", "KubeVirt", "Cilium", "Talos", "LINSTOR"]
 language: "en"
-cover_image: "/img/blog/medium/cozystack-v0-34/cover.png"
+cover_image: "/img/blog/covers/cozystack-v0-34-2.jpg"
+images: ["/img/blog/covers/cozystack-v0-34-2.jpg"]
 source_url: "https://medium.com/@tym83/cozystack-v0-34-d66557a0deeb"
 companion_landing: "/pricing/"
 companion_label: "Need SLA-backed support for Cozystack? See enterprise support →"
 primary_topic: "platform-operations"
 blog_topics: ["platform-operations", "virtual-machines", "networking-storage"]
 cover_title: "Cozystack v0.34"
-# The cover_image is a screenshot/diagram/scan, kept in the body; until the
-# cover is redrawn the card shows the generated Figma-template cover.jpg.
-cover_placeholder: true
 # dateModified as before the 2026 redesign (front-matter-only edits on
 # 2026-12-03 are not content changes).
 lastmod: "2026-10-09T11:42:43+05:00"
