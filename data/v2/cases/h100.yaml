@@ -19,6 +19,7 @@ architecture:
   title: A private GPU cloud on one server.
   text: "Cozystack runs on k3s over Ubuntu. All eight GPUs pass through to one isolated tenant VM, where the company’s own Kubernetes runs the inference workers."
   diagram: Inference server
+  look: arch
   rows:
     - { type: cards, items: [ { icon: layers, title: Queued jobs, text: "API gateway, RabbitMQ, GPU workers and a webhook callback." }, { icon: network, title: Synchronous inference, text: HTTP endpoints scaled by KEDA on request rate. } ] }
     - { type: join, cols: 2 }

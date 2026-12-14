@@ -19,6 +19,7 @@ architecture:
   title: "Every node joins the provider’s fabric."
   text: "vlan-router runs on each node. It builds interfaces, routing tables and policy rules from one configuration and announces local addresses to the fabric over BGP."
   diagram: Hosting provider network
+  look: arch
   rows:
     - { type: band, tone: card, title: Provider EVPN fabric, text: "VXLAN between racks · reachability carried by BGP" }
     - { type: vertical }

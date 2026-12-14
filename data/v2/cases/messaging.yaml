@@ -19,10 +19,11 @@ architecture:
   title: One declarative cluster on bare metal.
   text: "Eight Talos nodes run Cozystack, with node configuration and encrypted secrets in Git. KubeVirt VMs host the existing customer containers unchanged."
   diagram: Messaging SaaS platform
+  look: arch
   rows:
     - { type: cards, items: [ { icon: server, title: Customer instances, text: "About 25,000 containers in KubeVirt VMs." }, { icon: database, title: Managed data, text: "MongoDB, PostgreSQL and RabbitMQ." }, { icon: code, title: API services, text: Nested Kubernetes deployed by ArgoCD. } ] }
     - { type: join, cols: 3 }
-    - { type: band, tone: page, title: Cozystack on Talos, text: "8 bare-metal nodes · 3 control-plane nodes · LINSTOR / DRBD on ZFS" }
+    - { type: band, tone: card, title: Cozystack on Talos, text: "8 bare-metal nodes · 3 control-plane nodes · LINSTOR / DRBD on ZFS" }
   support: [ { icon: cloud, title: SeaweedFS S3, text: Object storage for media and backups. }, { icon: layers, title: Observability, text: "VictoriaMetrics, VictoriaLogs and Grafana from day one." } ]
 implementation:
   title: Three phases

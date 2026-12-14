@@ -19,10 +19,11 @@ architecture:
   title: Shared GPU pools under one scheduler.
   text: "GPU pools with quotas per tenant feed one scheduler that places both pods and virtual machines. Data services and pipelines run on top."
   diagram: Internal data and AI platform
+  look: arch
   rows:
     - { type: cards, items: [ { icon: database, title: Data services, text: "S3 storage, databases and model artefacts." }, { icon: code, title: GitOps pipelines, text: Automated data and model pipelines. }, { icon: sparkles, title: AI services, text: "Model development, training and serving." } ] }
     - { type: join, cols: 3 }
-    - { type: band, tone: page, title: One scheduler for pods and VMs, text: "GPU pools · quotas per tenant and project · usage metrics" }
+    - { type: band, tone: card, title: One scheduler for pods and VMs, text: "GPU pools · quotas per tenant and project · usage metrics" }
   support: [ { icon: cpu, title: GPU lifecycle, text: "Provisioning, drivers, passthrough to VMs, upgrades and decommissioning." }, { icon: receipt-text, title: Billing and inventory, text: "Quotas, tariffs, consumption, and every card’s location and state." } ]
   note: "Full automation covers NVIDIA cards. GPUs from other vendors are supported through passthrough, with automation for them on the roadmap."
 implementation:

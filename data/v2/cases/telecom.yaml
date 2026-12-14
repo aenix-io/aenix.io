@@ -19,6 +19,7 @@ architecture:
   title: One distribution, two places to run it.
   text: "Cozystack provides storage, networking, virtualisation, GPUs and a service catalogue. The integrator’s AI services run on top in isolated tenants."
   diagram: AI platform distribution
+  look: arch
   rows:
     - { type: band, tone: card, title: "The integrator’s AI services", text: "LLM assistants · RAG search over documents · ML and computer vision" }
     - { type: vertical }
