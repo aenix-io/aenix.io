@@ -112,6 +112,8 @@ function initDownload() {
     done.focus();
   }
 
+  /* Only for a visitor who stays here: the thank-you page counts its own
+     visitors (static/js/aenix-events.js), and a lead must count once. */
   function lead() {
     if (typeof window.gtag !== "function") return;
     try {
@@ -163,10 +165,10 @@ function initDownload() {
       });
       const data = await res.json().catch(() => ({}));
       if (res.ok) {
-        lead();
         // The service answers with the thank-you page that holds the file.
         const next = sitePath(data.status && data.status.url) || (resource ? `/resources/${resource}/thank-you/` : "");
         if (next) { location.assign(next); return; }
+        lead();
         busy(false);
         showDone();
         return;
