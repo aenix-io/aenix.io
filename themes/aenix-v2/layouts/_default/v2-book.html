@@ -10,6 +10,10 @@
 {{- $c := site.Data.v2.contact -}}
 <html lang="{{ site.LanguageCode | default "en" }}" data-theme="dark">
 <head>
+  {{- /* On aenix.io itself this is the raw template, [[= =]] and all: a
+         visitor who lands on it (a copied link, a search result) goes to
+         the real booking page instead. */}}
+  <script>if (/^(www\.)?aenix\.io$/.test(location.hostname)) location.replace("{{ $d.fallback | default "https://book.aenix.io/discovery" }}");</script>
   {{- /* Served from book.aenix.io: every root-relative link (styles, fonts,
          scripts, the header and footer) must still point at the site. */}}
   <base href="{{ site.BaseURL }}">
