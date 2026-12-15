@@ -73,9 +73,13 @@
 {{- $pager := .Store.Get "v2_pager" -}}
 {{- $pageNo := 0 -}}
 {{- with $pager }}{{ if gt .PageNumber 1 }}{{ $pageNo = .PageNumber }}{{ $canonical = .URL | absURL }}{{ end }}{{ end -}}
+{{- $override := false -}}
 {{- if .Params.canonical -}}
   {{- if and (ne .Params.canonical "self") (ne .Params.canonical "en") -}}
-    {{- $canonical = .Params.canonical -}}
+    {{- /* safeURL keeps a template action such as the booking template's
+           "[[= .URL =]]" intact for the service that fills it in. */ -}}
+    {{- $canonical = .Params.canonical | safeURL -}}
+    {{- $override = true -}}
   {{- end -}}
 {{- end -}}
 <link rel="canonical" href="{{ $canonical }}" />
@@ -123,7 +127,7 @@
 {{- end }}
 {{- end }}
 <meta property="og:description" content="{{ partial "seo/description.html" . }}" />
-<meta property="og:url" content="{{ if $pageNo }}{{ $canonical }}{{ else }}{{ .Permalink }}{{ end }}" />
+<meta property="og:url" content="{{ if or $pageNo $override }}{{ $canonical }}{{ else }}{{ .Permalink }}{{ end }}" />
 <meta property="og:type" content="{{ if eq $type "blog-article" }}article{{ else }}website{{ end }}" />
 <meta property="og:locale" content="{{ if eq .Params.language "de" }}de_DE{{ else if eq .Params.language "ru" }}ru_RU{{ else if eq .Params.language "fr" }}fr_FR{{ else }}en_US{{ end }}" />
 {{- $pairs := partial "seo/locale-counterparts.html" . -}}
