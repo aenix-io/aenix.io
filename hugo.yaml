@@ -54,6 +54,7 @@ params:
 
   googleAnalytics: GT-NMCJ23L
   ahrefsAnalytics: GQGQZe4HnT/wYo45t5cUEw
+  metricoolHash: 88ee1ca475bf5933f3941a9ea73d0a1f   # aenix.io only; cozystack.io has its own
   # gtmContainer: GTM-XXXXXXX  # uncomment + set when GTM container is provisioned
   # hotjarId: 0000000           # uncomment + set when Hotjar site ID is provisioned
   # Hide design-notes by default. Enable per-build with HUGO_PARAMS_SHOW_DESIGN_NOTES=true
