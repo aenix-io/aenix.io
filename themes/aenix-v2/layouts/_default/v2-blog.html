@@ -37,7 +37,7 @@
             {{- partial "v2/blog/cover.html" (dict "page" . "sizes" "(min-width: 1296px) 624px, (min-width: 900px) 45vw, 100vw" "eager" true) -}}
           </div>
           <div class="blog-featured__body">
-            <p class="blog-card__meta"><span class="blog-card__topic">{{ partialCached "v2/blog/topic-label.html" .Params.primary_topic (string .Params.primary_topic) }}</span> <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "Jan 2, 2006" }}</time></p>
+            <p class="blog-card__meta"><span class="blog-card__topic">{{ partialCached "v2/blog/topic-label.html" .Params.primary_topic (string .Params.primary_topic) }}</span> {{ with partial "v2/blog/dates.html" . }}<time datetime="{{ .time.Format "2006-01-02" }}">{{ .label }}</time>{{ end }}</p>
             <h2 class="blog-featured__title">{{ partial "v2/blog/title.html" (dict "title" .Title "accent" .Params.title_accent) }}</h2>
             <p class="blog-featured__summary">{{ partial "v2/nobr.html" .Description }}</p>
             {{- $f := partial "v2/blog/format.html" .Params.type }}

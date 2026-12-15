@@ -1,5 +1,6 @@
-{{- /* The English blog posts (content/blog/YYYY/MM/<slug>/), newest first.
+{{- /* The English blog posts (content/blog/YYYY/MM/<slug>/), newest first
+       by the date they show (v2/blog/newest.html).
        Use partialCached "v2/blog/posts.html" "posts". The series page under
        content/blog/series/ is a section, so it is not a regular page here. */ -}}
 {{- $posts := where site.RegularPages "Section" "blog" -}}
-{{- return $posts.ByDate.Reverse -}}
+{{- return partial "v2/blog/newest.html" $posts -}}

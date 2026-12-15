@@ -6,11 +6,12 @@
 {{- $items := slice -}}
 {{- range $posts -}}
   {{- $f := partial "v2/blog/format.html" .Params.type -}}
+  {{- $d := partial "v2/blog/dates.html" . -}}
   {{- $item := dict
       "title" .Title
       "url" .RelPermalink
-      "date" (.Date.Format "2006-01-02")
-      "dateLabel" (.Date.Format "Jan 2, 2006")
+      "date" ($d.time.Format "2006-01-02")
+      "dateLabel" $d.label
       "type" (string (.Params.type | default "article"))
       "format" $f.key
       "topic" (string .Params.primary_topic)

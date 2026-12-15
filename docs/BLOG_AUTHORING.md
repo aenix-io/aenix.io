@@ -49,6 +49,20 @@ Body in markdown. Use `##` for sections, `###` for subsections. H1 comes from fr
 
 ---
 
+## Updating a published post
+
+When the text of a published post is really reworked (facts, examples, sections), set the day of that edit:
+
+```yaml
+updated: "2026-12-15"   # replaces `lastmod` if the post has one
+```
+
+The post then shows "Updated Dec 15, 2026" next to its publication date, returns to the top of the blog and topic feeds, and `dateModified` and the sitemap follow. `date` never changes: it is the publication date and the URL is built from it.
+
+Do not set `updated` for a new cover, front matter or a typo, and never set it to a day on which the text was not edited. Search engines treat a new date without new content as a false signal.
+
+---
+
 ## Authoring conventions
 
 ### Voice
