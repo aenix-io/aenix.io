@@ -4,7 +4,8 @@
 <div id="aenix-consent-root"
      data-lang="{{ $lang }}"
      {{ with .Site.Params.googleAnalytics }}data-ga-id="{{ . }}"{{ end }}
-     {{ with .Site.Params.googleConsentMode }}data-consent-mode="{{ . }}"{{ end }}
+     {{ with .Site.Params.googleAnalyticsStream }}data-ga-stream="{{ . }}"{{ end }}
+     data-consent-mode="{{ partial "ga-mode.html" . }}"
      {{ with .Site.Params.gtmContainer }}data-gtm-container="{{ . }}"{{ end }}
      {{ with .Site.Params.ahrefsAnalytics }}data-ahrefs-key="{{ . }}"{{ end }}
      {{ with .Site.Params.hotjarId }}data-hotjar-id="{{ . }}"{{ end }}

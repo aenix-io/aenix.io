@@ -53,7 +53,14 @@ params:
   email: info@aenix.io
 
   googleAnalytics: GT-NMCJ23L
-  googleConsentMode: advanced   # GA loads before consent, without cookies; "basic" loads it only after consent
+  googleAnalyticsStream: G-RLYRFMZ7F2   # the GA4 stream behind that tag; the GA off switch in consent.js needs it
+  # Google Consent Mode v2. "advanced": before consent GA gets one page view per
+  # page, without cookies. "basic": GA loads only after consent. Advanced starts
+  # only when the line below says who approved it and when ("name, date");
+  # while it is empty the site runs basic.
+  # What each mode sends: docs/ANALYTICS_CONSENT.md.
+  googleConsentMode: advanced
+  googleConsentModeApproved: ""
   ahrefsAnalytics: GQGQZe4HnT/wYo45t5cUEw
   # gtmContainer: GTM-XXXXXXX  # uncomment + set when GTM container is provisioned
   # hotjarId: 0000000           # uncomment + set when Hotjar site ID is provisioned

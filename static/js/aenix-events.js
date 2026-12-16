@@ -1,9 +1,9 @@
 /*
  * aenix-events.js — GA4 conversion events.
  *
- * Every event goes through window.gtag and only when it exists. gtag is the
- * Consent Mode queue set up by /js/consent.js, which decides what GA4 may send
- * before the visitor accepts analytics (see "basic" and "advanced" there).
+ * Every event goes through window.gtag and only when it exists. That function
+ * belongs to /js/consent.js, which drops every event until the visitor accepts
+ * analytics, in both consent modes.
  *
  *   generate_lead       a form sent. Each submission counts once: a form that
  *                       ends on a /thank-you/ page is counted there, a form
