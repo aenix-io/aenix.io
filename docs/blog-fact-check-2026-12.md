@@ -61,7 +61,8 @@ content/blog/2026/05/.
 
 All 53 posts went live on 2026-05-11. Their `date` is now spread over
 8 January to 8 December 2026, up to five a month, never earlier than the
-product versions and events the text describes.
+product versions and events the text describes. The NIS2 checklist moves
+to 18 March together with its new text (#246).
 
 - The addresses do not change. Posts whose `date` is no longer in May
   carry `url: "/blog/2026/05/<slug>/"`, because the permalink is built
@@ -69,5 +70,5 @@ product versions and events the text describes.
 - `lastmod` stays as it was, 2026-10-09. The nine posts dated after that
   day have 2026-12-09, when their proofread text went live with the
   redesign (#220).
-- When a post is reworked (this fact check, current facts, quiz), set
-  `lastmod` to the real day of the edit.
+- When a post is reworked (this fact check, current facts, quiz), record
+  the real day of the edit in its front matter, never a backdated one.
