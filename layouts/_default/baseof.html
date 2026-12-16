@@ -92,10 +92,10 @@
        {{ with .Site.Params.ahrefsAnalytics }}data-ahrefs-key="{{ . }}"{{ end }}
        {{ with .Site.Params.hotjarId }}data-hotjar-id="{{ . }}"{{ end }}
        hidden></div>
-  <script src="/js/consent.js" defer></script>
+  <script src="{{ partial "static-js.html" "consent.js" }}" defer></script>
   {{/* GA4 conversion events (generate_lead, cta_click, outbound_click) —
        dropped by consent.js until analytics is accepted. */}}
-  <script src="/js/aenix-events.js" defer></script>
+  <script src="{{ partial "static-js.html" "aenix-events.js" }}" defer></script>
 
   {{ $js := resources.Get "js/main.js" | fingerprint }}
   {{ if $js }}

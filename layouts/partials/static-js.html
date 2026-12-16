@@ -1,0 +1,6 @@
+{{- /* URL of a script in static/js with a version from its content, for example
+       /js/consent.js?v=1a2b3c4d. Cloudflare and browsers keep /js/* for a day;
+       without the version a page could describe one behaviour (the privacy
+       policy) while yesterday's script still runs. Usage:
+       {{ partial "static-js.html" "consent.js" }} */ -}}
+{{- return printf "/js/%s?v=%s" . (substr (md5 (readFile (printf "static/js/%s" .))) 0 8) -}}
