@@ -2,7 +2,8 @@
 title: "Private cloud architecture in 2026 — design, components, and implementation patterns"
 seo_title: "Private cloud architecture in 2026: design patterns"
 description: "What private cloud means in 2026: the architectural layers, three patterns that work, capacity sizing, and the mistakes that recur in design reviews."
-date: "2026-05-22"
+date: "2026-04-09"
+url: "/blog/2026/05/private-cloud-architecture-2026/"
 cover_image: "/img/blog/covers/private-cloud-architecture-2026-2.jpg"
 images: ["/img/blog/covers/private-cloud-architecture-2026-2.jpg"]
 author: "Andrei Kvapil"

@@ -2,8 +2,9 @@
 title: "Hosting provider platform modernization — from VPS to cloud product"
 seo_title: "Hosting provider modernization: VPS to cloud product"
 description: "How a hosting provider moves from VPS to a cloud product: the platform, the service catalogue, billing and operations, and the order to change them in."
-date: "2026-05-12"
-lastmod: "2026-10-09"
+date: "2026-11-04"
+url: "/blog/2026/05/hosting-provider-platform-modernization/"
+lastmod: "2026-12-09"
 cover_image: "/img/blog/covers/hosting-provider-platform-modernization-2.jpg"
 images: ["/img/blog/covers/hosting-provider-platform-modernization-2.jpg"]
 author: "Timur Tukaev"

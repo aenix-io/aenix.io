@@ -2,7 +2,8 @@
 title: "OpenShift vs Cozystack — comparison for KubeVirt-based platform decisions"
 seo_title: "OpenShift or Cozystack: choosing a KubeVirt platform"
 description: "Two KubeVirt-based platforms compared: shared foundations, where they genuinely differ, when OpenShift wins, and what migration between them involves."
-date: "2026-05-19"
+date: "2026-03-05"
+url: "/blog/2026/05/openshift-vs-cozystack-comparison/"
 cover_image: "/img/blog/covers/openshift-vs-cozystack-comparison-2.jpg"
 images: ["/img/blog/covers/openshift-vs-cozystack-comparison-2.jpg"]
 author: "Timur Tukaev"

@@ -2,7 +2,8 @@
 title: "Cloud-native research and teaching infrastructure — what universities actually need in 2026"
 seo_title: "Cloud-native research and teaching infrastructure"
 description: "Architecture patterns for university research and teaching infrastructure: the three missions, GPU scheduling for labs, and the pitfalls that recur."
-date: "2026-05-04"
+date: "2026-10-01"
+url: "/blog/2026/05/cloud-native-research-and-teaching-infrastructure/"
 cover_image: "/img/blog/covers/cloud-native-research-and-teaching-infrastructure-2.jpg"
 images: ["/img/blog/covers/cloud-native-research-and-teaching-infrastructure-2.jpg"]
 author: "Timur Tukaev"
