@@ -54,7 +54,7 @@
               <li>{{ $line }}{{ if eq (add $i 1) $fn }}<sup><a href="#fn-incidents" aria-label="Footnote 1">1</a></sup>{{ end }}</li>
               {{- end }}
             </ul>
-            <a class="btn {{ if .primary }}btn--primary{{ else }}btn--secondary{{ end }} plan-card__btn" href="{{ .button.url }}">{{ .button.label }}</a>
+            <a class="btn {{ if .primary }}btn--primary{{ else }}btn--secondary{{ end }} plan-card__btn" href="{{ .button.url }}" data-cta="pricing">{{ .button.label }}</a>
           </li>
           {{- end }}
         </ul>
@@ -137,7 +137,7 @@
               <p>{{ .text }}</p>
             </div>
             <div class="path-card__actions">
-              <a class="btn {{ if .accent }}btn--secondary{{ else }}btn--primary{{ end }}" href="{{ .button.url }}">{{ .button.label }}</a>
+              <a class="btn {{ if .accent }}btn--secondary{{ else }}btn--primary{{ end }}" href="{{ .button.url }}" data-cta="pricing-path">{{ .button.label }}</a>
               {{- with .link }}<a class="link-arrow" href="{{ .url }}">{{ .label }}</a>{{ end }}
             </div>
           </li>
