@@ -2,7 +2,8 @@
 title: "NIS2 requirements for cloud infrastructure — a checklist for in-scope entities in 2026"
 seo_title: "NIS2 requirements for cloud infrastructure explained"
 description: "NIS2 mapped to cloud architecture controls: who is in scope, the incident thresholds for cloud providers, a working checklist and common failures."
-date: "2026-05-18"
+date: "2026-03-18"
+url: "/blog/2026/05/nis2-requirements-cloud-infrastructure-checklist/"
 cover_image: "/img/blog/covers/nis2-requirements-cloud-infrastructure-checklist-2.jpg"
 images: ["/img/blog/covers/nis2-requirements-cloud-infrastructure-checklist-2.jpg"]
 author: "Timur Tukaev"

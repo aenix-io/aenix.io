@@ -6,6 +6,8 @@ The claims below could not be confirmed from the repo and need an owner
 (Timur / engineering) to confirm, reword or remove. Paths are under
 content/blog/2026/05/.
 
+Reworked since: nis2-requirements-cloud-infrastructure-checklist (2026-12-15).
+
 ## Product and platform claims
 
 | Post | Claim to check |
@@ -60,9 +62,7 @@ content/blog/2026/05/.
 
 The May posts keep their publication date (`date`) and their pinned
 `lastmod` until they are reworked. After launch they are reworked in
-batches (this fact check, current facts, quiz): in each batch replace
-`lastmod` with `updated`, the real day of the edit, never a backdated one
-(docs/BLOG_AUTHORING.md, "Updating a published post"). Compare search
-traffic after the first batch before doing the rest.
-
-Reworked so far: nis2-requirements-cloud-infrastructure-checklist (2026-12-15).
+batches (new cover from the designer, this fact check, remove
+`cover_placeholder` where set): in each batch set `lastmod` to the real
+day of the edit, never a backdated one. Compare search traffic after the
+first batch before doing the rest.
