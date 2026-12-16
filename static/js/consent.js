@@ -4,10 +4,14 @@
  *  - Banner appears at bottom on first visit (no choice in localStorage).
  *  - Three categories: necessary (always on), analytics, marketing.
  *  - Choice is persisted with 13-month expiry (GDPR standard).
- *  - Trackers (GA gtag, Ahrefs, Hotjar, GTM) load ONLY after the
- *    corresponding category is accepted.
- *  - Google Consent Mode v2: gtag is loaded but consent state is "denied"
- *    by default; on accept we send a `gtag('consent', 'update', ...)`.
+ *  - Trackers (Ahrefs, Hotjar, GTM) load ONLY after the corresponding
+ *    category is accepted. So does GA in the "basic" mode below.
+ *  - Google Consent Mode v2: consent is "denied" by default; the visitor's
+ *    choice is sent as `gtag('consent', 'update', ...)`. Two modes, set by
+ *    params.googleConsentMode in hugo.yaml:
+ *      basic      GA loads only after analytics is accepted
+ *      advanced   GA loads for everyone; until analytics is accepted it sets
+ *                 no cookies and sends limited signals only
  *  - Re-prompt available via window.AenixConsent.openSettings() — wire
  *    a footer link to it (e.g. "Cookie settings").
  *
@@ -31,6 +35,10 @@
   var GTM_ID = root.getAttribute('data-gtm-container') || '';
   var GA_ID = root.getAttribute('data-ga-id') || '';
   var AHREFS_KEY = root.getAttribute('data-ahrefs-key') || '';
+  // Advanced mode runs only on aenix.io: the addresses of the booking pages
+  // on book.aenix.io hold private links, which GA must not get unasked.
+  var ADVANCED = root.getAttribute('data-consent-mode') === 'advanced'
+    && /^(www\.)?aenix\.io$/.test(location.hostname);
   var HOTJAR_ID = root.getAttribute('data-hotjar-id') || '';
 
   // -------------------------------------------------------------------
@@ -40,6 +48,7 @@
     en: {
       heading: 'We respect your privacy',
       body: 'We use cookies and similar technologies to keep the site running, measure usage, and improve content. You can accept all, reject non-essential, or pick categories.',
+      withoutConsent: 'Until you accept, or if you reject, Google Analytics receives only limited signals without cookies.',
       acceptAll: 'Accept all',
       rejectAll: 'Reject non-essential',
       customize: 'Customize',
@@ -57,6 +66,7 @@
     de: {
       heading: 'Wir respektieren Ihre Privatsphäre',
       body: 'Wir verwenden Cookies und ähnliche Technologien, um die Seite zu betreiben, die Nutzung zu messen und Inhalte zu verbessern. Sie können alle akzeptieren, nicht-wesentliche ablehnen oder Kategorien wählen.',
+      withoutConsent: 'Bis Sie zustimmen oder wenn Sie ablehnen, erhält Google Analytics nur eingeschränkte Signale ohne Cookies.',
       acceptAll: 'Alle akzeptieren',
       rejectAll: 'Nicht-wesentliche ablehnen',
       customize: 'Anpassen',
@@ -199,6 +209,8 @@
     security_storage: 'granted',
     wait_for_update: 500
   });
+  // While ads are denied, Google drops ad click ids (gclid) from ad signals.
+  window.gtag('set', 'ads_data_redaction', true);
 
   // -------------------------------------------------------------------
   // Banner UI
@@ -209,7 +221,7 @@
       +   '<div class="aenix-consent-banner__inner">'
       +     '<div class="aenix-consent-banner__intro">'
       +       '<h2 id="aenix-consent-heading">' + t.heading + '</h2>'
-      +       '<p id="aenix-consent-body">' + t.body + ' <a href="' + t.privacyUrl + '">' + t.learnMore + '</a>.</p>'
+      +       '<p id="aenix-consent-body">' + t.body + (ADVANCED ? ' ' + t.withoutConsent : '') + ' <a href="' + t.privacyUrl + '">' + t.learnMore + '</a>.</p>'
       +     '</div>'
       +     '<div class="aenix-consent-banner__actions">'
       +       '<button type="button" class="aenix-consent-btn aenix-consent-btn--secondary" data-action="customize">' + t.customize + '</button>'
@@ -310,4 +322,6 @@
   } else {
     showBanner();
   }
+  // After a saved choice, so that the first hit already carries it.
+  if (ADVANCED) activateGtag();
 })();

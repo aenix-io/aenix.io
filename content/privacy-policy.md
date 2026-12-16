@@ -2,9 +2,9 @@
 layout: "v2-legal"   # 2026 design: Figma "Privacy policy · /privacy-policy/" (447:7049); the legal text below is unchanged
 title: "Privacy Policy"
 description: "How AENIX INC and its subsidiary AENIX s.r.o. collect and use personal data on aenix.io: analytics, forms, cookies, processors, retention, transfers and your rights under the GDPR."
-# Shown under the introduction as "Effective date: 8 October 2026". Update it
+# Shown under the introduction as "Effective date: 16 December 2026". Update it
 # whenever the policy changes (see "Changes to this policy").
-effective_date: "2026-10-08"
+effective_date: "2026-12-16"
 page_type: "flag-page"
 url: "/privacy-policy/"
 ---
@@ -38,6 +38,7 @@ We have not appointed a data protection officer.
 | --- | --- | --- |
 | What you enter in our forms — name, work email, company, role, phone (optional), message, and the page and campaign you came from | Reply to your enquiry, arrange a call, send a requested document, register you for a workshop or webinar | Steps at your request before a contract (Art. 6(1)(b)); our legitimate interest in answering business enquiries (Art. 6(1)(f)) |
 | Analytics data — pages visited, referrer, approximate location, device and browser type, cookie identifiers | Measure traffic and improve the site | Your consent (Art. 6(1)(a)) |
+| Limited analytics signals without cookies — the page address and title, the page you came from, browser, operating system, language, screen size, time, actions on the page such as scrolling and clicks, your consent choice and a random number that changes with each page | Estimate traffic when you have not accepted analytics | Our legitimate interest in measuring traffic to our website (Art. 6(1)(f)) |
 | Campaign parameters in the link you followed (utm_* and gclid) | Know which campaign or event brought an enquiry | Our legitimate interest in measuring our own marketing (Art. 6(1)(f)) |
 | Your cookie choice | Remember whether you accepted or rejected analytics | Necessary to honour your choice (Art. 6(1)(c) and (f)) |
 | Server logs kept by our hosting provider — IP address, time, requested URL | Deliver the site and keep it secure | Our legitimate interest in running a secure website (Art. 6(1)(f)) |
@@ -48,17 +49,19 @@ We do not sell personal data, and we do not use it for automated decisions that 
 
 ## Cookies and similar technologies {#cookies}
 
-When you first visit, a banner asks whether you accept analytics. Analytics scripts load only after you accept. You can change your choice at any time:
+When you first visit, a banner asks whether you accept analytics. Analytics cookies are set only after you accept. You can change your choice at any time:
 
 <button type="button" data-aenix-consent-open class="btn btn--secondary">Open cookie settings</button>
 
 The same control is available as **Cookie settings** in the footer of every page.
 
+**If you have not accepted analytics**, Google Analytics still loads, but it does not read or set cookies. For each page it sends Google limited signals: the page address and title, the page you came from, your browser, operating system, language and screen size, the time, actions on the page such as scrolling, clicks or sending a form (never what you enter in it), your consent choice and a random number that changes with each page. Like any request on the internet, these signals reach Google from your IP address. Ahrefs Analytics does not load at all until you accept.
+
 | Name | Type | Purpose | Lifetime |
 | --- | --- | --- | --- |
 | `aenix-consent-v1` | Browser storage (first party) | Remembers your cookie choice | Until you clear it |
 | `aenix_utm_first`, `aenix_utm_last` | Cookie (first party) | Store the campaign parameters of the link you arrived from, so a later form submission can be attributed | 90 days |
-| Google Analytics (`_ga`, `_ga_*`) | Cookie (first party, set by Google's script) | Traffic measurement — only after consent | Up to 2 years |
+| Google Analytics (`_ga`, `_ga_*`) | Cookie (first party, set by Google's script) | Traffic measurement — cookies only after consent | Up to 2 years |
 | Ahrefs Analytics | Script (no advertising cookies) | Traffic measurement — only after consent | — |
 
 ## Who processes data for us {#processors}
@@ -67,7 +70,7 @@ We use the following service providers. Each processes data on our behalf under 
 
 | Provider | What it does on this site | Data involved | Where |
 | --- | --- | --- | --- |
-| Google Ireland Ltd. / Google LLC — **Google Analytics 4** | Traffic measurement, only after consent | Analytics data, cookie identifiers; IP addresses are not stored | EU and USA |
+| Google Ireland Ltd. / Google LLC — **Google Analytics 4** | Traffic measurement: in full after consent, limited signals without cookies before it | Analytics data, cookie identifiers (after consent); IP addresses are not stored | EU and USA |
 | **Ahrefs** Pte. Ltd. — Ahrefs Analytics | Traffic measurement, only after consent | Pages visited, referrer, device and browser type | Singapore and other countries |
 | **Pipedrive** OÜ — web forms and CRM | Hosts our contact, demo, partner, course, workshop and download forms, and stores the enquiries | Form contents, campaign parameters | EU, with sub-processors in other countries |
 | Google — **reCAPTCHA** | Protects the Pipedrive forms against spam; loads together with a form when you scroll near it | IP address, browser and interaction data | USA |

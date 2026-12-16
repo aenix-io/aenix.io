@@ -53,6 +53,7 @@ params:
   email: info@aenix.io
 
   googleAnalytics: GT-NMCJ23L
+  googleConsentMode: advanced   # GA loads before consent, without cookies; "basic" loads it only after consent
   ahrefsAnalytics: GQGQZe4HnT/wYo45t5cUEw
   # gtmContainer: GTM-XXXXXXX  # uncomment + set when GTM container is provisioned
   # hotjarId: 0000000           # uncomment + set when Hotjar site ID is provisioned
