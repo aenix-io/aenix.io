@@ -2,9 +2,11 @@
 layout: "v2-legal"   # 2026 design: Figma "Privacy policy · /privacy-policy/" (447:7049); the legal text below is unchanged
 title: "Privacy Policy"
 description: "How AENIX INC and its subsidiary AENIX s.r.o. collect and use personal data on aenix.io: analytics, forms, cookies, processors, retention, transfers and your rights under the GDPR."
-# Shown under the introduction as "Effective date: 8 October 2026". Update it
-# whenever the policy changes (see "Changes to this policy").
-effective_date: "2026-10-08"
+# Shown under the introduction as "Effective date: 16 December 2026". Update it
+# whenever the policy changes (see "Changes to this policy"), and on the day
+# Google Consent Mode "advanced" goes live: the ga-mode shortcodes below switch
+# the text between the two modes (hugo.yaml, docs/ANALYTICS_CONSENT.md).
+effective_date: "2026-12-16"
 page_type: "flag-page"
 url: "/privacy-policy/"
 ---
@@ -37,9 +39,11 @@ We have not appointed a data protection officer.
 | What | Purpose | Legal basis (GDPR) |
 | --- | --- | --- |
 | What you enter in our forms — name, work email, company, role, phone (optional), message, and the page and campaign you came from | Reply to your enquiry, arrange a call, send a requested document, register you for a workshop or webinar | Steps at your request before a contract (Art. 6(1)(b)); our legitimate interest in answering business enquiries (Art. 6(1)(f)) |
-| Analytics data — pages visited, referrer, approximate location, device and browser type, cookie identifiers | Measure traffic and improve the site | Your consent (Art. 6(1)(a)) |
-| Campaign parameters in the link you followed (utm_* and gclid) | Know which campaign or event brought an enquiry | Our legitimate interest in measuring our own marketing (Art. 6(1)(f)) |
-| Your cookie choice | Remember whether you accepted or rejected analytics | Necessary to honour your choice (Art. 6(1)(c) and (f)) |
+| Analytics data — pages visited, the website you came from, approximate location, device and browser type, clicks, scrolling and the fact that a form was sent (not what you entered), cookie identifiers | Measure traffic and improve the site | Your consent (Art. 6(1)(a)) |
+| Advertising data — the identifier of the ad you clicked (gclid), Google's advertising cookies and, if you have allowed this in your Google account, Google Signals | Measure our ads and show you relevant ones | Your consent to marketing (Art. 6(1)(a)) |{{% ga-mode "advanced" %}}
+| One page view per page without cookies — the page address without its parameters, the page title, the website you came from, the time and how long the page had been open, your consent choice and a random number that is new on every page | Estimate traffic when you have not accepted analytics | Our legitimate interest in measuring traffic to our website (Art. 6(1)(f)); you can turn it off in the cookie settings |{{% /ga-mode %}}
+| Campaign parameters in the link you followed (utm_* and gclid) | Know which campaign or event brought an enquiry | Storing them for later: your consent (Art. 6(1)(a)). Attaching them to a form you send from the page you arrived on: our legitimate interest in measuring our own marketing (Art. 6(1)(f)) |
+| Your cookie choice | Remember which categories you accepted or rejected | Necessary to honour your choice (Art. 6(1)(c) and (f)) |
 | Server logs kept by our hosting provider — IP address, time, requested URL | Deliver the site and keep it secure | Our legitimate interest in running a secure website (Art. 6(1)(f)) |
 | Business contact data from other sources (for example Apollo.io, LinkedIn or event attendee lists) — name, company, role, work email | Contact companies that may need our platforms, in a business-to-business context | Our legitimate interest in B2B marketing (Art. 6(1)(f)); you can object at any time |
 | Certification programme data | Run the Cozystack certification exam | See [Certification programme](#certification) below |
@@ -48,18 +52,28 @@ We do not sell personal data, and we do not use it for automated decisions that 
 
 ## Cookies and similar technologies {#cookies}
 
-When you first visit, a banner asks whether you accept analytics. Analytics scripts load only after you accept. You can change your choice at any time:
+When you first visit, a banner asks which optional categories you accept: analytics, marketing, both or neither. Nothing is ticked in advance, and cookies of a category are set only after you accept it. You can change your choice at any time:
 
 <button type="button" data-aenix-consent-open class="btn btn--secondary">Open cookie settings</button>
 
 The same control is available as **Cookie settings** in the footer of every page.
 
+When you withdraw a category, its tracking stops at once and its cookies are deleted.
+
+{{% ga-mode "basic" %}}**If you have not accepted analytics**, neither Google Analytics nor Ahrefs Analytics loads.{{% /ga-mode %}}{{% ga-mode "advanced" %}}**If you reject analytics or leave without choosing**, Google Analytics still counts the page view, without cookies. The Google tag loads from Google's servers when you open a page. When you reject, or when you leave the page, it sends Google one message: the page address without its parameters, the page title, the website you came from (not the exact page), the time and how long the page had been open, your consent choice and a random number that is new on every page. It sends no clicks, no scrolling and nothing about forms. Like any request on the internet, the message reaches Google from your IP address, together with the browser, operating system and language that your browser names in every request. On a small share of pages the tag also sends Google a technical check of the tag itself, which contains the page address. Ahrefs Analytics does not load until you accept.
+
+**To turn this off too**, open the cookie settings, tick **Turn off Google Analytics completely** and save. From the next page on, this browser does not load Google Analytics on aenix.io at all.{{% /ga-mode %}}
+
+**On book.aenix.io**, where you book a call, the choice is asked separately. Google Analytics loads there only after you accept analytics, and Ahrefs Analytics never does. The page where you change or cancel a call has no analytics at all.
+
 | Name | Type | Purpose | Lifetime |
 | --- | --- | --- | --- |
-| `aenix-consent-v1` | Browser storage (first party) | Remembers your cookie choice | Until you clear it |
-| `aenix_utm_first`, `aenix_utm_last` | Cookie (first party) | Store the campaign parameters of the link you arrived from, so a later form submission can be attributed | 90 days |
-| Google Analytics (`_ga`, `_ga_*`) | Cookie (first party, set by Google's script) | Traffic measurement — only after consent | Up to 2 years |
-| Ahrefs Analytics | Script (no advertising cookies) | Traffic measurement — only after consent | — |
+| `aenix-consent-v1` | Browser storage (first party) | Remembers your cookie choice | 13 months, then we ask again |{{% ga-mode "advanced" %}}
+| `aenix-ga-opt-out` | Browser storage (first party) | Remembers that you turned Google Analytics off completely | Until you accept analytics or clear it |{{% /ga-mode %}}
+| `aenix_utm_first`, `aenix_utm_last` | Cookie (first party) | Store the campaign parameters of the link you arrived from, so a later form submission can be attributed — only after you accept analytics or marketing | 90 days |
+| Google Analytics (`_ga`, `_ga_*`) | Cookie (first party, set by Google's script) | Traffic measurement — only after you accept analytics | Up to 2 years |
+| Google Ads (`_gcl_au`, `_gcl_aw`) | Cookie (first party, set by Google's script) | Measure clicks on our ads — only after you accept marketing | 90 days |
+| Ahrefs Analytics | Script (no advertising cookies) | Traffic measurement — only after you accept analytics | — |
 
 ## Who processes data for us {#processors}
 
@@ -67,7 +81,7 @@ We use the following service providers. Each processes data on our behalf under 
 
 | Provider | What it does on this site | Data involved | Where |
 | --- | --- | --- | --- |
-| Google Ireland Ltd. / Google LLC — **Google Analytics 4** | Traffic measurement, only after consent | Analytics data, cookie identifiers; IP addresses are not stored | EU and USA |
+| Google Ireland Ltd. / Google LLC — **Google Analytics 4** | Traffic measurement after you accept analytics{{% ga-mode "advanced" %}}, and one page view per page without cookies before that{{% /ga-mode %}}; measuring our ads after you accept marketing | Analytics data, cookie identifiers (after consent), advertising data (after consent to marketing); IP addresses are not stored | EU and USA |
 | **Ahrefs** Pte. Ltd. — Ahrefs Analytics | Traffic measurement, only after consent | Pages visited, referrer, device and browser type | Singapore and other countries |
 | **Pipedrive** OÜ — web forms and CRM | Hosts our contact, demo, partner, course, workshop and download forms, and stores the enquiries | Form contents, campaign parameters | EU, with sub-processors in other countries |
 | Google — **reCAPTCHA** | Protects the Pipedrive forms against spam; loads together with a form when you scroll near it | IP address, browser and interaction data | USA |
@@ -83,8 +97,8 @@ Some of the providers above are based in, or use sub-processors in, countries ou
 
 - **Form submissions and email correspondence** that do not lead to a contract: up to 24 months after our last contact with you, then deleted. If you ask us to delete them earlier, we do.
 - **Data relating to a contract**: for the duration of the contract and afterwards for as long as Czech accounting and tax law requires (generally up to 10 years for accounting records).
-- **Analytics data**: Google Analytics keeps event data for up to 14 months.
-- **Campaign cookies**: 90 days. **Your cookie choice**: until you clear your browser storage.
+- **Analytics data**: Google Analytics keeps individual events for 2 months, and data linked to your cookie identifier until 14 months after your last visit.
+- **Campaign and advertising cookies**: 90 days. **Your cookie choice**: 13 months.
 - **Business contact data from other sources**: until you object, or when it is no longer relevant to our B2B marketing.
 
 ## Your rights {#your-rights}
@@ -96,7 +110,7 @@ Under the GDPR (Articles 15–22) you have the right to:
 - **erasure** (Art. 17);
 - **restriction** of processing (Art. 18);
 - **data portability** for data you gave us, where processing is based on consent or a contract (Art. 20);
-- **object** to processing based on our legitimate interests, including direct marketing — for direct marketing we always stop (Art. 21);
+- **object** to processing based on our legitimate interests, including direct marketing — for direct marketing we always stop (Art. 21){{% ga-mode "advanced" %}}, and you can stop the page view count without cookies yourself in the cookie settings{{% /ga-mode %}};
 - not be subject to a decision based solely on automated processing that significantly affects you (Art. 22) — we make no such decisions.
 
 Where processing is based on consent, you can withdraw it at any time with the cookie settings above, without affecting what happened before.
