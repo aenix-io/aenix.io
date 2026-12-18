@@ -6,7 +6,7 @@
        topic. A series listed in `blog_series:` shows as one card first, and
        its parts are left out of the grid. */ -}}
 {{- $slug := .Params.slug | default (path.Base .RelPermalink) -}}
-{{- $posts := .Pages.ByDate.Reverse -}}
+{{- $posts := partial "v2/blog/newest.html" .Pages -}}
 {{- $list := $posts -}}
 {{- $seriesKeys := slice -}}
 {{- with .Params.blog_series -}}

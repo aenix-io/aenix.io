@@ -530,6 +530,7 @@ ol.blog-grid > li { display: grid; }
 .blog-byline__text { display: grid; gap: 2px; }
 .blog-byline__name { color: var(--text-heading); font-size: var(--fs-nav); line-height: 20px; font-weight: 700; }
 .blog-byline__meta { font-size: var(--fs-caption); line-height: 19px; font-weight: 700; }
+.blog-byline__meta time { white-space: nowrap; }
 .blog-pills { display: flex; flex-wrap: wrap; gap: 6px; margin: 0; padding: 0; list-style: none; }
 .blog-pill {
   padding: 5px 10px;

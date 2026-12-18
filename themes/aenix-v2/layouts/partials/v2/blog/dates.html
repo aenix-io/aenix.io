@@ -1,0 +1,11 @@
+{{- /* The date a post shows and is sorted by. `updated` in front matter (the day
+       the text was really reworked, docs/BLOG_AUTHORING.md) wins over `date`;
+       it feeds .Lastmod too (hugo.yaml, frontmatter.lastmod), so the visible
+       date, dateModified and the sitemap agree. Context: the post.
+       Returns dict: time, updated (bool), label. */ -}}
+{{- $updated := and .Params.updated (gt .Lastmod .Date) -}}
+{{- $time := cond $updated .Lastmod .Date -}}
+{{- return dict
+    "time" $time
+    "updated" $updated
+    "label" (printf "%s%s" (cond $updated "Updated " "") ($time.Format "Jan 2, 2006")) -}}
