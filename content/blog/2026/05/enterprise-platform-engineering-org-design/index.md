@@ -2,7 +2,8 @@
 title: "Enterprise platform engineering — org design, headcount, and the failure modes at 1,000+ engineers"
 seo_title: "Enterprise platform engineering: org design at scale"
 description: "Org design, headcount math, governance, and recurring failure modes for building a platform-engineering function at 1,000+-engineer organisations."
-date: "2026-05-11"
+date: "2026-08-27"
+url: "/blog/2026/05/enterprise-platform-engineering-org-design/"
 cover_image: "/img/blog/covers/enterprise-platform-engineering-org-design-2.jpg"
 images: ["/img/blog/covers/enterprise-platform-engineering-org-design-2.jpg"]
 author: "Timur Tukaev"

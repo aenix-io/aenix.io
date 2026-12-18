@@ -2,8 +2,9 @@
 title: "MSP cloud platform modernization — branded cloud as managed-service offering"
 seo_title: "MSP cloud platform modernization: a branded cloud"
 description: "How an MSP moves from managing each customer's infrastructure to running one branded multi-tenant cloud as a managed service: architecture, migration, limits."
-date: "2026-05-18"
-lastmod: "2026-10-09"
+date: "2026-11-24"
+url: "/blog/2026/05/msp-cloud-platform-modernization/"
+lastmod: "2026-12-09"
 cover_image: "/img/blog/covers/msp-cloud-platform-modernization-2.jpg"
 images: ["/img/blog/covers/msp-cloud-platform-modernization-2.jpg"]
 author: "Timur Tukaev"

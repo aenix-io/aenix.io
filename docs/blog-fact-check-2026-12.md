@@ -57,11 +57,18 @@ content/blog/2026/05/.
 
 - CNCF status: posts now say "CNCF Sandbox project" (docs/CANONICAL_FACTS.md, 2026-10-13: Sandbox, Incubation application in due diligence). If Cozystack is Incubating by launch, update the fact sheet and these posts together.
 
-## Dates: batches after launch (owner's decision, 2026-12-03)
+## Dates (2026-12-16, replaces the decision of 2026-12-03)
 
-The May posts keep their publication date (`date`) and their pinned
-`lastmod` until they are reworked. After launch they are reworked in
-batches (new cover from the designer, this fact check, remove
-`cover_placeholder` where set): in each batch set `lastmod` to the real
-day of the edit, never a backdated one. Compare search traffic after the
-first batch before doing the rest.
+All 53 posts went live on 2026-05-11. Their `date` is now spread over
+8 January to 8 December 2026, up to five a month, never earlier than the
+product versions and events the text describes. The NIS2 checklist moves
+to 18 March together with its new text (#246).
+
+- The addresses do not change. Posts whose `date` is no longer in May
+  carry `url: "/blog/2026/05/<slug>/"`, because the permalink is built
+  from `date`. Do not remove it.
+- `lastmod` stays as it was, 2026-10-09. The nine posts dated after that
+  day have 2026-12-09, when their proofread text went live with the
+  redesign (#220).
+- When a post is reworked (this fact check, current facts, quiz), record
+  the real day of the edit in its front matter, never a backdated one.

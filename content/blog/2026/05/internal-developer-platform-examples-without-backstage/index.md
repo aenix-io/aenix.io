@@ -2,7 +2,7 @@
 title: "Internal developer platform examples — 6 architectural patterns without Backstage lock-in"
 seo_title: "Internal developer platform examples without Backstage"
 description: "Six internal developer platform patterns from production, the tools that show up across them, and how to pick one without defaulting to Backstage."
-date: "2026-05-14"
+date: "2026-05-06"
 cover_image: "/img/blog/covers/internal-developer-platform-examples-without-backstage-2.jpg"
 images: ["/img/blog/covers/internal-developer-platform-examples-without-backstage-2.jpg"]
 author: "Andrei Kvapil"

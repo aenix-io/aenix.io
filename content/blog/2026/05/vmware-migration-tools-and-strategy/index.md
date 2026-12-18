@@ -2,7 +2,8 @@
 title: "VMware migration tools and strategy in 2026 — what works, what fails"
 seo_title: "VMware migration tools and strategy for 2026"
 description: "Three VMware migration paths, the tooling for KubeVirt-based migration, where migrations stumble, and realistic cost ranges."
-date: "2026-05-29"
+date: "2026-03-10"
+url: "/blog/2026/05/vmware-migration-tools-and-strategy/"
 cover_image: "/img/blog/covers/vmware-migration-tools-and-strategy-2.jpg"
 images: ["/img/blog/covers/vmware-migration-tools-and-strategy-2.jpg"]
 author: "Timur Tukaev"

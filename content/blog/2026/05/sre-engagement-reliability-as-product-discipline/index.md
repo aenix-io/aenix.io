@@ -2,7 +2,8 @@
 title: "SRE as a product discipline — what an SRE engagement actually changes"
 seo_title: "SRE as a product discipline: what an engagement changes"
 description: "Embed SRE in product teams, centralize it as a function, or buy an engagement — what each delivers and how to measure it."
-date: "2026-05-28"
+date: "2026-08-05"
+url: "/blog/2026/05/sre-engagement-reliability-as-product-discipline/"
 cover_image: "/img/blog/covers/sre-engagement-reliability-as-product-discipline-2.jpg"
 images: ["/img/blog/covers/sre-engagement-reliability-as-product-discipline-2.jpg"]
 author: "Timur Tukaev"

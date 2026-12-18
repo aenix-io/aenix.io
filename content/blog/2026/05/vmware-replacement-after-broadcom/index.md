@@ -2,7 +2,8 @@
 title: "VMware replacement after Broadcom: a guide for service providers, banks, and sovereign clouds in 2026"
 seo_title: "VMware replacement after Broadcom: a 2026 guide"
 description: "What changed under Broadcom, a component-by-component VMware-to-Cozystack mapping, how the migration actually runs, and the FAQ engineers ask first."
-date: "2026-05-30"
+date: "2026-10-14"
+url: "/blog/2026/05/vmware-replacement-after-broadcom/"
 cover_image: "/img/blog/covers/vmware-replacement-after-broadcom-2.jpg"
 author: "Timur Tukaev"
 type: "tutorial"
@@ -48,9 +49,7 @@ quiz:
 primary_topic: "migration"
 blog_topics: ["migration", "virtual-machines"]
 cover_title: "VMware replacement after Broadcom"
-# dateModified as before the 2026 redesign (front-matter-only edits on
-# 2026-12-03 are not content changes).
-lastmod: "2026-10-09T07:27:00+05:00"
+lastmod: "2026-12-09"
 ---
 
 

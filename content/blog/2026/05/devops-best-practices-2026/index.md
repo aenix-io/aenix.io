@@ -1,7 +1,8 @@
 ---
 title: "DevOps best practices for 2026 — beyond the slide-deck era"
 description: "The eight DevOps practices that compound in 2026, what is still contested, the failure modes that recur, and how to place your team on the maturity curve."
-date: "2026-05-09"
+date: "2026-02-17"
+url: "/blog/2026/05/devops-best-practices-2026/"
 cover_image: "/img/blog/covers/devops-best-practices-2026-2.jpg"
 images: ["/img/blog/covers/devops-best-practices-2026-2.jpg"]
 author: "Timur Tukaev"
