@@ -6,6 +6,7 @@
      {{ with .Site.Params.googleAnalytics }}data-ga-id="{{ . }}"{{ end }}
      {{ with .Site.Params.gtmContainer }}data-gtm-container="{{ . }}"{{ end }}
      {{ with .Site.Params.ahrefsAnalytics }}data-ahrefs-key="{{ . }}"{{ end }}
+     {{ with .Site.Params.metricoolHash }}data-metricool-hash="{{ . }}"{{ end }}
      {{ with .Site.Params.hotjarId }}data-hotjar-id="{{ . }}"{{ end }}
      hidden></div>
 <script src="/js/consent.js" defer></script>

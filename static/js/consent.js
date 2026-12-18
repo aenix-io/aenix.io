@@ -4,7 +4,7 @@
  *  - Banner appears at bottom on first visit (no choice in localStorage).
  *  - Three categories: necessary (always on), analytics, marketing.
  *  - Choice is persisted with 13-month expiry (GDPR standard).
- *  - Trackers (GA gtag, Ahrefs, Hotjar, GTM) load ONLY after the
+ *  - Trackers (GA gtag, Ahrefs, Metricool, Hotjar, GTM) load ONLY after the
  *    corresponding category is accepted.
  *  - Google Consent Mode v2: gtag is loaded but consent state is "denied"
  *    by default; on accept we send a `gtag('consent', 'update', ...)`.
@@ -31,6 +31,7 @@
   var GTM_ID = root.getAttribute('data-gtm-container') || '';
   var GA_ID = root.getAttribute('data-ga-id') || '';
   var AHREFS_KEY = root.getAttribute('data-ahrefs-key') || '';
+  var METRICOOL_HASH = root.getAttribute('data-metricool-hash') || '';
   var HOTJAR_ID = root.getAttribute('data-hotjar-id') || '';
 
   // -------------------------------------------------------------------
@@ -47,7 +48,7 @@
       catNecessaryName: 'Strictly necessary',
       catNecessaryDesc: 'Required for the site to function (cookie-consent state, language) and for the contact forms, which load from Pipedrive with Google reCAPTCHA spam protection when you scroll to a form. Always active.',
       catAnalyticsName: 'Analytics',
-      catAnalyticsDesc: 'Helps us understand how visitors use the site (Google Analytics, Ahrefs Analytics).',
+      catAnalyticsDesc: 'Helps us understand how visitors use the site (Google Analytics, Ahrefs Analytics, Metricool).',
       catMarketingName: 'Marketing',
       catMarketingDesc: 'Used to measure ad performance and reach you with relevant content across platforms (Tag Manager, future ad platforms).',
       learnMore: 'Privacy policy',
@@ -64,7 +65,7 @@
       catNecessaryName: 'Unbedingt erforderlich',
       catNecessaryDesc: 'Erforderlich für den Betrieb der Website (Cookie-Consent-Status, Sprache) und für die Kontaktformulare, die beim Scrollen zum Formular von Pipedrive mit Google-reCAPTCHA-Spamschutz geladen werden. Immer aktiv.',
       catAnalyticsName: 'Analyse',
-      catAnalyticsDesc: 'Hilft uns zu verstehen, wie Besucher die Seite nutzen (Google Analytics, Ahrefs Analytics).',
+      catAnalyticsDesc: 'Hilft uns zu verstehen, wie Besucher die Seite nutzen (Google Analytics, Ahrefs Analytics, Metricool).',
       catMarketingName: 'Marketing',
       catMarketingDesc: 'Wird verwendet, um die Werbewirkung zu messen und Sie plattformübergreifend mit relevanten Inhalten zu erreichen (Tag Manager, zukünftige Werbeplattformen).',
       learnMore: 'Datenschutzerklärung',
@@ -103,7 +104,7 @@
   // -------------------------------------------------------------------
   // Tracker activation (called after consent is granted)
   // -------------------------------------------------------------------
-  var activated = { ga: false, ahrefs: false, gtm: false, hotjar: false };
+  var activated = { ga: false, ahrefs: false, metricool: false, gtm: false, hotjar: false };
 
   function loadScript(src, attrs) {
     var s = document.createElement('script');
@@ -154,6 +155,27 @@
     loadScript('https://analytics.ahrefs.com/analytics.js', { 'data-key': AHREFS_KEY });
   }
 
+  // One page view for Metricool, the same request its be.js makes (an image
+  // with the page address, referrer and window size). Sent from here because
+  // the site's Content-Security-Policy, set in Cloudflare, does not allow
+  // scripts from tracker.metricool.com. Only on the live site, so previews
+  // and the booking pages on book.aenix.io stay out of the statistics.
+  function activateMetricool() {
+    if (activated.metricool || !METRICOOL_HASH) return;
+    if (!/^(www\.)?aenix\.io$/.test(location.hostname)) return;
+    activated.metricool = true;
+    var p = {
+      hash: METRICOOL_HASH,
+      u: (window.aenixUTM && window.aenixUTM.pendingCleanUrl) || location.href,
+      bw: window.innerWidth,
+      bh: window.innerHeight
+    };
+    if (document.referrer) p.ref = document.referrer;
+    new Image().src = 'https://tracker.metricool.com/c3po.jpg?' + Object.keys(p).map(function (k) {
+      return k + '=' + encodeURIComponent(p[k]);
+    }).join('&');
+  }
+
   function activateHotjar() {
     if (activated.hotjar || !HOTJAR_ID) return;
     activated.hotjar = true;
@@ -175,6 +197,7 @@
     if (c.analytics) {
       activateGtag();
       activateAhrefs();
+      activateMetricool();
     }
     if (c.marketing) {
       activateGTM();
