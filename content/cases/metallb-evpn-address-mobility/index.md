@@ -5,6 +5,8 @@ hero_subtitle: "MetalLB L2 routing automated, and the address survives a move"
 date: 2026-08-21
 lastmod: 2026-08-21
 page_type: "case-study"
+layout: "v2-case"
+v2_data: "metallb"
 language: "en"
 images: ["img/og/og-case-metallb-evpn-address-mobility.jpg"]
 primary_keyword: "metallb l2 asymmetric routing"
