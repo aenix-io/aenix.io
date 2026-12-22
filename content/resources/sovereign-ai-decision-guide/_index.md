@@ -40,7 +40,7 @@ faq:
   - q: "How much does the decision guide cost?"
     a: "The decision guide is a free PDF download. Ænix AI Platform, the infrastructure it maps to, is quoted per RFP after an assessment, because GPU estate, models and operating model vary widely."
 
-# v2-resource copy (Figma). `form` is the lead-magnet key of the pipedrive-form shortcode.
+# v2-resource copy (Figma). `form` is the slug of the resource's aemarket form.
 resource:
   form: sovereign-ai-decision-guide
   kicker: "AI & GPU · PDF"

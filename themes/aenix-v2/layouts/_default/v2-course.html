@@ -106,9 +106,9 @@
           <p class="rs-head__text">{{ partial "v2/nobr.html" .text }}</p>
         </div>
         <button class="btn btn--primary rs-enrol__open" type="button" aria-expanded="false" aria-controls="enrol-form" data-enrol-open>{{ .button }}</button>
-        {{- /* The Pipedrive form carries its own title. */}}
+        {{- /* The site's own form, sent to aemarket (data/v2/forms.yaml). */}}
         <div class="card rs-enrol__form" id="enrol-form" role="region" aria-label="{{ .form_label }}" tabindex="-1" hidden>
-          <div class="contact-form__embed">{{ "{{< pipedrive-form type=\"course\" >}}" | $.RenderString }}</div>
+          {{ partial "v2/aemarket-form.html" "course" }}
         </div>
         {{- with .certification }}
         <div class="card rs-cert">

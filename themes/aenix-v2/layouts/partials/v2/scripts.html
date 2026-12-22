@@ -11,11 +11,19 @@
 <script src="/js/consent.js" defer></script>
 <script src="/js/aenix-events.js" defer></script>
 
-{{- $js := resources.Get "v2/js/site.js" | js.Build (dict "minify" hugo.IsProduction "target" "es2019") | fingerprint }}
+{{- /* The forms post to aemarket (data/aemarket.yaml); its address reaches
+       the bundles as a js.Build param, so it is set in one place. */}}
+{{- $params := dict "aemarket" hugo.Data.aemarket.base }}
+{{- $js := resources.Get "v2/js/site.js" | js.Build (dict "minify" hugo.IsProduction "target" "es2019" "params" $params) | fingerprint }}
 <script src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}" crossorigin="anonymous" defer></script>
 {{- /* Blog filters, "Load more" and the article contents: only on the blog
        templates (v2-blog, v2-topic, v2-series, v2-article set .Store "v2-blog"). */}}
 {{- if .Store.Get "v2-blog" }}
 {{- $blog := resources.Get "v2/js/blog.js" | js.Build (dict "minify" hugo.IsProduction "target" "es2019") | fingerprint }}
 <script src="{{ $blog.RelPermalink }}" integrity="{{ $blog.Data.Integrity }}" defer onerror="document.documentElement.classList.remove('blog-js','blog-dialog')"></script>
+{{- end }}
+{{- /* The AenixCon call for proposals is a static page (static/con/cfp.html)
+       and loads its form script from a fixed path, published here once. */}}
+{{- if .IsHome }}
+{{- with resources.Get "v2/js/cfp.js" | js.Build (dict "targetPath" "con/cfp-form.js" "minify" true "target" "es2019" "params" $params) }}{{ .Publish }}{{ end }}
 {{- end }}

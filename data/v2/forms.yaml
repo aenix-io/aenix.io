@@ -1,0 +1,152 @@
+# Site forms rendered by partials/v2/aemarket-form.html and sent to aemarket
+# (data/aemarket.yaml) by assets/v2/js/forms.js. Each key is the aemarket form
+# slug; field keys and option values match the form there. The script takes
+# aemarket's description on every page view: it swaps in its options when they
+# differ, hides a field the form no longer has and adds one the copy below
+# lacks, so the copy here sets the wording, never what is accepted.
+#
+# thank_you: the confirmation page (layout v2-confirmation) the visitor goes to
+# after a successful submission; it also counts the lead (static/js/aenix-events.js).
+# A redirect set on the form in aemarket wins over it.
+
+messages:
+  required: Fill in this field.
+  email: Enter a work email like you@company.com.
+  url: Enter the full address, like https://example.com.
+  choice: Choose one of the options.
+  consent: Tick the box so we can reply.
+  send: "We couldn’t send the form. Try again, or email info@aenix.io."
+  sending: Sending…
+  nojs: "The form needs JavaScript. Email us instead:"
+
+# Fields several forms share.
+common:
+  consent: &consent { key: consent, type: consent, label: I agree to be contacted by Ænix about its services, required: true }
+  name: &name { key: name, type: text, label: Full name, placeholder: Jane Smith, autocomplete: name, required: true }
+  email: &email { key: email, type: email, label: Work email, placeholder: you@company.com, autocomplete: email, required: true }
+  company: &company { key: company, type: text, label: Company name, placeholder: Company name, autocomplete: organization, required: true }
+  job_title: &job_title { key: job_title, type: text, label: Job title, placeholder: Your role, autocomplete: organization-title, required: true }
+
+partner:
+  submit: Send application
+  thank_you: /partners/thank-you/
+  done: { title: Application received, text: The partnerships team will get in touch by email. }
+  fields:
+    - *name
+    - *email
+    - *company
+    - { key: website, type: url, label: Company website, placeholder: "https://", autocomplete: url, required: true }
+    - { key: customer_base, type: textarea, label: Customer base / vertical focus, placeholder: Who you sell to and in which industries, required: true }
+    - key: region
+      type: select
+      label: Country / region
+      required: true
+      options:
+        - { value: EU/DACH, label: EU/DACH }
+        - { value: Other EU, label: Other EU }
+        - { value: Central Asia, label: Central Asia }
+        - { value: MENA, label: MENA }
+        - { value: APAC, label: APAC }
+        - { value: Americas, label: Americas }
+        - { value: Caribbean, label: Caribbean }
+        - { value: Africa, label: Africa }
+    - key: partner_type
+      type: select
+      label: Partner type
+      required: true
+      options:
+        - { value: Reseller, label: Reseller }
+        - { value: Integrator, label: Integrator }
+        - { value: Distributor, label: Distributor }
+        - { value: Hosting provider, label: Hosting provider }
+        - { value: MSP, label: MSP }
+        - { value: Sovereign cloud builder, label: Sovereign cloud builder }
+        - { value: System integrator, label: System integrator }
+    - key: capacity
+      type: select
+      label: Estimated annual deal capacity
+      required: true
+      options:
+        - { value: "<€100k", label: "<€100k" }
+        - { value: "€100k-500k", label: "€100k–500k" }
+        - { value: "€500k-1M", label: "€500k–1M" }
+        - { value: ">€1M", label: ">€1M" }
+    - *consent
+
+course:
+  submit: Request enrolment
+  thank_you: /products/kubernetes-deep-dive/thank-you/
+  done: { title: Registration received, text: Look for an email from the course team about next steps. }
+  fields:
+    - *name
+    - *email
+    - *company
+    - key: cohort
+      type: select
+      label: Cohort preference
+      required: true
+      options:
+        - { value: Online — next available, label: Online — next available }
+    - key: seats
+      type: select
+      label: Number of seats
+      required: true
+      options:
+        - { value: "1", label: "1" }
+        - { value: "2-5", label: "2–5" }
+        - { value: "6-10", label: "6–10" }
+        - { value: "10+", label: "10+" }
+    - key: payment
+      type: select
+      label: Payment method
+      required: true
+      options:
+        - { value: Invoice, label: Invoice }
+        - { value: Credit card, label: Credit card }
+        - { value: PO, label: Purchase order }
+    - *consent
+
+# Architecture review. Not placed on any page yet; the pipedrive-form
+# shortcode (type="demo") renders it.
+demo:
+  submit: Request a review
+  thank_you: /demo/thank-you/
+  done: { title: Request received, text: We’ll follow up at the email address you provided. }
+  fields:
+    - *name
+    - *email
+    - *company
+    - *job_title
+    - key: current_platform
+      type: select
+      label: Current platform
+      required: true
+      options:
+        - { value: VMware vSphere/VCF, label: VMware vSphere/VCF }
+        - { value: VMware Cloud Director, label: VMware Cloud Director }
+        - { value: OpenStack, label: OpenStack }
+        - { value: Proxmox, label: Proxmox }
+        - { value: OpenShift, label: OpenShift }
+        - { value: Nutanix, label: Nutanix }
+        - { value: Hyperscaler (AWS/Azure/GCP), label: Hyperscaler (AWS/Azure/GCP) }
+        - { value: Other, label: Other }
+    - key: estate_size
+      type: select
+      label: Estate size (hosts)
+      required: true
+      options:
+        - { value: "<50 hosts", label: "Under 50" }
+        - { value: "50-200 hosts", label: "50–200" }
+        - { value: "200-1000 hosts", label: "200–1000" }
+        - { value: "1000+ hosts", label: "1000+" }
+    - key: migration_timeline
+      type: select
+      label: Migration timeline
+      required: true
+      options:
+        - { value: Already evaluating, label: Already evaluating }
+        - { value: 0-6 months, label: 0–6 months }
+        - { value: 6-12 months, label: 6–12 months }
+        - { value: 12+ months, label: 12+ months }
+        - { value: Just exploring, label: Just exploring }
+    - *consent
