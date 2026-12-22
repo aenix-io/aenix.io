@@ -1,14 +1,26 @@
 # Forms specification — aenix.io
 
-The complete set of web forms the site needs, their fields, funnel stage, placement,
-and how they are embedded and delivered. Hand this to whoever configures Pipedrive; the
-form field editing happens in the Pipedrive UI, the embed happens via the
-`{{< pipedrive-form type="..." >}}` shortcode in this repo.
+The complete set of web forms the site needs, their fields, funnel stage and placement.
 
-All five forms already have live Pipedrive embed URLs wired into
-`layouts/shortcodes/pipedrive-form.html`. What remains is (a) confirming the field sets
-below in Pipedrive, (b) setting the lead-magnet redirect targets (§6), and (c) deciding
-per-magnet attribution (§7).
+**Backend (since 2026-12-22): aemarket.** The site renders every core form itself and
+sends it to aemarket as a headless backend (aenix-io/aemarket, `docs/forms-headless.md`;
+server in `data/aemarket.yaml`). The browser fetches `GET {base}/f/{slug}.json` on each
+page view (fields, options, a fresh token, Turnstile) and posts to `POST {base}/f/{slug}`.
+aemarket creates the CRM records, sends notifications and confirmation mails, and keeps
+the redirect to the site's thank-you page. Each form must list `https://aenix.io` in its
+allowed sites in aemarket.
+
+| Site form | aemarket slug | Markup and copy |
+|---|---|---|
+| Contact (`/contact/`) | `discovery` | `partials/v2/lead-form.html`, `data/v2/contact.yaml` |
+| Partner application (`/partners/#apply`) | `partner` | `partials/v2/aemarket-form.html`, `data/v2/forms.yaml` |
+| Course enrolment (`/products/kubernetes-deep-dive/#enroll`) | `course` | same |
+| Architecture review (not placed) | `demo` | same |
+| Six resource downloads (`/resources/<slug>/`) | the resource slug | `partials/v2/resource/form.html`, `data/v2/resources/download.yaml` |
+| AenixCon CFP (`/con/cfp.html`) | `aenixcon-2027-cfp` | `static/con/cfp.html`, script `v2/js/cfp.js` |
+
+Call booking on `/contact/` stays on book.aenix.io. Workshop registrations stay Pipedrive embeds.
+The field tables below describe the forms; Pipedrive-specific notes in them are historical.
 
 ---
 
