@@ -12,7 +12,7 @@ The site is a Hugo static site, published to GitHub Pages by `.github/workflows/
 
 1. Capture organic search traffic for cloud-platform / sovereign-cloud / DORA / NIS2 / VMware-exit / AI infra queries
 2. Be cited by AI search engines (ChatGPT, Perplexity, Google AI Overview, Claude, Gemini) when prospects ask cloud-architecture questions
-3. Convert qualified visitors to discovery calls via Pipedrive forms
+3. Convert qualified visitors to discovery calls via the site's forms (sent to aemarket) and the booking calendar (book.aenix.io)
 
 Every page should serve at least one of these goals.
 
@@ -36,7 +36,7 @@ Every page should serve at least one of these goals.
   - 12 stubs (`external_only: true`) waiting for Andrei Kvapil's Medium archive
   - 24 DE companion articles
 - **80 quizzes** (5 questions × ~80 posts, EN + DE)
-- **5 Pipedrive web forms** embedded via `{{< pipedrive-form type="..." >}}` — discovery / demo / partner / course / lead-magnet
+- **Site forms sent to aemarket** (headless backend, `data/aemarket.yaml`): contact (discovery), partner, course, demo, the six resource downloads and the AenixCon CFP (`static/con/cfp.html`). Workshop registrations are still Pipedrive web forms; call booking stays on book.aenix.io
 
 ---
 
@@ -156,7 +156,7 @@ Blog post `topics:` frontmatter values are open taxonomy. Current top topics: Co
 ## Shortcodes (see docs/SHORTCODES.md for full reference)
 
 **Forms:**
-- `{{< pipedrive-form type="discovery" >}}` — discovery / demo / partner / course / lead-magnet
+- `{{< pipedrive-form type="discovery" >}}` — discovery / demo / partner / course / lead-magnet: the site's own forms, sent to aemarket (`data/aemarket.yaml`); workshop types are still Pipedrive
 
 **Pull-out content:**
 - `{{< factoid number="92%" label="..." source="..." >}}` — big-number callout

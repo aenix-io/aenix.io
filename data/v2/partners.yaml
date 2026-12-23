@@ -103,7 +103,8 @@ levels:
       text: For strategic distribution or joint builds with a material pipeline and co-development capacity.
 
 # 271:6179. No form is drawn: the primary button reveals the existing
-# Pipedrive partner form (initEnrol in site.js; #apply links open it).
+# Partner application form (data/v2/forms.yaml → partner, sent to aemarket;
+# initEnrol in site.js; #apply links open it).
 # Figma button "Open the application form" shortened to three words.
 apply:
   id: apply

@@ -156,6 +156,8 @@
 }
 @keyframes dl-spin { to { transform: rotate(360deg); } }
 .dl-form__status { color: var(--text-heading); font-size: var(--fs-small); line-height: 20px; font-weight: 700; }
+.dl-form__status:empty { display: none; }
+.dl-form__status:focus { outline: none; }
 .dl-form__trap { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
 /* Cloudflare Turnstile runs "interaction-only": the slot stays empty unless
    Cloudflare asks this visitor to confirm, so the Figma layout is kept. */

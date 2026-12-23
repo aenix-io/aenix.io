@@ -42,7 +42,7 @@ faq:
   - q: "What is Cozystack and how does it relate to this checklist?"
     a: "Cozystack is an open-source, Apache 2.0 cloud platform and CNCF Sandbox project that runs VMs and containers on one Kubernetes API via KubeVirt, with Cilium (eBPF) networking and LINSTOR/DRBD storage. Ænix created it and co-maintains it with maintainers from other companies; Ænix Private Cloud Platform is built on it. The checklist itself is platform-neutral."
 
-# v2-resource copy (Figma). `form` is the lead-magnet key of the pipedrive-form shortcode.
+# v2-resource copy (Figma). `form` is the slug of the resource's aemarket form.
 resource:
   form: nis2-compliance-checklist
   kicker: "Compliance & sovereignty · PDF"
