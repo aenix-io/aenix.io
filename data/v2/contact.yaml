@@ -2,10 +2,8 @@
 # page front matter (content/contact/_index.md); everything else is here.
 # Booking and the message form are the site's own (no zcal, no Pipedrive
 # embed): partials/v2/booking.html and partials/v2/lead-form.html, wired in
-# assets/v2/js/site.js and assets/v2/js/forms.js. The booking talks to the
-# booking service at book.aenix.io (private repository aenix-io/book; API
-# reference in its docs/api.md); the message form goes to aemarket
-# (data/aemarket.yaml).
+# assets/v2/js/site.js. Both talk to the booking service at book.aenix.io
+# (private repository aenix-io/book; API reference in its docs/api.md).
 
 hero:
   title: Talk to us
@@ -53,35 +51,22 @@ form:
   title: Send a message
   text: Tell us what you need. We usually reply within one business day.
   jump: Send a message
-  # The aemarket form the message goes to (data/aemarket.yaml has the server).
-  # Field keys and option values match the form there. ?form=preview checks
-  # the answers and sends nothing (deploy previews).
-  slug: discovery
-  # Cloudflare Turnstile site key (public) of the booking calendar above. The
-  # message form takes its key from aemarket's form description.
+  # POST JSON here. ?form=preview validates and sends nothing (deploy previews).
+  endpoint: "https://book.aenix.io/api/v1/leads"
+  # Cloudflare Turnstile site key (public). Empty = no challenge widget.
   turnstile_sitekey: "0x4AAAAAAGoWeFwdv-M7i6s6"
   fields:
     name: { label: Full name, placeholder: Jane Smith }
     email: { label: Work email, placeholder: you@company.com }
     company: { label: Company name, placeholder: Company name }
-    job_title: { label: Job title, placeholder: Your role }
+    title: { label: Job title, placeholder: Your role }
     interests:
       label: I’m interested in
       hint: Select all that apply (optional)
-      options:
-        - { value: Public Cloud, label: Public Cloud }
-        - { value: Enterprise Cloud, label: Enterprise Cloud }
-        - { value: AI, label: AI }
-        - { value: Support, label: Support }
-        - { value: Partnership, label: Partnership }
-        - { value: Training, label: Training }
-    company_size:
+      options: [Public Cloud, Enterprise Cloud, AI, Support, Partnership, Training]
+    size:
       label: Company size
-      options:
-        - { value: "1-50", label: "1–50" }
-        - { value: "50-500", label: "50–500" }
-        - { value: "500-5000", label: "500–5000" }
-        - { value: "5000+ employees", label: "5000+ employees" }
+      options: ["1–50", "50–500", "500–5000", "5000+ employees"]
     context: { label: Brief context (optional), placeholder: Tell us what you’re working on }
     consent: I agree to be contacted by Ænix about its services
   submit: Send message
@@ -92,7 +77,6 @@ form:
     size: Choose your company size.
     consent: Tick the box so we can reply.
     send: "We couldn’t send your message. Try again, or email info@aenix.io."
-    nojs: "The form needs JavaScript. Email us instead:"
   done:
     title: Thank you — we have your message
     text: We usually reply within one business day. Want to talk sooner?

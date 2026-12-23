@@ -43,7 +43,7 @@ faq:
   - q: "What happens after I download and fill in the worksheet?"
     a: "The worksheet gives you the analytical foundation. For full TCO modelling and architecture design, Ænix offers Cloud repatriation services and a Platform Readiness Assessment, where the worksheet feeds the cost workstream."
 
-# v2-resource copy (Figma). `form` is the slug of the resource's aemarket form.
+# v2-resource copy (Figma). `form` is the lead-magnet key of the pipedrive-form shortcode.
 resource:
   form: cloud-repatriation-tco-worksheet
   kicker: "Cloud costs · PDF + editable CSV"
