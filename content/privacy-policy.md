@@ -2,9 +2,9 @@
 layout: "v2-legal"   # 2026 design: Figma "Privacy policy · /privacy-policy/" (447:7049); the legal text below is unchanged
 title: "Privacy Policy"
 description: "How AENIX INC and its subsidiary AENIX s.r.o. collect and use personal data on aenix.io: analytics, forms, cookies, processors, retention, transfers and your rights under the GDPR."
-# Shown under the introduction as "Effective date: 8 October 2026". Update it
+# Shown under the introduction as "Effective date: 15 December 2026". Update it
 # whenever the policy changes (see "Changes to this policy").
-effective_date: "2026-10-08"
+effective_date: "2026-12-15"
 page_type: "flag-page"
 url: "/privacy-policy/"
 ---
@@ -60,6 +60,7 @@ The same control is available as **Cookie settings** in the footer of every page
 | `aenix_utm_first`, `aenix_utm_last` | Cookie (first party) | Store the campaign parameters of the link you arrived from, so a later form submission can be attributed | 90 days |
 | Google Analytics (`_ga`, `_ga_*`) | Cookie (first party, set by Google's script) | Traffic measurement — only after consent | Up to 2 years |
 | Ahrefs Analytics | Script (no advertising cookies) | Traffic measurement — only after consent | — |
+| Metricool | Tracking pixel (sets no cookies) | Traffic measurement — only after consent | — |
 
 ## Who processes data for us {#processors}
 
@@ -69,6 +70,7 @@ We use the following service providers. Each processes data on our behalf under 
 | --- | --- | --- | --- |
 | Google Ireland Ltd. / Google LLC — **Google Analytics 4** | Traffic measurement, only after consent | Analytics data, cookie identifiers; IP addresses are not stored | EU and USA |
 | **Ahrefs** Pte. Ltd. — Ahrefs Analytics | Traffic measurement, only after consent | Pages visited, referrer, device and browser type | Singapore and other countries |
+| **Metricool** Software, S.L. — Metricool | Traffic measurement, only after consent | Address of the page visited, referrer, window size, IP address, device and browser type | Spain, with sub-processors in the EU |
 | **Pipedrive** OÜ — web forms and CRM | Hosts our contact, demo, partner, course, workshop and download forms, and stores the enquiries | Form contents, campaign parameters | EU, with sub-processors in other countries |
 | Google — **reCAPTCHA** | Protects the Pipedrive forms against spam; loads together with a form when you scroll near it | IP address, browser and interaction data | USA |
 | GitHub, Inc. — **GitHub Pages** | Hosts the website | Server logs (IP address, time, requested URL) | USA |
