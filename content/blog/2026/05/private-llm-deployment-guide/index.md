@@ -2,7 +2,8 @@
 title: "Private LLM deployment — a practical guide to on-premise AI infrastructure in 2026"
 seo_title: "Private LLM deployment: on-premise AI infrastructure guide"
 description: "The six layers of a real private LLM deployment — hardware, platform, serving, model, application, operations — with the pitfalls at each one."
-date: "2026-05-23"
+date: "2026-07-29"
+url: "/blog/2026/05/private-llm-deployment-guide/"
 cover_image: "/img/blog/covers/private-llm-deployment-guide-2.jpg"
 images: ["/img/blog/covers/private-llm-deployment-guide-2.jpg"]
 author: "Andrei Kvapil"

@@ -2,7 +2,8 @@
 title: "CloudStack migration to Cozystack — the modernization path for established service providers"
 seo_title: "CloudStack to Cozystack: a modernization path"
 description: "How service providers can modernize Apache CloudStack to Cozystack as a Kubernetes-native target, with architecture mapping, migration phases, and trade-offs."
-date: "2026-05-06"
+date: "2026-02-25"
+url: "/blog/2026/05/cloudstack-migration-cozystack-path/"
 cover_image: "/img/blog/covers/cloudstack-migration-cozystack-path-2.jpg"
 images: ["/img/blog/covers/cloudstack-migration-cozystack-path-2.jpg"]
 author: "Timur Tukaev"

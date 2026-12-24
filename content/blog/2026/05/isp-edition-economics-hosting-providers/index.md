@@ -2,7 +2,8 @@
 title: "When Public Cloud Platform pays back for hosting providers"
 seo_title: "Public Cloud Platform economics for hosting providers"
 description: "Unit economics of Ænix Public Cloud Platform for hosting providers: ARPU, infrastructure cost per tenant, platform-team capacity, payback, and where it breaks."
-date: "2026-05-15"
+date: "2026-08-18"
+url: "/blog/2026/05/isp-edition-economics-hosting-providers/"
 cover_image: "/img/blog/covers/isp-edition-economics-hosting-providers-2.jpg"
 images: ["/img/blog/covers/isp-edition-economics-hosting-providers-2.jpg"]
 author: "Timur Tukaev"

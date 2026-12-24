@@ -2,7 +2,8 @@
 title: "Industry 4.0 platform — cloud + edge architecture for manufacturing in 2026"
 seo_title: "Industry 4.0 cloud and edge architecture for manufacturing"
 description: "Industry 4.0 cloud and edge in 2026: who builds and runs it, where it sits in the Purdue model, GPU inspection, industrial IP protection and NIS2."
-date: "2026-05-17"
+date: "2026-06-25"
+url: "/blog/2026/05/manufacturing-cloud-industry-40-edge/"
 lastmod: "2026-10-09"
 cover_image: "/img/blog/covers/manufacturing-cloud-industry-40-edge-2.jpg"
 images: ["/img/blog/covers/manufacturing-cloud-industry-40-edge-2.jpg"]

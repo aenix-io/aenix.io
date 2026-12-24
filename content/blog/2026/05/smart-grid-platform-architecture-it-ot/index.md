@@ -2,7 +2,8 @@
 title: "Smart grid platform architecture — IT/OT convergence, edge, and AI on customer-controlled infrastructure"
 seo_title: "Smart grid platform architecture: IT/OT, edge and AI"
 description: "A smart-grid architectural reference for energy operators: IT/OT boundaries that work, NIS2 controls, AI on grid-operational data, and legacy migration."
-date: "2026-05-26"
+date: "2026-09-16"
+url: "/blog/2026/05/smart-grid-platform-architecture-it-ot/"
 cover_image: "/img/blog/covers/smart-grid-platform-architecture-it-ot-2.jpg"
 images: ["/img/blog/covers/smart-grid-platform-architecture-it-ot-2.jpg"]
 author: "Timur Tukaev"
