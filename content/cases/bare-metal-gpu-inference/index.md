@@ -5,6 +5,8 @@ hero_subtitle: "8xH100 inference moved off rented GPU cloud onto owned bare meta
 date: 2026-06-20
 lastmod: 2026-06-20
 page_type: "case-study"
+layout: "v2-case"
+v2_data: "h100"
 language: "en"
 images: ["img/og/og-case-bare-metal-gpu-inference.jpg"]
 primary_keyword: "bare metal GPU inference"

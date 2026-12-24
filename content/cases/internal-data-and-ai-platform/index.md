@@ -5,6 +5,8 @@ hero_subtitle: "GPU pools, quotas and one scheduler for pods and VMs"
 date: 2026-08-21
 lastmod: 2026-08-21
 page_type: "case-study"
+layout: "v2-case"
+v2_data: "dataai"
 language: "en"
 images: ["img/og/og-case-internal-data-and-ai-platform.jpg"]
 primary_keyword: "internal AI platform GPU"

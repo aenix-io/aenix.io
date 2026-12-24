@@ -6,6 +6,8 @@ hero_subtitle: "A corporate AI platform shipped into the customer's environment"
 date: 2026-06-15
 lastmod: 2026-06-15
 page_type: "case-study"
+layout: "v2-case"
+v2_data: "telecom"
 language: "en"
 images: ["img/og/og-case-ai-universal-installer.jpg"]
 related_pages:

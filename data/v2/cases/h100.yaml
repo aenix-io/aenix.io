@@ -1,0 +1,50 @@
+# /cases/bare-metal-gpu-inference/ — no Figma frame; built on the case template (285:4913).
+industry: Consumer AI · Mobile app
+title: AI inference
+accent: on an owned H100 server
+lead: "A mobile photo and video app moved its AI inference from a rented GPU cloud to its own 8×H100 server. The team kept the API, queues, autoscaling and monitoring it was used to."
+outcome: { value: "2–3×", label: GPU efficiency, scope: Compared with the per-hour GPU rental }
+stats: [ { value: "~2", label: Months to production }, { value: "8", label: H100 GPUs in one tenant VM } ]
+challenge:
+  title: Rented GPUs got expensive as the app grew.
+  paragraphs:
+    - "Background removal, beautification and visual effects in the app run on the company’s own models. They ran on a GPU cloud billed by the hour, so cost rose with usage and capacity was capped by the provider."
+    - "The team wanted the same cloud workflow on hardware it owns, with model weights and user data on its own infrastructure and an open-source stack throughout."
+  panel: Project requirements
+  needs:
+    - { title: Owned GPU capacity, text: Move inference to a bare-metal 8×H100 server. }
+    - { title: Familiar workflow, text: "Keep the API gateway, task queues, autoscaling, model storage and monitoring." }
+    - { title: No lock-in, text: Use an open-source stack with no proprietary control plane. }
+architecture:
+  title: A private GPU cloud on one server.
+  text: "Cozystack runs on k3s over Ubuntu. All eight GPUs pass through to one isolated tenant VM, where the company’s own Kubernetes runs the inference workers."
+  diagram: Inference server
+  look: arch
+  rows:
+    - { type: cards, items: [ { icon: layers, title: Queued jobs, text: "API gateway, RabbitMQ, GPU workers and a webhook callback." }, { icon: network, title: Synchronous inference, text: HTTP endpoints scaled by KEDA on request rate. } ] }
+    - { type: join, cols: 2 }
+    - { type: band, tone: card, title: Isolated tenant VM, text: "Kubernetes with the NVIDIA GPU Operator · its own etcd, secrets, registry and monitoring" }
+    - { type: vertical }
+    - { type: band, tone: page, title: Cozystack on k3s, text: "KubeVirt with vfio-pci passthrough · LINSTOR · Cilium and Kube-OVN · MetalLB" }
+  support_band: { title: One bare-metal server, text: "8× NVIDIA H100 80 GB with NVLink and 2 TB of RAM." }
+  note: "The hosting provider gave SSH access only, with no console or IPMI, so Talos could not be installed. The same platform runs on k3s over Ubuntu with nothing left out."
+implementation:
+  title: What had to change
+  items:
+    - { icon: cpu, title: All eight GPUs in one VM, text: "A boot-time driver override stops the host driver from claiming the cards, so every H100 reaches the tenant VM." }
+    - { icon: database, title: Shared model weights, text: Many workers read the same weights from read-write-many storage. The fix went upstream to Cozystack. }
+    - { icon: layers, title: Scaling on traffic, text: "KEDA scales synchronous workers on request rate from VictoriaMetrics. HAMi lets several jobs share one GPU." }
+results:
+  title: What changed for the app developer
+  items:
+    - { icon: check, title: Production in about two months, text: "All inference traffic moved to the company’s own cluster after end-to-end testing and has run stably since." }
+    - { icon: cpu, title: Two to three times the GPU efficiency, text: "Owned hardware replaced per-hour rental, and model weights and user data stay on the company’s infrastructure." }
+    - { icon: layers, title: Both pipelines in production, text: "Queued jobs and autoscaled HTTP inference run side by side, with Grafana dashboards and central logs." }
+  roadmap: { title: Roadmap at publication, text: "More GPU servers, more inference per card with HAMi and MIG, and a dedicated Harbor registry for large model images." }
+  disclosure: This case is published anonymously. A customer reference is available under NDA on request.
+related:
+  cards: [hybrid, telecom]
+cta:
+  title: Moving inference off rented GPUs?
+  text: Compare your current GPU rental with owned hardware and see what the move would involve.
+  secondary: { label: Explore AI Cloud, url: /solutions/ai-cloud-platform/ }

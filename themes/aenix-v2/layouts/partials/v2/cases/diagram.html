@@ -2,8 +2,18 @@
        cards, bands and 1px connector strips, then supporting boxes.
        Connectors: "join" (cards above → one band below), "split" (one band
        above → cards below), "vertical" (band → band). They draw in when the
-       diagram scrolls into view (initSequences). */ -}}
-<figure class="cdiag" data-sequence>
+       diagram scrolls into view (initSequences).
+
+       `look: arch` draws it in the home hero's language instead (glass
+       nodes over a glow, curved wires with a travelling signal, a pulsing
+       port between bands). Card rows then use a percentage column gap, so
+       the wires meet each column centre exactly: x runs 0–1200 across the
+       strip (100% = 1200), close to its real width on desktop, so the
+       stretched signal keeps its shape. */ -}}
+{{- $arch := eq .look "arch" -}}
+{{- $gap := 1.6 -}}
+<figure class="cdiag{{ if $arch }} cdiag--arch{{ end }}" data-sequence>
+  {{- if $arch }}<div class="cdiag__atmosphere" aria-hidden="true"></div>{{ end }}
   <figcaption class="cdiag__title">{{ .diagram }}</figcaption>
   <div class="cdiag__main">
     {{- range $i, $r := .rows }}{{ with $r }}
@@ -13,6 +23,30 @@
     </div>
     {{- else if eq .type "band" }}
     {{ partial "v2/cases/node.html" (dict "node" . "band" true) }}
+    {{- else if $arch }}
+    {{- $n := .cols | default 1 }}
+    {{- $join := eq .type "join" }}
+    <div class="cdiag__wires cdiag__wires--{{ .type }}{{ if .keep }} cdiag__wires--keep{{ end }}" style="--i: {{ $i }}" aria-hidden="true">
+      {{- if ne .type "vertical" }}
+      {{- $w := div (sub 100.0 (mul (sub $n 1) $gap)) $n }}
+      <svg class="cdiag__svg" viewBox="0 0 1200 56" preserveAspectRatio="none" focusable="false">
+        {{- range $c := seq $n }}
+        {{- $x := add (div $w 2) (mul (sub $c 1) (add $w $gap)) }}
+        {{- $m := add 50 (mul (sub $x 50) 0.44) }}
+        {{- $a := cond $join $x $m }}
+        {{- $b := cond $join $m $x }}
+        {{- $d := printf "M%.1f 0 C%.1f 36 %.1f 20 %.1f 56" (mul $a 12) (mul $a 12) (mul $b 12) (mul $b 12) }}
+        <path class="cdiag__line" pathLength="100" d="{{ $d }}"/>
+        <path class="cdiag__flow" pathLength="100" style="--f: {{ $c }}" d="{{ $d }}"/>
+        {{- end }}
+      </svg>
+      {{- range $c := seq $n }}
+      {{- $x := add (div $w 2) (mul (sub $c 1) (add $w $gap)) }}
+      <span class="cdiag__port" style="left: {{ printf "%.2f" (cond $join $x (add 50 (mul (sub $x 50) 0.44))) }}%"></span>
+      {{- end }}
+      {{- end }}
+      <span class="cdiag__stem"><span></span></span>
+    </div>
     {{- else }}
     <div class="cdiag__link cdiag__link--{{ .type }}{{ if .keep }} cdiag__link--keep{{ end }}" style="--cols: {{ .cols | default 1 }}; --i: {{ $i }}" aria-hidden="true">
       {{- if ne .type "vertical" }}
