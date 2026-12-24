@@ -12,7 +12,9 @@ canonicalizeURLs: false
 # history (fetch-depth: 0) for this.
 enableGitInfo: true
 frontmatter:
-  lastmod: ["lastmod", ":git", "date"]
+  # `updated` is the day a blog post was really reworked: shown on the page and
+  # used for the feed order (themes/aenix-v2/layouts/partials/v2/blog/dates.html).
+  lastmod: ["updated", "lastmod", ":git", "date"]
 
 # Sitewide page_type assignment (GEO). Cascades into every landing page by
 # section so authors don't repeat it. Page-level `page_type` in frontmatter

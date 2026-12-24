@@ -6,6 +6,8 @@ The claims below could not be confirmed from the repo and need an owner
 (Timur / engineering) to confirm, reword or remove. Paths are under
 content/blog/2026/05/.
 
+Reworked since: nis2-requirements-cloud-infrastructure-checklist (2026-12-15).
+
 ## Product and platform claims
 
 | Post | Claim to check |
@@ -42,7 +44,6 @@ content/blog/2026/05/.
 
 | Post | Claim to check |
 |---|---|
-| nis2-requirements-cloud-infrastructure-checklist | "replaced the original NIS Directive in 2023" (repealed October 2024) |
 | data-residency-requirements-2026 | India DPDP Act described as mandating localisation; its rules were notified in Nov 2025 |
 | dora-compliance-checklist-cloud-architecture | "From October 2024, the ESAs finalized a long set of RTS" (timing) |
 | smart-grid-platform-architecture-it-ot | "NIS2 supplier-concentration requirements" and "Article 21(2)(d) … second hop" (not NIS2 wording); HSM-based keys |
