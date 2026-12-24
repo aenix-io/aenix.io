@@ -6,5 +6,13 @@
   "fp": "9e80b9a32dfc0852c9ddbe4ee04e9006",
   "not_before": "2026-08-01",
   "not_after": "2028-08-01"
+ },
+ {
+  "kid": "ccf-2026b",
+  "alg": "Ed25519",
+  "pub": "jnxice2-FXcit9Km25nhl5LyW2TDzQOKmuffFNHlF9g",
+  "fp": "31d4606900ec8070bc29890f80433018",
+  "not_before": "2026-12-01",
+  "not_after": "2028-12-01"
  }
 ]
