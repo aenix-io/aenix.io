@@ -4,7 +4,7 @@
  *  - Banner appears at bottom on first visit (no choice in localStorage).
  *  - Three categories: necessary (always on), analytics, marketing.
  *  - Choice is persisted with 13-month expiry (GDPR standard).
- *  - Trackers (GA gtag, Ahrefs, Hotjar, GTM) load ONLY after the
+ *  - Trackers (GA gtag, Ahrefs, Clarity, Hotjar, GTM) load ONLY after the
  *    corresponding category is accepted.
  *  - Google Consent Mode v2: gtag is loaded but consent state is "denied"
  *    by default; on accept we send a `gtag('consent', 'update', ...)`.
@@ -32,6 +32,7 @@
   var GA_ID = root.getAttribute('data-ga-id') || '';
   var AHREFS_KEY = root.getAttribute('data-ahrefs-key') || '';
   var HOTJAR_ID = root.getAttribute('data-hotjar-id') || '';
+  var CLARITY_ID = root.getAttribute('data-clarity-id') || '';
 
   // -------------------------------------------------------------------
   // i18n
@@ -39,7 +40,7 @@
   var T = {
     en: {
       heading: 'We respect your privacy',
-      body: 'We use cookies and similar technologies to keep the site running, measure usage, and improve content. You can accept all, reject non-essential, or pick categories.',
+      body: 'We use cookies and similar technologies to keep the site running, measure usage, and improve content. If you agree, we also record how visits go: clicks, scrolling and mouse movement. You can accept all, reject non-essential, or pick categories.',
       acceptAll: 'Accept all',
       rejectAll: 'Reject non-essential',
       customize: 'Customize',
@@ -47,16 +48,16 @@
       catNecessaryName: 'Strictly necessary',
       catNecessaryDesc: 'Required for the site to function (cookie-consent state, language) and for the contact forms, which load from Pipedrive with Google reCAPTCHA spam protection when you scroll to a form. Always active.',
       catAnalyticsName: 'Analytics',
-      catAnalyticsDesc: 'Helps us understand how visitors use the site (Google Analytics, Ahrefs Analytics).',
+      catAnalyticsDesc: 'Helps us understand how visitors use the site (Google Analytics, Ahrefs Analytics, Microsoft Clarity). Clarity records visits: pages, clicks, scrolling and mouse movement, never what you type.',
       catMarketingName: 'Marketing',
-      catMarketingDesc: 'Used to measure ad performance and reach you with relevant content across platforms (Tag Manager, future ad platforms).',
+      catMarketingDesc: 'Used to measure ad performance and reach you with relevant content across platforms (Tag Manager, Microsoft Advertising through Clarity, future ad platforms).',
       learnMore: 'Privacy policy',
       privacyUrl: '/privacy-policy/',
       footerSettings: 'Cookie settings'
     },
     de: {
       heading: 'Wir respektieren Ihre Privatsphäre',
-      body: 'Wir verwenden Cookies und ähnliche Technologien, um die Seite zu betreiben, die Nutzung zu messen und Inhalte zu verbessern. Sie können alle akzeptieren, nicht-wesentliche ablehnen oder Kategorien wählen.',
+      body: 'Wir verwenden Cookies und ähnliche Technologien, um die Seite zu betreiben, die Nutzung zu messen und Inhalte zu verbessern. Wenn Sie zustimmen, zeichnen wir auch auf, wie Besuche ablaufen: Klicks, Scrollen und Mausbewegungen. Sie können alle akzeptieren, nicht-wesentliche ablehnen oder Kategorien wählen.',
       acceptAll: 'Alle akzeptieren',
       rejectAll: 'Nicht-wesentliche ablehnen',
       customize: 'Anpassen',
@@ -64,9 +65,9 @@
       catNecessaryName: 'Unbedingt erforderlich',
       catNecessaryDesc: 'Erforderlich für den Betrieb der Website (Cookie-Consent-Status, Sprache) und für die Kontaktformulare, die beim Scrollen zum Formular von Pipedrive mit Google-reCAPTCHA-Spamschutz geladen werden. Immer aktiv.',
       catAnalyticsName: 'Analyse',
-      catAnalyticsDesc: 'Hilft uns zu verstehen, wie Besucher die Seite nutzen (Google Analytics, Ahrefs Analytics).',
+      catAnalyticsDesc: 'Hilft uns zu verstehen, wie Besucher die Seite nutzen (Google Analytics, Ahrefs Analytics, Microsoft Clarity). Clarity zeichnet Besuche auf: Seiten, Klicks, Scrollen und Mausbewegungen, niemals Ihre Eingaben.',
       catMarketingName: 'Marketing',
-      catMarketingDesc: 'Wird verwendet, um die Werbewirkung zu messen und Sie plattformübergreifend mit relevanten Inhalten zu erreichen (Tag Manager, zukünftige Werbeplattformen).',
+      catMarketingDesc: 'Wird verwendet, um die Werbewirkung zu messen und Sie plattformübergreifend mit relevanten Inhalten zu erreichen (Tag Manager, Microsoft Advertising über Clarity, zukünftige Werbeplattformen).',
       learnMore: 'Datenschutzerklärung',
       privacyUrl: '/de/datenschutz/',
       footerSettings: 'Cookie-Einstellungen'
@@ -93,6 +94,9 @@
       necessary: true,
       analytics: !!analytics,
       marketing: !!marketing,
+      // The banner names visit recordings since this version; an older "yes"
+      // did not cover them.
+      version: 2,
       timestamp: Date.now(),
       expiry: Date.now() + EXPIRY_DAYS * 24 * 60 * 60 * 1000
     };
@@ -103,7 +107,7 @@
   // -------------------------------------------------------------------
   // Tracker activation (called after consent is granted)
   // -------------------------------------------------------------------
-  var activated = { ga: false, ahrefs: false, gtm: false, hotjar: false };
+  var activated = { ga: false, ahrefs: false, clarity: false, gtm: false, hotjar: false };
 
   function loadScript(src, attrs) {
     var s = document.createElement('script');
@@ -154,6 +158,51 @@
     loadScript('https://analytics.ahrefs.com/analytics.js', { 'data-key': AHREFS_KEY });
   }
 
+  // Microsoft Clarity: visit recordings and heatmaps. Not loaded without
+  // consent at all, because after a "denied" signal it keeps recording without
+  // cookies. aenix.io only: previews and the booking pages on book.aenix.io
+  // stay out.
+  //
+  // ad_Storage follows the marketing choice. It cannot be kept "denied" for a
+  // visitor who accepted marketing: Clarity also listens to Google Consent
+  // Mode and takes ad_storage from there, whatever we passed.
+  function clarityConsent(c) {
+    window.clarity('consentv2', {
+      ad_Storage: c.marketing ? 'granted' : 'denied',
+      analytics_Storage: c.analytics ? 'granted' : 'denied'
+    });
+  }
+  function activateClarity(c) {
+    if (!CLARITY_ID || !/^(www\.)?aenix\.io$/.test(location.hostname)) return;
+    if (!activated.clarity) {
+      activated.clarity = true;
+      window.clarity = window.clarity || function () { (window.clarity.q = window.clarity.q || []).push(arguments); };
+      loadScript('https://www.clarity.ms/tag/' + encodeURIComponent(CLARITY_ID));
+    }
+    clarityConsent(c);
+  }
+  function withdrawClarity() {
+    if (activated.clarity) {
+      clarityConsent({ analytics: false, marketing: false });
+      window.clarity('stop');
+    }
+    var host = location.hostname.split('.');
+    ['_clck', '_clsk'].forEach(function (name) {
+      var gone = name + '=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/';
+      document.cookie = gone;
+      for (var i = 0; i < host.length - 1; i++) document.cookie = gone + '; domain=.' + host.slice(i).join('.');
+    });
+    // A page without the script is the only certain stop.
+    if (activated.clarity) location.reload();
+  }
+  // Clarity sends the address of a clicked link, even from a masked block. The
+  // Google Meet room and the change/cancel link of a booked call (/contact/)
+  // belong to one guest, so the recording ends before such a click.
+  window.addEventListener('click', function (e) {
+    var a = activated.clarity && e.target && e.target.closest ? e.target.closest('a[href]') : null;
+    if (a && /^https:\/\/(meet\.google\.com|book\.aenix\.io\/m)\//.test(a.href)) window.clarity('stop');
+  }, true);
+
   function activateHotjar() {
     if (activated.hotjar || !HOTJAR_ID) return;
     activated.hotjar = true;
@@ -175,12 +224,14 @@
     if (c.analytics) {
       activateGtag();
       activateAhrefs();
+      if (c.version >= 2) activateClarity(c);
     }
     if (c.marketing) {
       activateGTM();
       activateHotjar();
     }
     document.dispatchEvent(new CustomEvent('aenix:consent-changed', { detail: c }));
+    if (!c.analytics) withdrawClarity();
   }
 
   // -------------------------------------------------------------------
@@ -204,6 +255,8 @@
   // Banner UI
   // -------------------------------------------------------------------
   function buildBanner() {
+    // Nothing optional is ticked in advance; later the boxes show the saved choice.
+    var saved = readChoice();
     var html = ''
       + '<div class="aenix-consent-banner" role="dialog" aria-labelledby="aenix-consent-heading" aria-describedby="aenix-consent-body">'
       +   '<div class="aenix-consent-banner__inner">'
@@ -222,11 +275,11 @@
       +         '<p>' + t.catNecessaryDesc + '</p>'
       +       '</div>'
       +       '<div class="aenix-consent-cat">'
-      +         '<label><input type="checkbox" id="aenix-consent-analytics" checked> <strong>' + t.catAnalyticsName + '</strong></label>'
+      +         '<label><input type="checkbox" id="aenix-consent-analytics"' + (saved && saved.analytics ? ' checked' : '') + '> <strong>' + t.catAnalyticsName + '</strong></label>'
       +         '<p>' + t.catAnalyticsDesc + '</p>'
       +       '</div>'
       +       '<div class="aenix-consent-cat">'
-      +         '<label><input type="checkbox" id="aenix-consent-marketing"> <strong>' + t.catMarketingName + '</strong></label>'
+      +         '<label><input type="checkbox" id="aenix-consent-marketing"' + (saved && saved.marketing ? ' checked' : '') + '> <strong>' + t.catMarketingName + '</strong></label>'
       +         '<p>' + t.catMarketingDesc + '</p>'
       +       '</div>'
       +       '<button type="button" class="aenix-consent-btn aenix-consent-btn--primary" data-action="save">' + t.save + '</button>'
@@ -307,6 +360,8 @@
   var existing = readChoice();
   if (existing) {
     applyChoice(existing);
+    // Accepted before the banner named visit recordings: ask once more.
+    if (existing.analytics && !existing.version && CLARITY_ID) showBanner();
   } else {
     showBanner();
   }
