@@ -1,0 +1,3 @@
+{{- /* Text for one Google Consent Mode only: {{% ga-mode "advanced" %}}…{{% /ga-mode %}}
+       See layouts/partials/ga-mode.html. */ -}}
+{{- if eq (partial "ga-mode.html" .) (.Get 0) }}{{ .Inner | safeHTML }}{{ end -}}

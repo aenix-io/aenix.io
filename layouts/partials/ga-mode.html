@@ -1,0 +1,10 @@
+{{- /* Google Consent Mode in force: "advanced" or "basic". Read by the consent
+       banner (data-consent-mode → static/js/consent.js) and by the privacy
+       policy (shortcode ga-mode), so the page always describes what runs.
+
+       Advanced sends Google a page view before the visitor has agreed. It
+       starts only when hugo.yaml names the legal approval in
+       params.googleConsentModeApproved; until then the site runs basic. */ -}}
+{{- $mode := "basic" -}}
+{{- if and (eq site.Params.googleConsentMode "advanced") site.Params.googleConsentModeApproved }}{{ $mode = "advanced" }}{{ end -}}
+{{- return $mode -}}

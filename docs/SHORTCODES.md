@@ -189,6 +189,12 @@ These exist for backward compatibility with the pre-redesign site. Used on `/abo
 
 ---
 
+## Text that depends on the analytics mode
+
+- `{{% ga-mode "advanced" %}}...{{% /ga-mode %}}` — shown only while that Google Consent Mode (`basic` or `advanced`) is in force. Used in the privacy policy; see [ANALYTICS_CONSENT.md](ANALYTICS_CONSENT.md)
+
+---
+
 ## Sources
 
 - New shortcodes: `/layouts/shortcodes/`

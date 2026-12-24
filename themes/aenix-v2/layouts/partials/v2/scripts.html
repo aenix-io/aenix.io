@@ -4,12 +4,14 @@
 <div id="aenix-consent-root"
      data-lang="{{ $lang }}"
      {{ with .Site.Params.googleAnalytics }}data-ga-id="{{ . }}"{{ end }}
+     {{ with .Site.Params.googleAnalyticsStream }}data-ga-stream="{{ . }}"{{ end }}
+     data-consent-mode="{{ partial "ga-mode.html" . }}"
      {{ with .Site.Params.gtmContainer }}data-gtm-container="{{ . }}"{{ end }}
      {{ with .Site.Params.ahrefsAnalytics }}data-ahrefs-key="{{ . }}"{{ end }}
      {{ with .Site.Params.hotjarId }}data-hotjar-id="{{ . }}"{{ end }}
      hidden></div>
-<script src="/js/consent.js" defer></script>
-<script src="/js/aenix-events.js" defer></script>
+<script src="{{ partial "static-js.html" "consent.js" }}" defer></script>
+<script src="{{ partial "static-js.html" "aenix-events.js" }}" defer></script>
 
 {{- /* The forms post to aemarket (data/aemarket.yaml); its address reaches
        the bundles as a js.Build param, so it is set in one place. */}}
