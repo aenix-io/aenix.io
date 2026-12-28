@@ -2,9 +2,9 @@
 layout: "v2-legal"   # 2026 design: Figma "Privacy policy · /privacy-policy/" (447:7049); the legal text below is unchanged
 title: "Privacy Policy"
 description: "How AENIX INC and its subsidiary AENIX s.r.o. collect and use personal data on aenix.io: analytics, forms, cookies, processors, retention, transfers and your rights under the GDPR."
-# Shown under the introduction as "Effective date: 8 October 2026". Update it
+# Shown under the introduction as "Effective date: 23 December 2026". Update it
 # whenever the policy changes (see "Changes to this policy").
-effective_date: "2026-10-08"
+effective_date: "2026-12-23"
 page_type: "flag-page"
 url: "/privacy-policy/"
 ---
@@ -38,6 +38,7 @@ We have not appointed a data protection officer.
 | --- | --- | --- |
 | What you enter in our forms — name, work email, company, role, phone (optional), message, and the page and campaign you came from | Reply to your enquiry, arrange a call, send a requested document, register you for a workshop or webinar | Steps at your request before a contract (Art. 6(1)(b)); our legitimate interest in answering business enquiries (Art. 6(1)(f)) |
 | Analytics data — pages visited, referrer, approximate location, device and browser type, cookie identifiers | Measure traffic and improve the site | Your consent (Art. 6(1)(a)) |
+| Recordings of visits — the pages as you saw them, clicks, scrolling, mouse movement and screen size, never what you type into a form | See where our pages are unclear or broken, and fix them | Your consent (Art. 6(1)(a)) |
 | Campaign parameters in the link you followed (utm_* and gclid) | Know which campaign or event brought an enquiry | Our legitimate interest in measuring our own marketing (Art. 6(1)(f)) |
 | Your cookie choice | Remember whether you accepted or rejected analytics | Necessary to honour your choice (Art. 6(1)(c) and (f)) |
 | Server logs kept by our hosting provider — IP address, time, requested URL | Deliver the site and keep it secure | Our legitimate interest in running a secure website (Art. 6(1)(f)) |
@@ -48,7 +49,7 @@ We do not sell personal data, and we do not use it for automated decisions that 
 
 ## Cookies and similar technologies {#cookies}
 
-When you first visit, a banner asks whether you accept analytics. Analytics scripts load only after you accept. You can change your choice at any time:
+When you first visit, a banner asks whether you accept analytics. Analytics scripts, including the one that records visits, load only after you accept. You can change your choice at any time:
 
 <button type="button" data-aenix-consent-open class="btn btn--secondary">Open cookie settings</button>
 
@@ -60,6 +61,7 @@ The same control is available as **Cookie settings** in the footer of every page
 | `aenix_utm_first`, `aenix_utm_last` | Cookie (first party) | Store the campaign parameters of the link you arrived from, so a later form submission can be attributed | 90 days |
 | Google Analytics (`_ga`, `_ga_*`) | Cookie (first party, set by Google's script) | Traffic measurement — only after consent | Up to 2 years |
 | Ahrefs Analytics | Script (no advertising cookies) | Traffic measurement — only after consent | — |
+| Microsoft Clarity (`_clck`, `_clsk`) | Cookie (first party, set by Microsoft's script) | Connect the pages of one visit, and repeat visits, in a recording — only after consent; deleted when you withdraw it | `_clck` 1 year, `_clsk` 1 day |
 
 ## Who processes data for us {#processors}
 
@@ -69,6 +71,7 @@ We use the following service providers. Each processes data on our behalf under 
 | --- | --- | --- | --- |
 | Google Ireland Ltd. / Google LLC — **Google Analytics 4** | Traffic measurement, only after consent | Analytics data, cookie identifiers; IP addresses are not stored | EU and USA |
 | **Ahrefs** Pte. Ltd. — Ahrefs Analytics | Traffic measurement, only after consent | Pages visited, referrer, device and browser type | Singapore and other countries |
+| Microsoft Ireland Operations Ltd. / Microsoft Corporation — **Microsoft Clarity** | Recordings of visits and heatmaps, only after you accept analytics. Only if you also accept marketing, Clarity shares the data with Microsoft Advertising, and Microsoft sets its own cookies on clarity.ms (`MUID`, `CLID` and others) | Pages visited, clicks, scrolling, mouse movement, device and browser type, approximate location, cookie identifiers. Microsoft also uses the data as its own controller, see the [Microsoft Privacy Statement](https://www.microsoft.com/privacy/privacystatement) | EU and USA |
 | **Pipedrive** OÜ — web forms and CRM | Hosts our contact, demo, partner, course, workshop and download forms, and stores the enquiries | Form contents, campaign parameters | EU, with sub-processors in other countries |
 | Google — **reCAPTCHA** | Protects the Pipedrive forms against spam; loads together with a form when you scroll near it | IP address, browser and interaction data | USA |
 | GitHub, Inc. — **GitHub Pages** | Hosts the website | Server logs (IP address, time, requested URL) | USA |
@@ -84,6 +87,7 @@ Some of the providers above are based in, or use sub-processors in, countries ou
 - **Form submissions and email correspondence** that do not lead to a contract: up to 24 months after our last contact with you, then deleted. If you ask us to delete them earlier, we do.
 - **Data relating to a contract**: for the duration of the contract and afterwards for as long as Czech accounting and tax law requires (generally up to 10 years for accounting records).
 - **Analytics data**: Google Analytics keeps event data for up to 14 months.
+- **Recordings of visits**: Microsoft Clarity keeps recordings for 30 days, and heatmaps, a random sample of recordings and those we mark for up to 9 months.
 - **Campaign cookies**: 90 days. **Your cookie choice**: until you clear your browser storage.
 - **Business contact data from other sources**: until you object, or when it is no longer relevant to our B2B marketing.
 
