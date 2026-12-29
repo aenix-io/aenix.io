@@ -41,7 +41,7 @@ faq:
   - q: "What do I receive when I download it?"
     a: "A PDF self-assessment you can print and walk through: the 5-stage rubric for each of the eight dimensions, a scoring sheet that totals into a maturity stage, and guidance on which dimensions to prioritize for investment."
 
-# v2-resource copy (Figma). `form` is the lead-magnet key of the pipedrive-form shortcode.
+# v2-resource copy (Figma). `form` is the slug of the resource's aemarket form.
 resource:
   form: platform-engineering-maturity-assessment
   kicker: "Platform engineering · PDF"

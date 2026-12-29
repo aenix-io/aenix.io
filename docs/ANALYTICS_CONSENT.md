@@ -31,7 +31,7 @@ Audited on 2026-12-16 (see [How the audit was done](#how-the-audit-was-done)).
 | **Advanced, marketing only** | `_gcl_aw` after an ad click | One limited page view per page, with advertising signals allowed (also to `stats.g.doubleclick.net`). No events. |
 | **Advanced, all accepted** | `_ga`, `_ga_*`, `_gcl_*` | Full page view and events, Google Signals on. |
 | **Advanced, turned off completely** | none | None. The tag does not load. |
-| **Consent withdrawn** | deleted at once | None for the rest of that page. After that, as "rejected". |
+| **Consent withdrawn** | deleted at once | None for the rest of that page. After that, as "rejected". A page where Clarity ran reloads, and the reloaded page counts as the next one. |
 | **Basic, no choice or rejected** | none | None. The tag does not load. |
 | **Basic, accepted** | as accepted above | As accepted above. |
 | **book.aenix.io, no choice or rejected** | none | None. Always basic. |
@@ -121,15 +121,25 @@ names in the tag's own code and from the audited values.
 | Events only after consent | `window.gtag` belongs to `consent.js` and drops every event until analytics is accepted. They are not kept for later |
 | Google Signals, ad personalisation | Follow the marketing choice, also when only analytics was accepted |
 | Complete opt-out | "Turn off Google Analytics completely" in the cookie settings. Stored in `aenix-ga-opt-out`, no expiry. "Accept all" lifts it |
-| Withdrawal | Off switch on, Ahrefs stopped, `_ga*`, `_gid`, `_gat*` deleted; `_gcl_*`, `_gac_*` with marketing; `aenix_utm_*` when both are off |
+| Withdrawal | Off switch on, Ahrefs stopped, `_ga*`, `_gid`, `_gat*`, `_clck`, `_clsk` deleted; `_gcl_*`, `_gac_*` with marketing; `aenix_utm_*` when both are off. A page where Clarity ran reloads without it |
 | No ticked boxes | Nothing is ticked at first; later the panel shows the saved choice |
-| Booking pages | Always basic. The tag's automatic events are blocked, Ahrefs does not load. `/m/<token>` loads no tracker and shows no banner |
+| Booking pages | Always basic. The tag's automatic events are blocked, Ahrefs and Clarity do not load. `/m/<token>` loads no tracker and shows no banner |
 | Private links | A click on a Google Meet or change/cancel link is not reported, on any page |
 | Pages not found | Not counted before consent: the address can contain anything |
 | Addresses with an e-mail address or a UUID in the path | No tracker loads |
 
 Ahrefs Analytics is outside this audit. It loads only after analytics is
 accepted and then receives the full page address, including its parameters.
+
+Microsoft Clarity (visit recordings) is outside this audit too, and the mode
+does not change it: it loads only after analytics is accepted, on aenix.io only,
+never on book.aenix.io or a private page. It gets its consent through
+`consentv2`; `ad_Storage` follows the marketing choice, because Clarity also
+reads Google Consent Mode and would take it from there anyway. Withdrawal sends
+`denied` for both, stops it, deletes `_clck` and `_clsk` and reloads the page. A
+click on a private link ends the recording of that page. Clarity sends the page
+address with its parameters; hiding them is a setting in the Clarity project
+(Masking → URL parameter masking).
 
 ## GA admin console
 
@@ -200,7 +210,8 @@ advanced mode:
 > IP-Adresse aus, zusammen mit Browser, Betriebssystem und Sprache, die Ihr
 > Browser bei jeder Anfrage nennt. Auf einem kleinen Teil der Seiten sendet das
 > Tag außerdem eine technische Prüfung des Tags selbst an Google, die die
-> Seitenadresse enthält. Ahrefs Analytics wird erst geladen, wenn Sie zustimmen.
+> Seitenadresse enthält. Ahrefs Analytics und Microsoft Clarity werden erst
+> geladen, wenn Sie zustimmen.
 >
 > **Um auch das abzuschalten**, öffnen Sie die Cookie-Einstellungen, wählen Sie
 > **Google Analytics vollständig abschalten** und speichern Sie. Ab der nächsten

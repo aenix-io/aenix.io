@@ -65,7 +65,7 @@
   </main>
   {{ partial "v2/footer.html" . }}
   {{ partial "v2/scripts.html" . }}
-  {{- $js := resources.Get "v2/js/download.js" | js.Build (dict "minify" hugo.IsProduction "target" "es2019") | fingerprint }}
+  {{- $js := resources.Get "v2/js/download.js" | js.Build (dict "minify" hugo.IsProduction "target" "es2019" "params" (dict "aemarket" hugo.Data.aemarket.base)) | fingerprint }}
   <script src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}" defer></script>
 </body>
 </html>

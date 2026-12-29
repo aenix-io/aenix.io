@@ -1,0 +1,9 @@
+{
+ "compilerOptions": {
+  "paths": {
+   "*": [
+    "../themes/aenix-v2/assets/*"
+   ]
+  }
+ }
+}

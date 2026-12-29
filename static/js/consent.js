@@ -5,8 +5,8 @@
  *  - Three categories: necessary (always on), analytics, marketing.
  *  - Choice is persisted with 13-month expiry (GDPR standard).
  *  - Nothing optional is ticked in advance.
- *  - Trackers (Ahrefs, Hotjar, GTM) load ONLY after the corresponding
- *    category is accepted. So does GA in the "basic" mode below.
+ *  - Trackers (Ahrefs, Clarity, Hotjar, GTM) load ONLY after the
+ *    corresponding category is accepted. So does GA in the "basic" mode below.
  *  - Google Consent Mode v2: consent is "denied" by default; the visitor's
  *    choice is sent as `gtag('consent', 'update', ...)`. Two modes, set in
  *    hugo.yaml (params.googleConsentMode, see layouts/partials/ga-mode.html):
@@ -16,7 +16,8 @@
  *                 string, no events. Nothing is sent before that moment.
  *  - "Turn off Google Analytics completely" is a separate opt-out on top of
  *    "reject": GA is not even loaded.
- *  - Withdrawing consent stops GA and Ahrefs at once and deletes their cookies.
+ *  - Withdrawing consent stops GA and Ahrefs at once and deletes their cookies;
+ *    a page that ran Clarity reloads without it.
  *  What each state sends, parameter by parameter: docs/ANALYTICS_CONSENT.md.
  *  - Re-prompt available via window.AenixConsent.openSettings() — wire
  *    a footer link to it (e.g. "Cookie settings").
@@ -51,6 +52,7 @@
   var ADVANCED = root.getAttribute('data-consent-mode') === 'advanced'
     && /^(www\.)?aenix\.io$/.test(location.hostname);
   var HOTJAR_ID = root.getAttribute('data-hotjar-id') || '';
+  var CLARITY_ID = root.getAttribute('data-clarity-id') || '';
 
   // Where the path itself is private no tracker loads, whatever the choice:
   // book.aenix.io/m/<token> changes or cancels one guest's call, and an e-mail
@@ -59,7 +61,7 @@
   // request with the real path.
   var PRIVATE_PAGE = (BOOKING && /^\/m(\/|$)/.test(location.pathname))
     || /@|%40|[0-9a-f]{8}(-[0-9a-f]{4}){3}-[0-9a-f]{12}/i.test(location.pathname);
-  if (PRIVATE_PAGE) GA_ID = GTM_ID = AHREFS_KEY = HOTJAR_ID = '';
+  if (PRIVATE_PAGE) GA_ID = GTM_ID = AHREFS_KEY = HOTJAR_ID = CLARITY_ID = '';
 
   // -------------------------------------------------------------------
   // i18n
@@ -67,7 +69,7 @@
   var T = {
     en: {
       heading: 'We respect your privacy',
-      body: 'We use cookies and similar technologies to keep the site running, measure usage, and improve content. You can accept all, reject non-essential, or pick categories.',
+      body: 'We use cookies and similar technologies to keep the site running, measure usage, and improve content. If you agree, we also record how visits go: clicks, scrolling and mouse movement. You can accept all, reject non-essential, or pick categories.',
       withoutConsent: 'If you reject or do not choose, Google Analytics still counts the page view, without cookies. You can turn that off too, under Customize.',
       acceptAll: 'Accept all',
       rejectAll: 'Reject non-essential',
@@ -76,9 +78,9 @@
       catNecessaryName: 'Strictly necessary',
       catNecessaryDesc: 'Required for the site to function (cookie-consent state, language) and for the contact forms, which load from Pipedrive with Google reCAPTCHA spam protection when you scroll to a form. Always active.',
       catAnalyticsName: 'Analytics',
-      catAnalyticsDesc: 'Helps us understand how visitors use the site (Google Analytics, Ahrefs Analytics). Google Analytics sets cookies and records visits, clicks, scrolling and sent forms, never what you type in them.',
+      catAnalyticsDesc: 'Helps us understand how visitors use the site (Google Analytics, Ahrefs Analytics, Microsoft Clarity). Google Analytics sets cookies and records visits, clicks, scrolling and sent forms; Clarity also records mouse movement. Neither records what you type.',
       catMarketingName: 'Marketing',
-      catMarketingDesc: 'Lets Google use your visit to measure our ads and show you relevant ones (Google Ads, Google Signals).',
+      catMarketingDesc: 'Lets Google and Microsoft use your visit to measure our ads and show you relevant ones (Google Ads, Google Signals, Microsoft Advertising through Clarity).',
       optOutName: 'Turn off Google Analytics completely',
       optOutDesc: 'Also stops the page view count without cookies. This browser then sends nothing to Google Analytics.',
       learnMore: 'Privacy policy',
@@ -87,7 +89,7 @@
     },
     de: {
       heading: 'Wir respektieren Ihre Privatsphäre',
-      body: 'Wir verwenden Cookies und ähnliche Technologien, um die Seite zu betreiben, die Nutzung zu messen und Inhalte zu verbessern. Sie können alle akzeptieren, nicht-wesentliche ablehnen oder Kategorien wählen.',
+      body: 'Wir verwenden Cookies und ähnliche Technologien, um die Seite zu betreiben, die Nutzung zu messen und Inhalte zu verbessern. Wenn Sie zustimmen, zeichnen wir auch auf, wie Besuche ablaufen: Klicks, Scrollen und Mausbewegungen. Sie können alle akzeptieren, nicht-wesentliche ablehnen oder Kategorien wählen.',
       withoutConsent: 'Wenn Sie ablehnen oder nicht auswählen, zählt Google Analytics den Seitenaufruf trotzdem, ohne Cookies. Auch das können Sie unter „Anpassen“ abschalten.',
       acceptAll: 'Alle akzeptieren',
       rejectAll: 'Nicht-wesentliche ablehnen',
@@ -96,9 +98,9 @@
       catNecessaryName: 'Unbedingt erforderlich',
       catNecessaryDesc: 'Erforderlich für den Betrieb der Website (Cookie-Consent-Status, Sprache) und für die Kontaktformulare, die beim Scrollen zum Formular von Pipedrive mit Google-reCAPTCHA-Spamschutz geladen werden. Immer aktiv.',
       catAnalyticsName: 'Analyse',
-      catAnalyticsDesc: 'Hilft uns zu verstehen, wie Besucher die Seite nutzen (Google Analytics, Ahrefs Analytics). Google Analytics setzt Cookies und erfasst Besuche, Klicks, Scrollen und abgesendete Formulare, niemals deren Inhalt.',
+      catAnalyticsDesc: 'Hilft uns zu verstehen, wie Besucher die Seite nutzen (Google Analytics, Ahrefs Analytics, Microsoft Clarity). Google Analytics setzt Cookies und erfasst Besuche, Klicks, Scrollen und abgesendete Formulare; Clarity zeichnet zusätzlich Mausbewegungen auf. Ihre Eingaben erfasst keiner der Dienste.',
       catMarketingName: 'Marketing',
-      catMarketingDesc: 'Erlaubt Google, Ihren Besuch zu nutzen, um unsere Werbung zu messen und Ihnen passende Anzeigen zu zeigen (Google Ads, Google-Signale).',
+      catMarketingDesc: 'Erlaubt Google und Microsoft, Ihren Besuch zu nutzen, um unsere Werbung zu messen und Ihnen passende Anzeigen zu zeigen (Google Ads, Google-Signale, Microsoft Advertising über Clarity).',
       optOutName: 'Google Analytics vollständig abschalten',
       optOutDesc: 'Beendet auch die Zählung der Seitenaufrufe ohne Cookies. Dieser Browser sendet dann nichts mehr an Google Analytics.',
       learnMore: 'Datenschutzerklärung',
@@ -131,6 +133,9 @@
       necessary: true,
       analytics: !!analytics,
       marketing: !!marketing,
+      // The banner names visit recordings since this version; an older "yes"
+      // did not cover them.
+      version: 2,
       timestamp: Date.now(),
       expiry: Date.now() + EXPIRY_DAYS * 24 * 60 * 60 * 1000
     };
@@ -150,7 +155,7 @@
   }
 
   var COOKIES = {
-    analytics: /^_(ga$|ga_|gid$|gat)/,
+    analytics: /^_(ga$|ga_|gid$|gat|clck$|clsk$)/,
     marketing: /^_(gcl_|gac_|hj)/
   };
   function clearCookies(names) {
@@ -263,7 +268,7 @@
   // -------------------------------------------------------------------
   // Tracker activation
   // -------------------------------------------------------------------
-  var activated = { ga: false, gtm: false, hotjar: false };
+  var activated = { ga: false, clarity: false, gtm: false, hotjar: false };
 
   function loadScript(src, attrs) {
     var s = document.createElement('script');
@@ -334,6 +339,37 @@
     if (ahrefs) ahrefs.removeAttribute('data-key');
   }
 
+  // Microsoft Clarity: visit recordings and heatmaps. Not loaded without
+  // consent at all, because after a "denied" signal it keeps recording without
+  // cookies. aenix.io only: previews and the booking pages stay out.
+  //
+  // ad_Storage follows the marketing choice. It cannot be kept "denied" for a
+  // visitor who accepted marketing: Clarity also listens to Google Consent
+  // Mode and takes ad_storage from there, whatever we passed.
+  function clarityConsent(analytics, marketing) {
+    window.clarity('consentv2', {
+      ad_Storage: marketing ? 'granted' : 'denied',
+      analytics_Storage: analytics ? 'granted' : 'denied'
+    });
+  }
+  function activateClarity() {
+    if (!CLARITY_ID || !/^(www\.)?aenix\.io$/.test(location.hostname)) return;
+    if (!activated.clarity) {
+      activated.clarity = true;
+      window.clarity = window.clarity || function () { (window.clarity.q = window.clarity.q || []).push(arguments); };
+      loadScript('https://www.clarity.ms/tag/' + encodeURIComponent(CLARITY_ID));
+    }
+    clarityConsent(may.analytics, may.marketing);
+  }
+  // Its cookies go with the other analytics cookies. Only a page without the
+  // script is a certain stop, so the caller reloads a page where it ran.
+  function stopClarity() {
+    if (!activated.clarity) return false;
+    clarityConsent(false, false);
+    window.clarity('stop');
+    return true;
+  }
+
   function activateHotjar() {
     if (activated.hotjar || !HOTJAR_ID) return;
     activated.hotjar = true;
@@ -352,14 +388,17 @@
   function applyChoice(c) {
     may.analytics = !!c.analytics && !optedOut;
     may.marketing = !!c.marketing;
+    var reload = false;
     updateGtagConsent();
     if (may.analytics) {
       loadGtag();
       if (automaticEvents()) gaPause(false);
       activateAhrefs();
+      if (c.version >= 2) activateClarity();
     } else {
       gaPause(true);
       stopAhrefs();
+      reload = stopClarity();
       clearCookies(COOKIES.analytics);
       if (ADVANCED) loadGtag();
     }
@@ -370,16 +409,19 @@
     } else {
       clearCookies(COOKIES.marketing);
       // These two cannot be stopped once loaded.
-      if (activated.gtm || activated.hotjar) location.reload();
+      if (activated.gtm || activated.hotjar) reload = true;
     }
     document.dispatchEvent(new CustomEvent('aenix:consent-changed', { detail: c }));
+    if (reload) location.reload();
   }
 
   // A click on a private link is not reported: GA and Ahrefs both record the
-  // address of a clicked link, so they pause for that click.
+  // address of a clicked link, so they pause for that click. Clarity sends it
+  // even from a masked block and cannot pause, so its recording ends there.
   function onPrivateLink(e) {
     var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
     if (!a || !may.analytics || !PRIVATE_LINK.test(a.href)) return;
+    if (activated.clarity) window.clarity('stop');
     gaPause(true);
     stopAhrefs();
     setTimeout(function () {
@@ -537,6 +579,8 @@
   }
   if (existing) {
     applyChoice(existing);
+    // Accepted before the banner named visit recordings: ask once more.
+    if (existing.analytics && !existing.version && CLARITY_ID) showBanner();
   } else if (!PRIVATE_PAGE) {
     showBanner();
     if (ADVANCED) {
