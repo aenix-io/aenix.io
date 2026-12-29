@@ -4,7 +4,8 @@ seo_title: "How a Cozystack upgrade works: a practical guide"
 description: "How a Cozystack upgrade works, from the installer to Flux and numbered migrations, shown on a live upgrade of a production cluster from 1.7.1 to 1.8.0."
 slug: "how-cozystack-upgrade-works"
 date: "2026-12-23"
-cover_image: "/img/blog/covers/how-cozystack-upgrade-works.jpg"
+cover_image: "/img/blog/covers/how-cozystack-upgrade-works.png"
+images: ["/img/blog/covers/how-cozystack-upgrade-works.png"]
 author: "Timur Tukaev"
 type: "tutorial"
 topics: ["Cozystack", "Kubernetes", "Platform Engineering", "Operations"]
