@@ -55,7 +55,7 @@
               {{- end }}{{ end }}
               <div class="blog-byline__text">
                 <p class="blog-byline__name">{{ $author | default "Ænix" }}</p>
-                <p class="blog-byline__meta">{{ with $a }}{{ with .role }}{{ . }} · {{ end }}{{ end }}<time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "Jan 2, 2006" }}</time></p>
+                <p class="blog-byline__meta">{{ with $a }}{{ with .role }}{{ . }} · {{ end }}{{ end }}<time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "Jan 2, 2006" }}</time>{{ with partial "v2/blog/dates.html" . }}{{ if .updated }} · <time datetime="{{ .time.Format "2006-01-02" }}">{{ .label }}</time>{{ end }}{{ end }}</p>
               </div>
             </div>
             {{- with first 4 (.Params.topics | default slice) }}

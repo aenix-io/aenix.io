@@ -1,0 +1,9 @@
+{{- /* Posts by the date they show (v2/blog/dates.html), newest first: a
+       reworked post returns to the top of the feed. Context: pages. */ -}}
+{{- $rows := slice -}}
+{{- range .ByDate.Reverse -}}
+  {{- $rows = $rows | append (dict "page" . "key" ((partial "v2/blog/dates.html" .).time.UTC.Format "2006-01-02T15:04:05")) -}}
+{{- end -}}
+{{- $out := slice -}}
+{{- range sort $rows "key" "desc" }}{{ $out = $out | append .page }}{{ end -}}
+{{- return $out -}}
