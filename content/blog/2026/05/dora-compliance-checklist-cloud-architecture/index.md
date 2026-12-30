@@ -2,7 +2,8 @@
 title: "A DORA compliance checklist for cloud infrastructure — framework, controls, and what to demonstrate in 2026"
 seo_title: "DORA ICT risk requirements for cloud infrastructure"
 description: "A working DORA checklist for cloud architecture: what Articles 21 and 28 require, where current setups fall short, and how to assess where you stand."
-date: "2026-05-10"
+date: "2026-02-12"
+url: "/blog/2026/05/dora-compliance-checklist-cloud-architecture/"
 cover_image: "/img/blog/covers/dora-compliance-checklist-cloud-architecture-2.jpg"
 images: ["/img/blog/covers/dora-compliance-checklist-cloud-architecture-2.jpg"]
 author: "Timur Tukaev"

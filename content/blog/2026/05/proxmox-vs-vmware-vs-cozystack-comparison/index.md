@@ -2,7 +2,8 @@
 title: "Proxmox vs VMware vs Cozystack — a 2026 comparison for the post-Broadcom era"
 seo_title: "Proxmox vs VMware vs Cozystack: a 2026 comparison"
 description: "Proxmox VE, VMware after Broadcom, and Cozystack compared by architecture and use case, with a feature matrix and the realistic migration paths."
-date: "2026-05-24"
+date: "2026-11-12"
+url: "/blog/2026/05/proxmox-vs-vmware-vs-cozystack-comparison/"
 cover_image: "/img/blog/covers/proxmox-vs-vmware-vs-cozystack-comparison-2.jpg"
 images: ["/img/blog/covers/proxmox-vs-vmware-vs-cozystack-comparison-2.jpg"]
 author: "Timur Tukaev"
@@ -45,9 +46,7 @@ quiz:
 primary_topic: "migration"
 blog_topics: ["migration", "virtual-machines"]
 cover_title: "Proxmox vs VMware vs Cozystack"
-# dateModified as before the 2026 redesign (front-matter-only edits on
-# 2026-12-03 are not content changes).
-lastmod: "2026-10-09T07:27:00+05:00"
+lastmod: "2026-12-09"
 ---
 
 

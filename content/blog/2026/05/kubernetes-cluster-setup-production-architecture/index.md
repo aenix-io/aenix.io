@@ -2,7 +2,7 @@
 title: "Production Kubernetes cluster setup — architecture decisions, sizing, and operations in 2026"
 seo_title: "Production Kubernetes cluster setup and architecture"
 description: "Ten architecture decisions behind a production Kubernetes cluster — distribution, tenancy, CNI, storage, GitOps, DR — and the readiness failures that recur."
-date: "2026-05-16"
+date: "2026-05-26"
 cover_image: "/img/blog/covers/kubernetes-cluster-setup-production-architecture-2.jpg"
 images: ["/img/blog/covers/kubernetes-cluster-setup-production-architecture-2.jpg"]
 author: "Andrei Kvapil"

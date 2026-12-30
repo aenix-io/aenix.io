@@ -2,7 +2,8 @@
 title: "AI Cloud Platform — when sustained-inference economics beat hyperscaler GPU"
 seo_title: "AI Cloud Platform: when sustained inference beats cloud GPU"
 description: "GPU economics for sustained inference on the Ænix AI Cloud Platform: multi-tenant GPU scheduling, fractional sharing, and when dedicated AI infrastructure pays back."
-date: "2026-05-01"
+date: "2026-06-11"
+url: "/blog/2026/05/ai-ml-edition-sustained-gpu-economics/"
 cover_image: "/img/blog/covers/ai-ml-edition-sustained-gpu-economics-2.jpg"
 images: ["/img/blog/covers/ai-ml-edition-sustained-gpu-economics-2.jpg"]
 author: "Timur Tukaev"

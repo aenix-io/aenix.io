@@ -2,7 +2,7 @@
 title: "White-label cloud playbook — for MSPs and resellers in 2026"
 seo_title: "White-label cloud playbook for MSPs and resellers"
 description: "How MSPs and resellers launch a cloud under their own brand: who owns what, branding, billing through WHMCS or your own system, and the support split."
-date: "2026-05-31"
+date: "2026-05-19"
 lastmod: "2026-10-09"
 cover_image: "/img/blog/covers/white-label-cloud-msp-reseller-playbook-2.jpg"
 images: ["/img/blog/covers/white-label-cloud-msp-reseller-playbook-2.jpg"]

@@ -2,7 +2,8 @@
 title: "Vendor-neutral cloud strategy — what an honest cloud advisory engagement looks like in 2026"
 seo_title: "Vendor-neutral cloud strategy: how the engagement works"
 description: "What a vendor-neutral cloud strategy engagement actually delivers, and how it differs from Big-4 cloud advisory and hyperscaler-aligned consultancies."
-date: "2026-05-06"
+date: "2026-09-25"
+url: "/blog/2026/05/cloud-strategy-engagement-vendor-neutral/"
 cover_image: "/img/blog/covers/cloud-strategy-engagement-vendor-neutral-2.jpg"
 images: ["/img/blog/covers/cloud-strategy-engagement-vendor-neutral-2.jpg"]
 author: "Timur Tukaev"

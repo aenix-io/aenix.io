@@ -2,8 +2,9 @@
 title: "When Cozystack fits SMB and mid-market — and when it doesn't"
 seo_title: "When Cozystack fits SMB and mid-market teams"
 description: "Most small companies do not need Cozystack. An honest test for when it fits, what to run instead, and when a regional provider running it is the better buy."
-date: "2026-05-30"
-lastmod: "2026-10-09"
+date: "2026-12-08"
+url: "/blog/2026/05/when-cozystack-fits-smb-and-mid-market/"
+lastmod: "2026-12-09"
 cover_image: "/img/blog/covers/when-cozystack-fits-smb-and-mid-market-2.jpg"
 images: ["/img/blog/covers/when-cozystack-fits-smb-and-mid-market-2.jpg"]
 author: "Timur Tukaev"

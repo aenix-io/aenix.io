@@ -2,7 +2,8 @@
 title: "Cloud Readiness Assessment — what 14 days actually cover (2026 methodology)"
 seo_title: "Cloud readiness assessment: the 14-day methodology"
 description: "A 14-day platform readiness assessment run as four parallel workstreams: how the days sequence, what the report contains, and pitfalls we learned to avoid."
-date: "2026-05-04"
+date: "2026-04-17"
+url: "/blog/2026/05/cloud-readiness-assessment-14-day-methodology/"
 cover_image: "/img/blog/covers/cloud-readiness-assessment-14-day-methodology-2.jpg"
 images: ["/img/blog/covers/cloud-readiness-assessment-14-day-methodology-2.jpg"]
 author: "Timur Tukaev"

@@ -2,7 +2,8 @@
 title: "Public Cloud Platform at operator scale — what it takes to launch a national sovereign cloud"
 seo_title: "Public Cloud Platform at operator scale"
 description: "What an operator-scale sovereign cloud build on Ænix Public Cloud Platform covers for telcos, banks and national operators: phases, timeline, team, pitfalls."
-date: "2026-05-25"
+date: "2026-09-08"
+url: "/blog/2026/05/public-cloud-edition-multi-tenant-cloud-builder/"
 cover_image: "/img/blog/covers/public-cloud-edition-multi-tenant-cloud-builder-2.jpg"
 images: ["/img/blog/covers/public-cloud-edition-multi-tenant-cloud-builder-2.jpg"]
 author: "Timur Tukaev"

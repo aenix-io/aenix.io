@@ -2,7 +2,8 @@
 title: "Reverse cloud migration — a practical playbook for leaving public cloud in 2026"
 seo_title: "Reverse cloud migration: a playbook for leaving the cloud"
 description: "A five-step cloud repatriation playbook, the pitfalls that recur, when not to repatriate, and how long a realistic move actually takes."
-date: "2026-05-26"
+date: "2026-07-09"
+url: "/blog/2026/05/reverse-cloud-migration-playbook/"
 cover_image: "/img/blog/covers/reverse-cloud-migration-playbook-2.jpg"
 images: ["/img/blog/covers/reverse-cloud-migration-playbook-2.jpg"]
 author: "Timur Tukaev"

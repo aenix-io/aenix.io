@@ -2,7 +2,8 @@
 title: "Financial-services cloud platforms — what TLPT readiness actually looks like in 2026"
 seo_title: "TLPT readiness for financial-services cloud platforms"
 description: "What TLPT readiness under DORA actually looks like in 2026 for platform engineers at banks, insurers, and payment institutions facing a real supervisor cycle."
-date: "2026-05-11"
+date: "2026-06-05"
+url: "/blog/2026/05/financial-services-cloud-tlpt-readiness/"
 cover_image: "/img/blog/covers/financial-services-cloud-tlpt-readiness-2.jpg"
 images: ["/img/blog/covers/financial-services-cloud-tlpt-readiness-2.jpg"]
 author: "Timur Tukaev"

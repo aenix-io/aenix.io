@@ -2,8 +2,9 @@
 title: "K-12 school district cloud infrastructure — when sovereignty matters more than convenience"
 seo_title: "K-12 school district cloud infrastructure"
 description: "When a school district or education authority needs its own cloud, who should build and run it, and the tenant model that fits districts, schools and classes."
-date: "2026-05-15"
-lastmod: "2026-10-09"
+date: "2026-11-19"
+url: "/blog/2026/05/k12-school-district-cloud-infrastructure/"
+lastmod: "2026-12-09"
 cover_image: "/img/blog/covers/k12-school-district-cloud-infrastructure-2.jpg"
 images: ["/img/blog/covers/k12-school-district-cloud-infrastructure-2.jpg"]
 author: "Timur Tukaev"

@@ -2,7 +2,8 @@
 title: "OpenStack migration — a cohort-based playbook for moving to Cozystack in 2026"
 seo_title: "OpenStack to Kubernetes migration: cohort sequencing"
 description: "Cohort-based playbook for migrating production OpenStack to Cozystack: component mapping, image conversion, networking redesign, handover, and timeline."
-date: "2026-05-20"
+date: "2026-06-18"
+url: "/blog/2026/05/openstack-migration-cozystack-cohort-playbook/"
 cover_image: "/img/blog/covers/openstack-migration-cozystack-cohort-playbook-2.jpg"
 images: ["/img/blog/covers/openstack-migration-cozystack-cohort-playbook-2.jpg"]
 author: "Timur Tukaev"

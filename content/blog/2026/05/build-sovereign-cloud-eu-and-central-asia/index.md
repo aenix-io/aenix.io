@@ -2,7 +2,8 @@
 title: "How to build a sovereign cloud — playbook for EU and Central Asia in 2026"
 seo_title: "How to build a sovereign cloud in the EU and Central Asia"
 description: "What sovereignty actually means in practice, the frameworks that define it, and the architectural patterns for a sovereign cloud in the EU and Central Asia."
-date: "2026-05-03"
+date: "2026-04-29"
+url: "/blog/2026/05/build-sovereign-cloud-eu-and-central-asia/"
 cover_image: "/img/blog/covers/build-sovereign-cloud-eu-and-central-asia-2.jpg"
 images: ["/img/blog/covers/build-sovereign-cloud-eu-and-central-asia-2.jpg"]
 author: "Timur Tukaev"

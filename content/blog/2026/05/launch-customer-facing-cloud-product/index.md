@@ -2,7 +2,8 @@
 title: "Launch a customer-facing cloud product — playbook for hosting providers, telcos, and regional operators"
 seo_title: "Launch a cloud product: playbook for hosting providers"
 description: "The six layers of a customer-facing cloud product, the architectural decisions specific to public cloud, and where launches stumble commercially."
-date: "2026-05-17"
+date: "2026-09-22"
+url: "/blog/2026/05/launch-customer-facing-cloud-product/"
 cover_image: "/img/blog/covers/launch-customer-facing-cloud-product-2.jpg"
 images: ["/img/blog/covers/launch-customer-facing-cloud-product-2.jpg"]
 author: "Timur Tukaev"

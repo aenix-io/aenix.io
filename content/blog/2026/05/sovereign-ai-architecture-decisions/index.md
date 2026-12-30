@@ -1,8 +1,9 @@
 ---
 title: "Seven decisions when designing sovereign AI architecture"
 description: "Seven architecture decisions behind a sovereign AI stack, how they interlock, and the combinations that recur in real deployments."
-date: "2026-05-27"
-lastmod: "2026-10-09"
+date: "2026-10-20"
+url: "/blog/2026/05/sovereign-ai-architecture-decisions/"
+lastmod: "2026-12-09"
 cover_image: "/img/blog/covers/sovereign-ai-architecture-decisions-2.jpg"
 images: ["/img/blog/covers/sovereign-ai-architecture-decisions-2.jpg"]
 author: "Timur Tukaev"
