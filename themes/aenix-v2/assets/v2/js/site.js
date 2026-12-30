@@ -398,23 +398,29 @@ function initSearch() {
   let menuPages = [];
   try { menuPages = JSON.parse(dialog.querySelector("[data-search-pages]").textContent); } catch (e) { /* none */ }
 
-  let pagefind = null;
-  let failed = false;
+  let loading = null;
   let opener = null;
   let active = -1;
   let seq = 0;
 
-  async function loadIndex() {
-    if (pagefind || failed) return pagefind;
-    try {
-      const url = "/pagefind/pagefind.js";
-      pagefind = await import(url);
-      await pagefind.options({ excerptLength: 0 });
-      pagefind.init();
-    } catch (e) {
-      failed = true;
+  // Resolves to Pagefind, or to null when it cannot run (index missing, or
+  // its WebAssembly blocked by the CSP). Then the dialog still lists the
+  // header-menu matches and says when nothing was found.
+  function loadIndex() {
+    if (!loading) {
+      loading = (async () => {
+        try {
+          const url = "/pagefind/pagefind.js";
+          const pf = await import(url);
+          await pf.options({ excerptLength: 0 });
+          await pf.init();
+          return pf;
+        } catch (e) {
+          return null;
+        }
+      })();
     }
-    return pagefind;
+    return loading;
   }
 
   function open(from) {
@@ -498,16 +504,23 @@ function initSearch() {
     });
     const pf = await loadIndex();
     if (pf) {
-      const search = await pf.debouncedSearch(query, {}, 140);
-      if (search === null || mine !== seq) return;
-      const data = await Promise.all(search.results.slice(0, 10).map((r) => r.data()));
-      if (mine !== seq) return;
-      data.forEach((d) => {
-        const url = d.url.replace(/index\.html$/, "");
-        if (seen.has(url)) return;
-        seen.add(url);
-        found.push({ title: (d.meta && d.meta.title) || url, url });
-      });
+      try {
+        const search = await pf.debouncedSearch(query, {}, 140);
+        if (search === null || mine !== seq) return;
+        const data = await Promise.all(search.results.slice(0, 10).map((r) => r.data()));
+        if (mine !== seq) return;
+        data.forEach((d) => {
+          const url = d.url.replace(/index\.html$/, "");
+          if (seen.has(url)) return;
+          seen.add(url);
+          found.push({ title: (d.meta && d.meta.title) || url, url });
+        });
+      } catch (e) {
+        // Pagefind loads its WebAssembly on the first search; if that fails,
+        // stop asking it and show the menu matches.
+        loading = Promise.resolve(null);
+        if (mine !== seq) return;
+      }
     }
     render(found.slice(0, 8), query);
   }
