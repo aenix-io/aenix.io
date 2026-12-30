@@ -2,7 +2,7 @@
        Slots and booking come from book.aenix.io (aenix-io/book). */ -}}
 {{- $d := .details -}}
 <div class="bk" data-bk data-endpoint="{{ .endpoint }}" data-page="{{ .page }}" data-minutes="{{ .minutes }}"{{ with .reschedule }} data-reschedule="{{ . }}"{{ end }}{{ with .move_submit }} data-msg-move="{{ . }}"{{ end }}
-     data-msg-load="{{ .load_error }}" data-msg-taken="{{ $d.taken }}" data-msg-error="{{ $d.error }}" data-msg-sending="{{ $d.sending }}" data-msg-none="{{ .no_times }}">
+     data-msg-load="{{ .load_error }}" data-msg-taken="{{ $d.taken }}" data-msg-error="{{ $d.error }}" data-msg-challenge="{{ $d.challenge }}" data-msg-sending="{{ $d.sending }}" data-msg-none="{{ .no_times }}">
   <div class="bk__top">
     <span class="bk__who"><span class="bk__host">{{ .host }}</span><strong class="bk__meeting">{{ .meeting }}</strong></span>
     <span class="bk__dur">{{ partial "v2/icon.html" (dict "name" "calendar" "size" 15) }}{{ .duration }}</span>
