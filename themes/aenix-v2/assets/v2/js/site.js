@@ -2,7 +2,7 @@
    enhancement over server-rendered, usable HTML. */
 
 import { initForms } from "./forms.js";
-import { loadTurnstile } from "./aemarket.js";
+import { mountTurnstile } from "./aemarket.js";
 
 const doc = document.documentElement;
 const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
@@ -683,7 +683,7 @@ function initOwnBooking() {
   const loaded = new Set();
   let selectedDay = "";
   let selectedSlot = 0;
-  let tsToken = "";
+  let challenge = null; // Cloudflare Turnstile, mounted with the details form
 
   const fmt = (opts) => new Intl.DateTimeFormat("en-GB", { timeZone: tz, ...opts });
   const dayKey = (ms) => ymdOf(tzParts(ms, tz));
@@ -819,10 +819,7 @@ function initOwnBooking() {
     formEl.querySelector("#bk-name").focus();
     const ts = formEl.querySelector("[data-bk-ts]");
     const key = own.dataset.turnstile;
-    if (key && ts && !ts.dataset.done) {
-      ts.dataset.done = "1";
-      loadTurnstile().then((t) => t.render(ts, { sitekey: key, theme: doc.getAttribute("data-theme") === "light" ? "light" : "dark", callback: (tok) => { tsToken = tok; } }));
-    }
+    if (key && ts && !challenge) challenge = mountTurnstile(ts, { turnstile: { required: true, site_key: key } });
   });
   $("[data-bk-back]").addEventListener("click", () => { formEl.hidden = true; pick.hidden = false; status.textContent = ""; });
 
@@ -857,8 +854,16 @@ function initOwnBooking() {
     }
   }
 
+  // The challenge may still be running when the guest presses the button.
+  async function challengeToken() {
+    if (!challenge || !challenge.required) return "";
+    for (let i = 0; i < 40 && !challenge.value(); i++) await new Promise((r) => setTimeout(r, 250));
+    return challenge.value();
+  }
+
   formEl.addEventListener("submit", async (e) => {
     e.preventDefault();
+    if (submitBtn.disabled) return;
     if (reschedule) { move(); return; }
     const fd = new FormData(formEl);
     const v = {
@@ -884,7 +889,12 @@ function initOwnBooking() {
       else {
         const utm = window.aenixUTM;
         const headers = { "content-type": "application/json" };
-        if (tsToken) headers["x-turnstile-token"] = tsToken;
+        const token = await challengeToken();
+        if (formEl.hidden) { finish(); return; } // went back to change the time meanwhile
+        if (challenge && challenge.required && !token) { finish(); status.textContent = msg("challenge"); return; }
+        if (token) headers["x-turnstile-token"] = token;
+        // A token is good for one check: whatever the answer, the next
+        // attempt needs a new one.
         const res = await fetch(`${endpoint}/bookings`, {
           method: "POST", credentials: "omit", headers,
           body: JSON.stringify({ kind: "Booking", spec: {
@@ -893,8 +903,9 @@ function initOwnBooking() {
             consent: v.consent, website: v.website,
             source: { page: location.pathname, referrer: document.referrer || "", utm: utm ? { first: utm.first(), last: utm.last() } : {} },
           } }),
-        });
+        }).finally(() => { if (challenge) challenge.reset(); });
         data = await res.json().catch(() => ({}));
+        if (res.status === 403) { finish(); status.textContent = msg("challenge"); return; }
         if (res.status === 409) {
           finish(); slots.delete(selectedSlot); formEl.hidden = true; pick.hidden = false; render();
           note.textContent = msg("taken"); note.hidden = false; return;

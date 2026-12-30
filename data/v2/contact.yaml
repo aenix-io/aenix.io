@@ -40,6 +40,7 @@ booking:
     sending: Booking…
     taken: That time was just taken. Pick another one.
     error: "We couldn’t book the call. Try again, or email info@aenix.io."
+    challenge: "The security check above the button has not passed yet. Wait for it to finish or tick its box, then press the button again. If it does not load, email info@aenix.io."
   done:
     title: You’re booked
     invite: We sent a calendar invite to
