@@ -408,9 +408,10 @@ function initSearch() {
     if (pagefind || failed) return pagefind;
     try {
       const url = "/pagefind/pagefind.js";
-      pagefind = await import(url);
-      await pagefind.options({ excerptLength: 0 });
-      pagefind.init();
+      const pf = await import(url);
+      await pf.options({ excerptLength: 0 });
+      await pf.init();
+      pagefind = pf;
     } catch (e) {
       failed = true;
     }
@@ -496,19 +497,28 @@ function initSearch() {
     menuPages.forEach((p) => {
       if (p.t.toLowerCase().includes(ql) && !seen.has(p.u)) { seen.add(p.u); found.push({ title: p.t, url: p.u }); }
     });
-    const pf = await loadIndex();
-    if (pf) {
-      const search = await pf.debouncedSearch(query, {}, 140);
-      if (search === null || mine !== seq) return;
-      const data = await Promise.all(search.results.slice(0, 10).map((r) => r.data()));
+    // The engine can fail to load or to answer (blocked WebAssembly, a
+    // missing index, no network). The menu matches are shown regardless.
+    let data = [];
+    try {
+      const pf = await loadIndex();
       if (mine !== seq) return;
-      data.forEach((d) => {
-        const url = d.url.replace(/index\.html$/, "");
-        if (seen.has(url)) return;
-        seen.add(url);
-        found.push({ title: (d.meta && d.meta.title) || url, url });
-      });
+      if (pf) {
+        const search = await pf.debouncedSearch(query, {}, 140);
+        if (search === null || mine !== seq) return;
+        data = await Promise.all(search.results.slice(0, 10).map((r) => r.data()));
+        if (mine !== seq) return;
+      }
+    } catch (e) {
+      if (mine !== seq) return;
+      data = [];
     }
+    data.forEach((d) => {
+      const url = d.url.replace(/index\.html$/, "");
+      if (seen.has(url)) return;
+      seen.add(url);
+      found.push({ title: (d.meta && d.meta.title) || url, url });
+    });
     render(found.slice(0, 8), query);
   }
 
