@@ -3,8 +3,8 @@ title: "Paleocomputing, part 4: Two more Adas — rebuilding the blue and yellow
 description: "BLUE and YELLOW, the designs dropped from the 1978 Pentagon language tender, rebuilt: self-hosting compilers, Dijkstra's THE and Kubernetes."
 seo_title: "Two more Adas: rebuilding BLUE and YELLOW from 1978"
 date: "2026-11-17"
-cover_image: "/img/blog/covers/two-more-adas-blue-and-yellow-2.jpg"
-images: ["/img/blog/covers/two-more-adas-blue-and-yellow-2.jpg"]
+cover_image: "/img/blog/covers/two-more-adas-blue-and-yellow-3.jpg"
+images: ["/img/blog/covers/two-more-adas-blue-and-yellow-3.jpg"]
 lastmod: "2026-11-17"
 series: "Paleocomputing"
 author: "Timur Tukaev"

@@ -3,8 +3,8 @@ title: "Paleocomputing, part 3: Two Adas — building programming languages that
 description: "RED and GREEN, the finalists of the 1979 Pentagon language tender, rebuilt from their manuals: self-hosting compilers, a Tandem-style OS and Kubernetes."
 seo_title: "Two Adas: rebuilding RED and GREEN from 1979"
 date: "2026-10-31"
-cover_image: "/img/blog/covers/two-adas-red-and-green-2.jpg"
-images: ["/img/blog/covers/two-adas-red-and-green-2.jpg"]
+cover_image: "/img/blog/covers/two-adas-red-and-green-3.jpg"
+images: ["/img/blog/covers/two-adas-red-and-green-3.jpg"]
 lastmod: "2026-10-31"
 series: "Paleocomputing"
 author: "Timur Tukaev"
