@@ -141,11 +141,12 @@
    the labels vanish. */
 .contact-form__embed iframe { color-scheme: light; }
 
-/* An embedded Pipedrive form draws its own dark theme. In the light site
-   theme its card switches to the dark tokens, so it reads as one deliberate
-   dark block instead of a dark island on white. The site's own forms and
-   calendar (.contact-form--native, .rs-enrol__form, .booking) follow the theme. */
-:root[data-theme="light"] .contact-form:not(.contact-form--native) {
+/* The Pipedrive forms (partners, course) draw their own dark theme. In the
+   light site theme their cards switch to the dark tokens, so each reads as
+   one deliberate dark block instead of a dark island on white. The site's
+   own form and calendar (.contact-form--native, .booking) follow the theme. */
+:root[data-theme="light"] .contact-form:not(.contact-form--native),
+:root[data-theme="light"] .rs-enrol__form {
   color-scheme: dark;
   --surface-card: #151d30;
   --surface-subtle: #101729;
@@ -240,7 +241,6 @@
 
 .lead-check { display: flex; gap: 10px; align-items: flex-start; min-height: 44px; padding-top: 4px; color: var(--text-heading); cursor: pointer; }
 .lead-check input { flex: none; width: 20px; height: 20px; margin: 2px 0 0; accent-color: var(--action-primary); cursor: pointer; }
-.lead-form__turnstile:empty { position: absolute; }   /* out of the grid flow, still rendered */
 .lead-form__trap { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
 .lead-form__send { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px 16px; }
 .lead-form__privacy { font-size: var(--fs-nav); line-height: 20px; font-weight: 700; }
@@ -251,8 +251,6 @@
 .lead-form__submit[disabled] { cursor: progress; opacity: 0.85; }
 .lead-form__status { color: #ff8a8a; font-size: var(--fs-small); font-weight: 700; }
 .lead-form__status:empty { display: none; }
-.lead-form__status:focus { outline: none; }
-.lead-form__closed { color: var(--text-heading); font-weight: 700; }
 :root[data-theme="light"] .lead-form__status { color: #c62828; }
 
 .lead-done {

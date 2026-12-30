@@ -142,9 +142,9 @@
             <a class="btn btn--secondary" href="{{ .secondary.url }}">{{ .secondary.label }}</a>
           </div>
         </div>
-        {{- /* The site's own form, sent to aemarket (data/v2/forms.yaml). */}}
+        {{- /* The Pipedrive form carries its own title. */}}
         <div class="card rs-enrol__form pt-apply__form" id="{{ .id }}-form" role="region" aria-label="{{ .form_label }}" tabindex="-1" hidden>
-          {{ partial "v2/aemarket-form.html" "partner" }}
+          <div class="contact-form__embed">{{ "{{< pipedrive-form type=\"partner\" >}}" | $.RenderString }}</div>
         </div>
       </div>
     </section>

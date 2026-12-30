@@ -44,7 +44,7 @@ faq:
   - q: "Does the checklist address AI and GPU workloads?"
     a: "Yes. It compares VMware vGPU to KubeVirt vGPU so teams running GPU-backed AI/ML workloads can plan how those map onto a Kubernetes-based platform after a VMware exit."
 
-# v2-resource copy (Figma). `form` is the slug of the resource's aemarket form.
+# v2-resource copy (Figma). `form` is the lead-magnet key of the pipedrive-form shortcode.
 resource:
   form: vmware-migration-checklist
   kicker: "Migration · PDF"

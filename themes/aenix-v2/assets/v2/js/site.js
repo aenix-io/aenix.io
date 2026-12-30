@@ -1,9 +1,6 @@
 /* Ænix 2026 — page behaviour. No dependencies; every feature is a progressive
    enhancement over server-rendered, usable HTML. */
 
-import { initForms } from "./forms.js";
-import { loadTurnstile } from "./aemarket.js";
-
 const doc = document.documentElement;
 const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
 const finePointer = window.matchMedia("(hover: hover) and (pointer: fine)");
@@ -530,6 +527,159 @@ function initSearch() {
 }
 
 /* ---------------------------------------------------------------------
+   Lead form (the site's own; posts JSON to data/v2/contact.yaml
+   form.endpoint). ?form=preview validates and sends nothing, so the form
+   can be reviewed on deploy previews that have no API behind them.
+   ------------------------------------------------------------------ */
+function initLeadForm() {
+  const card = document.querySelector("[data-contact-form]");
+  if (!card) return;
+  const form = card.querySelector("[data-lead-form]");
+  const nativeBox = card.querySelector("[data-form-native]");
+  if (!form || !nativeBox) return;
+  const endpoint = form.dataset.endpoint || "";
+  const preview = new URLSearchParams(location.search).get("form") === "preview";
+  if (!endpoint && !preview) return;
+
+  const msg = (k) => form.dataset[`msg${k[0].toUpperCase()}${k.slice(1)}`] || "";
+  const status = form.querySelector("[data-lead-status]");
+  const submit = form.querySelector(".lead-form__submit");
+  const submitLabel = form.querySelector("[data-submit-label]");
+  const done = card.querySelector("[data-lead-done]");
+  const emailRe = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+  let tried = false;
+  let turnstileToken = "";
+
+  // Cloudflare Turnstile (only when a site key is configured).
+  const slot = form.querySelector("[data-turnstile-slot]");
+  if (slot && form.dataset.turnstile) {
+    loadTurnstile().then((ts) => ts.render(slot, {
+      sitekey: form.dataset.turnstile,
+      theme: doc.getAttribute("data-theme") === "light" ? "light" : "dark",
+      callback: (tok) => { turnstileToken = tok; },
+      "expired-callback": () => { turnstileToken = ""; },
+    }));
+  }
+
+  function setError(name, text) {
+    const field = form.querySelector(`[data-field="${name}"]`);
+    if (!field) return;
+    const err = field.querySelector(".lead-field__error");
+    field.classList.toggle("is-invalid", !!text);
+    field.querySelectorAll("input, textarea").forEach((el) => {
+      if (text) el.setAttribute("aria-invalid", "true"); else el.removeAttribute("aria-invalid");
+    });
+    if (err) err.textContent = text || "";
+  }
+
+  function values() {
+    const fd = new FormData(form);
+    return {
+      name: (fd.get("name") || "").toString().trim(),
+      email: (fd.get("email") || "").toString().trim(),
+      company: (fd.get("company") || "").toString().trim(),
+      title: (fd.get("title") || "").toString().trim(),
+      interests: fd.getAll("interests").map(String),
+      size: (fd.get("size") || "").toString(),
+      context: (fd.get("context") || "").toString().trim(),
+      consent: fd.get("consent") === "yes",
+      website: (fd.get("website") || "").toString(),
+      timeZone: (Intl.DateTimeFormat().resolvedOptions().timeZone || ""),
+    };
+  }
+
+  function validate(v) {
+    const errors = {};
+    ["name", "company", "title"].forEach((k) => { if (!v[k]) errors[k] = msg("required"); });
+    if (!v.email) errors.email = msg("required");
+    else if (!emailRe.test(v.email)) errors.email = msg("email");
+    if (!v.size) errors.size = msg("size");
+    if (!v.consent) errors.consent = msg("consent");
+    ["name", "email", "company", "title", "interests", "size", "consent"].forEach((k) => setError(k, errors[k]));
+    return errors;
+  }
+
+  form.addEventListener("input", () => { if (tried) validate(values()); });
+  form.addEventListener("change", () => { if (tried) validate(values()); });
+
+  function busy(on) {
+    form.classList.toggle("is-sending", on);
+    submit.disabled = on;
+    submit.setAttribute("aria-busy", String(on));
+    submitLabel.textContent = on ? msg("sending") : submitLabel.dataset.idle || submitLabel.textContent;
+  }
+  submitLabel.dataset.idle = submitLabel.textContent;
+
+  function showDone() {
+    form.hidden = true;
+    done.hidden = false;
+    done.querySelector("[data-lead-preview-note]").hidden = !preview;
+    requestAnimationFrame(() => done.classList.add("is-in"));
+    done.focus();
+    if (!preview && typeof window.gtag === "function") {
+      try { window.gtag("event", "generate_lead", { form_type: "discovery", method: "site_form", language: doc.lang || "en", page_path: location.pathname }); } catch (e) { /* never break */ }
+    }
+  }
+
+  form.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    tried = true;
+    status.textContent = "";
+    const v = values();
+    const errors = validate(v);
+    const first = Object.keys(errors)[0];
+    if (first) {
+      const el = form.querySelector(`[data-field="${first}"] input, [data-field="${first}"] textarea`);
+      if (el) el.focus();
+      return;
+    }
+    busy(true);
+    if (preview) {
+      await new Promise((r) => setTimeout(r, 700));
+      busy(false);
+      showDone();
+      return;
+    }
+    const utm = window.aenixUTM || null;
+    const payload = {
+      kind: "Lead",
+      spec: Object.assign({}, v, {
+        source: { page: location.pathname, referrer: document.referrer || "", utm: utm ? { first: utm.first(), last: utm.last() } : {} },
+      }),
+    };
+    try {
+      const headers = { "content-type": "application/json" };
+      if (turnstileToken) headers["x-turnstile-token"] = turnstileToken;
+      const res = await fetch(endpoint, { method: "POST", headers, body: JSON.stringify(payload), credentials: "omit" });
+      const data = await res.json().catch(() => ({}));
+      if (res.ok) { busy(false); showDone(); return; }
+      if (res.status === 422 && data.fields) {
+        Object.entries(data.fields).forEach(([k, t]) => setError(k, t));
+      }
+      throw new Error("send failed");
+    } catch (err) {
+      busy(false);
+      status.textContent = msg("send");
+      if (window.turnstile && slot) { try { window.turnstile.reset(slot); turnstileToken = ""; } catch (e2) { /* ignore */ } }
+    }
+  });
+}
+
+let turnstileReady = null;
+function loadTurnstile() {
+  if (!turnstileReady) {
+    turnstileReady = new Promise((resolve) => {
+      window.__aenixTs = () => resolve(window.turnstile);
+      const sc = document.createElement("script");
+      sc.src = "https://challenges.cloudflare.com/turnstile/v0/api.js?onload=__aenixTs&render=explicit";
+      sc.async = true;
+      document.head.appendChild(sc);
+    });
+  }
+  return turnstileReady;
+}
+
+/* ---------------------------------------------------------------------
    Own booking (data/v2/contact.yaml booking.endpoint: GET {endpoint}/slots,
    POST {endpoint}). ?booking=preview shows demo slots and books nothing,
    for deploy previews that have no API behind them.
@@ -1047,7 +1197,7 @@ function init() {
   initOwnBooking();
   initManage();
   initSearch();
-  initForms();
+  initLeadForm();
   initReroute();
   initCopy();
 }

@@ -46,7 +46,7 @@ faq:
   - q: "Is Cozystack open source and what is its licensing model?"
     a: "Cozystack is open source under Apache 2.0 with no per-CPU or per-core licensing, and is a CNCF Sandbox project. Ænix Private Cloud Platform, built on it for regulated organisations, is quoted per RFP after a Platform Readiness Assessment; support tiers for self-run Cozystack start at $1,250 per 10 nodes per month."
 
-# v2-resource copy (Figma). `form` is the slug of the resource's aemarket form.
+# v2-resource copy (Figma). `form` is the lead-magnet key of the pipedrive-form shortcode.
 resource:
   form: dora-compliance-checklist
   kicker: "Compliance & sovereignty · PDF"

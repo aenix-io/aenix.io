@@ -6,24 +6,36 @@ For partials (rendered automatically by layouts, not invoked manually), see [lay
 
 ---
 
-## Forms
+## Pipedrive forms (live embeds)
 
 ### `{{< pipedrive-form type="..." >}}`
 
-Renders one of the site's forms. The name is historical: the core forms are the site's own markup, sent to aemarket as a headless backend (`data/aemarket.yaml`, contract in aenix-io/aemarket `docs/forms-headless.md`). Only the workshop registrations are still Pipedrive embeds.
+Embeds a live Pipedrive web form. Five types map to five live forms in the Aenix Pipedrive workspace.
 
-| `type` | What it is | aemarket form | Default placement |
-|---|---|---|---|
-| `discovery` | Contact form (`partials/v2/lead-form.html`) | `discovery` | `/contact/` |
-| `demo` | Architecture review (`partials/v2/aemarket-form.html`) | `demo` | not placed yet |
-| `partner` | Partner application (`partials/v2/aemarket-form.html`) | `partner` | `/partners/#apply` |
-| `course` | Kubernetes Deep Dive enrolment (`partials/v2/aemarket-form.html`) | `course` | `/products/kubernetes-deep-dive/#enroll` |
-| `lead-magnet` | Download card (`partials/v2/resource/form.html`); pass `resource="<slug>"` | the resource slug | resource pages |
-| `workshop`, `workshop-online` | Pipedrive web form | — | workshop pages |
+**Types:**
 
-The copy of `demo`, `partner` and `course` is in `data/v2/forms.yaml`, the contact form's in `data/v2/contact.yaml`, the download card's in `data/v2/resources/download.yaml`. Field keys and option values must match the form in aemarket; the script fetches the form's description on every page view, swaps in aemarket's options if they differ, hides a field the form no longer has and adds one the copy lacks.
+| `type` | What it is | Default placement |
+|---|---|---|
+| `discovery` | Aenix — Discovery Call | `/contact/` |
+| `demo` | Aenix — Architecture Review | mentioned in `/contact/` message field |
+| `partner` | Aenix — Partner Program | `/partners/#apply` |
+| `course` | Aenix — Kubernetes Deep Dive Course | `/kubernetes-deep-dive/#enroll` |
+| `lead-magnet` | Per-magnet forms (6), each redirecting to its thank-you page | resource pages — pass `resource="<magnet-slug>"` |
 
-The aemarket forms need the 2026 theme's scripts (`v2/js/site.js`, or `v2/js/download.js` for the download card). Add `?form=preview` to a page URL to check a form on a deploy preview: it validates and sends nothing.
+Lead magnets use one Pipedrive form per magnet so each can redirect to its own
+thank-you page and be attributed separately. Pass the magnet slug via `resource=`
+(keys: `dora-compliance-checklist`, `nis2-compliance-checklist`, `vmware-migration-checklist`,
+`cloud-repatriation-tco-worksheet`, `platform-engineering-maturity-assessment`, `sovereign-ai-decision-guide`).
+
+**Example:**
+```markdown
+{{< pipedrive-form type="discovery" >}}
+{{< pipedrive-form type="lead-magnet" resource="dora-compliance-checklist" >}}
+```
+
+**Renders:** `<div class="pipedriveWebForms" data-pd-webforms="...">` + native Pipedrive loader script. Form styling (dark theme #111827, button color #01A5FF, Full-name field) is configured inside Pipedrive itself, not in site CSS.
+
+**One form per page maximum.** Multiple Pipedrive forms on the same page = two separate loader scripts = wall of iframes. Use a single primary form + textual reference to other forms.
 
 ---
 
