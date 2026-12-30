@@ -378,6 +378,134 @@
 @keyframes cdiag-pulse-y { 0% { transform: translateY(-100%); } 45%, 100% { transform: translateY(100%); } }
 @keyframes cdiag-pulse-x { 0% { transform: translateX(-100%); } 45%, 100% { transform: translateX(100%); } }
 
+/* ---- Architecture, home look (`look: arch`) ---------------------------
+   The home hero's diagram language (home.css, "Architecture diagram"):
+   glass nodes over a blue/violet glow, curved wires that carry a signal
+   into the next layer, a pulsing port between two bands. Uses the
+   --arch-* tokens, so it follows the theme like the hero does. */
+.cdiag--arch {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  border-color: var(--arch-border);
+  border-radius: 22px;
+  background: var(--arch-bg);
+  color: var(--arch-ink);
+}
+.cdiag__atmosphere {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background:
+    radial-gradient(30% 34% at 28% 30%, var(--arch-blue), transparent 70%),
+    radial-gradient(30% 40% at 74% 68%, var(--arch-violet), transparent 70%);
+  filter: blur(8px);
+  pointer-events: none;
+}
+.cdiag--arch .cdiag__title { color: var(--arch-ink); }
+.cdiag--arch .cdiag__row { column-gap: 1.6%; }   /* = $gap in diagram.html */
+.cdiag--arch .cdiag__node {
+  position: relative;
+  border-color: var(--arch-edge);
+  background: var(--arch-glass);
+  box-shadow: var(--arch-shadow);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+.cdiag--arch .cdiag__name { color: var(--arch-ink); }
+.cdiag--arch .cdiag__text { color: var(--arch-ink-2); }
+.cdiag--arch .cdiag__icon {
+  border: 1px solid var(--arch-edge);
+  background: var(--arch-icon-glass);
+  color: var(--arch-icon-1);
+}
+.cdiag--arch .cdiag__row > .cdiag__node:nth-child(3n+2) .cdiag__icon { color: var(--arch-icon-2); }
+.cdiag--arch .cdiag__row > .cdiag__node:nth-child(3n) .cdiag__icon { color: var(--arch-icon-3); }
+/* Bands: "card" is the hero's foundation (lit from behind), "page" its
+   quieter base layer. */
+.cdiag--arch .cdiag__node--card { border-radius: 17px; background: var(--arch-glass-strong); }
+.cdiag--arch .cdiag__node--card::before {
+  content: "";
+  position: absolute;
+  inset: -40% 18%;
+  z-index: -1;
+  border-radius: 50%;
+  background: radial-gradient(closest-side, var(--arch-light), transparent);
+  filter: blur(12px);
+  opacity: 0.8;
+  pointer-events: none;
+}
+.cdiag--arch .cdiag__node--page {
+  border-color: var(--arch-border);
+  background: var(--arch-glass-base);
+  box-shadow: none;
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+}
+
+/* Wires: an SVG stretched over the strip; the wire keeps its width. */
+.cdiag__wires { position: relative; height: 56px; }
+.cdiag__wires--vertical { height: 30px; }
+.cdiag__svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.cdiag__line { fill: none; stroke: var(--arch-wire); stroke-width: 1.2; vector-effect: non-scaling-stroke; }
+.cdiag__flow {
+  fill: none;
+  stroke: var(--arch-flow);
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-dasharray: 14 120;
+  stroke-dashoffset: 14;
+  opacity: 0;
+  filter: drop-shadow(0 0 3px var(--arch-flow-glow));
+}
+.cdiag__port {
+  position: absolute;
+  top: 0;
+  width: 5px;
+  height: 5px;
+  margin: -1px 0 0 -2.5px;
+  border-radius: 50%;
+  background: var(--arch-flow);
+  opacity: 0.7;
+}
+.cdiag__stem { display: none; position: absolute; left: 50%; top: 0; bottom: 0; width: 1px; background: var(--arch-wire); }
+.cdiag__wires--vertical .cdiag__stem { display: block; }
+.cdiag__stem span {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 6px;
+  height: 6px;
+  margin: -3px 0 0 -3px;
+  border-radius: 50%;
+  background: var(--arch-flow);
+  opacity: 0.75;
+}
+@media (max-width: 719px) {
+  .cdiag__wires:not(.cdiag__wires--keep) { height: 26px; }
+  .cdiag__wires:not(.cdiag__wires--keep) :is(.cdiag__svg, .cdiag__port) { display: none; }
+  .cdiag__wires:not(.cdiag__wires--keep) .cdiag__stem { display: block; }
+}
+/* Wires draw in when the diagram is reached, then one signal at a time
+   runs down each strip, like the hero's traffic into Cozystack. */
+@media (prefers-reduced-motion: no-preference) {
+  /* A mask, not a dash: dashes do not survive the stretched viewBox. */
+  .cdiag--arch.is-armed .cdiag__svg { clip-path: inset(-6px -6px 100% -6px); }
+  .cdiag--arch.is-armed :is(.cdiag__port, .cdiag__stem) { opacity: 0; }
+  .cdiag--arch.is-lit .cdiag__svg {
+    clip-path: inset(-6px);
+    transition: clip-path 700ms var(--ease-out) calc(var(--i, 0) * 140ms + 120ms);
+  }
+  .cdiag--arch.is-lit .cdiag__port { opacity: 0.7; transition: opacity 300ms var(--ease-out) calc(var(--i, 0) * 140ms + 500ms); }
+  .cdiag--arch.is-lit .cdiag__stem { opacity: 1; transition: opacity 400ms var(--ease-out) calc(var(--i, 0) * 140ms + 120ms); }
+  .cdiag--arch.is-lit .cdiag__flow {
+    animation: flow 4.8s var(--ease-in-out) infinite;
+    animation-delay: calc(1100ms + var(--i, 0) * 260ms + (var(--f, 1) - 1) * 1.5s);
+  }
+  .cdiag--arch.is-lit .cdiag__stem span { animation: port-pulse 1.6s ease-in-out 1.2s infinite; }
+  .cdiag--arch.is-lit .cdiag__node--card::before { animation: breathe 4.8s ease-in-out 1.4s infinite; }
+}
+
 /* ---- Incident (Swiss) ------------------------------------------------- */
 .case-incident { display: grid; gap: 21px 84px; align-items: start; }
 @media (min-width: 1000px) {

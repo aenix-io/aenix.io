@@ -5,6 +5,8 @@ hero_subtitle: "25,000 workloads off 13 Proxmox hosts onto one GitOps cluster"
 date: 2026-06-20
 lastmod: 2026-06-20
 page_type: "case-study"
+layout: "v2-case"
+v2_data: "messaging"
 language: "en"
 images: ["img/og/og-case-bare-metal-kubernetes-messaging-saas.jpg"]
 primary_keyword: "proxmox to kubernetes migration"
